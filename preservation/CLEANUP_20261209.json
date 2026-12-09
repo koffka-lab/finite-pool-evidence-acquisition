@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-09",
+  "paper": "Certified Evidence Acquisition with Cost-Aware Semantic Calibration",
+  "repository": "https://github.com/koffka-lab/finite-pool-evidence-acquisition",
+  "archive_release": "https://github.com/koffka-lab/finite-pool-evidence-acquisition/releases/tag/saved-files-2026-12-09",
+  "archive_sha256": "sha256:7a590dc875bacb75789ecce14e2e1cbfcb3f20f8b03ea22be14b767ba8a8fb5d",
+  "original_files": 23,
+  "original_bytes": 267449946,
+  "original_file_manifest": "KAIS_Saved_File_Archive_20261209_Manifest.json",
+  "preservation": "All original ZIP members verified by SHA-256; GitHub release asset digests match the uploaded files.",
+  "cleanup": "All 23 selected saved files moved to Trash successfully.",
+  "verification": "No selected file remains in the fresh active saved-file listing.",
+  "workflow": "GitHub repository and releases are the working source for retrieval, editing and execution; temporary execution copies are used locally. Project production files are not duplicated into ChatGPT saved storage unless specifically requested."
+}
