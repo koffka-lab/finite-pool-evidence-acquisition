@@ -1,0 +1,9 @@
+{
+  "driver_process_cpu_seconds": 0.04095697499999995,
+  "driver_wall_seconds": 197.75385906700103,
+  "finished_utc": "2026-12-09T00:03:59.053339+00:00",
+  "new_worlds": 64,
+  "stage": "confirmation",
+  "sum_new_world_cpu_seconds": 393.07002279499994,
+  "workers": 2
+}

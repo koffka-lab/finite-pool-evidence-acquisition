@@ -1,0 +1,11 @@
+{
+  "archive": "/dev/shm/major_revision_cf9398_certified/CERTIFIED_CONFIRMATION_SCIENTIFIC_MAX.tar.xz",
+  "bytes": 17695184,
+  "sha256": "97909117a0526389c2b64e8a3b6e559f3c7d9bff70d6d20505763c13f828e1a7",
+  "source_archive_sha256": "3c35ee45ece9ede2752f9a0628ad19591a4eb69f78faa66435b7d35a2bfd94ab",
+  "uncompressed_tar_sha256": "204a27492c5d2c8a27e7ccf4334484508bd0ba6513d6b2f70a02c8c51dde36cd",
+  "uncompressed_bytes": 427294720,
+  "tar_bytes_identical": true,
+  "compression": "LZMA preset 9 extreme; re-compression only",
+  "wall_seconds": 139.41726158500387
+}

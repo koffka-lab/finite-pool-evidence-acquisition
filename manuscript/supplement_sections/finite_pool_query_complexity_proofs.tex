@@ -1,0 +1,300 @@
+\section{Finite-pool acquisition: formulation and proofs}
+\label{fcq:proofs}
+
+\subsection{Common realization flows}
+\label{fcq:flows}
+For every legal history $u$, let $L_\theta(u)$ be its product of observation
+probabilities, including gold-consistency indicators.  Nonnegative
+$r_{u,a}$ records the product of policy action probabilities through the next
+query or terminal decision $a$; it contains no observation likelihood.
+The realization-flow constraints are
+\begin{equation}
+ \sum_a r_{\varnothing,a}=1,
+ \qquad
+ \sum_b r_{(u,a,o),b}=r_{u,a}
+ \quad\text{for every legal query--response child }(u,a,o).
+ \label{fcq:floweq}
+\end{equation}
+The objective coefficient of a query is
+$c(a)\sum_\theta\nu_\theta L_\theta(u)$, and the error constraint in world
+$\theta$ is
+\begin{equation}
+ \sum_{u,d:\,|d-m(\theta)|>\epsilon}
+ L_\theta(u)r_{u,d}\le\delta.
+ \label{fcq:flowerror}
+\end{equation}
+Every common policy supplies such flows.  Conversely, normalize outgoing
+weights at each reached node to obtain one behavioral policy; zero-flow nodes
+can be assigned arbitrarily.  Induction on depth gives history probabilities
+equal to the common action weight times $L_\theta(u)$ in every world.
+Thus the constraints do not permit a different policy for each true world.
+Budgets, caps and actual source prerequisites are enforced when constructing
+the tree.  This is an application of the realization-weight construction
+\cite{fcqKoller1994} and finite constrained-policy optimization
+\cite{fcqPoupart2015}.
+
+For finite scalar targets, retain maximal covered target subsets in intervals
+of length $2\epsilon$.  An interval's left endpoint can be moved to its
+smallest covered target without losing coverage, so centers $v+\epsilon$
+for target values $v$ suffice after removing dominated subsets.
+If one decision covers all worlds still possible at a history, stopping
+dominates further positive-cost queries.  Neither argument substitutes
+pairwise diameter for a vector enclosing-ball condition: an equilateral
+triangle of side $2\epsilon$ already refutes that substitution.
+
+\subsection{Proof of Proposition~\ref{main-fcq:censor}}
+\label{fcq:censorproof}
+Let $A$ be the censored-transcript event that the policy terminates without
+selecting gold in $D$ and reports an estimate within $\epsilon$ of
+$m(\theta)$.  Then
+$P_\theta(A)\ge1-\delta-p_\theta$ and
+$P_{\theta'}(A)\le\delta$, since the two acceptable estimate sets are
+disjoint.  In the censored likelihood ratio, common policy factors cancel
+and earlier gold responses agree.  The finite-horizon KL chain rule gives
+\begin{equation}
+ \operatorname{KL}(P_\theta^{\rm cens},P_{\theta'}^{\rm cens})
+ =\sum_a\E_\theta[N_a^-]d_a.
+ \label{fcq:censkl}
+\end{equation}
+Binary data processing and monotonicity on the separated probability ranges
+give \eqref{main-fcq:kl}; when $1-\delta-p_\theta\le\delta$, the bound is zero.
+This is the stopped change-of-measure argument
+\cite{fcqKaufmann2016} with the first singular observation removed from the
+transcript, not from the paid policy.
+
+Couple equal histories using identical policy randomization and maximally
+coupled weak responses.  Before their first mismatch, gold responses outside
+$D$ agree.  The probability of a weak mismatch is at most
+$\sum_a\E_\theta[N_a^-]v_a$: each common-prefix probability is at most its
+probability under $\theta$.  Total variation is bounded by this mismatch
+probability, whereas the event $A$ gives a variation lower bound
+$1-2\delta-p_\theta$.  This proves \eqref{main-fcq:tv}.
+
+For \eqref{main-fcq:pairfloor}, use an equal prior on the two worlds.
+The policy factors again cancel in each posterior.  Before separating gold,
+the conditional error of any terminal decision is at least $\beta$.
+Finite alphabets, finite horizon and common positive weak support give
+$\beta>0$.  Average error is therefore at least
+$\beta[1-(p_\theta+p_{\theta'})/2]$ and at most $\delta$.
+This bounds the average hitting probability, not each world's probability
+separately.  With general response spaces the minimum is replaced by an
+infimum, which may be zero.
+
+\subsection{Projection to the original matrix moment}
+\label{fcq:projectionproof}
+For every realized estimate and every fixed $A$ with $\|A\|_F\le1$,
+Cauchy--Schwarz gives
+\[
+ |\widehat m_A-m_A(\theta)|
+ =|\langle A,\widehat M-M_C(\theta)\rangle_F|
+ \le\|A\|_F\|\widehat M-M_C(\theta)\|_F
+ \le\|\widehat M-M_C(\theta)\|_F.
+\]
+The scalar error event is therefore contained in the matrix error event in
+each world.  Projection changes only the returned estimate, so the same
+common policy retains its observation law, all acquisition restrictions and
+its expected tariff.  The scalar feasible-policy class contains the image of
+every matrix-feasible policy, yielding $V_A\le V_M$ for each fixed $A$ and
+then Eq.~\eqref{main-fcq:projectioncost}; infeasible optima are interpreted as
+$+\infty$.  Finally, for $\Delta=M_C(\theta)-M_C(\theta')\ne0$, the fixed
+choice $A=\Delta/\|\Delta\|_F$ gives
+$|m_A(\theta)-m_A(\theta')|=\|\Delta\|_F$.  This proves
+Corollary~\ref{main-fcq:matrixprojection}.  A scalar estimator need not determine
+the components orthogonal to $A$, so the reduction supplies no converse
+attainability claim.
+
+\subsection{Binary frontier and proof of Theorem~\ref{fcq:gap}}
+\label{fcq:gapproof}
+\input{supplement_sections/novelty_original_count_gap_statement}
+For one binary-symmetric weak query of error $\eta\in(0,1/2)$ and cost $c$,
+and one perfect query of cost $G$, symmetrize under label flip.
+Expected cost is unchanged and each world still satisfies the error bound.
+After a weak response, the symmetrized probability of buying gold is
+outcome-independent.  Replace those weak-then-gold branches by gold-first;
+their error is unchanged and their weak-query cost is removed.
+On the remaining weak-only branches, the optimal decision has error $\eta$.
+Hence the attainable lower frontier is the convex hull of
+$(1/2,0)$, $(\eta,c)$ and $(0,G)$ in error--cost coordinates.
+This normal form is specific to this symmetric experiment; it is not an
+all-policy restriction $n+z\le1$.
+
+If $c<G(1-2\eta)$, the optimum at error $\delta\in[0,1/2]$ is
+\begin{equation}
+ V(\delta)=
+ \begin{cases}
+ G-\delta(G-c)/\eta,&0\le\delta\le\eta,\\
+ c(1/2-\delta)/(1/2-\eta),&\eta\le\delta\le1/2.
+ \end{cases}
+ \label{fcq:frontier}
+\end{equation}
+Otherwise $V(\delta)=G(1-2\delta)$.
+The zero-cost guess is part of every comparison.
+
+Set $G=1$, $\eta=e^{-t}$, $\delta=\eta/2$ and $c=t^{-2}$.
+For $t\ge4$, \eqref{fcq:frontier} gives $V=(1+t^{-2})/2$.
+The symmetric expected-count relaxation has $0\le n,z\le1$ and requires
+\begin{equation}
+ nD\ge f_\delta(z),\qquad
+ z+(1-2\eta)n\ge1-2\delta,
+ \qquad
+ D=(1-2\eta)\log\frac{1-\eta}{\eta}.
+ \label{fcq:binaryrelax}
+\end{equation}
+It also respects the horizon two and a path budget permitting both queries.
+Take $n=1$, $z=2\log2/t$.  Using
+$\log(1-\eta)\ge-\eta/(1-\eta)$ and dropping the nonpositive entropy term
+in binary KL gives
+\begin{align}
+ D&\ge t-2t\eta-\frac{\eta}{1-\eta},\\
+ f_\delta(z)&\le(1-z)(t+\log2)+\frac{\delta}{1-\delta}
+ \le t-\log2+\frac{\delta}{1-\delta}.
+ \label{fcq:gapineq}
+\end{align}
+For $t\ge4$, all terms in
+$2te^{-t}+e^{-t}/(1-e^{-t})+(e^{-t}/2)/(1-e^{-t}/2)$ decrease, and their
+sum at four is less than $0.175<\log2$; hence the KL constraint holds.
+The TV constraint reduces to $z\ge\eta$, also true for $t\ge4$.
+The feasible relaxed cost $z+cn$ tends to zero while $V\ge1/2$, proving the
+unbounded gap.  The pre-hit posterior floor is $\beta=\eta$, so
+\eqref{main-fcq:pairfloor} requires average gold probability at least $1/2$.
+
+\subsection{Multiworld envelope and exact shared-channel comparisons}
+\label{fcq:envelopeproof}
+At a legal history define
+\begin{equation}
+ b(u)=1-\max_d
+ \frac{\sum_\theta\nu_\theta L_\theta(u)
+           \mathbf1\{|d-m(\theta)|\le\epsilon\}}
+      {\sum_\theta\nu_\theta L_\theta(u)}.
+ \label{fcq:posteriorrisk}
+\end{equation}
+Common policy factors cancel.  Any terminal decision has conditional Bayes
+error at least $b(u)\ge\beta_{s(u)}$.  Taking the prior average gives
+$\sum_s q_s\beta_s\le\delta$ and expected tariff $\sum_s q_sc_s$,
+which proves \eqref{main-fcq:envelope}.  A sufficient attainability condition is a
+legal cost-$c_s$ protocol for every signature in the mixture whose error is
+at most $\beta_s$ in every world.  Randomize those protocols with weights
+$q_s$.  A prior-average envelope by itself does not supply that condition.
+
+For the exact two-bit shared-channel experiment, the possible posterior-risk
+categories, after marginalizing the fair hidden orientation, are
+\begin{center}
+\small
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Purchases & Minimum tariff & Posterior task error\\
+\midrule
+No gold, at most one weak & 0 & $3/4$\\
+No gold, both weak & 2 & $0.59$\\
+One gold, at most one weak & 10 & $1/2$\\
+One gold, both weak & 12 & $0.18$\\
+Both gold & 20 & 0\\
+\bottomrule
+\end{tabular}
+\end{center}
+The errors are independent of the observed response values within each
+category.  Every row satisfies $c_s+(400/9)\beta_s\ge20$.
+Consequently, at $\delta=0.1$ every policy costs at least
+$20-(400/9)\delta=140/9$.  One-gold parity recovery has error
+$2(0.1)(0.9)=0.18$ in every world.  The stated $5/9$ parity, $4/9$ census
+mixture attains the bound.  With gold only, the support inequality is
+$c_s+(80/3)\beta_s\ge20$; a census with probability $13/15$ and a uniform
+four-label-configuration guess otherwise attains $52/3$.
+
+At the fixed cache state $Y_0=0$, no or one weak report leaves error $1/2$;
+both weak reports leave error $0.18$ at incremental cost $2$; remaining gold
+has error zero at cost $10$.  Thus
+$c_s+(400/9)\beta_s\ge10$, giving $50/9$, attained by the same mixture.
+Gold plus a binary guess has optimum $8$.  Adding the historical $10$ to
+both gives $140/9$ versus $18$.
+The weak-only Bayes floor $0.18$ rules out worldwise error $0.1$, although
+the two-weak count vector passes all pairwise KL, TV and pair-floor tests.
+The composite posterior, rather than an infinite supply of weak evidence,
+is therefore essential in this example.
+
+For the two approximate targets in Table~\ref{main-fcq:costs}, exhaustive common
+flows give costs $7.967480$ and $17.333333$, strictly exceeding envelopes
+$5.555556$ and $16.800000$.  Their candidate envelope mixtures fail the
+separate worldwise constraints.  A further common-policy obstruction is
+visible for the nonlinear decision $Y_0\lor Y_1$ with unit-cost perfect
+queries and zero error: per-world hitting bounds average to $1.25$, the
+signature envelope is $1$, but a common policy costs $1.5$ because the first
+queried bit is zero with probability $1/2$.  This last example concerns a
+general decision target; the two approximate examples already demonstrate
+gaps within scalar linear moments.
+
+\subsection{The remaining finite configurations}
+\label{fcq:supplementary}
+Table~\ref{fcq:supplementarycosts} completes the seven-configuration record.
+The first case has one fair target bit and only a cost-$10$ perfect query.
+The second adds one cost-$1$ binary-symmetric query of known orientation and
+error $0.2$.  Formula~\eqref{fcq:frontier} gives costs $8$ and $5.5$,
+respectively, including zero-cost guessing in each action set.
+
+\begin{table}[t]
+\centering
+\caption{Supplementary configurations at per-world error $0.1$ and exact
+target recovery.  Along with Table~\ref{main-fcq:costs}, these report all seven
+finite instances.  The weak-only problem is infeasible in every instance.}
+\label{fcq:supplementarycosts}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}p{0.40\linewidth}rrr@{}}
+\toprule
+Experiment & Mixed & Gold-only & Envelope\\
+\midrule
+One binary gold & 8.000000 & 8.000000 & 8.000000\\
+One known binary weak source & 5.500000 & 8.000000 & 5.500000\\
+Purchased-reference audit & 6.666667 & 8.000000 & 6.666667\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The final case targets $Y_1$ under a fair-bit hidden-orientation model.
+Its audit reports $A=H\mathbin{\oplus}E_0$, while the target response is
+$W_1=Y_1\mathbin{\oplus}H\mathbin{\oplus}E_1$.
+Gold for the reference $Y_0$ costs $2$, gold for $Y_1$ costs $10$,
+and each weak query costs $1$ with independent error $0.1$ and cap one.
+Only this synthetic interface requires the reference gold purchase before
+the audit $A$; $W_1$ remains legal before gold.
+This is an observation-access rule of the example, not an estimator-imposed
+restriction on the comparator.  Reference gold plus both weak reports costs
+$4$ and decoding $W_1\mathbin{\oplus}A$ has error $0.18$.
+Mixing it with probability $5/9$ and direct
+target gold with probability $4/9$ costs $20/3$ at error $0.1$ in every world.
+The posterior-risk categories satisfy
+$c_s+(100/3)\beta_s\ge10$, proving the matching envelope bound.
+Without the reference gold, only $W_1$ can be observed and its unknown
+orientation leaves target error $1/2$, so the weak-only problem is infeasible.
+
+\subsection{Computational scope of the exact finite reference}
+\label{fcq:computationscope}
+Table~\ref{fcq:lpdiagnostics} reports the seven mixed-action LPs underlying
+Tables~\ref{main-fcq:costs} and~\ref{fcq:supplementarycosts}.  These dimensions
+count reachable histories after the stated pruning of impossible outcomes
+and already sufficient stopping states.  They are measured before solver
+presolve.  The largest reported instance has 409 flow equalities, eight
+worldwise error inequalities and 1,048 nonnegative realization variables.
+The action trees are therefore small exact references, rather than evidence
+of scalability to the prediction experiments' incident pools.
+
+\input{supplement_sections/tables/finite_pool_lp_diagnostics}
+
+The table reuses the original single wall-time measurements.  Their timers
+start before history-tree construction and stop when the HiGHS LP call
+returns, so they include construction and matrix assembly but exclude the
+subsequent policy-validation calculations.  They are historical elapsed
+times, not process-computation charges or repeated solver benchmarks.
+Reconstruction of tree dimensions and saved active policies requires no new
+LP solve and changes none of the reported optima.
+
+All fourteen mixed-action and gold-only records are feasible; all seven
+weak-only records are infeasible.  Across the fourteen feasible saved solves,
+the maximum absolute flow residual is at most $1.2\times10^{-16}$, the
+terminal-probability residual is at most $2.3\times10^{-16}$, and the
+worldwise error-constraint violation is at most $7.0\times10^{-17}$.
+The largest absolute primal--dual objective gap is at most
+$3.6\times10^{-15}$ tariff units and the largest negative reduced-cost
+violation is at most $1.8\times10^{-15}$.  These rounded-up numerical
+residuals describe the archived solutions; they do not supply a complexity
+bound for larger history trees or a guarantee for the heuristic controller.

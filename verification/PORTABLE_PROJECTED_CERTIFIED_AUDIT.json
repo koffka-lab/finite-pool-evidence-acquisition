@@ -1,0 +1,19 @@
+{
+  "all_pass": true,
+  "projected_events_without_original_microtimers": 998863,
+  "counts": {
+    "worlds": 32,
+    "records": 3456,
+    "fresh_moments": 1553,
+    "retained_moments": 800,
+    "failed_certifications": 1103,
+    "gold_events": 496190,
+    "tool_events": 501120,
+    "production_streams": 13282
+  },
+  "max_reconstructed_moment_residual": 0.0,
+  "max_recomputed_local_variance_residual": 4.0657581468206416e-20,
+  "max_recomputed_radius_residual": 5.551115123125783e-17,
+  "frozen_sources_unchanged": true,
+  "scope": "Independent reconstruction from paid ledgers and regenerated authenticated public features; no new evidence query, fit, selection or confirmation world."
+}

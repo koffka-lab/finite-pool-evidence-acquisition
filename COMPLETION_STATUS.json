@@ -1,0 +1,29 @@
+{
+  "status": "minor_revision_completed_and_verified",
+  "title": "Finite-pool evidence acquisition: attainable costs and paid semantic calibration",
+  "date": "2026-12-08",
+  "journal_target": "Knowledge and Information Systems",
+  "document_pages": {
+    "manuscript": 35,
+    "supplement": 79
+  },
+  "new_theory_checks": 78,
+  "development_worlds": 12,
+  "development_executions": 648,
+  "confirmation_worlds": 64,
+  "confirmation_executions": 768,
+  "returned_certificates": 564,
+  "observed_certificate_violations": 0,
+  "all_six_conditions_retained": true,
+  "calibration_frozen_sources_unchanged": true,
+  "new_portable_replay_passed": true,
+  "old_scientific_sources_and_records_unchanged": true,
+  "journal_submission_performed": false,
+  "verified_utc": "2026-12-09T00:19:13.756332+00:00",
+  "revision": "formal_and_reporting_clarifications",
+  "new_experiments_in_minor_revision": 0,
+  "policies_retuned_in_minor_revision": 0,
+  "protected_scientific_files_unchanged": 401,
+  "checked_utc": "2026-12-09T00:52:19.620709+00:00",
+  "validation_in_this_revision": "Formal text checked against existing proof and frozen implementation; protected file hashes verified; PDFs rebuilt and visually inspected. Prior numerical replay receipts preserved."
+}

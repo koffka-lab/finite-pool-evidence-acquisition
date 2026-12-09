@@ -1,0 +1,17 @@
+\begin{table}[t]
+\centering\small\setlength{\tabcolsep}{3pt}
+\caption{Mean per-request resources in all 64 confirmation worlds. A/F denote adaptive/fixed-budget calibration. Acquisition tariff, process CPU and logical provider payload are distinct quantities.}
+\label{tab:calibration-stopping-resources}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Task & $\varepsilon$ & Audits A/F & Calibration tariff (\%) A/F & CPU seconds A/F & Payload kB A/F \\
+\midrule
+Coarse & 0.05 & 192.1/380.6 & 0.156/0.214 & 0.380/0.462 & 99.0/152.6 \\
+Coarse & 0.10 & 192.7/492.0 & 0.156/0.248 & 0.385/0.607 & 119.7/222.6 \\
+Coarse & 0.20 & 194.6/497.4 & 0.157/0.249 & 0.393/0.612 & 105.1/209.2 \\
+Fine & 0.05 & 226.5/384.0 & 0.479/0.633 & 0.411/0.493 & 81.8/144.5 \\
+Fine & 0.10 & 255.7/511.1 & 0.539/0.722 & 0.473/0.652 & 144.3/231.9 \\
+Fine & 0.20 & 261.0/510.4 & 0.561/0.747 & 0.482/0.654 & 110.0/195.5 \\
+\bottomrule
+\end{tabular}
+\end{table}

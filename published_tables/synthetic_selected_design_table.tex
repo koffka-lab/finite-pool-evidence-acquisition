@@ -1,0 +1,20 @@
+\begin{table}[t]
+\centering\small
+\caption{Settings frozen before the 80-world synthetic evaluation. The reference caps are 5\% and 10\%; corresponding candidate caps are 4.9\% and 9.9\%. Source indices refer to the common protocol menu. $T$ denotes model updates. The PP-SSL column gives its matched pilot-mixture coefficient.}
+\label{tab:synthetic-frozen-settings}
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{llrlrrrrr}
+\toprule
+SD & Task & Ref. cap & Candidate policy & $\gamma$ & $T$ & Gold $T$ & PP-SSL $T$ & PP-SSL $\gamma$ \\
+\midrule
+0.30 & Coarse & 5\% & Adaptive & 0.1546 & 150 & 75 & 75 & 0.0748 \\
+0.30 & Coarse & 10\% & Adaptive & 0.0725 & 150 & 150 & 150 & 0.0354 \\
+0.30 & Fine & 5\% & Committed 1 & 0.3092 & 600 & 300 & 600 & 0.0748 \\
+0.30 & Fine & 10\% & Committed 1 & 0.0725 & 600 & 600 & 600 & 0.0354 \\
+0.50 & Coarse & 5\% & Adaptive & 0.1546 & 20 & 20 & 20 & 0.0748 \\
+0.50 & Coarse & 10\% & Adaptive & 0.0725 & 40 & 20 & 40 & 0.0354 \\
+0.50 & Fine & 5\% & Committed 2 & 0.1546 & 75 & 40 & 40 & 0.0748 \\
+0.50 & Fine & 10\% & Committed 1 & 0.0725 & 75 & 75 & 75 & 0.0354 \\
+\bottomrule
+\end{tabular}
+\end{table}

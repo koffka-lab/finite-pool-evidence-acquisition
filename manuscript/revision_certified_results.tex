@@ -1,0 +1,96 @@
+\section{Certified acquisition results}
+\label{sec:revision-certified-results}
+The prospective evaluation retains all 32 worlds, both tasks, three requested
+radii, nine policies and two epochs, giving 3,456 requested decisions.
+Tables~\ref{tab:certified-epoch-1}--\ref{tab:certified-epoch-2} report successful
+certifications before actual cumulative expenditure. Failed requests
+retain their paid audit costs. A lower expenditure after failing to certify
+is not a saving. Pointwise whole-world bootstrap contrasts and complete
+resource records accompany the tables; cost comparisons conditional on joint
+success describe that selected subset.
+
+\input{tables/certified_epoch_1}
+\input{tables/certified_epoch_2}
+
+At radius $0.10$ in the first epoch, shared calibration certifies all 32
+worlds on both tasks, spending 7.87\% of trusted census on coarse and
+11.75\% on fine. The evaluated gold reference cannot meet this radius within the 25\%
+cap using its stated bound and allocation. Fixed-medium acquisition also certifies all worlds, but costs 14.59\%
+and 16.38\%, respectively. At radius $0.20$, every method certifies every
+world. Shared calibration costs 1.05\% and 4.34\%, compared with 10.62\%
+for gold. Its coarse result exactly ties fixed-family acquisition; its fine
+advantage over fixed-cheap acquisition at 4.37\% is small. The controller
+therefore does not establish an important gain over every fixed source.
+
+The stricter radius reveals failures hidden by an expenditure-only summary.
+At $0.05$, the shared controller initially succeeds in 21 coarse and seven
+fine worlds. With the larger cumulative cap after the scheduled tool change,
+it reaches 32 coarse and 29 fine successes. Three fine worlds remain
+uncertified. The no-transfer policy never certifies this radius. At $0.10$
+it also fails in the first epoch and later requires 40.25\% and 41.89\%
+of census tariff. This comparison measures the benefit of the supplied
+shared channel structure under the declared confidence and audit rules;
+it is not a claim about arbitrary transfer mechanisms.
+
+Retention changes the second-epoch resource decision without changing the
+target. Discarding old weak certificates leaves only 11 coarse and 22 fine
+successes at radius $0.05$, compared with 32 and 29 for the shared
+controller. At $0.10$, both arms certify every world, but disabling weak
+retention raises cumulative expenditure to 18.09\% and 23.65\%, compared
+with 7.87\% and 11.75\%. Purchased trusted labels and adequate gold-only
+certificates remain available in both arms. These differences therefore
+come from retaining the purchased weak statistic and its certificate,
+rather than forcing the control to discard all historical information.
+
+The funded covariance rectifier actually executes a rectifier in 127
+policy/task/radius/epoch runs; 313 planned selections include branches
+that cannot afford production. It fails at radius $0.05$ throughout.
+At $0.10$ it initially certifies six coarse worlds and no fine worlds;
+both tasks reach 32 successes in the second epoch at 31.63\% and
+37.46\% cumulative tariff. At $0.20$ it succeeds throughout but costs
+more than gold. Its paid pilot, restricted residual/proxy stream family
+and conservative dictionary-based variance bounds are material parts of
+this result. These findings do not rank an unrestricted covariance allocator
+or the original MultiPPI procedure.
+
+The 0.05 failure allowance applies to each fixed policy/task/radius run
+across its two epochs. It is not simultaneous coverage across the entire
+experiment's methods, tasks, radii and worlds. There are 1,553 fresh returned
+moments, 800 retained returns and 1,103 failures to certify. No returned
+certificate misses its realized target. Three final channel-confidence
+exclusions occur in one world on unaffordable branches; none returns an
+estimate. Retained returns are not independent
+estimation events, and zero observed misses neither establishes a coverage
+probability of one nor extends the guarantee beyond the supplied dictionary
+and sampling assumptions.
+
+\paragraph{Computation and acquisition overhead.}
+Table~\ref{tab:revision-certified-resources} separates policy computation
+and logical payload from tariff. The shared controller averages 0.439
+process CPU seconds per first-epoch request, compared with 0.00186 for
+gold and 0.187 for the covariance comparator, over the complete request
+grid. These averages include failed requests and are not comparisons
+restricted to jointly successful runs. Second-epoch reuse reduces the
+shared controller's average to 0.0766 seconds. Common world construction,
+evaluator-only targets and decoder-cache setup average 0.0370 CPU seconds
+per world. Total world execution, including records and evaluation, uses
+1,037.9 summed process CPU seconds and 522.9 driver wall seconds with two
+workers. Logical payloads describe the simulated serialized interface,
+not a physical-network deployment. Tariff savings thus coexist with
+additional planning computation.
+
+\input{tables/revision_certified_resources}
+
+\paragraph{What the finite optima imply for the heuristic.}
+Table~\ref{tab:revision-finite-gaps} evaluates an explicit scalar analogue
+of the implemented zero-defect, uniform-sampling, second-moment certificate
+rule on all seven predefined finite problems. It selects essential trusted
+censuses and costs 1.25--2.51 times the exact common-policy optima. These
+adverse gaps expose restrictions in the executable terminal library.
+General moment certification is not intrinsically narrower than worldwise
+risk: exact risk evaluation certifies the LP policies. Biased interval
+centers and randomized risk-budgeted actions can improve the small problems,
+but are absent from this analogue. The comparison consequently quantifies
+conservatism rather than establishing a scalable optimality guarantee.
+
+\input{tables/revision_finite_policy_gaps}

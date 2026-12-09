@@ -1,0 +1,27 @@
+\begin{table}[t]
+\centering\small\setlength{\tabcolsep}{3.5pt}
+\caption{Secondary mean differences over the same 80 worlds, candidate minus reference. Accuracy and macro-F1 are in percentage points; positive values favor the candidate. Negative Brier-score and ten-bin calibration-error differences favor the candidate. These descriptive comparisons do not extend the primary simultaneous inference family.}
+\label{tab:synthetic-secondary}
+\begin{tabular}{llrrrr}
+\toprule
+Condition & Reference & Accuracy & Macro-F1 & Brier & ECE \\
+\midrule
+0.3/coarse/5\% & Gold & +0.37 & +0.48 & -0.0070 & -0.0083 \\
+0.3/coarse/5\% & PP-SSL & +0.63 & +0.73 & -0.0101 & -0.0100 \\
+0.3/coarse/10\% & Gold & +0.53 & +0.59 & -0.0075 & +0.0001 \\
+0.3/coarse/10\% & PP-SSL & +0.71 & +0.75 & -0.0096 & +0.0002 \\
+0.3/fine/5\% & Gold & +0.10 & +0.87 & -0.0066 & -0.0286 \\
+0.3/fine/5\% & PP-SSL & +1.15 & +1.57 & -0.0160 & +0.0014 \\
+0.3/fine/10\% & Gold & +0.56 & +0.82 & -0.0078 & +0.0020 \\
+0.3/fine/10\% & PP-SSL & +0.69 & +0.94 & -0.0095 & +0.0020 \\
+0.5/coarse/5\% & Gold & +1.90 & +2.09 & -0.0190 & +0.0021 \\
+0.5/coarse/5\% & PP-SSL & +1.59 & +1.71 & -0.0165 & +0.0004 \\
+0.5/coarse/10\% & Gold & +0.93 & +1.35 & -0.0118 & -0.0071 \\
+0.5/coarse/10\% & PP-SSL & +1.14 & +1.15 & -0.0129 & -0.0023 \\
+0.5/fine/5\% & Gold & +1.90 & +3.90 & -0.0259 & -0.0230 \\
+0.5/fine/5\% & PP-SSL & +2.32 & +4.32 & -0.0305 & -0.0240 \\
+0.5/fine/10\% & Gold & +1.00 & +1.00 & -0.0108 & +0.0031 \\
+0.5/fine/10\% & PP-SSL & +1.13 & +1.15 & -0.0129 & +0.0035 \\
+\bottomrule
+\end{tabular}
+\end{table}

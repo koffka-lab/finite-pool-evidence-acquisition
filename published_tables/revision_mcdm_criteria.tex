@@ -1,0 +1,25 @@
+\begin{table}[t]
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\caption{Preference-specific TEST outcomes from the original frozen selectors. Positive values are reference-minus-selector improvements. Within each acquisition seed, worst loss and sample SD are calculated across TEST namespace means; the three values are then averaged. These are descriptive, dependent panel outcomes.}
+\label{tab:revision-mcdm-criteria}
+\begin{tabular}{lllrrrr}
+\toprule
+System & View & Task & \multicolumn{2}{c}{Worst CE gain} & \multicolumn{2}{c}{Namespace SD gain} \\
+ & & & Primary & MCDM & Primary & MCDM \\
+\midrule
+hs & broad & coarse & +0.012639 & +0.012279 & -0.001501 & -0.001190 \\
+hs & broad & fine & -0.002752 & -0.009821 & -0.001061 & -0.002497 \\
+hs & service & coarse & +0.010600 & +0.009772 & +0.001348 & +0.000728 \\
+hs & service & fine & -0.020518 & -0.020518 & -0.007586 & -0.007586 \\
+otel-demo & broad & coarse & +0.005083 & -0.001238 & +0.000224 & -0.000040 \\
+otel-demo & broad & fine & +0.081001 & +0.081001 & +0.021145 & +0.021145 \\
+otel-demo & service & coarse & +0.013524 & +0.004685 & +0.000443 & +0.002203 \\
+otel-demo & service & fine & -0.001979 & -0.001979 & +0.003355 & +0.003355 \\
+ts & broad & coarse & +0.007251 & +0.031956 & +0.001245 & +0.009047 \\
+ts & broad & fine & +0.023344 & +0.020656 & -0.002459 & +0.005699 \\
+ts & service & coarse & -0.022636 & -0.026459 & -0.007596 & -0.006006 \\
+ts & service & fine & -0.032413 & -0.025956 & -0.009452 & -0.007391 \\
+\bottomrule
+\end{tabular}
+\end{table}

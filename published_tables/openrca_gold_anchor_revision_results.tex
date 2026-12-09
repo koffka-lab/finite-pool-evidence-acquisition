@@ -1,0 +1,27 @@
+\begin{table}[htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\caption{Second OpenRCA adaptation: all twelve fixed-gold-support candidate outcomes over 30 paired seeds. CE is in nats. $\Delta_{\rm gold}=\mathrm{CE}_{\rm gold}-\mathrm{CE}_{\rm candidate}$; $\Delta_{\min}$ is the smallest observed mean CE gain over all eleven reference families and applicable nulls. $\Delta J_{\rm gold}=J_{\rm candidate}-J_{\rm gold}$. Superscripts denote the frozen choice: $c$, correction with $a=0.1$; $g$, exact gold with $a=0$; $u$, flat null; $h$, hierarchy null. Dashes mark analytic self-comparisons with no paid gold anchor. Identical endpoints are ties. Descriptive intervals are retained in the companion data.}
+\label{tab:openrca-gold-anchor}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+System/view/task & Candidate CE & $\Delta_{\rm gold}$ & $\Delta_{\min}$ & $\Delta J_{\rm gold}$ \\
+\midrule
+Bank/broad/coarse$^{c}$ & 0.924911718 & $+2.55974\times10^{-4}$ & $+3.99778\times10^{-5}$ & +0.122516 \\
+Bank/broad/fine$^{c}$ & 1.958876086 & $+5.00969\times10^{-4}$ & $+7.84058\times10^{-7}$ & +0.134096 \\
+Bank/service/coarse$^{g}$ & 0.935717359 & $0$ & $0$ & 0 \\
+Bank/service/fine$^{g}$ & 1.959463899 & $0$ & $0$ & 0 \\
+\addlinespace
+Market/broad/coarse$^{g}$ & 0.760742337 & $0$ & $-7.43610\times10^{-3}$ & 0 \\
+Market/broad/fine$^{u}$ & 2.708050201 & --- & $0$ & --- \\
+Market/service/coarse$^{c}$ & 0.769551454 & $+2.81252\times10^{-5}$ & $-3.81457\times10^{-3}$ & +0.092533 \\
+Market/service/fine$^{u}$ & 2.708050201 & --- & $0$ & --- \\
+\addlinespace
+Telecom/broad/coarse$^{u}$ & 1.098612289 & --- & $0$ & --- \\
+Telecom/broad/fine$^{h}$ & 1.552458657 & --- & $0$ & --- \\
+Telecom/service/coarse$^{u}$ & 1.098612289 & --- & $0$ & --- \\
+Telecom/service/fine$^{h}$ & 1.552458657 & --- & $0$ & --- \\
+\bottomrule
+\end{tabular}
+\end{table}

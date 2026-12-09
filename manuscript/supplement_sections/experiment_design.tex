@@ -1,0 +1,59 @@
+\section{Experimental design}\label{sec:experiments}
+The evaluation examines task observability, exact finite acquisition decisions, the prediction and resource effects of calibration-sample reuse, the mechanism of shared calibration, and reuse after instrument change. Recorded service incidents provide a separate evidence regime. Each study has a saved configuration, source hashes, acquisition ledger and independent checks. An experimental tariff is a declared accounting unit, rather than a measured commercial annotation price. Computation time, elapsed time and serialized payloads are reported separately.
+
+\subsection{Structural and exact finite decision experiments}
+The known-channel structural experiment uses eight development worlds, eight clients, 1,024 training and 512 held-out incidents per client, 32 normalized prediction features, twelve fine causes, and four families of three causes. The three designs are a family protocol for the coarse task, an inadequate family-plus-first-target protocol for the fine task, and complementary targeted protocols for the fine task. Trusted fine labels are excluded in this panel. Actual conic feasibility, the recomputed gradient-distortion certificate, and exact conditional gradient error are evaluated. A paired semantic world exchanges labels within an unresolved outcome while preserving the public features and permitted evidence distribution. This experiment concerns identifiability and the implemented certificate; it makes no paid-calibration claim.
+
+The paid decision experiment enumerates every hidden world under specified finite priors. It uses two clients with two or three cases each and a task-directed policy that retains the first weak response for each case, tests whether all compatible assignments agree on its task label, and chooses the cheapest resolver that works for every compatible next outcome. The policy can stop without identifying the complete channel. Forty development contexts and fourteen subsequently specified contexts produce 292,815 world-policy replays. The contexts vary client weights, prices, priors and channel hypotheses, and include common-permutation settings where unlabelled sources cannot resolve fine semantics. Comparators include fixed audit schedules, unlabelled screening and trusted census. Purchased labels retain their original target contributions. Exact moments drive 75 common softmax updates. These exhaustive finite-model expectations test decision mechanisms and the semantic gold lower bound; the replays are not independent real-world trials.
+
+\subsection{Controlled worlds and the retained-moment study}
+The controlled prediction studies use eight clients, each with 1,024 training
+and 512 held-out cases, twelve fine classes, and 32-dimensional public inputs.
+For each independent world, draw shared class centers
+$v_k\sim\mathcal N(0,I_{31})$ and put $\mu_k=v_k/\|v_k\|_2$.
+For client $i$, independently draw
+$\pi_i\sim\operatorname{Dirichlet}(0.3\mathbf1_{12})$ and training counts
+$n_{ik}=4+m_{ik}$, where
+$(m_{i1},\ldots,m_{i12})\sim\operatorname{Multinomial}(976,\pi_i)$.
+The corresponding training-label sequence is uniformly shuffled; held-out
+labels are independent draws from $\pi_i$ without the four-case floor.
+For each case, draw $z_{ij}\sim\mathcal N(0,I_{31})$ and set
+\begin{equation}
+ \widetilde x_{ij}=(1,\mu_{y_{ij}}+\sigma z_{ij})^{\mathsf T},\qquad
+ x_{ij}=\frac{\widetilde x_{ij}}
+ {\max\{1,\|\widetilde x_{ij}\|_2\}}.
+ \label{eq:synthetic-feature-generator}
+\end{equation}
+The retained-moment studies use $\sigma=0.12$; the main prediction study uses
+the two values specified below. Client objective weights are fixed at
+$p_i=1/8$. Independent multipliers $s_i\sim\operatorname{Uniform}(0.5,2)$
+scale every local source tariff, including gold, by the same factor.
+The coarse ontology groups consecutive triples; the fine ontology is the
+identity. Every method within a condition receives the same public feature
+pools, weights and price schedule. The frozen generator and seed schedule
+specify the complete draw order.
+
+The common source menu contains a family report and three full semantic reports, with base tariffs 1, 4, 12 and 24; gold costs 40. In the retained-moment study, the family report has known uniform-replacement probability 0.10. The three full reports share an unknown within-family permutation and an unknown reliability profile, producing twelve complete channel hypotheses. Their uniform-replacement probabilities are either $(0.10,0.08,0.03)$ or $(0.55,0.20,0.08)$. Uniform replacement is not identical to misclassification probability: replacement can return the original class. The true hypothesis is sampled independently across clients and is hidden from all predictive controllers except the explicitly labelled oracle-channel reference. The main calibration-sample reuse study instead uses the unknown-family dictionary specified below.
+
+The stochastic menu permits the controller to learn both semantic orientation and an error-rate factor, and gives information acquired from one protocol a defined relationship to the others. It is a controlled dictionary experiment rather than a fitted model of recorded telemetry. The targeted-protocol conic study tests the separate structural question.
+
+The retained-moment study uses budgets of 1, 2.5, 5, 10, 20 and 40\% of the complete local gold-census tariff, summed across clients. Each budget covers the entire 75-update run. Acquisition occurs before optimization, and the paid moment is then reused. The learning step is $2=1/L$ using the common bound $L=1/2$ for normalized features. The controller cannot use held-out labels, true kernels or exact moment diagnostics. Full-gold and known-channel references are explicitly marked and their expenditures are displayed.
+
+Development uses seeds 7101--7108. Fifty-two method settings are evaluated at the 10\% budget under both ontologies, giving 832 development runs. The best mean clean development loss selects settings separately by method family and ontology, with expenditure and measured controller time as tie-breaks. The fixed family includes pure protocols and mixtures, so selecting a pure protocol is an admissible optimum within that grid. The full fine-task policy selects an audit cap of 64 and an audit-budget share of 0.20. The fixed fine-task comparator selects 32 uniform audits of the cheap full report followed by that report; the coarse comparator selects four audits and the family report. The final code and configuration are hashed before evaluating seeds 7201--7220. No setting changes within that frozen evaluation. Later variants return to exposed development worlds and are explicitly reported as development; they do not turn these earlier test outcomes into new independent confirmation.
+
+The retained-moment study's primary contrasts compare the full method with the tuned fixed protocol/mixture, criterion-removed control, no-transfer control and gold bank at the 10\% budget under both ontologies. Additional comparisons include the posterior-confidence heuristic, deepest and cheapest fixed sources, PP-SSL with online power, a fixed-power prediction-powered inference (PPI) adaptation~\cite{angelopoulos2023ppi} with the exact public feature term, and the two oracle references. The latter comparisons and other budgets are secondary.
+
+\input{supplement_sections/confirmation_design_new}
+
+\subsection{Reliability changes and retained information}
+The drift evaluation keeps features, labels, client weights and ontology fixed. Instrument changes occur at updates 25 and 50. A frontloaded panel tests the identity underlying moment reuse: changing the prospective source leaves the previously acquired estimate, its true error, and its certificate unchanged. Continued optimization with that moment is compared with freezing the predictor at the same checkpoint. A forced-refresh comparator reports all additional expenditure and is not presented as an equal-budget alternative.
+
+A separate staged panel releases one third of the whole-run 10\% budget at each of the three epochs. This is an explicit availability constraint, not a budget reset. Fresh acquisition restarts channel confidence with a preallocated epoch failure budget, keeps purchased gold anchors, and compares a newly obtained estimate with certified historical candidates. Selection uses the recorded radius, never the true moment or test loss. This panel separates evidence that remains reusable from the calibration needed to interpret additional observations. Independent drift worlds use a separately frozen final seed range; their details and all counterfactuals are provided with the results.
+
+\input{supplement_sections/recorded_transfer_methods}
+
+\subsection{Measurements, uncertainty and implementation}
+The primary prediction endpoint is clean client-weighted held-out cross-entropy. The retained-moment studies use 75 updates; the independent calibration-sample reuse study uses its frozen per-policy checkpoints from Table~\ref{tab:synthetic-frozen-settings}. That study retains aggregate accuracy, macro recall, macro-F1, Brier score and calibration error with ten fixed bins as secondary endpoints. Earlier retained-moment records additionally contain their class-specific and per-client summaries. Hidden labels are used only after a policy completes to compute evaluator-only moment bias, conditional variance and realized error where applicable. A realized squared error exceeding an MSE bound is not, by itself, a coverage violation. Channel-set inclusion and the moment-radius event are evaluated separately.
+
+For the retained-moment study's eight primary contrasts, 10,000 bootstrap resamples of its twenty complete worlds produce approximate simultaneous 95\% intervals using the maximum studentized statistic. If any contrast has zero between-world standard error, that entire family uses the maximum absolute centered bootstrap difference without studentization. A fully degenerate distribution is flagged separately. The independent 80-world study uses its distinct 32-coordinate, 20,000-resample procedure in Section~\ref{sec:confirmation-design}. Secondary results use pointwise intervals or explicitly descriptive means. Correlated rounds, clients and individual cases are never substituted for independent synthetic worlds. Recorded-data acquisition-seed intervals describe algorithmic variation conditional on the fixed dataset; incident-group resampling separately addresses case-sampling uncertainty.
+

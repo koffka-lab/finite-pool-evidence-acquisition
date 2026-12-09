@@ -1,0 +1,9 @@
+\paragraph{Actual coefficient displacements.}
+
+The full-bank retained anchor is replayed in its original fitting order and authenticated against the saved base-coefficient hashes. For a same-support transport perturbation $F_B(A)=F_0(A)-\langle B,A\rangle$, the reported distance is the actual Frobenius norm $\|\widehat A_B-\widehat A_0\|_F$, rather than the theoretical ratio $\|B\|_F/\rho$. With solver residuals $r_j=\|\nabla F_j(\widehat A_j)\|_F$, strong convexity gives the numerical certificate $\|\widehat A_B-\widehat A_0\|_F\leq(\|B\|_F+r_B+r_0)/\rho$. The archive reports both the exact-optimum and residual-aware bounds, coefficient dimensions, radius, ridge and replay hashes for every job. Endpoints that change the nonlinear support or are not transport perturbations are identified as inapplicable.
+
+For the primary selector, 28 of 36 jobs admit this comparison. Actual displacement ranges from 0.15715 to 0.953205, with median 0.588507; the corresponding residual-aware bound has median 0.961714. The largest actual-to-bound ratio is 0.909128. All applicable numerical bounds hold, all 32 saved base hashes match, and the applicable final coefficients reproduce exactly.
+
+For the MCDM selector, 28 of 36 jobs admit this comparison. Actual displacement ranges from 0.188932 to 1.03473, with median 0.575049; the corresponding residual-aware bound has median 0.951637. The largest actual-to-bound ratio is 0.942691. All applicable numerical bounds hold, all 32 saved base hashes match, and the applicable final coefficients reproduce exactly.
+
+The design radius is a scale for a fixed-recipe mean-squared displacement bound, not a deterministic trust-region constraint. An attained displacement above one therefore does not contradict selecting $r=1$; the applicable deterministic check uses the realized perturbation and solver residuals. The 64 base-hash checks count 32 checks per selector on overlapping jobs, rather than 64 distinct fitted anchors.

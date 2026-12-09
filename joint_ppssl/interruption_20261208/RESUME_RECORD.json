@@ -1,0 +1,11 @@
+{
+  "reason": "Turn interruption stopped experiment processes; resume frozen incomplete grid.",
+  "existing_banks": 774,
+  "existing_trajectory_records": 3864,
+  "complete_world_context_receipts": 10,
+  "confirmation_worlds_generated": 0,
+  "source_or_config_changes": false,
+  "all_existing_policy_clocks_preserved": true,
+  "interrupted_partial_unrecorded_driver_work_not_reconstructed": true,
+  "resume_unix_time": 1796765468.113032
+}

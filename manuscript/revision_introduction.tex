@@ -1,0 +1,77 @@
+\section{Introduction}
+A learning system may purchase a trusted label, query an imperfect source,
+or acquire evidence that identifies how that source relates to the requested
+task. The relevant resource is the expenditure needed to make a valid task
+decision. Finite query opportunities make this distinction consequential:
+information inequalities may permit inexpensive expected observation counts
+that no common policy can convert into an estimate with the required error.
+An exact observation that separates two worlds creates an additional difficulty:
+its divergence is infinite even though its purchase has a
+finite, positive price.
+
+Costly task-dependent testing, corrected prediction and sufficient-statistic
+reuse are established ideas. We study a narrower question: which information
+bounds remain informative in the presence of perfect queries, when their
+count allocations correspond to attainable finite decisions, and how a
+restricted procedure should pay for semantic calibration before producing a
+certified task estimate. The cost prior defines expected expenditure, while
+error constraints hold separately for every admissible world. A favorable
+prior-average error alone is insufficient.
+
+The main theoretical result gives an exact cost--error frontier for a
+finite-channel class with one target label, an unknown shared nuisance state,
+once-per-source noisy reports and an optional perfect target query. Every
+partial report set leaves the target unresolved; the full report set has a
+constant positive error. These properties reduce the complete adaptive policy
+space to an attained mixture of three legal protocols: a fair guess, the full
+weak experiment and the perfect query. The resulting policy is optimal for
+this class, including against arbitrary response-dependent stopping.
+At any fixed error tolerance below the full-weak error, every valid policy
+requires a positive probability of buying the perfect query. In the subfamily
+where every source error is at most that tolerance, every target-separated
+pair nevertheless satisfies the stated KL, total-variation and
+pairwise posterior-floor count constraints with no perfect query. Reducing
+only the weak tariffs then makes their multiplicative relaxation gap
+unbounded. Confidence, source noise, worlds, caps and horizon remain fixed.
+
+Censored information bounds and finite history-tree comparisons place this
+result in a broader finite-pool setting. Censoring before a separating
+perfect response avoids a vacuous infinite KL coefficient while retaining
+its purchase probability. Composite posterior bounds can be stronger than
+all pairwise constraints, but an optimistic terminal-signature bound need
+not be attainable outside the exactly solved class. The result concerns
+these declared relaxations; it is not a failure theorem for every
+count-based allocation method.
+
+The operational part considers fixed-feature softmax learning with prescribed
+client weights and an ontology mapping fine labels to the requested task.
+Its label-dependent gradient is a fixed moment. Trusted labels retain their
+original contribution; noisy reports require a correction justified by a
+supplied finite channel dictionary. A restricted controller compares
+retained estimates and frozen production plans against a requested radius,
+while charging for calibration. It returns a certificate or reports that
+its library provides no affordable plan. The returned-error guarantee is
+separate from its probability of returning and from acquisition optimality.
+The exact frontier above does not provide this larger heuristic with an
+approximation guarantee.
+
+The experiments separate two acquisition questions. A 32-world study
+compares certification frequency and tariff against gold, fixed-source,
+calibration-sharing, retention and covariance-rectification controls.
+A subsequent 64-world study isolates adaptive calibration stopping against
+a development-selected fixed calibration budget, holding the task-aware
+audit ranking, source menu, production library and certificate fixed.
+Its first-epoch comparison removes the benefit of retaining an already
+certified moment. All six task/radius conditions are fixed before this
+independent evaluation, and unsuccessful requests retain their actual costs.
+
+A separate paired-gradient application tests prediction under paid evidence
+budgets. Its independently evaluated, jointly tuned reference and all eight
+conditions are summarized in the main paper; the sampled learner does not
+inherit the fixed-moment certificate. The complete recorded-incident
+correction and MCDM studies are retained as supplementary exploratory
+applications. Their prediction outcomes do not establish acquisition savings.
+Table~\ref{tab:revision-procedure-scope} identifies the implemented procedures
+and their distinct outputs.
+
+\input{tables/revision_procedure_scope}

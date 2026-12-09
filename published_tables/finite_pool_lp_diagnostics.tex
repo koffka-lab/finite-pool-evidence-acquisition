@@ -1,0 +1,19 @@
+\begin{table}[htbp]
+\centering\small
+\caption{Size and historical wall time of the seven mixed-action reference LPs, before solver presolve. Each history contributes one flow equality; there is also one error inequality per world and one nonnegative bound per variable. Query and terminal columns sum to the total number of variables. Times include tree construction, matrix assembly and one HiGHS solve; they are not repeated performance benchmarks.}
+\label{fcq:lpdiagnostics}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}p{0.37\linewidth}rrrrr@{}}
+\toprule
+Experiment & Worlds & Histories & Query vars. & Stop vars. & Time (ms) \\
+\midrule
+One binary gold & 2 & 3 & 1 & 4 & 7.929 \\
+One known binary weak source & 2 & 9 & 4 & 12 & 2.269 \\
+Shared channel, exact target & 8 & 409 & 204 & 844 & 21.635 \\
+Cached first gold, exact target & 4 & 39 & 19 & 52 & 2.481 \\
+Shared channel, $\epsilon=0.2$ & 8 & 237 & 118 & 395 & 8.240 \\
+Three gold cases, $\epsilon=0.11$ & 8 & 63 & 31 & 178 & 4.952 \\
+Purchased-reference audit & 8 & 123 & 61 & 164 & 4.637 \\
+\bottomrule
+\end{tabular}
+\end{table}

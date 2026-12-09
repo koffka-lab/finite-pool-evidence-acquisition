@@ -1,0 +1,41 @@
+\begin{table}[t]
+\centering
+\caption{Exact selected transfer recipes before count-only small-pool
+adaptation. $a$ is the inherited per-client pilot size, or the minimum-count
+offset for the all-paid fine candidates; $K$ counts residual blocks, with
+$K=1$ denoting the retained-pilot PP-SSL split. Ridge uses penalty $\alpha$;
+logistic uses inverse-regularization parameter $C$. The peaks source has
+tariff 1 per case. Allocation $P$ uses public features and $U$ gives uniform
+client priority; both PP-SSL allocations are retained. Every recipe uses
+shared teachers, the common public step bound and 1,200 updates. Full records
+give the actual pilot, fold and source adaptations for every panel.}
+\label{tab:recorded-transfer-settings}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lllrrlll@{}}
+\toprule
+Task & Policy & Teacher & $a$ & $K$ & Source & Power & Alloc. \\
+\midrule
+Broad/coarse & Candidate & Ridge, $\alpha=1$ & 2 & 5 & Free & Unit & $U$ \\
+ & PP-SSL & Uniform & 0 & 1 & Free & Current & $P,U$ \\
+\addlinespace
+Broad/fine & All-paid & Ridge, $\alpha=1$ & 0 & 2 & Free & Current & $U$ \\
+ & PP-SSL & Uniform & 0 & 1 & Free & Current & $P,U$ \\
+\addlinespace
+Service/coarse & Candidate & Logistic, $C=1$ & 4 & 5 & Peaks & Unit & $P$ \\
+ & PP-SSL & Logistic, $C=1$ & 16 & 1 & Peaks & Current & $P,U$ \\
+\addlinespace
+Service/fine & All-paid & Ridge, $\alpha=0.1$ & 0 & 2 & Free & Current & $U$ \\
+ & PP-SSL & Logistic, $C=1$ & 2 & 1 & Free & Current & $P,U$ \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{minipage}{\linewidth}
+\footnotesize
+Unit power is $\lambda=1$. Current power is the local current-model covariance
+ratio clipped to $[0,1]$, with zero assigned for fewer than two local
+calibration cases or zero auxiliary-gradient variance. Thus the zero-pilot
+PP-SSL recipes have power zero. These are the frozen rules, not powers
+selected from reserved test performance.
+\end{minipage}
+\end{table}

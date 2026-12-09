@@ -1,0 +1,53 @@
+\subsection{Joint reference selection and additional independent prediction evaluation}
+\label{sec:revision-joint-ppssl}
+The additional study jointly selects the complete declared PP-SSL recipe on the original eight development worlds. Its 18 acquisition tuples contain all four sources with pilots 8 or 16 and sampling ratios 1 or 4, plus source 0 or 1 with pilot 4 and ratio 2. Crossing every tuple with five pilot-mixture multipliers and eleven checkpoints gives 1,152 acquired banks, 5,760 trajectories and 63,360 development scores. Selection minimizes mean development cross-entropy only after this complete grid. The original candidate and efficient-gold recipes remain unchanged.
+The selected references, implementation and analysis were then frozen before generating 80 new worlds, numbered 8801--8880. Every one of the eight original conditions is retained. The primary comparison contains 1,920 policy executions. Its 16 cross-entropy contrasts and 16 assigned-cost contrasts share 20,000 whole-world bootstrap resamples and one approximate simultaneous 95\% family. The assigned resource conversion remains $J=c+10u+10^{-6}b$; raw tariff, computation and payload are retained separately.
+Mean cross-entropy improves in 16 of the 16 comparisons and mean $J$ in 16; 16 comparisons have favorable simultaneous bounds for both endpoints. Table~\ref{tab:revision-joint-ppssl-all} retains every comparison, including any adverse or inconclusive result. These intervals are approximate and concern the complete frozen policies.
+\begin{table}[t]
+\centering\scriptsize
+\caption{All new primary comparisons. Conditions are feature SD/task/reference cap, with C and F denoting coarse and fine tasks. Differences are candidate minus reference; negative values favor the candidate. All 32 intervals belong to the same approximate simultaneous 95\% family.}
+\label{tab:revision-joint-ppssl-all}
+\resizebox{\textwidth}{!}{\begin{tabular}{llrrrr}
+\toprule
+Condition & Reference & CE difference & CE interval & $J$ difference & $J$ interval \\
+\midrule
+0.3/C/5\% & Gold & -0.020183 & [-0.027475, -0.012891] & -1539.12 & [-1769.36, -1308.88] \\
+0.3/C/5\% & Joint PP-SSL & -0.020922 & [-0.027941, -0.013904] & -1616.92 & [-1848.67, -1385.18] \\
+0.3/C/10\% & Gold & -0.016443 & [-0.020756, -0.012129] & -8565.42 & [-10197.74, -6933.11] \\
+0.3/C/10\% & Joint PP-SSL & -0.018712 & [-0.022610, -0.014814] & -8724.53 & [-10359.65, -7089.42] \\
+0.3/F/5\% & Gold & -0.031568 & [-0.038873, -0.024263] & -374.79 & [-393.43, -356.15] \\
+0.3/F/5\% & Joint PP-SSL & -0.040425 & [-0.049493, -0.031356] & -476.51 & [-497.72, -455.31] \\
+0.3/F/10\% & Gold & -0.018672 & [-0.023891, -0.013453] & -305.19 & [-322.76, -287.61] \\
+0.3/F/10\% & Joint PP-SSL & -0.023359 & [-0.028445, -0.018273] & -479.08 & [-501.55, -456.61] \\
+0.5/C/5\% & Gold & -0.037610 & [-0.043371, -0.031850] & -1537.93 & [-1768.91, -1306.95] \\
+0.5/C/5\% & Joint PP-SSL & -0.030989 & [-0.035455, -0.026523] & -1615.28 & [-1847.74, -1382.83] \\
+0.5/C/10\% & Gold & -0.022570 & [-0.025724, -0.019416] & -8671.25 & [-10310.01, -7032.49] \\
+0.5/C/10\% & Joint PP-SSL & -0.024347 & [-0.027565, -0.021129] & -8829.17 & [-10470.57, -7187.77] \\
+0.5/F/5\% & Gold & -0.074776 & [-0.084447, -0.065106] & -360.72 & [-376.85, -344.60] \\
+0.5/F/5\% & Joint PP-SSL & -0.077723 & [-0.085925, -0.069520] & -438.82 & [-458.01, -419.62] \\
+0.5/F/10\% & Gold & -0.031446 & [-0.039363, -0.023529] & -371.30 & [-392.87, -349.72] \\
+0.5/F/10\% & Joint PP-SSL & -0.040975 & [-0.047990, -0.033959] & -522.90 & [-549.46, -496.35] \\
+\bottomrule
+\end{tabular}}
+\end{table}
+A separate component comparison removes the extra uniform-pilot mixture while retaining the same acquired bank, paid-label contributions, original checkpoint and prescribed Gram-step rule. It adds 640 continuations and no acquisitions. The numerical safe step follows the resulting operator. The zero-mixture recipes are not separately retuned; this experiment measures the local mixture contribution, not the best attainable unmodified-bank learner or the entire calibration mechanism.
+The mixture has lower mean loss in 8 conditions, with favorable bounds in 8 under the separate eight-coordinate simultaneous family (Table~\ref{tab:revision-pilot-mixture}). The original 80-world study remains a distinct immutable evaluation, rather than being pooled with this new comparison.
+\begin{table}[t]
+\centering\small
+\caption{Additional uniform-pilot mixture versus zero mixture on the same bank and checkpoint. Negative differences favor the selected nonzero mixture; intervals form a separate approximate simultaneous 95\% family.}
+\label{tab:revision-pilot-mixture}
+\begin{tabular}{lrrl}
+\toprule
+Condition & Multiplier & CE difference & CE interval \\
+\midrule
+0.3/C/5\% & 0.5 & -0.011861 & [-0.014037, -0.009686] \\
+0.3/C/10\% & 0.5 & -0.001905 & [-0.002366, -0.001445] \\
+0.3/F/5\% & 1 & -0.019400 & [-0.022842, -0.015957] \\
+0.3/F/10\% & 0.5 & -0.003402 & [-0.004153, -0.002651] \\
+0.5/C/5\% & 0.5 & -0.005310 & [-0.006741, -0.003879] \\
+0.5/C/10\% & 0.5 & -0.001305 & [-0.001763, -0.000847] \\
+0.5/F/5\% & 0.5 & -0.033077 & [-0.035982, -0.030173] \\
+0.5/F/10\% & 0.5 & -0.006299 & [-0.007456, -0.005142] \\
+\bottomrule
+\end{tabular}
+\end{table}

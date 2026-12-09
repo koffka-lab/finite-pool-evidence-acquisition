@@ -1,0 +1,90 @@
+\paragraph{The declared pairwise count relaxation.}
+For the masked model of Theorem~\ref{ncp:frontier}, let
+$\Theta=\{(Y,h):Y\in\{0,1\},\ h\in\{0,1\}^{m-1}\}$ and let
+$\mathcal P=\{(\theta,\theta'):Y(\theta)\ne Y(\theta')\}$ be its ordered
+target-separated pairs. Write $n_{\theta j}$ for the total expected number
+of weak-source-$j$ calls in world $\theta$, and $z_\theta$ for the
+probability of purchasing exact $Y$. These are world-indexed summaries:
+a common history-dependent policy can have different expected counts in
+different worlds. Put
+$d_{\theta\theta',j}=\operatorname{KL}(P_{\theta,j},P_{\theta',j})$ and
+$v_{\theta\theta',j}=\operatorname{TV}(P_{\theta,j},P_{\theta',j})$.
+Let $\beta_{\theta\theta'}$ be the equal-pair-prior minimum in
+Eq.~\eqref{fcq:pairfloor}, over all legal histories before exact $Y$ is
+purchased. For $0<\delta<1/2$, the relaxation is
+\begin{equation}
+\begin{aligned}
+ R(c,G,\delta;B)
+ &=\min_{n,z}\;2^{-m}\sum_{\theta\in\Theta}
+       \left(\sum_{j=1}^m c_jn_{\theta j}+Gz_\theta\right)\\
+ \text{subject to}\quad
+ &0\le n_{\theta j}\le1,\quad 0\le z_\theta\le1,\\
+ &\sum_{j=1}^m n_{\theta j}+z_\theta\le m+1,\\
+ &\sum_{j=1}^m c_jn_{\theta j}+Gz_\theta\le B,\\
+ &\sum_{j=1}^m n_{\theta j}d_{\theta\theta',j}
+       \ge f_\delta(z_\theta),\\
+ &z_\theta+\sum_{j=1}^m n_{\theta j}v_{\theta\theta',j}
+       \ge1-2\delta,\\
+ &\frac{z_\theta+z_{\theta'}}2
+       \ge\max\{0,1-\delta/\beta_{\theta\theta'}\}.
+\end{aligned}
+\label{eq:minor-pairwise-count-program}
+\end{equation}
+Here $f_\delta$ is defined in Eq.~\eqref{fcq:kl}. The cap row holds for
+every $\theta\in\Theta$ and $j\le m$; the next two rows hold for every
+$\theta\in\Theta$. The KL and TV constraints are imposed for every
+$(\theta,\theta')\in\mathcal P$, including both orders; the last constraint
+is symmetric and needs only one copy per unordered target-separated pair.
+The first three rows retain the
+one-call caps and the necessary expected horizon and expected-budget
+conditions implied by the pathwise restrictions. Under the theorem's
+$B\ge G+\sum_jc_j$, the latter two rows are redundant after the individual
+caps; displaying them makes the interface explicit. They do not enforce
+pathwise feasibility or a common terminal decision on an arbitrary count
+vector. No history-flow constraints are included in this relaxation.
+
+The implication from the general censored bounds can be seen directly.
+For a target-separated pair, let $D_{\theta\theta'}$ be its separating
+gold-label set, let $z_{\theta\ell}$ denote each gold label's inclusion
+probability, and define
+\[
+ u_\theta^{\theta'}=
+ \min\!\left\{1,\sum_{\ell\in D_{\theta\theta'}}z_{\theta\ell}\right\}.
+\]
+The probability $p_\theta$ of hitting that set is at most
+$u_\theta^{\theta'}$. Total weak counts satisfy
+$n_{\theta a}\ge\mathbb E_\theta[N_a^-]$ for the pair's censored counts.
+Since divergences are nonnegative and $f_\delta$ is nonincreasing,
+\[
+ \sum_a n_{\theta a}d_a
+ \ge\sum_a\mathbb E_\theta[N_a^-]d_a
+ \ge f_\delta(p_\theta)
+ \ge f_\delta(u_\theta^{\theta'}).
+\]
+Replacing $p_\theta$ and the censored counts by these upper bounds also
+preserves the necessary TV inequality. Replacing both pairwise hitting
+probabilities by their upper bounds preserves the symmetric posterior-floor
+inequality. In the masked class, its single exact-target action separates
+every pair in $\mathcal P$, so
+$u_\theta^{\theta'}=p_\theta=z_\theta$: the union-bound replacement is
+exact. Thus every feasible common policy induces a feasible point of
+Eq.~\eqref{eq:minor-pairwise-count-program} with the same expected tariff,
+and $R(c,G,\delta;B)\le V(\delta)$.
+
+For Corollary~\ref{ncp:fixedgap}, write $A=\sum_ja_j$,
+$c_j=sa_j$, $0<s\le1$, and fix $B\ge G+A$. The quantity $R_s$ in its
+proof is precisely $R((sa_j)_j,G,\delta;B)$.
+The vector $n_{\theta j}=1$, $z_\theta=0$ in every world obeys the
+caps, horizon and budget rows. When $\eta_j\le\delta<r$, the proof shows
+that it also obeys every KL, TV and pairwise posterior-floor row.
+Its objective is $sA$. The legal gold--guess policy supplies a second
+feasible vector, so
+\[
+ 0\le R_s\le\min\{sA,\,G(1-2\delta)\}.
+\]
+These displayed feasible values, including the dashed curve in
+Fig.~\ref{fig:novelty-exact-frontier}, are upper bounds on the relaxation's
+optimum. The separation proof uses $R_s\le sA$ and the exact attainable
+value from Theorem~\ref{ncp:frontier}; it does not require or assert that
+$R_s=sA$. Consequently the existing all-weak witness and the
+fixed-confidence gap are unchanged by making the program explicit.

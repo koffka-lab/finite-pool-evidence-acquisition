@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "purpose": "Finite mathematical verification of the constructive masked-label frontier and fixed-confidence count-relaxation separation; no fitted model or empirical dataset experiment.",
+  "frozen_before_execution": true,
+  "worlds": "All pairs (Y,H) in {0,1} x {0,1}^{m-1}; uniform cost prior; separate error constraints in every world.",
+  "source_means": "Z_j=H_j for j<m, Z_m=Y xor H_1 xor ... xor H_{m-1}.",
+  "observation_interface": "One independent BSC response per weak source; one exact target-label query; all weak orders, outcome-dependent stopping and exact-query decisions allowed; stop after exact query without loss.",
+  "frontier_cases": [
+    {"name": "one_source", "eta": ["1/5"], "relative_cost": ["1"], "gold": "10"},
+    {"name": "two_sources_symmetric", "eta": ["1/10", "1/10"], "relative_cost": ["1", "1"], "gold": "10"},
+    {"name": "three_sources_heterogeneous", "eta": ["1/25", "9/100", "7/50"], "relative_cost": ["1/2", "3/2", "3/4"], "gold": "7"},
+    {"name": "four_sources_heterogeneous", "eta": ["1/50", "1/20", "2/25", "11/100"], "relative_cost": ["4/5", "11/10", "7/10", "7/5"], "gold": "5"}
+  ],
+  "total_weak_cost_multipliers_of_gold_times_one_minus_two_r": ["2/5", "1", "8/5"],
+  "error_allowances": ["0", "r/2", "r", "(r+1/2)/2", "1/2"],
+  "fixed_confidence_cases": {
+    "m": [2, 3, 4],
+    "delta": "1/10",
+    "each_eta": "1/10",
+    "gold": "10",
+    "total_weak_cost": ["1", "1/10", "1/100", "1/1000"]
+  },
+  "illustrative_frontier": {
+    "m": 2,
+    "delta": "1/10",
+    "each_eta": "1/10",
+    "gold": "10",
+    "total_weak_cost": ["1/100", "1/10", "1", "2", "32/5", "8"],
+    "added_before_first_execution": "Requested by the independent reviewer to illustrate both sides of the exact cost threshold; no result was available when these cases were added."
+  },
+  "exact_checks": [
+    "Uniform transformed-bit prior is the pushforward of the uniform (Y,H) prior.",
+    "Every proper weak subset has exact posterior target error 1/2 for every response pattern.",
+    "Every full weak response has exact posterior target error r.",
+    "Parity decoding has error r separately in every world.",
+    "Constructive protocol mixture has the requested error separately in every world.",
+    "Every target-separated pair satisfies the pairwise KL, TV and finite-pool posterior-floor constraints at full weak counts and zero exact-query inclusion in the fixed-confidence family."
+  ],
+  "independent_optimization_check": "Full ordered history realization-flow LP with one action variable per stop-0, stop-1, exact-query and still-available weak query at each no-gold history; no symmetry merging; all worldwise error rows retained.",
+  "objective_and_feasibility_tolerance": 1e-8,
+  "outputs": ["verification_summary.json", "frontier_lp_checks.csv", "fixed_confidence_separation.csv", "illustrative_frontier.csv"],
+  "scope": "Numerical LP solutions verify examples; the analytic posterior-risk argument establishes the theorem for all m and admissible parameters. Passing these checks is not evidence of historical novelty."
+}

@@ -1,0 +1,41 @@
+{
+  "archive": "/dev/shm/Khan_Certified_Evidence_Major_Revision_Source_20261208.zip",
+  "archive_bytes": 230330,
+  "archive_file_count": 96,
+  "archive_sha256": "a734621eb2ae798f6eb9eab6c3deaafa8bdc0486b23b8472966148fcd6af0aeb",
+  "build_verification_sha256": "8f1940ea0a035b2dc12fbbbd17b2b24fa7a764ea7f130d635676550a372bd2c1",
+  "copied_verified_pdfs_to_canonical": {
+    "manuscript.pdf": {
+      "bytes": 252247,
+      "final_log_issue_counts": {
+        "missing_external_auxiliaries": 0,
+        "multiply_defined_labels": 0,
+        "overfull_boxes": 0,
+        "undefined_control_sequences": 0,
+        "undefined_reference_summaries": 0,
+        "unresolved_references_or_citations": 0
+      },
+      "hyperref_bookmark_level_notice_count": 9,
+      "pages": 35,
+      "sha256": "88d458e66ab19daeb6b43235b23b0b0a9e141b2716b8f1f85cb3e9506d22598d",
+      "underfull_box_notice_count": 55
+    },
+    "supplement.pdf": {
+      "bytes": 422440,
+      "final_log_issue_counts": {
+        "missing_external_auxiliaries": 0,
+        "multiply_defined_labels": 0,
+        "overfull_boxes": 0,
+        "undefined_control_sequences": 0,
+        "undefined_reference_summaries": 0,
+        "unresolved_references_or_citations": 0
+      },
+      "hyperref_bookmark_level_notice_count": 9,
+      "pages": 61,
+      "sha256": "288048eb905598f60f9f0f1f0685ae1fdfd6dfa2827f32a4ab581f59424b9716",
+      "underfull_box_notice_count": 75
+    }
+  },
+  "package_manifest_sha256": "6a0e9bdba1f90cdefeb3a0d7c5c562a74a1b00ebc0004e2f78105ceaeb5e9921",
+  "source_closure_sha256": "2000fae4322c772efb2c930f0f0ebacf0f8af136a6cdc1b18f676e324214d7b5"
+}

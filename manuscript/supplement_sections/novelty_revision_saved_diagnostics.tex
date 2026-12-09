@@ -1,0 +1,54 @@
+\subsection{Selection boundary, preference tradeoffs and resources}
+The saved validation curves clarify the radius boundary without changing
+the frozen grid. All 28 nonfallback primary selections use $r=1$; for each
+chosen direction, teacher, sign and output transform, CV mean CE decreases
+strictly across $r=0.01,0.1,1$. The median admission margin over the complete
+reference is 0.006531 nats, with range 0.000876--0.022808. The median gap
+to the next nonalias directional mean-loss alternative is 0.000768 nats,
+with minimum 0.000010. The same-teacher scalar comparison has median
+margin 0.007732 nats. These curves show continued improvement within the
+declared grid, not a validated optimum beyond its boundary. No expanded
+radius or changed selection rule is evaluated as though it had been frozen
+before the original TEST results.
+
+\input{supplement_sections/novelty_revision_displacement_results}
+
+MCDM's original six favorable mean-loss panels do not establish its value
+on all of its preferences. Table~\ref{tab:revision-mcdm-criteria} now
+reports the actual worst-namespace and dispersion outcomes. Against the
+complete reference, the primary selector improves worst-namespace CE in
+seven panels and namespace SD in six; MCDM improves each in six. Directly
+against the primary selector, MCDM improves mean CE in two panels,
+ties in three and worsens in seven. The worst-namespace counts are the
+same. Its dispersion improves in six, ties in three and worsens in three.
+Thus lower dispersion sometimes accompanies worse mean and worst-group
+prediction. Since the tariff is constant, this study supplies no
+quality--acquisition-cost tradeoff. TOPSIS remains a secondary
+decision-support comparison.
+
+\input{supplement_sections/novelty_tables/revision_mcdm_criteria}
+\input{supplement_sections/novelty_revision_worst_selector_results}
+
+Table~\ref{tab:revision-selector-resources} separates the original
+reference search from incremental directional fitting. Across 36 jobs,
+anchor/teacher, scalar and literal-PPI fitting use 115.854 solver CPU
+seconds; directional search adds 436.771 seconds. The complete CV pipeline
+has a 692.071-second sum of per-job elapsed times, including a 139.023-second
+non-solver remainder. That remainder includes shared preprocessing,
+prediction, variance calculations and other job work; the historical clocks
+do not identify its cost by selector. It is not concurrent launch latency.
+Selected final refits require less than one recorded solver CPU second,
+because fitting a few chosen objectives is much cheaper than searching
+the menus. TOPSIS and minimum CE share all directional fits; their
+ranking overhead was not timed separately. Repeated aliases and identical
+selected recipes are counted once in these recorded execution totals.
+
+Every standalone deployment still pays the whole 4,600-unit label bank.
+The research execution can share that bank and Stage-A calculations across
+tasks, which is stated separately from the standalone charge. No monetary
+price is assigned to computation. This selector ran centrally; it did not
+transmit network messages. Logical payloads in the certified and earlier
+federated simulations describe their stated execution schedules and are
+not imported as measured communication costs for this experiment.
+
+\input{supplement_sections/novelty_tables/revision_selector_resources}

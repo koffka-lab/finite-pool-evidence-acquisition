@@ -1,0 +1,21 @@
+{
+  "checks": [
+    "scientific-record and archive hashes",
+    "common feature and target hashes",
+    "complete tariff ledger",
+    "caps",
+    "frozen production tariff",
+    "failure has no production",
+    "summary/receipt agreement",
+    "fixed arm uses unchanged upstream executor bytecode"
+  ],
+  "paid_receipt_only_decision_replays": 18,
+  "paid_records_checked": 648,
+  "passed": true,
+  "replay_scope": "Adaptive, zero budget and maximum budget for each task/radius in selected development world; next requested action and complete terminal plans must match saved records",
+  "replay_seed": 731208101,
+  "returned_certificate_misses_recorded": 0,
+  "source_hashes_sha256": "507eac2b5457204f15a6a85e371458cf7558c4eefc767a8de852717fa7f24ed4",
+  "stage": "development",
+  "worlds": 12
+}

@@ -1,0 +1,456 @@
+{
+  "cells": [
+    {
+      "candidates": [
+        {
+          "budget": 0,
+          "mean_actual_tariff_fraction": 0.0,
+          "mean_audit_count": 0.0,
+          "mean_cpu_seconds": 0.0018514359999999286,
+          "mean_selection_score": 0.25,
+          "successes": 0
+        },
+        {
+          "budget": 4,
+          "mean_actual_tariff_fraction": 0.0010742187499999999,
+          "mean_audit_count": 32.0,
+          "mean_cpu_seconds": 0.04081158308333272,
+          "mean_selection_score": 0.25,
+          "successes": 0
+        },
+        {
+          "budget": 8,
+          "mean_actual_tariff_fraction": 0.001171875,
+          "mean_audit_count": 64.0,
+          "mean_cpu_seconds": 0.07945129675000169,
+          "mean_selection_score": 0.25,
+          "successes": 0
+        },
+        {
+          "budget": 16,
+          "mean_actual_tariff_fraction": 0.0013671875000000001,
+          "mean_audit_count": 128.0,
+          "mean_cpu_seconds": 0.15744864366666625,
+          "mean_selection_score": 0.25,
+          "successes": 0
+        },
+        {
+          "budget": 24,
+          "mean_actual_tariff_fraction": 0.0015625000000000003,
+          "mean_audit_count": 192.0,
+          "mean_cpu_seconds": 0.2354437488333332,
+          "mean_selection_score": 0.25,
+          "successes": 0
+        },
+        {
+          "budget": 32,
+          "mean_actual_tariff_fraction": 0.01642530729143501,
+          "mean_audit_count": 256.0,
+          "mean_cpu_seconds": 0.31317111050000096,
+          "mean_selection_score": 0.24398064583310167,
+          "successes": 1
+        },
+        {
+          "budget": 48,
+          "mean_actual_tariff_fraction": 0.05334033341983616,
+          "mean_audit_count": 382.4166666666667,
+          "mean_cpu_seconds": 0.47209660633333206,
+          "mean_selection_score": 0.21857908598120676,
+          "successes": 4
+        },
+        {
+          "budget": 64,
+          "mean_actual_tariff_fraction": 0.05368705773300523,
+          "mean_audit_count": 495.75,
+          "mean_cpu_seconds": 0.6028685045833333,
+          "mean_selection_score": 0.21870067165147433,
+          "successes": 4
+        }
+      ],
+      "epsilon": 0.05,
+      "selected_budget": 48,
+      "task": "coarse"
+    },
+    {
+      "candidates": [
+        {
+          "budget": 0,
+          "mean_actual_tariff_fraction": 0.0,
+          "mean_audit_count": 0.0,
+          "mean_cpu_seconds": 0.0018486988333322185,
+          "mean_selection_score": 0.25,
+          "successes": 0
+        },
+        {
+          "budget": 4,
+          "mean_actual_tariff_fraction": 0.0010742187499999999,
+          "mean_audit_count": 32.0,
+          "mean_cpu_seconds": 0.040947860916667134,
+          "mean_selection_score": 0.25,
+          "successes": 0
+        },
+        {
+          "budget": 8,
+          "mean_actual_tariff_fraction": 0.001171875,
+          "mean_audit_count": 64.0,
+          "mean_cpu_seconds": 0.07951821291666726,
+          "mean_selection_score": 0.25,
+          "successes": 0
+        },
+        {
+          "budget": 16,
+          "mean_actual_tariff_fraction": 0.0013671875000000001,
+          "mean_audit_count": 128.0,
+          "mean_cpu_seconds": 0.1590539534166663,
+          "mean_selection_score": 0.25,
+          "successes": 0
+        },
+        {
+          "budget": 24,
+          "mean_actual_tariff_fraction": 0.11963714953238948,
+          "mean_audit_count": 192.0,
+          "mean_cpu_seconds": 0.24129689824999997,
+          "mean_selection_score": 0.20244964953238945,
+          "successes": 8
+        },
+        {
+          "budget": 32,
+          "mean_actual_tariff_fraction": 0.15951822628251475,
+          "mean_audit_count": 255.91666666666666,
+          "mean_cpu_seconds": 0.317016698,
+          "mean_selection_score": 0.18020507524084806,
+          "successes": 11
+        },
+        {
+          "budget": 48,
+          "mean_actual_tariff_fraction": 0.10630411040826389,
+          "mean_audit_count": 380.4166666666667,
+          "mean_cpu_seconds": 0.4652335814166682,
+          "mean_selection_score": 0.10630411040826389,
+          "successes": 12
+        },
+        {
+          "budget": 64,
+          "mean_actual_tariff_fraction": 0.10117970742331962,
+          "mean_audit_count": 491.4166666666667,
+          "mean_cpu_seconds": 0.6040770996666662,
+          "mean_selection_score": 0.10117970742331962,
+          "successes": 12
+        }
+      ],
+      "epsilon": 0.1,
+      "selected_budget": 64,
+      "task": "coarse"
+    },
+    {
+      "candidates": [
+        {
+          "budget": 0,
+          "mean_actual_tariff_fraction": 0.1328125,
+          "mean_audit_count": 0.0,
+          "mean_cpu_seconds": 0.003294469250000672,
+          "mean_selection_score": 0.1328125,
+          "successes": 12
+        },
+        {
+          "budget": 4,
+          "mean_actual_tariff_fraction": 0.13388671875,
+          "mean_audit_count": 32.0,
+          "mean_cpu_seconds": 0.04361181483333326,
+          "mean_selection_score": 0.13388671875,
+          "successes": 12
+        },
+        {
+          "budget": 8,
+          "mean_actual_tariff_fraction": 0.1309823712779865,
+          "mean_audit_count": 64.0,
+          "mean_cpu_seconds": 0.08691478583333327,
+          "mean_selection_score": 0.1309823712779865,
+          "successes": 12
+        },
+        {
+          "budget": 16,
+          "mean_actual_tariff_fraction": 0.10496145937595742,
+          "mean_audit_count": 128.0,
+          "mean_cpu_seconds": 0.16114254674999995,
+          "mean_selection_score": 0.10496145937595742,
+          "successes": 12
+        },
+        {
+          "budget": 24,
+          "mean_actual_tariff_fraction": 0.0677105188153255,
+          "mean_audit_count": 192.0,
+          "mean_cpu_seconds": 0.24579949891666666,
+          "mean_selection_score": 0.0677105188153255,
+          "successes": 12
+        },
+        {
+          "budget": 32,
+          "mean_actual_tariff_fraction": 0.045152822696794596,
+          "mean_audit_count": 256.0,
+          "mean_cpu_seconds": 0.31510662183333427,
+          "mean_selection_score": 0.045152822696794596,
+          "successes": 12
+        },
+        {
+          "budget": 48,
+          "mean_actual_tariff_fraction": 0.014769836129729196,
+          "mean_audit_count": 383.3333333333333,
+          "mean_cpu_seconds": 0.4676626464166658,
+          "mean_selection_score": 0.014769836129729196,
+          "successes": 12
+        },
+        {
+          "budget": 64,
+          "mean_actual_tariff_fraction": 0.011439163007487542,
+          "mean_audit_count": 494.8333333333333,
+          "mean_cpu_seconds": 0.6077535581666654,
+          "mean_selection_score": 0.011439163007487542,
+          "successes": 12
+        }
+      ],
+      "epsilon": 0.2,
+      "selected_budget": 64,
+      "task": "coarse"
+    },
+    {
+      "candidates": [
+        {
+          "budget": 0,
+          "mean_actual_tariff_fraction": 0.0,
+          "mean_audit_count": 0.0,
+          "mean_cpu_seconds": 0.0018672966666648527,
+          "mean_selection_score": 0.25,
+          "successes": 0
+        },
+        {
+          "budget": 4,
+          "mean_actual_tariff_fraction": 0.0013660732336960356,
+          "mean_audit_count": 32.0,
+          "mean_cpu_seconds": 0.04566013808333284,
+          "mean_selection_score": 0.25,
+          "successes": 0
+        },
+        {
+          "budget": 8,
+          "mean_actual_tariff_fraction": 0.0017770581331574525,
+          "mean_audit_count": 64.0,
+          "mean_cpu_seconds": 0.0827784832500008,
+          "mean_selection_score": 0.25,
+          "successes": 0
+        },
+        {
+          "budget": 16,
+          "mean_actual_tariff_fraction": 0.0035338828753129527,
+          "mean_audit_count": 128.0,
+          "mean_cpu_seconds": 0.1659941605833342,
+          "mean_selection_score": 0.25,
+          "successes": 0
+        },
+        {
+          "budget": 24,
+          "mean_actual_tariff_fraction": 0.004622802901270449,
+          "mean_audit_count": 192.0,
+          "mean_cpu_seconds": 0.24693554016666663,
+          "mean_selection_score": 0.25,
+          "successes": 0
+        },
+        {
+          "budget": 32,
+          "mean_actual_tariff_fraction": 0.04181007435527428,
+          "mean_audit_count": 256.0,
+          "mean_cpu_seconds": 0.3259597739166658,
+          "mean_selection_score": 0.24559882101613695,
+          "successes": 2
+        },
+        {
+          "budget": 48,
+          "mean_actual_tariff_fraction": 0.05220873750065294,
+          "mean_audit_count": 384.0,
+          "mean_cpu_seconds": 0.4895056449999995,
+          "mean_selection_score": 0.23455598777668887,
+          "successes": 3
+        },
+        {
+          "budget": 64,
+          "mean_actual_tariff_fraction": 0.05310708023870558,
+          "mean_audit_count": 510.3333333333333,
+          "mean_cpu_seconds": 0.6641626682499987,
+          "mean_selection_score": 0.23472459665396325,
+          "successes": 3
+        }
+      ],
+      "epsilon": 0.05,
+      "selected_budget": 48,
+      "task": "fine"
+    },
+    {
+      "candidates": [
+        {
+          "budget": 0,
+          "mean_actual_tariff_fraction": 0.0,
+          "mean_audit_count": 0.0,
+          "mean_cpu_seconds": 0.0018312878333321958,
+          "mean_selection_score": 0.25,
+          "successes": 0
+        },
+        {
+          "budget": 4,
+          "mean_actual_tariff_fraction": 0.0013572744853219871,
+          "mean_audit_count": 32.0,
+          "mean_cpu_seconds": 0.04246457725000088,
+          "mean_selection_score": 0.25,
+          "successes": 0
+        },
+        {
+          "budget": 8,
+          "mean_actual_tariff_fraction": 0.0017031721034592164,
+          "mean_audit_count": 64.0,
+          "mean_cpu_seconds": 0.08563901649999982,
+          "mean_selection_score": 0.25,
+          "successes": 0
+        },
+        {
+          "budget": 16,
+          "mean_actual_tariff_fraction": 0.0033078890355005505,
+          "mean_audit_count": 128.0,
+          "mean_cpu_seconds": 0.162630618083333,
+          "mean_selection_score": 0.25,
+          "successes": 0
+        },
+        {
+          "budget": 24,
+          "mean_actual_tariff_fraction": 0.024365870665820865,
+          "mean_audit_count": 192.0,
+          "mean_cpu_seconds": 0.25134652891666526,
+          "mean_selection_score": 0.24909224664092808,
+          "successes": 1
+        },
+        {
+          "budget": 32,
+          "mean_actual_tariff_fraction": 0.09686145070760177,
+          "mean_audit_count": 256.0,
+          "mean_cpu_seconds": 0.3299726175000001,
+          "mean_selection_score": 0.21905696627677215,
+          "successes": 6
+        },
+        {
+          "budget": 48,
+          "mean_actual_tariff_fraction": 0.139767412767509,
+          "mean_audit_count": 384.0,
+          "mean_cpu_seconds": 0.49486104666666564,
+          "mean_selection_score": 0.139767412767509,
+          "successes": 12
+        },
+        {
+          "budget": 64,
+          "mean_actual_tariff_fraction": 0.12870877989714488,
+          "mean_audit_count": 509.4166666666667,
+          "mean_cpu_seconds": 0.6557743847500014,
+          "mean_selection_score": 0.12870877989714488,
+          "successes": 12
+        }
+      ],
+      "epsilon": 0.1,
+      "selected_budget": 64,
+      "task": "fine"
+    },
+    {
+      "candidates": [
+        {
+          "budget": 0,
+          "mean_actual_tariff_fraction": 0.1328125,
+          "mean_audit_count": 0.0,
+          "mean_cpu_seconds": 0.003253498000000891,
+          "mean_selection_score": 0.1328125,
+          "successes": 12
+        },
+        {
+          "budget": 4,
+          "mean_actual_tariff_fraction": 0.1341728246170508,
+          "mean_audit_count": 32.0,
+          "mean_cpu_seconds": 0.04398846400000204,
+          "mean_selection_score": 0.1341728246170508,
+          "successes": 12
+        },
+        {
+          "budget": 8,
+          "mean_actual_tariff_fraction": 0.13454919521818012,
+          "mean_audit_count": 64.0,
+          "mean_cpu_seconds": 0.08710162041666507,
+          "mean_selection_score": 0.13454919521818012,
+          "successes": 12
+        },
+        {
+          "budget": 16,
+          "mean_actual_tariff_fraction": 0.13400411273652135,
+          "mean_audit_count": 128.0,
+          "mean_cpu_seconds": 0.16991377516666759,
+          "mean_selection_score": 0.13400411273652135,
+          "successes": 12
+        },
+        {
+          "budget": 24,
+          "mean_actual_tariff_fraction": 0.1133945840782739,
+          "mean_audit_count": 192.0,
+          "mean_cpu_seconds": 0.24350989233333362,
+          "mean_selection_score": 0.1133945840782739,
+          "successes": 12
+        },
+        {
+          "budget": 32,
+          "mean_actual_tariff_fraction": 0.08418205598464545,
+          "mean_audit_count": 256.0,
+          "mean_cpu_seconds": 0.3344484333333317,
+          "mean_selection_score": 0.08418205598464545,
+          "successes": 12
+        },
+        {
+          "budget": 48,
+          "mean_actual_tariff_fraction": 0.05766858308738426,
+          "mean_audit_count": 384.0,
+          "mean_cpu_seconds": 0.49162180608333195,
+          "mean_selection_score": 0.05766858308738426,
+          "successes": 12
+        },
+        {
+          "budget": 64,
+          "mean_actual_tariff_fraction": 0.048322735563836296,
+          "mean_audit_count": 508.6666666666667,
+          "mean_cpu_seconds": 0.657473372833333,
+          "mean_selection_score": 0.048322735563836296,
+          "successes": 12
+        }
+      ],
+      "epsilon": 0.2,
+      "selected_budget": 64,
+      "task": "fine"
+    }
+  ],
+  "config_sha256": "df4f46feda817db07e731947191afa6c19e26909d8260961763020662dcc41c9",
+  "paid_records_bytes": 10236837,
+  "selected_budgets": {
+    "coarse:0.05": 48,
+    "coarse:0.10": 64,
+    "coarse:0.20": 64,
+    "fine:0.05": 48,
+    "fine:0.10": 64,
+    "fine:0.20": 64
+  },
+  "selection_rule": "Separate selection in each of six task/radius cells: maximize successful certifications; minimize mean cap-penalized selection score; minimize mean actual tariff; choose smaller budget.",
+  "selection_score_definition": "Actual tariff/census for a success; 0.25 for a failure. This is a development selection loss, not actual expenditure.",
+  "source_hashes": {
+    "certified/certified_core.py": "d3caebc0dd09c24f09043ba3e37a13edf60acf9febc04d53264b10d98c18d29d",
+    "certified/run_certified_study.py": "d8ef8a4f91740273a770772c01d0ae7cea28b1735dcd24bcd89f147936ef8386",
+    "certified/vendor/family_unknown_evidence.py": "565f4e2637f6457cca7342df1432fe4b6669fcff6be7db112a21075477719b2e",
+    "certified/vendor/incident_world.py": "c4475d5037618c230490cb71c811338e0045c08df12c2f880b46e9fb4afac788",
+    "certified/vendor/stochastic_calibration.py": "084558406e9e037b8763377d61da195464eaebe245c2833f43b84baeecaffec4",
+    "certified/vendor/stochastic_evidence.py": "7e341b5d225ca0ebe56ee445ab7b383ef094a600ad2a6e8792b7f65d745276d8",
+    "certified/vendor/stochastic_moments.py": "ce51c1f21dcdf7f6f4bf56ee1abe5994f91e7619e919bb3e73d15fbedfdae7fb",
+    "certified/vendor/taskmoment_query_complexity_prototype_20261208.py": "a18ac55d80e7dc06045fde8474879aef6f5884b123af18538619e0c4b15784e3",
+    "novelty/calibration_stopping/fixed_budget.py": "525a4250394e11d2f7f6aab076b76184429e7eea28428419cc49a7b94bb22a83",
+    "novelty/calibration_stopping/study.py": "505b0685e4fe8a0c84fc885898243773210dce2777f0454161e2a1cd2f044fb8"
+  },
+  "total_cpu_seconds": 176.40000414300002,
+  "worlds": 12
+}

@@ -1,0 +1,25 @@
+\begin{table*}[t]
+\centering
+\small
+\caption{Accuracy on the same frozen OpenRCA2 predictions. Accuracy is shown in percent and changes are percentage points relative to the complete reference. The primary and secondary selectors retain their predeclared roles.}
+\label{tab:openrca2-frozen-accuracy}
+\begin{tabular}{lllrrrrr}
+\toprule
+System & View & Task & Ref. & Primary & $\Delta$ pp & MCDM & $\Delta$ pp \\
+\midrule
+hs & broad32 & coarse & 86.739 & 88.962 & +2.222 & 88.221 & +1.481 \\
+hs & broad32 & fine & 95.694 & 95.694 & +0.000 & 95.694 & +0.000 \\
+hs & service32 & coarse & 71.488 & 71.488 & +0.000 & 71.488 & +0.000 \\
+hs & service32 & fine & 70.007 & 70.007 & +0.000 & 70.007 & +0.000 \\
+otel-demo & broad32 & coarse & 66.667 & 66.667 & +0.000 & 66.667 & +0.000 \\
+otel-demo & broad32 & fine & 50.000 & 46.296 & -3.704 & 46.296 & -3.704 \\
+otel-demo & service32 & coarse & 73.148 & 73.148 & +0.000 & 73.148 & +0.000 \\
+otel-demo & service32 & fine & 34.259 & 34.259 & +0.000 & 34.259 & +0.000 \\
+ts & broad32 & coarse & 65.490 & 65.172 & -0.317 & 66.066 & +0.576 \\
+ts & broad32 & fine & 24.405 & 23.788 & -0.617 & 23.788 & -0.617 \\
+ts & service32 & coarse & 69.319 & 70.262 & +0.944 & 71.164 & +1.846 \\
+ts & service32 & fine & 19.761 & 19.753 & -0.009 & 19.753 & -0.009 \\
+\bottomrule
+\end{tabular}
+\end{table*}
+

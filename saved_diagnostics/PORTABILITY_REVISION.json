@@ -1,0 +1,6 @@
+{
+  "original_selection_source_sha256": "5a7bedb4429e72156e988dcd2a7e7ee9cf60d2eafcfe21e54906a56607f7a961",
+  "preserved_source": "analysis_source_at_selection.py",
+  "current_analysis_source_sha256": "9f9a225241e5746892527bcf31f63751f317723d787c074c4dd30b22c48f5acd",
+  "change": "Add direct ZIP input and explicit derived-CV record authentication without changing mathematical computation or saved selections. Portable replay uses a separate output directory."
+}

@@ -1,0 +1,119 @@
+note: Running TeX ...
+warning: algorithm.sty:11: 
+Invalid UTF-8 byte or sequence at line 11 replaced by U+FFFD.
+warning: revision_introduction:11: Underfull \vbox (badness 10000) has occurred while \output is active
+warning: revision_introduction:67: Underfull \vbox (badness 10000) has occurred while \output is active
+warning: revision_related:15: Underfull \vbox (badness 10000) has occurred while \output is active
+warning: revision_related:70: Underfull \vbox (badness 10000) has occurred while \output is active
+warning: revision_fixed_target:24: Underfull \vbox (badness 10000) has occurred while \output is active
+warning: revision_fixed_target:50: Underfull \vbox (badness 10000) has occurred while \output is active
+warning: revision_fixed_target:79: Underfull \vbox (badness 10000) has occurred while \output is active
+warning: revision_fixed_target:114: Underfull \vbox (badness 10000) has occurred while \output is active
+warning: revision_fixed_target:149: Underfull \vbox (badness 10000) has occurred while \output is active
+warning: finite_pool_query_complexity:45: Underfull \vbox (badness 10000) has occurred while \output is active
+warning: finite_pool_query_complexity:112: Underfull \vbox (badness 10000) has occurred while \output is active
+warning: novelty_constructive_policy:28: Underfull \vbox (badness 10000) has occurred while \output is active
+warning: novelty_constructive_policy:80: Underfull \vbox (badness 10000) has occurred while \output is active
+warning: finite_pool_query_complexity:169: Underfull \vbox (badness 10000) has occurred while \output is active
+warning: revision_certified_method:26: Underfull \vbox (badness 10000) has occurred while \output is active
+warning: revision_certified_method:80: Underfull \vbox (badness 10000) has occurred while \output is active
+warning: revision_certified_method:132: Underfull \vbox (badness 10000) has occurred while \output is active
+warning: revision_experimental_contract:33: Underfull \vbox (badness 10000) has occurred while \output is active
+warning: revision_certified_results:24: Underfull \vbox (badness 10000) has occurred while \output is active
+warning: revision_certified_results:55: Underfull \hbox (badness 2503) in paragraph at lines 45--55
+warning: revision_certified_results:56: Underfull \vbox (badness 10000) has occurred while \output is active
+warning: revision_certified_results:95: Underfull \vbox (badness 10000) has occurred while \output is active
+warning: novelty_calibration_stopping_methods:27: Underfull \vbox (badness 10000) has occurred while \output is active
+warning: novelty_calibration_stopping_results:36: Underfull \vbox (badness 10000) has occurred while \output is active
+warning: revision_prediction_extension:46: Underfull \vbox (badness 10000) has occurred while \output is active
+warning: revision_discussion:31: Underfull \vbox (badness 10000) has occurred while \output is active
+warning: revision_conclusion:10: Underfull \vbox (badness 10000) has occurred while \output is active
+warning: revision_declarations:25: Underfull \vbox (badness 10000) has occurred while \output is active
+warning: manuscript.bbl:1: Underfull \vbox (badness 10000) has occurred while \output is active
+warning: manuscript.bbl:20: Underfull \hbox (badness 10000) in paragraph at lines 15--20
+warning: manuscript.bbl:20: Underfull \hbox (badness 10000) in paragraph at lines 15--20
+warning: manuscript.bbl:20: Underfull \hbox (badness 10000) in paragraph at lines 15--20
+warning: manuscript.bbl:20: Underfull \hbox (badness 2662) in paragraph at lines 15--20
+warning: manuscript.bbl:20: Underfull \hbox (badness 1389) in paragraph at lines 15--20
+warning: manuscript.bbl:40: Underfull \hbox (badness 10000) in paragraph at lines 37--40
+warning: manuscript.bbl:40: Underfull \hbox (badness 10000) in paragraph at lines 37--40
+warning: manuscript.bbl:58: Underfull \hbox (badness 3701) in paragraph at lines 55--58
+warning: manuscript.bbl:58: Underfull \hbox (badness 2452) in paragraph at lines 55--58
+warning: manuscript.bbl:70: Underfull \vbox (badness 10000) has occurred while \output is active
+warning: manuscript.bbl:116: Underfull \hbox (badness 10000) in paragraph at lines 113--116
+warning: manuscript.bbl:116: Underfull \hbox (badness 10000) in paragraph at lines 113--116
+warning: manuscript.bbl:116: Underfull \hbox (badness 10000) in paragraph at lines 113--116
+warning: manuscript.bbl:135: Underfull \vbox (badness 10000) has occurred while \output is active
+warning: manuscript.bbl:143: Underfull \hbox (badness 1694) in paragraph at lines 138--143
+warning: manuscript.bbl:150: Underfull \hbox (badness 1442) in paragraph at lines 146--150
+warning: manuscript.bbl:150: Underfull \hbox (badness 2961) in paragraph at lines 146--150
+warning: manuscript.bbl:150: Underfull \hbox (badness 10000) in paragraph at lines 146--150
+warning: manuscript.bbl:150: Underfull \hbox (badness 10000) in paragraph at lines 146--150
+warning: manuscript.bbl:166: Underfull \hbox (badness 2744) in paragraph at lines 163--166
+warning: manuscript.bbl:166: Underfull \hbox (badness 10000) in paragraph at lines 163--166
+warning: manuscript.bbl:166: Underfull \hbox (badness 10000) in paragraph at lines 163--166
+warning: manuscript.tex:27: Underfull \vbox (badness 10000) has occurred while \output is active
+note: Running BibTeX on manuscript.aux ...
+note: Rerunning TeX because bibtex was run ...
+warning: algorithm.sty:11: 
+Invalid UTF-8 byte or sequence at line 11 replaced by U+FFFD.
+warning: revision_introduction:11: Underfull \vbox (badness 10000) has occurred while \output is active
+warning: revision_introduction:67: Underfull \vbox (badness 10000) has occurred while \output is active
+warning: revision_related:15: Underfull \vbox (badness 10000) has occurred while \output is active
+warning: revision_related:70: Underfull \vbox (badness 10000) has occurred while \output is active
+warning: revision_fixed_target:24: Underfull \vbox (badness 10000) has occurred while \output is active
+warning: revision_fixed_target:50: Underfull \vbox (badness 10000) has occurred while \output is active
+warning: revision_fixed_target:79: Underfull \vbox (badness 10000) has occurred while \output is active
+warning: revision_fixed_target:114: Underfull \vbox (badness 10000) has occurred while \output is active
+warning: revision_fixed_target:149: Underfull \vbox (badness 10000) has occurred while \output is active
+warning: finite_pool_query_complexity:45: Underfull \vbox (badness 10000) has occurred while \output is active
+warning: finite_pool_query_complexity:112: Underfull \vbox (badness 10000) has occurred while \output is active
+warning: novelty_constructive_policy:28: Underfull \vbox (badness 10000) has occurred while \output is active
+warning: novelty_constructive_policy:80: Underfull \vbox (badness 10000) has occurred while \output is active
+warning: finite_pool_query_complexity:169: Underfull \vbox (badness 10000) has occurred while \output is active
+warning: revision_certified_method:26: Underfull \vbox (badness 10000) has occurred while \output is active
+warning: revision_certified_method:80: Underfull \vbox (badness 10000) has occurred while \output is active
+warning: revision_certified_method:132: Underfull \vbox (badness 10000) has occurred while \output is active
+warning: revision_experimental_contract:33: Underfull \vbox (badness 10000) has occurred while \output is active
+warning: revision_certified_results:24: Underfull \vbox (badness 10000) has occurred while \output is active
+warning: revision_certified_results:55: Underfull \hbox (badness 2503) in paragraph at lines 45--55
+warning: revision_certified_results:56: Underfull \vbox (badness 10000) has occurred while \output is active
+warning: revision_certified_results:95: Underfull \vbox (badness 10000) has occurred while \output is active
+warning: novelty_calibration_stopping_methods:27: Underfull \vbox (badness 10000) has occurred while \output is active
+warning: novelty_calibration_stopping_results:36: Underfull \vbox (badness 10000) has occurred while \output is active
+warning: revision_prediction_extension:46: Underfull \vbox (badness 10000) has occurred while \output is active
+warning: revision_discussion:31: Underfull \vbox (badness 10000) has occurred while \output is active
+warning: revision_conclusion:10: Underfull \vbox (badness 10000) has occurred while \output is active
+warning: revision_declarations:25: Underfull \vbox (badness 10000) has occurred while \output is active
+warning: manuscript.bbl:1: Underfull \vbox (badness 10000) has occurred while \output is active
+warning: manuscript.bbl:20: Underfull \hbox (badness 10000) in paragraph at lines 15--20
+warning: manuscript.bbl:20: Underfull \hbox (badness 10000) in paragraph at lines 15--20
+warning: manuscript.bbl:20: Underfull \hbox (badness 10000) in paragraph at lines 15--20
+warning: manuscript.bbl:20: Underfull \hbox (badness 2662) in paragraph at lines 15--20
+warning: manuscript.bbl:20: Underfull \hbox (badness 1389) in paragraph at lines 15--20
+warning: manuscript.bbl:40: Underfull \hbox (badness 10000) in paragraph at lines 37--40
+warning: manuscript.bbl:40: Underfull \hbox (badness 10000) in paragraph at lines 37--40
+warning: manuscript.bbl:58: Underfull \hbox (badness 3701) in paragraph at lines 55--58
+warning: manuscript.bbl:58: Underfull \hbox (badness 2452) in paragraph at lines 55--58
+warning: manuscript.bbl:70: Underfull \vbox (badness 10000) has occurred while \output is active
+warning: manuscript.bbl:116: Underfull \hbox (badness 10000) in paragraph at lines 113--116
+warning: manuscript.bbl:116: Underfull \hbox (badness 10000) in paragraph at lines 113--116
+warning: manuscript.bbl:116: Underfull \hbox (badness 10000) in paragraph at lines 113--116
+warning: manuscript.bbl:135: Underfull \vbox (badness 10000) has occurred while \output is active
+warning: manuscript.bbl:143: Underfull \hbox (badness 1694) in paragraph at lines 138--143
+warning: manuscript.bbl:150: Underfull \hbox (badness 1442) in paragraph at lines 146--150
+warning: manuscript.bbl:150: Underfull \hbox (badness 2961) in paragraph at lines 146--150
+warning: manuscript.bbl:150: Underfull \hbox (badness 10000) in paragraph at lines 146--150
+warning: manuscript.bbl:150: Underfull \hbox (badness 10000) in paragraph at lines 146--150
+warning: manuscript.bbl:166: Underfull \hbox (badness 2744) in paragraph at lines 163--166
+warning: manuscript.bbl:166: Underfull \hbox (badness 10000) in paragraph at lines 163--166
+warning: manuscript.bbl:166: Underfull \hbox (badness 10000) in paragraph at lines 163--166
+warning: manuscript.tex:27: Underfull \vbox (badness 10000) has occurred while \output is active
+warning: warnings were issued by the TeX engine; use --print and/or --keep-logs for details.
+note: Running xdvipdfmx ...
+note: Writing `manuscript.bbl` (9.6259765625 KiB)
+note: Writing `manuscript.pdf` (246.11328125 KiB)
+note: Writing `manuscript.out` (8.6708984375 KiB)
+note: Writing `manuscript.log` (28.349609375 KiB)
+note: Writing `manuscript.blg` (606 B)
+note: Writing `manuscript.aux` (20.8349609375 KiB)

@@ -1,0 +1,114 @@
+\subsection{Expenditure to a requested moment radius}
+\label{sec:revision-certified-results}
+The prospective evaluation retains all 32 worlds, both tasks, three requested radii, nine policies and two epochs. Tables~\ref{tab:certified-epoch-1}--\ref{tab:certified-epoch-2} report successful certifications before actual cumulative expenditure. Infeasible branches retain their paid audit costs and are not classified as inexpensive successful estimates. The pointwise whole-world bootstrap contrasts and complete resource records accompany the tables; costs conditional on joint success describe that selected subset, rather than an unconditional saving.
+
+At radius 0.10, the shared controller certifies both tasks in all 32 worlds
+at the first epoch, spending 7.87\% of census tariff on the coarse task and
+11.75\% on the fine task. Globally allocated gold cannot certify either
+task under that epoch's 25\% cap. Fixed-medium production certifies all worlds
+but spends 14.59\% and 16.38\%, respectively. After the cap rises to 50\%,
+gold certifies both tasks at 31.93\%. The complete two-epoch savings against
+fixed-medium production are 6.72 and 4.63 percentage points of census tariff;
+their pointwise paired 95\% bootstrap intervals are [6.09,7.32] and
+[4.20,5.05]. Every world is jointly successful in these comparisons.
+
+The tighter radius preserves a material limitation. At radius 0.05 the
+shared controller succeeds initially in 21 coarse worlds and seven fine
+worlds, rising to 32 and 29 after the second cap. Three fine worlds therefore
+remain uncertified by this policy. These are failures of the executed
+library and planning rule, not impossibility results for all estimators.
+At radius 0.20, shared production ties the fixed family policy exactly on
+the coarse task, at 1.05\% of census tariff. Its fine-task spending of
+4.34\% is only slightly below the fixed-cheap policy's 4.37\%. Thus the
+experiment does not establish a substantial adaptive-production benefit in
+every regime.
+
+Retention changes the second request without changing its target. At radius
+0.10, both retention policies certify every world, but disabling reuse of
+weak moments increases cumulative expenditure to 18.09\% on the coarse task
+and 23.65\% on the fine task. At radius 0.05, that ablation certifies only
+11 coarse and 22 fine worlds at the second epoch, compared with 32 and 29
+for the retaining controller. It still retains paid trusted labels and any
+adequate gold-only certificate; these differences do not arise from requiring
+an unnecessary new purchase when retained gold already suffices.
+
+The funded covariance rectifier does not certify radius 0.05 in either
+epoch. At radius 0.10 it certifies six coarse worlds and no fine worlds
+initially, then all worlds after the cap increases, at cumulative tariffs
+31.63\% and 37.46\%. These negative outcomes remain part of the comparison.
+The executed comparator does use multiple proxies: among 688 local
+rectifier blocks, 170 use two proxies and 518 use one; other local blocks
+use its paid-pilot gold endpoint. Planned but unaffordable rectifier choices
+are recorded separately and are not counted as executed production. These
+results concern the specified finite-pool covariance procedure and its
+certificate; they do not establish dominance over unrestricted MultiPPI.
+
+Acquisition savings require computation. Averaged over all six first-epoch
+task/radius conditions and all worlds, the shared policy uses 0.439\,s of
+simulated policy CPU, compared with 0.00186\,s for gold, 0.187\,s for the
+covariance rectifier and 1.198\,s without calibration transfer. Their mean
+serialized logical payloads are approximately 117,373, 3,548, 37,574 and
+175,392 bytes, respectively. These unconditional descriptive means include
+failed attempts; common world generation and decoder-cache setup are
+reported separately. No monetary conversion or physical-network claim is
+attached to these clocks or payloads.
+
+\begin{table}[t]
+\centering\scriptsize
+\caption{Requested-radius outcomes at epoch 1. Each cell is successful certifications/worlds; mean actual cumulative tariff as a percentage of trusted census, over all worlds. Failure spending is retained and is not interpreted as a saving. Caps are 25\%.}
+\label{tab:certified-epoch-1}
+\begin{tabular}{lrrrrrr}
+\toprule
+Policy & C .05 & C .10 & C .20 & F .05 & F .10 & F .20 \\
+\midrule
+Certified gold & 0/32; 0.00 & 0/32; 0.00 & 32/32; 10.62 & 0/32; 0.00 & 0/32; 0.00 & 32/32; 10.62 \\
+Fixed family & 7/32; 4.16 & 29/32; 14.62 & 32/32; 1.05 & 0/32; 0.00 & 0/32; 0.00 & 32/32; 10.62 \\
+Fixed cheap & 5/32; 3.54 & 29/32; 16.42 & 32/32; 3.38 & 6/32; 4.63 & 27/32; 15.95 & 32/32; 4.37 \\
+Fixed medium & 0/32; 0.16 & 32/32; 14.59 & 32/32; 5.23 & 0/32; 0.17 & 32/32; 16.38 & 32/32; 5.99 \\
+Fixed deep & 0/32; 0.00 & 23/32; 17.79 & 32/32; 8.82 & 0/32; 0.00 & 0/32; 0.49 & 32/32; 9.42 \\
+Shared controller & 21/32; 12.38 & 32/32; 7.87 & 32/32; 1.05 & 7/32; 5.30 & 32/32; 11.75 & 32/32; 4.34 \\
+No transfer & 0/32; 1.19 & 0/32; 1.20 & 32/32; 14.43 & 0/32; 1.91 & 0/32; 2.23 & 32/32; 15.39 \\
+No weak retention & 21/32; 12.38 & 32/32; 7.87 & 32/32; 1.05 & 7/32; 5.30 & 32/32; 11.75 & 32/32; 4.34 \\
+Covariance rectifier & 0/32; 3.16 & 6/32; 6.96 & 32/32; 11.55 & 0/32; 3.16 & 0/32; 3.16 & 32/32; 13.20 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering\scriptsize
+\caption{Requested-radius outcomes at epoch 2. Each cell is successful certifications/worlds; mean actual cumulative tariff as a percentage of trusted census, over all worlds. Failure spending is retained and is not interpreted as a saving. Caps are 50\%.}
+\label{tab:certified-epoch-2}
+\begin{tabular}{lrrrrrr}
+\toprule
+Policy & C .05 & C .10 & C .20 & F .05 & F .10 & F .20 \\
+\midrule
+Certified gold & 0/32; 0.00 & 32/32; 31.93 & 32/32; 10.62 & 0/32; 0.00 & 32/32; 31.93 & 32/32; 10.62 \\
+Fixed family & 31/32; 32.08 & 32/32; 15.99 & 32/32; 1.05 & 0/32; 0.00 & 32/32; 31.93 & 32/32; 10.62 \\
+Fixed cheap & 29/32; 33.77 & 32/32; 17.99 & 32/32; 3.38 & 28/32; 32.36 & 32/32; 18.68 & 32/32; 4.37 \\
+Fixed medium & 14/32; 19.85 & 32/32; 14.59 & 32/32; 5.23 & 14/32; 20.52 & 32/32; 16.38 & 32/32; 5.99 \\
+Fixed deep & 32/32; 47.07 & 32/32; 24.84 & 32/32; 8.82 & 3/32; 5.01 & 32/32; 26.14 & 32/32; 9.42 \\
+Shared controller & 32/32; 20.53 & 32/32; 7.87 & 32/32; 1.05 & 29/32; 32.92 & 32/32; 11.75 & 32/32; 4.34 \\
+No transfer & 0/32; 2.34 & 32/32; 40.25 & 32/32; 14.43 & 0/32; 3.80 & 32/32; 41.89 & 32/32; 15.39 \\
+No weak retention & 11/32; 20.55 & 32/32; 18.09 & 32/32; 2.10 & 22/32; 32.95 & 32/32; 23.65 & 32/32; 8.82 \\
+Covariance rectifier & 0/32; 6.33 & 32/32; 31.63 & 32/32; 11.55 & 0/32; 6.33 & 32/32; 37.46 & 32/32; 13.20 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The executed policies return at most one fresh estimate per epoch. For each
+separate policy/task/radius trajectory the whole-run allowance is 0.05,
+with 0.01 allocated to channel confidence and 0.02 to each fresh moment;
+pure gold instead uses 0.025 per moment. There are 1,553 fresh moment
+constructions, 800 retained returns and 1,103 failed certification requests.
+No returned certificate misses its realized moment error. These events share
+worlds and potential outcomes; this diagnostic does not replace the
+conditional finite-dictionary guarantee or estimate a coverage probability
+of one. Three channel-exclusion records occur in the same world, under the
+fixed-cheap, shared and no-weak-retention policies for the first-epoch fine
+request at radius 0.05; all three attempts fail the tariff cap and return
+no estimate. Independent reconstruction reproduces every fresh returned moment
+from its paid query ledger and original public features, and separately
+checks the selected variance bounds, sampling indices, tariffs and retention
+identities.
+
+The restricted finite-policy analogue selects essential trusted censuses in all seven predefined configurations. Its costs are 10, 10, 20, 20, 10, 10 and 30, compared with common-policy optima 8, 5.5, 15.555556, 7.967480, 5.555556, 6.666667 and 17.333333. Ratios range from 1.25 to 2.5102. These adverse gaps expose the zero-defect single-source library and second-moment/Markov certificate restriction. General moment certification is not intrinsically narrower than worldwise risk: the LP policies can be certified by exact risk evaluation. Biased interval centers and randomized risk-budgeted actions can improve these small problems, but are absent from this executable terminal library.

@@ -1,0 +1,6 @@
+{
+  "original_source_sha256": "2d49067c25fccb0d6f583ca9caca45b29ffc67b8915d79726a7fe956ea6b571e",
+  "portable_source_sha256": "ceeee3c04839b3c4b70076e4a8843684aa18843644e7c5b012b4030fe55fcc05",
+  "changes": "Supports documented projected plain JSONL traces, recomputes event serialization byte count, verifies original microtimers only when present, requires all32worlds and3456records. Scientific reconstruction unchanged.",
+  "outside_frozen_certified_source_closure": true
+}

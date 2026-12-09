@@ -1,0 +1,9 @@
+{
+  "authorized": true,
+  "reviewer": "root",
+  "confirmation_configuration_sha256": "2f63d8025d59c00f3470fdcd4b05c8c1ad929ffbaf6f381ac13a50958113faa7",
+  "analysis_lock_sha256": "6bb6b7857dcc7b283010e225a88f19cfaa38b675070f0fb0f6da53baea053c9d",
+  "selection_sha256": "014d6739571311a11b0daa5b281c015e251eda3d06a7855ece52d20d2b5797b6",
+  "review": "Verified complete joint development grid of 1,152 banks, 5,760 trajectories and 63,360 scores; all eight old development worlds; source/protocol/analysis hashes; all16 original candidate and gold recipes unchanged apart from the separately declared zero-mixture continuation. Approved all80 prospective worlds8801--8880 and complete32-coordinate primary plus8-coordinate component analyses. No outcome-dependent tuning, exclusion or sample extension.",
+  "user_authorization": "Implement the attached major-change review and run the corresponding experiments."
+}

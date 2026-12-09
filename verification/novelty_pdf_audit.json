@@ -1,0 +1,44 @@
+{
+  "manuscript": {
+    "pages": 31,
+    "log_problems": [],
+    "page_dimensions": [
+      0.0,
+      0.0,
+      595.280029296875,
+      841.8900146484375
+    ],
+    "page_count_nonempty": 31
+  },
+  "supplement": {
+    "pages": 78,
+    "log_problems": [],
+    "page_dimensions": [
+      0.0,
+      0.0,
+      595.280029296875,
+      841.8900146484375
+    ],
+    "page_count_nonempty": 78
+  },
+  "visual_review": {
+    "passed": true,
+    "main_pages": [
+      1,
+      13,
+      14,
+      23,
+      24,
+      25
+    ],
+    "supplement_pages": [
+      1,
+      2,
+      10,
+      11,
+      15,
+      20
+    ],
+    "scope": "Selected title, theorem, frontier plot, complete outcome and component-resource tables, contents and proof pages visually inspected at render resolution; all pages contain text and final build logs have no undefined or duplicate labels, missing characters or overfull boxes."
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "calibration": {
+    "all_rows_byte_identical": true,
+    "all_rows_sha256": "ef82fd2e1b174884ec830db4186acfcdaf4f55ec7f52c41d9891e915a1276b9a",
+    "cells": 6,
+    "helper_receipt_sha256": "d97994e44b87507f96370f3343ba4e0ba88b06c2e4d71ae20ca097f0703cbb25",
+    "policy_executions": 768,
+    "scientific_summary_exact_match_excluding_analysis_timestamp": true,
+    "worlds": 64
+  },
+  "calibration_protocol_sha256": "b6120e5de13396e949ce6d754324de77a8b2dce2e74a739550b58abb74916149",
+  "combined_receipt_sha256": "9174096a93d7cfc1ae7429f52ea13f3e4a982d0295b301a6ae4710fe0bd22b4f",
+  "command": "PYTHONDONTWRITEBYTECODE=1 python reproduce_novelty.py --output /dev/shm/kais_novelty_final_replay",
+  "completed_utc": "2026-12-09T00:17:38.441595+00:00",
+  "entrypoint_checks": [
+    {
+      "exists": true,
+      "path": "reproduce_novelty.py",
+      "sha256": "8a21ed371a8d75f79564fb8689a2bf804a9976da63b25591bab7facaa78eef81"
+    },
+    {
+      "exists": true,
+      "path": "novelty/calibration_stopping/reproduce_saved.py",
+      "sha256": "9ee6ce8ebe402f878509c7e49041d704ce995df13a2817a12454eba587eb49e1"
+    },
+    {
+      "exists": true,
+      "path": "novelty/calibration_stopping/reproduce_confirmation.py",
+      "sha256": "d02999cd220c2d5a347080ea4df088cca0c0d8f300dc08889dbd3d1b2ff08ec6"
+    },
+    {
+      "exists": true,
+      "path": "novelty/theory/verify_constructive_policy.py",
+      "sha256": "adf93921ef5cab77c2c53c72c3f916949f22d4d03e1101769f762bc5ad7abed0"
+    }
+  ],
+  "expected_nonscientific_variation": "Analysis timestamp, total theory elapsed_seconds and per-row LP solve_seconds vary; every scientific field matches exactly.",
+  "fresh_output_directory": true,
+  "frozen_calibration_source_files_checked": 10,
+  "frozen_source_checks": [
+    {
+      "actual_sha256": "d3caebc0dd09c24f09043ba3e37a13edf60acf9febc04d53264b10d98c18d29d",
+      "expected_sha256": "d3caebc0dd09c24f09043ba3e37a13edf60acf9febc04d53264b10d98c18d29d",
+      "matches": true,
+      "path": "certified/certified_core.py"
+    },
+    {
+      "actual_sha256": "d8ef8a4f91740273a770772c01d0ae7cea28b1735dcd24bcd89f147936ef8386",
+      "expected_sha256": "d8ef8a4f91740273a770772c01d0ae7cea28b1735dcd24bcd89f147936ef8386",
+      "matches": true,
+      "path": "certified/run_certified_study.py"
+    },
+    {
+      "actual_sha256": "565f4e2637f6457cca7342df1432fe4b6669fcff6be7db112a21075477719b2e",
+      "expected_sha256": "565f4e2637f6457cca7342df1432fe4b6669fcff6be7db112a21075477719b2e",
+      "matches": true,
+      "path": "certified/vendor/family_unknown_evidence.py"
+    },
+    {
+      "actual_sha256": "c4475d5037618c230490cb71c811338e0045c08df12c2f880b46e9fb4afac788",
+      "expected_sha256": "c4475d5037618c230490cb71c811338e0045c08df12c2f880b46e9fb4afac788",
+      "matches": true,
+      "path": "certified/vendor/incident_world.py"
+    },
+    {
+      "actual_sha256": "084558406e9e037b8763377d61da195464eaebe245c2833f43b84baeecaffec4",
+      "expected_sha256": "084558406e9e037b8763377d61da195464eaebe245c2833f43b84baeecaffec4",
+      "matches": true,
+      "path": "certified/vendor/stochastic_calibration.py"
+    },
+    {
+      "actual_sha256": "7e341b5d225ca0ebe56ee445ab7b383ef094a600ad2a6e8792b7f65d745276d8",
+      "expected_sha256": "7e341b5d225ca0ebe56ee445ab7b383ef094a600ad2a6e8792b7f65d745276d8",
+      "matches": true,
+      "path": "certified/vendor/stochastic_evidence.py"
+    },
+    {
+      "actual_sha256": "ce51c1f21dcdf7f6f4bf56ee1abe5994f91e7619e919bb3e73d15fbedfdae7fb",
+      "expected_sha256": "ce51c1f21dcdf7f6f4bf56ee1abe5994f91e7619e919bb3e73d15fbedfdae7fb",
+      "matches": true,
+      "path": "certified/vendor/stochastic_moments.py"
+    },
+    {
+      "actual_sha256": "a18ac55d80e7dc06045fde8474879aef6f5884b123af18538619e0c4b15784e3",
+      "expected_sha256": "a18ac55d80e7dc06045fde8474879aef6f5884b123af18538619e0c4b15784e3",
+      "matches": true,
+      "path": "certified/vendor/taskmoment_query_complexity_prototype_20261208.py"
+    },
+    {
+      "actual_sha256": "525a4250394e11d2f7f6aab076b76184429e7eea28428419cc49a7b94bb22a83",
+      "expected_sha256": "525a4250394e11d2f7f6aab076b76184429e7eea28428419cc49a7b94bb22a83",
+      "matches": true,
+      "path": "novelty/calibration_stopping/fixed_budget.py"
+    },
+    {
+      "actual_sha256": "505b0685e4fe8a0c84fc885898243773210dce2777f0454161e2a1cd2f044fb8",
+      "expected_sha256": "505b0685e4fe8a0c84fc885898243773210dce2777f0454161e2a1cd2f044fb8",
+      "matches": true,
+      "path": "novelty/calibration_stopping/study.py"
+    }
+  ],
+  "immutable_experiment_sources_edited": false,
+  "models_fitted": false,
+  "new_data_acquired": false,
+  "package": "/dev/shm/KAIS_Novelty_Revision_Research_Package_20261208",
+  "path_or_numerical_issues": [],
+  "replay_output": "/dev/shm/kais_novelty_final_replay",
+  "status": "passed",
+  "theory": {
+    "all_frozen_checks_passed": true,
+    "csv_checks": [
+      {
+        "excluded_timing_column": "solve_seconds",
+        "file": "frontier_lp_checks.csv",
+        "original_sha256": "19ea4b2e0b0c01d8270790078d64cb0485b081d1069afca482f96272c4dce78d",
+        "replayed_sha256": "3700eab0ae3f217ee40a343f9bf85cdb8a2e48d6447f88e11ecaa2f6205f0dd7",
+        "rows": 60,
+        "scientific_fields_identical": true,
+        "scientific_rows_sha256": "bcdb9d44fc06c69e5cee4d7b88446528e4cdc3bfd191ef3c4311d9e55088d650"
+      },
+      {
+        "excluded_timing_column": "solve_seconds",
+        "file": "fixed_confidence_separation.csv",
+        "original_sha256": "79e40ae8cb5e26619e6fddd947f3051cae763e9eac0fff18e9866835e7c62fd5",
+        "replayed_sha256": "b2992a197a1419cf65d2aac00486e1f71da2310a5efbb091c141b77adae103ad",
+        "rows": 12,
+        "scientific_fields_identical": true,
+        "scientific_rows_sha256": "2196fa3e16a8ba8e7d778f29bd8c9be7acb89aa8c5d9af319fc3445b369baefe"
+      },
+      {
+        "excluded_timing_column": "solve_seconds",
+        "file": "illustrative_frontier.csv",
+        "original_sha256": "b81e91405dd6afbebc860d6f24ca1548cff62c3889044d3ac5d05cd26d87e256",
+        "replayed_sha256": "a556c64a6d202ec9813ce8a5171d685849b91b023038bfb5167e2d803f853e3e",
+        "rows": 6,
+        "scientific_fields_identical": true,
+        "scientific_rows_sha256": "ef5f9560aa98e71e42942c838104adb9d9d470c3fe9aa968e4235a0390b7f7c8"
+      }
+    ],
+    "maximum_absolute_objective_gap": 3.552713678800501e-15,
+    "maximum_flow_residual": 3.774758283725532e-15,
+    "maximum_worldwise_error_excess": 7.077671781985373e-16,
+    "protocol_sha256": "f590601aece76496c9cf5aef84299a8f34e31dd6932b625b9e727352750fd2e6",
+    "script_sha256": "adf93921ef5cab77c2c53c72c3f916949f22d4d03e1101769f762bc5ad7abed0",
+    "total_LP_instances": 78,
+    "verification_summary_exact_match_excluding_elapsed_time": true
+  }
+}

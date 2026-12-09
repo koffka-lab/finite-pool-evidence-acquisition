@@ -1,0 +1,25 @@
+\begin{table}[t]
+\centering\small
+\caption{Historical gold settings inherited by the gold-anchor follow-up.
+Each row supplies both public-allocation and uniform-priority anchors with
+the same native head, ridge, checkpoint and cap; the final column gives their
+respective minimum local label counts. Here $B=40\lfloor0.4N\rfloor$ for the
+current fitting pool. These settings were selected in the intervening
+training-only study, with the earlier Market input version, and are retained
+on corrected Market inputs. Both gold families selected flat nulls on the
+remaining six tasks: Market's two fine tasks and all four Telecom tasks.}
+\label{tab:openrca-historical-gold-provenance}
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{llrrrr}
+\toprule
+System & View/task & Ridge & Updates & Cap & \shortstack{Local minimum\\public/uniform} \\
+\midrule
+Bank & broad/coarse & 0.01 & 128 & $B-40$ & 2/2 \\
+Bank & broad/fine & 0.1 & 128 & $B-40$ & 1/2 \\
+Bank & service/coarse & 0.01 & 32 & $B-40$ & 2/2 \\
+Bank & service/fine & 0.1 & 128 & $B-40$ & 1/1 \\
+Market & broad/coarse & 0.01 & 128 & $B$ & 2/2 \\
+Market & service/coarse & 0.01 & 32 & $B$ & 2/2 \\
+\bottomrule
+\end{tabular}
+\end{table}

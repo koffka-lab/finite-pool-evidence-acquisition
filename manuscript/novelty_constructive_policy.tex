@@ -1,0 +1,97 @@
+\subsection{An attained finite-channel class at fixed confidence}
+\label{ncp:main}
+
+A structured finite-channel class makes the posterior-risk obstruction
+constructive. There is one binary target label $Y$ and a finite nuisance
+state $h=(H_1,\ldots,H_{m-1})$. The cost prior is uniform on the $2^m$
+worlds $(Y,h)$, while the error requirement holds separately in every world.
+Define
+\[
+ Z_j=H_j\quad(j<m),\qquad
+ Z_m=Y\mathbin{\oplus}\bigoplus_{j<m}H_j.
+\]
+Source $j$ supplies at most one paid report
+$W_j=Z_j\mathbin{\oplus}E_j$, where the independent errors have known
+probabilities $\eta_j\in(0,1/2)$ and the tariff is $c_j>0$.
+An exact query of $Y$ costs $G>0$. All query orders, response-dependent
+stopping decisions and randomized policies are allowed, with horizon $m+1$
+and a pathwise budget at least $G+\sum_jc_j$.
+For fixed $h$, the first $m-1$ kernels have identical label columns, and the last
+kernel is a binary-symmetric channel with an orientation determined by $h$.
+This is a finite-channel model for one target label: $Y$ is a scalar
+label-moment coordinate. The requirement is exact binary recovery, which
+has the same cost optimum as scalar moment error at radius
+$0\le\epsilon<1/2$: rounding an arbitrary scalar estimate to the nearest
+label cannot increase its error probability, and a correct binary estimate
+has zero moment error. It requires no previously purchased reference label.
+The empty nuisance state gives the $m=1$ case.
+
+\begin{theorem}[Exact tariff frontier for masked finite channels]
+\label{ncp:frontier}
+Put
+\[
+ C=\sum_{j=1}^m c_j,\qquad
+ r=\frac{1-\prod_{j=1}^m(1-2\eta_j)}2.
+\]
+For a required error $\delta\in[0,1/2]$, the minimum prior-average tariff
+over all common policies with error at most $\delta$ in every world is the
+lower convex frontier of
+\[
+ (\text{error},\text{tariff})=(1/2,0),\quad(r,C),\quad(0,G).
+\]
+If $C<G(1-2r)$, its value is
+\begin{equation}
+ V(\delta)=
+ \begin{cases}
+ G(1-\delta/r)+C\delta/r,&0\le\delta\le r,\\
+ C(1/2-\delta)/(1/2-r),&r\le\delta\le1/2.
+ \end{cases}
+ \label{ncp:frontierformula}
+\end{equation}
+Otherwise $V(\delta)=G(1-2\delta)$.
+An optimal policy chooses at the outset between a fair guess, all weak
+queries followed by $\widehat Y=\bigoplus_jW_j$, and the exact query.
+For $\delta<r$ every feasible policy must purchase the exact query with
+prior-average probability at least $1-\delta/r$; when $C<G(1-2r)$, the
+optimal mixture attains that floor.
+\end{theorem}
+
+The proof uses a property stronger than a small posterior-error minimum.
+Every proper weak subset leaves posterior target error $1/2$ at every
+response, and every full weak transcript leaves error $r$. Thus the
+signature envelope is attained by protocols whose errors are also constant
+across worlds. For $\delta\le r$ and $C<G(1-2r)$, the optimal policy takes the full weak
+protocol with probability $\delta/r$ and exact gold otherwise. No
+response-dependent policy has lower expected tariff in this class.
+Supplement~\ref{S-ncp:proof} proves the reduction over the full adaptive
+policy space and gives the remaining mixture probabilities.
+
+\begin{corollary}[An unbounded relaxation gap with confidence and noise fixed]
+\label{ncp:fixedgap}
+Fix $m\ge2$, $G>0$, and $\eta_j\le\delta<r$ with
+$0<\delta<1/2$. Keep these quantities, the worlds, source laws and query
+caps fixed. Set $c_j=s a_j$, where $a_j>0$ is fixed and $s\downarrow0$.
+The full weak-count vector $n_j=1$ with zero exact-query inclusion satisfies
+every target-separated pair's KL, TV and pairwise posterior-floor count
+constraints. Its tariff is $C=s\sum_ja_j\to0$.
+The actual optimal tariff instead converges to
+$G(1-\delta/r)>0$. Consequently the multiplicative gap of that declared
+pairwise count relaxation is unbounded at fixed confidence and fixed noise.
+\end{corollary}
+
+For example, with two sources, $\eta_1=\eta_2=\delta=0.1$ and $G=10$,
+$r=0.18$ and $V(0.1)=40/9+(5/9)C$ for $0<C<6.4$.
+At $C=0.01$ the attainable optimum is $4.45$, whereas the pairwise
+relaxation admits cost $0.01$. The composite posterior floor requires gold
+on at least $4/9$ of paths and the displayed policy meets that requirement.
+The gap therefore has an explicit optimal policy and a matching lower
+bound, with no vanishing error allowance or changing source noise.
+
+Noisy parity computation and its query complexity are established
+\cite{fcqFeige1994}. The bounded result here is the exact tariff frontier
+with once-per-source caps and an optional perfect target query, together
+with the failure of the stated pairwise relaxation under fixed confidence.
+The composite posterior bound succeeds in this class. These statements
+do not give the manuscript's larger restricted controller an approximation
+guarantee, and the constant-risk property need not hold for general channel
+dictionaries or targets.

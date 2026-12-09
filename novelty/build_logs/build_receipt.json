@@ -1,0 +1,29 @@
+{
+  "engine": "tectonic",
+  "runs": [
+    {
+      "document": "manuscript",
+      "returncode": 0,
+      "elapsed_seconds": 103.48014271299996,
+      "log": "novelty/build_logs/1_manuscript.log"
+    },
+    {
+      "document": "supplement",
+      "returncode": 0,
+      "elapsed_seconds": 11.761721776999934,
+      "log": "novelty/build_logs/2_supplement.log"
+    },
+    {
+      "document": "manuscript",
+      "returncode": 0,
+      "elapsed_seconds": 1.8944641589999947,
+      "log": "novelty/build_logs/3_manuscript.log"
+    },
+    {
+      "document": "supplement",
+      "returncode": 0,
+      "elapsed_seconds": 2.5634222380000438,
+      "log": "novelty/build_logs/4_supplement.log"
+    }
+  ]
+}

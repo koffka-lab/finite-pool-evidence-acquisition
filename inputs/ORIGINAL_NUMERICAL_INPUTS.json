@@ -1,0 +1,22 @@
+{
+  "original_synthetic_policy_results.csv": {
+    "source": "/workspace/scratch/b683acda809c/recovered/KAIS_Synthetic_Revision_20261208/KAIS_Synthetic_Revision_20261208/reports/kais_historical_recycling_confirmation_20261208/policy_results.csv",
+    "sha256": "4e44ad8cafc3047b9abc4bee26921553c3d58d709c81fae253393b43d348eb38",
+    "bytes": 12409
+  },
+  "original_synthetic_all_contrasts.csv": {
+    "source": "/workspace/scratch/b683acda809c/recovered/KAIS_Synthetic_Revision_20261208/KAIS_Synthetic_Revision_20261208/reports/kais_historical_recycling_confirmation_20261208/all_contrasts.csv",
+    "sha256": "d558baa6ac1fa0335423d14f505f89ab51416bc78aa593df2eaad58c3e701b59",
+    "bytes": 67696
+  },
+  "original_recorded_all_arms.csv": {
+    "source": "/workspace/scratch/b683acda809c/recovered/KAIS_Reserved_Transfer_Source_Inputs_Reports_20261208/reports/kais_reserved_native_transfer_16_20261208/reserved_transfer_all_arms_20261208.csv",
+    "sha256": "0bc79184d0a4002a7c3c1a001f3c0e02a14cdaf24be5be32ca47cd211f6a3170",
+    "bytes": 22313
+  },
+  "original_openrca_comparisons.csv": {
+    "source": "/workspace/scratch/cf9398e3528c/deliverables/OpenRCA_Comparison_Tables_20261208.csv",
+    "sha256": "70e42c1c25d3184df728d4aa6409d7a3414424659e10dd0583dc3286dd339fca",
+    "bytes": 13454
+  }
+}

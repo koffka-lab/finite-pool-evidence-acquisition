@@ -1,0 +1,104 @@
+{
+  "status": "mathematical_definition_refined_without_changed_theorem_or_experiment",
+  "program_label": "eq:minor-pairwise-count-program",
+  "program_scope": "Masked finite-channel class, uniform cost prior, separate worldwise error constraints, once-per-source calls and one exact-target query.",
+  "insertion": "After input novelty_constructive_policy and before input novelty_frontier_figure in manuscript/finite_pool_query_complexity.tex.",
+  "constraint_families": [
+    "World-indexed total expected weak counts",
+    "World-indexed exact-target inclusion probabilities",
+    "Positive-cost uniform-prior tariff objective",
+    "Individual weak and gold call caps",
+    "Necessary expected horizon constraint",
+    "Necessary expected-budget constraint",
+    "Ordered-pair KL constraints using f_delta",
+    "Ordered-pair total-variation constraints",
+    "Symmetric pairwise minimum-posterior-error gold floors"
+  ],
+  "derivation_checks": {
+    "total_counts_dominate_pre_censor_counts": true,
+    "gold_hit_probability_bounded_by_clipped_union_sum": true,
+    "nonincreasing_f_delta_preserves_KL_necessity": true,
+    "TV_and_symmetric_pair_floor_preserved_by_upper_replacements": true,
+    "union_bound_is_equality_in_one_gold_masked_class": true,
+    "expected_horizon_and_budget_rows_redundant_under_declared_caps_and_budget": true,
+    "actual_policy_maps_to_feasible_program_with_same_objective": true
+  },
+  "witness_audit": {
+    "assignment": "n_theta,j=1 and z_theta=0 in every world",
+    "parameter_conditions": "eta_j<=delta<r; c_j=s*a_j; 0<s<=1; B>=G+sum(a_j)",
+    "all_declared_rows_satisfied": true,
+    "relaxation_optimum_bound": "0<=R_s<=min(s*sum(a_j),G*(1-2*delta))",
+    "feasible_value_asserted_to_equal_relaxation_optimum": false,
+    "exact_attainable_frontier_changed": false,
+    "fixed_confidence_gap_changed": false
+  },
+  "new_experiments_or_numerical_optimizations_run": false,
+  "protected_reference_files": [
+    {
+      "path": "manuscript/novelty_constructive_policy.tex",
+      "sha256": "8af2af613d70ef7335a2447df972f86349753b5d4c80abee246f51a66c903e63",
+      "reference_sha256": "8af2af613d70ef7335a2447df972f86349753b5d4c80abee246f51a66c903e63",
+      "byte_identical_to_preceding_revision": true
+    },
+    {
+      "path": "manuscript/supplement_sections/novelty_constructive_policy_proof.tex",
+      "sha256": "d921f19ab107922ae4071a870fd8d66918fd902124e8c6dc88d05917b8d0847b",
+      "reference_sha256": "d921f19ab107922ae4071a870fd8d66918fd902124e8c6dc88d05917b8d0847b",
+      "byte_identical_to_preceding_revision": true
+    },
+    {
+      "path": "novelty/theory/frozen_verification_protocol.json",
+      "sha256": "f590601aece76496c9cf5aef84299a8f34e31dd6932b625b9e727352750fd2e6",
+      "reference_sha256": "f590601aece76496c9cf5aef84299a8f34e31dd6932b625b9e727352750fd2e6",
+      "byte_identical_to_preceding_revision": true
+    },
+    {
+      "path": "novelty/theory/verify_constructive_policy.py",
+      "sha256": "adf93921ef5cab77c2c53c72c3f916949f22d4d03e1101769f762bc5ad7abed0",
+      "reference_sha256": "adf93921ef5cab77c2c53c72c3f916949f22d4d03e1101769f762bc5ad7abed0",
+      "byte_identical_to_preceding_revision": true
+    },
+    {
+      "path": "novelty/theory/results/verification_summary.json",
+      "sha256": "dd821e2dee6280c73c20431618dc1588a21441630025adf4c5b2788f71a03a34",
+      "reference_sha256": "dd821e2dee6280c73c20431618dc1588a21441630025adf4c5b2788f71a03a34",
+      "byte_identical_to_preceding_revision": true
+    },
+    {
+      "path": "novelty/theory/results/frontier_lp_checks.csv",
+      "sha256": "19ea4b2e0b0c01d8270790078d64cb0485b081d1069afca482f96272c4dce78d",
+      "reference_sha256": "19ea4b2e0b0c01d8270790078d64cb0485b081d1069afca482f96272c4dce78d",
+      "byte_identical_to_preceding_revision": true
+    },
+    {
+      "path": "novelty/theory/results/fixed_confidence_separation.csv",
+      "sha256": "79e40ae8cb5e26619e6fddd947f3051cae763e9eac0fff18e9866835e7c62fd5",
+      "reference_sha256": "79e40ae8cb5e26619e6fddd947f3051cae763e9eac0fff18e9866835e7c62fd5",
+      "byte_identical_to_preceding_revision": true
+    },
+    {
+      "path": "novelty/theory/results/illustrative_frontier.csv",
+      "sha256": "b81e91405dd6afbebc860d6f24ca1548cff62c3889044d3ac5d05cd26d87e256",
+      "reference_sha256": "b81e91405dd6afbebc860d6f24ca1548cff62c3889044d3ac5d05cd26d87e256",
+      "byte_identical_to_preceding_revision": true
+    }
+  ],
+  "edited_deliverables": [
+    {
+      "path": "manuscript/finite_pool_query_complexity.tex",
+      "sha256": "f2da723fa8af3f10bdc1b09c13d30b4c818b0c0902bf83d347fb283f85f17da6",
+      "bytes": 10793
+    },
+    {
+      "path": "manuscript/minor_count_relaxation.tex",
+      "sha256": "a5b3c652c7a3945c15b216f3f99a03d36d105622a0ab7fe6d2d61c82c8343f9d",
+      "bytes": 4538
+    },
+    {
+      "path": "minor_revision/count_relaxation_audit.md",
+      "sha256": "14d128f244a849db591df99f08faf2bc7561ac5023ffe9f00019ec6e0fe596df",
+      "bytes": 5416
+    }
+  ],
+  "outstanding_mathematical_issue": null
+}

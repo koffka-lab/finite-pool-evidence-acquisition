@@ -1,0 +1,8 @@
+{
+  "fresh_acquisitions": 0,
+  "passed": true,
+  "rows": 768,
+  "same_scientific_summary_sha256": "ff0f56905a9a9dd042c7dac2d6b73d404cc9420b4d2afc32a499f1cd9ef99e14",
+  "scope": "Recomputed all cells, paired bootstrap intervals, binomial uncertainty and resource summaries from saved outcomes; only analysis timestamp differs.",
+  "worlds": 64
+}

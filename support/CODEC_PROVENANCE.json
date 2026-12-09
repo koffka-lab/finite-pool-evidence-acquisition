@@ -1,0 +1,7 @@
+{
+  "source_archive": "OpenRCA2_Frozen_Evaluation_Reproducibility_20261208.zip",
+  "source_archive_sha256": "512045d248ded00132fd01d4d4ea44cfcd5514fb6c23d679c4e66a80edcda67c",
+  "member": "fresh_archive_codec.py",
+  "copied_source_sha256": "fe467e156d5c96a323d6e1f536bcf7b9aed94602fbd5b835c4e15f14defd324e",
+  "change": "None. Reuse existing byte-preserving codec; complete restored file hashes remain mandatory."
+}

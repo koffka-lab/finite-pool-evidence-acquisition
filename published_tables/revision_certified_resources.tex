@@ -1,0 +1,21 @@
+\begin{table}[t]
+\centering\small\setlength{\tabcolsep}{4pt}
+\caption{Certified-study resource means per requested decision, averaged over all 192 task/radius/world requests at each epoch, including infeasible requests. CPU is measured policy process time; payload is serialized simulated-interface data in KiB. Setup and orchestration are separate.}
+\label{tab:revision-certified-resources}
+\begin{tabular}{lrrrr}
+\toprule
+ & \multicolumn{2}{c}{CPU seconds} & \multicolumn{2}{c}{Logical KiB} \\
+Policy & Epoch 1 & Epoch 2 & Epoch 1 & Epoch 2 \\
+\midrule
+Gold & 0.0019 & 0.0017 & 3.47 & 9.52 \\
+Fixed family & 0.1707 & 0.0520 & 49.93 & 24.62 \\
+Fixed cheap & 0.3794 & 0.1143 & 102.86 & 41.87 \\
+Fixed medium & 0.3514 & 0.1190 & 92.23 & 34.10 \\
+Fixed deep & 0.2597 & 0.2188 & 60.61 & 67.29 \\
+Shared controller & 0.4394 & 0.0766 & 114.62 & 26.80 \\
+No transfer & 1.1978 & 0.8051 & 171.28 & 124.57 \\
+No weak retention & 0.4371 & 0.3989 & 114.62 & 109.90 \\
+Covariance rectifier & 0.1868 & 0.1189 & 36.69 & 38.32 \\
+\bottomrule
+\end{tabular}
+\end{table}

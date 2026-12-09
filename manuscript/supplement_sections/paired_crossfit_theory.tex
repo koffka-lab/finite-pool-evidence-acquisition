@@ -1,0 +1,142 @@
+\subsection{A paired-gradient crossfit variant}
+\label{sec:paired-crossfit-variant}
+
+The paired variant combines the paid-label reuse in
+Section~\ref{sec:paid-crossfit} with a prediction-powered gradient. Cross-fitting
+and prediction-powered gradients are established constructions
+\cite{zrnic2024cross,shoham2025ppssl}; the purpose of this variant is to preserve
+their prediction--label covariance within the same paid, fixed-objective
+framework. The source/count plan, every teacher fit and the power calibration
+remain charged. This construction does not inherit the contraction certificate
+for a projected label moment.
+
+Use the initial pilot, fitting sets $A_{ik}$, remaining pools $U_{ik}$ and
+uniform residual subsets $R_{ik}$ from Proposition~\ref{prop:paid-crossfit}.
+Write $\alpha_{ik}=|U_{ik}|/N_i$. For a fixed model $W$, define
+\[
+ g_{ij}(W)=\bigl(p_W(x_{ij})-Ce_{y_{ij}}\bigr)x_{ij}^{\mathsf T},
+ \qquad
+ h_{ijk}(W)=\bigl(p_W(x_{ij})-q_{ijk}\bigr)x_{ij}^{\mathsf T},
+\]
+where $q_{ijk}$ is the fold teacher's task-probability vector. The teacher and
+power $\lambda_{ik}\in[0,1]$ use the permitted fitting information in
+Proposition~\ref{prop:paid-crossfit}, including public inputs and purchased
+private records. Conditional on all clients' fitting sets and that information,
+neither may depend on residual-fold membership or residual labels. The fold gradient is
+\begin{align}
+ \widehat G_k(W)=\sum_i p_i\Bigg\{
+ &\frac1{N_i}\sum_{j\in A_{ik}}g_{ij}(W)
+ +\alpha_{ik}\Big[
+   \overline g_{R_{ik}}(W)\nonumber\\[-2pt]
+ &\hspace{15mm}+\lambda_{ik}
+   \bigl(\overline h_{U_{ik},k}(W)
+                 -\overline h_{R_{ik},k}(W)\bigr)
+                         \Big]\Bigg\}.
+ \label{eq:paired-crossfit-gradient}
+\end{align}
+The method averages these gradients over the outer folds. The full teacher
+mean is available only when the relevant private-record census has been
+purchased; a public teacher needs no such private acquisition.
+
+\begin{proposition}[Fixed-parameter identity and valid curvature bound]
+\label{prop:paired-crossfit}
+Under the sampling and information restrictions of
+Proposition~\ref{prop:paid-crossfit}, including residual-index exclusion for
+both teacher and power, for every fixed $W$,
+\[
+ \mathbb E\!\left[\widehat G_k(W)\mid(A_{i0})_i\right]
+ =\nabla F_C(W),\qquad
+ \mathbb E\!\left[\frac1K\sum_k\widehat G_k(W)
+                      \,\middle|\,(A_{i0})_i\right]=\nabla F_C(W).
+\]
+For fixed fitted teachers and powers, the prediction part of the resulting
+empirical surrogate is convex. Define its local endpoint Grams
+\[
+ G_{ik}^{(0)}=\frac1{N_i}\sum_{j\in A_{ik}}x_{ij}x_{ij}^{\mathsf T}
+       +\frac{\alpha_{ik}}{|R_{ik}|}
+                       \sum_{j\in R_{ik}}x_{ij}x_{ij}^{\mathsf T},
+ \qquad
+ G_i^{(1)}=\frac1{N_i}\sum_{j=1}^{N_i}x_{ij}x_{ij}^{\mathsf T}.
+\]
+A common upper bound on the gradient Lipschitz constant is
+\[
+ L_{\rm common}=\frac12\sum_i p_i
+    \max\left\{\lambda_{\max}(G_i^{(1)}),
+                \max_{\text{permitted plans},k}
+                           \lambda_{\max}(G_{ik}^{(0)})\right\}.
+ \label{eq:paired-crossfit-common-L}
+\]
+The permitted-plan maximum can be computed from public indices and features
+before fitting or acquisition outcomes are examined. The looser bound
+$\tfrac12\sum_i p_i\max_j\|x_{ij}\|_2^2$ also suffices. A comparison with
+other learners must additionally include their prediction endpoints in the
+same common bound.
+\end{proposition}
+
+\begin{proof}
+Fix $k$ and condition on the permitted fitting information, including the
+initial pilots, frozen acquisition plan, all clients' fitting sets $A_{ik}$
+and labels, public and purchased private records, and independent fitting
+randomness. The uniform sampling and label-independent fold assignment leave
+$R_{ik}$ uniform within $U_{ik}$, while the residual-index exclusion fixes
+the fold teacher and its power. Thus the expected residual gold mean equals its true
+finite-pool mean and the expected difference of the two teacher-gradient
+means is zero. Adding the retained fitting contribution gives the original
+gradient with weights $p_i/N_i$. Iterated expectation and linearity establish
+the two displayed identities; independence among outer folds is unnecessary.
+
+For fixed powers, the local prediction measure in
+\eqref{eq:paired-crossfit-gradient} gives weight $1/N_i$ to each fitting case,
+$(1-\lambda_{ik})\alpha_{ik}/|R_{ik}|$ to each residual sample case, and
+$\lambda_{ik}\alpha_{ik}/|U_{ik}|$ to each remaining-pool case. Every weight
+is nonnegative and their local sum is one. Its feature Gram is therefore
+$(1-\lambda_{ik})G_{ik}^{(0)}+\lambda_{ik}G_i^{(1)}$. The covariance matrix of
+a softmax probability vector has operator norm at most $1/2$. The Hessian
+bound follows from the endpoint eigenvalue bounds, the client weighting and
+the convex average over folds. The row-norm bound follows because every
+endpoint is a nonnegative local unit-mass mixture of outer products.
+\end{proof}
+
+The proposition concerns a fixed prediction parameter. Subsequent iterates
+depend on the reused residual labels and are not fresh unbiased-gradient
+samples conditional on their optimization history. Convexity of the empirical
+prediction part also does not make every affine-corrected surrogate bounded
+below. The experiments consequently use the declared finite update schedule,
+report numerical failures if they occur, and make no additional convergence
+claim for this variant.
+
+\paragraph{Paid power calibration.}
+For a fixed fold and client, an out-of-fold public teacher supplies a probability
+anchor $a_j$. A separately declared alternative uses the uniform probability
+anchor. The paid fitting cases supply
+\[
+ v_j=(a_j-Ce_{y_j})x_j^{\mathsf T},\qquad
+ u_j=(a_j-q_j^{\rm OOF})x_j^{\mathsf T}.
+\]
+Let $S_{vv},S_{vu},S_{uu}$ be the declared empirical trace-covariance estimates,
+including any fixed shrinkage rule. Minimizing their quadratic residual score
+over $[0,1]$ gives
+\[
+ \widehat\lambda=
+ \begin{cases}
+  \operatorname{clip}_{[0,1]}(S_{vu}/S_{uu}),&S_{uu}>0,\\
+  0,&S_{uu}=0.
+ \end{cases}
+\]
+This is an empirical planning criterion on already purchased fitting labels.
+It is not a confidence bound on the remaining pool or a guarantee that the
+selected power minimizes variance at the final model. The public-probability
+anchor gives $u_j=0$ when its matched teacher is exactly the same public
+out-of-fold predictor; that endpoint is reported explicitly. A private source
+requires the additional public and private teacher fits used in the power
+calibration, with all messages and computation charged.
+
+At $\lambda=1$, the prediction part is the exact public-pool term and the
+remaining affine correction is the raw crossfit label moment. This is the
+unprojected endpoint. At $\lambda=0$, one obtains a retained-fitting-set and
+residual-gold learner. It reduces to ordinary empirical gold training when
+there is no initial pilot and all residual folds have equal size; otherwise
+the actual original-pool weights must be retained. Neither endpoint is renamed
+as a private-evidence improvement when the evidence has no incremental value.
+For numerical stability the implementation evaluates $(p_W-q)$ locally
+before aggregation, preserving exact zero control residuals where they occur.

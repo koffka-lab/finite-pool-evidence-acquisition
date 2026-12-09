@@ -1,0 +1,65 @@
+{
+  "source": "joint_ppssl/reports/policy_resources_and_scores.csv",
+  "comparisons": 16,
+  "tariff_lower": 16,
+  "CPU_higher": 16,
+  "logical_payload_higher": 14,
+  "cells": [
+    {
+      "cell": "s0p3_coarse_b0p05",
+      "CE_reduction_vs_gold_percent": 3.491703177917756,
+      "CE_reduction_vs_joint_PPSSL_percent": 3.6149830204004805,
+      "tariff_reduction_vs_gold_percent": 7.59842093908371,
+      "tariff_reduction_vs_joint_PPSSL_percent": 7.945248294599162
+    },
+    {
+      "cell": "s0p3_coarse_b0p1",
+      "CE_reduction_vs_gold_percent": 3.0178007658643877,
+      "CE_reduction_vs_joint_PPSSL_percent": 3.42004321686366,
+      "tariff_reduction_vs_gold_percent": 20.9715841048113,
+      "tariff_reduction_vs_joint_PPSSL_percent": 21.274816102423905
+    },
+    {
+      "cell": "s0p3_fine_b0p05",
+      "CE_reduction_vs_gold_percent": 8.494153082388252,
+      "CE_reduction_vs_joint_PPSSL_percent": 10.624092839073267,
+      "tariff_reduction_vs_gold_percent": 1.9190375924710004,
+      "tariff_reduction_vs_joint_PPSSL_percent": 2.2877663273897486
+    },
+    {
+      "cell": "s0p3_fine_b0p1",
+      "CE_reduction_vs_gold_percent": 6.008328220040401,
+      "CE_reduction_vs_joint_PPSSL_percent": 7.404693919778915,
+      "tariff_reduction_vs_gold_percent": 0.7712928908501907,
+      "tariff_reduction_vs_joint_PPSSL_percent": 1.1520333971147956
+    },
+    {
+      "cell": "s0p5_coarse_b0p05",
+      "CE_reduction_vs_gold_percent": 3.814851514147722,
+      "CE_reduction_vs_joint_PPSSL_percent": 3.1645156845915885,
+      "tariff_reduction_vs_gold_percent": 7.589094150357255,
+      "tariff_reduction_vs_joint_PPSSL_percent": 7.936506691692785
+    },
+    {
+      "cell": "s0p5_coarse_b0p1",
+      "CE_reduction_vs_gold_percent": 2.3766641402234567,
+      "CE_reduction_vs_joint_PPSSL_percent": 2.5590033943232857,
+      "tariff_reduction_vs_gold_percent": 21.237966712290145,
+      "tariff_reduction_vs_joint_PPSSL_percent": 21.53974933812423
+    },
+    {
+      "cell": "s0p5_fine_b0p05",
+      "CE_reduction_vs_gold_percent": 5.779111657218155,
+      "CE_reduction_vs_joint_PPSSL_percent": 5.9931638447353155,
+      "tariff_reduction_vs_gold_percent": 1.8174553761150365,
+      "tariff_reduction_vs_joint_PPSSL_percent": 2.185981462527808
+    },
+    {
+      "cell": "s0p5_fine_b0p1",
+      "CE_reduction_vs_gold_percent": 2.668461188667978,
+      "CE_reduction_vs_joint_PPSSL_percent": 3.449161525765153,
+      "tariff_reduction_vs_gold_percent": 0.9352880038933734,
+      "tariff_reduction_vs_joint_PPSSL_percent": 1.2963090955830003
+    }
+  ]
+}

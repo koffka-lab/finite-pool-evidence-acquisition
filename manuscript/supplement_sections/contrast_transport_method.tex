@@ -1,0 +1,91 @@
+\paragraph{Directed transport between ontology contrasts.}
+Diagonal correction need not express the useful relation between a teacher's
+error and the target head. Let $B=(b_1,\ldots,b_{K-1})$ be a fixed
+orthonormal basis of the native class-sum-zero subspace. Its first axes are
+ordered, orthonormalized lifts of contrasts between represented parents;
+within-parent Helmert contrasts in native class order complete the basis.
+No incident frequency or outcome determines $B$. The scalar control is
+$P=BB^{\mathsf T}=I-\mathbf1\mathbf1^{\mathsf T}/K$.
+Candidate operators are the axis projectors $T=b_i b_i^{\mathsf T}$ and
+directed cross operators $T=b_i b_j^{\mathsf T}$, $i\ne j$, whenever the
+receiving or source axis is a parent contrast. A cross operator converts an
+auxiliary discrepancy along $b_j$ into a target correction along $b_i$.
+Thus a parent-only head can receive a sibling-to-parent correction even
+though it cannot express within-parent output differences. A receiving
+sibling axis remains invisible to that head.
+
+The transport variant starts at the strongest selected noncontrast anchor,
+retaining its entire objective, including any existing scalar correction.
+It adds $\gamma T\Delta_t$ to the target moment; it does not discard donor
+supervision or replace sampled support with full-public support. Its scalar
+increment receives the same teacher, normalization, radii and prediction
+transforms. Earlier eligible controls remain in the comparison.
+
+\paragraph{Normalization by the public sampling design.}
+Write $g$ for a fixed sampling stratum, with mass $p_g$, population size
+$N_g$ and simple-random-sample size $n_g$. These strata are clients in the
+original OpenRCA study and application namespaces nested within clients in
+the OpenRCA2 study. Define
+$Z_j=[D_t^{\mathsf T}T\{Q_t(x_j)-q_{\rm aux}\}]x_j^{\mathsf T}$ and
+$\overline Z_g=N_g^{-1}\sum_{j\in U_g}Z_j$. Independence across strata
+and the finite-population covariance formula give
+\begin{equation}
+ V(T)=\E\|D_t^{\mathsf T}T\Delta_t\|_F^2
+ =\sum_g p_g^2\left(\frac1{n_g}-\frac1{N_g}\right)
+       \frac{\sum_{j\in U_g}\|Z_j-\overline Z_g\|_F^2}{N_g-1}.
+ \label{eq:transport-design-variance}
+\end{equation}
+A singleton census contributes zero. The formula uses the actual feature
+restriction of the anchor, including intercept-only cases, and does not
+require orthonormal semantic signatures. Every quantity in $V(T)$ is
+available from the public fitting pool, a fixed teacher and declared sample
+counts; no realized target label enters its calculation.
+
+For $V(T)>0$ and prescribed radius $r$, use
+\begin{equation}
+ \gamma=\frac{\sigma\rho r}{\alpha_t\sqrt{V(T)}},
+ \qquad \sigma\in\{-1,1\}.
+ \label{eq:transport-normalization}
+\end{equation}
+Applying Proposition~\ref{prop:shared-anchor-perturbation} to the matched
+baseline and incremented objective, then squaring and averaging over the
+fixed design, yields
+\begin{equation}
+ \E\|A_\gamma-A_0\|_F^2\le r^2.
+ \label{eq:transport-mean-square}
+\end{equation}
+This is an exact-optimum coefficient sensitivity bound for a fixed recipe,
+not an almost-sure radius or a prediction-improvement guarantee. Adaptive
+teacher, direction and radius selection does not inherit the expectation
+statement. Numerical gradient residuals enter the pointwise bound as stated
+above. Matrix control variates and strong-convexity sensitivity are
+established ingredients; the empirical question is whether this specified
+ontology operator and retained objective improve the matched comparison.
+
+If $V(T)=0$, the projected design difference vanishes for every possible
+sample and the endpoint reuses its anchor. The implementation also excludes
+variance consistent with structural zero at its arithmetic scale, recording
+the raw value, propagated roundoff tolerance and reason separately. There
+is no fixed absolute variance floor. Roundoff-close projected corrections
+can reuse an eligible coefficient only after its gradient is rechecked
+under the actual objective. Such numerical aliases remain distinct from
+mathematical identities and never create a new-method gain.
+
+\paragraph{Multiple-criteria selection.}
+TOPSIS supplies a declared tradeoff rule among already fitted alternatives;
+its use in decision analysis and related active-learning selection is
+established~\cite{opricovic2004compromise,wang2014active}.
+For the original grouped development records, the minimized criteria are
+mean cross-entropy, worst incident-group mean cross-entropy, acquisition-seed
+standard deviation and complete evaluated-recipe label tariff. Development
+search is outside that recipe tariff; the fresh study instead charges its
+shared fit-and-selection bank explicitly. The two fixed weight profiles
+are equal weights and $(0.7,0.1,0.1,0.1)$. After alias removal and Pareto
+screening, nonconstant columns are vector-normalized, weighted and ranked by
+Euclidean closeness to the coordinatewise cost ideal rather than the
+anti-ideal. Unrestricted selection permits quality--stability--cost
+tradeoffs. The separate quality-admitted version first requires lower
+development mean loss than the strongest unchanged noncontrast endpoint.
+An empty admission set remains empty. This requirement defines eligibility;
+it does not independently validate a prediction advantage. Both the raw
+minimum-loss reference and the complete criterion vectors remain reported.

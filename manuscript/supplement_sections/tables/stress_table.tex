@@ -1,0 +1,17 @@
+\begin{table}[t]
+\caption{Deliberate channel-model violations at perturbation level $0.30$. Change in clean test cross-entropy is relative to the same twenty worlds without perturbation; intervals are pointwise 95\% paired-world bootstrap intervals. Radius coverage is an observed count, not a guarantee under these violations.}
+\label{tab:stress}
+\centering\small
+\begin{tabular}{llrr}
+\toprule
+Task & Violation & Loss change [95\% CI] & Radius covers\\
+\midrule
+Fine & Random outcomes & $+0.287\;[+0.275,\,+0.300]$ & 20/20\\
+Fine & Ontology mapping & $+0.294\;[+0.244,\,+0.347]$ & 15/20\\
+Fine & Contradictory source & $-0.035\;[-0.045,\,-0.025]$ & 20/20\\
+Coarse & Random outcomes & $+0.198\;[+0.195,\,+0.201]$ & 0/20\\
+Coarse & Ontology mapping & $+0.415\;[+0.394,\,+0.437]$ & 0/20\\
+Coarse & Contradictory source & $+0.000\;[+0.000,\,+0.000]$ & 20/20\\
+\bottomrule
+\end{tabular}
+\end{table}

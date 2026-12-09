@@ -1,0 +1,122 @@
+{
+  "files": [
+    {
+      "operation": "create_library_file",
+      "status": "succeeded",
+      "path": "/Khan_Certified_Evidence_Major_Revision_20261208.pdf",
+      "file_id": "file_00000000961c8212a5798af5183d51ea",
+      "library_file_id": "libfile_fde3_f-b3fbd742fec4819194f4f0d16875cca0_9f8036a8c5b08191a6b2f6b74c26401e",
+      "file_name": "Khan_Certified_Evidence_Major_Revision_20261208.pdf",
+      "current_version_number": 0,
+      "restored_from_version_number": null,
+      "xattrs": [
+        {
+          "name": "user.library-file-version",
+          "value": "0"
+        }
+      ],
+      "directory_id": "personal-root:v1",
+      "mime_type": "application/pdf",
+      "library_artifact_type": "other",
+      "file_size_bytes": 342583,
+      "delivered_sha256": "9558c3e435f0039f9f565773ad0012a4ab07e4a199a0d0edcc97e739dabc1489",
+      "local_file_size_bytes": 342583,
+      "local_path": "/workspace/scratch/cf9398e3528c/major_revision_20261208/deliverables/Khan_Certified_Evidence_Major_Revision_20261208.pdf"
+    },
+    {
+      "operation": "create_library_file",
+      "status": "succeeded",
+      "path": "/Khan_Certified_Evidence_Technical_Supplement_20261208.pdf",
+      "file_id": "file_0000000029888212850cfabe04890c3d",
+      "library_file_id": "libfile_fde3_f-4f7f0b0e65908191bfd1321187528135_9f8036a8c5b08191a6b2f6b74c26401e",
+      "file_name": "Khan_Certified_Evidence_Technical_Supplement_20261208.pdf",
+      "current_version_number": 0,
+      "restored_from_version_number": null,
+      "xattrs": [
+        {
+          "name": "user.library-file-version",
+          "value": "0"
+        }
+      ],
+      "directory_id": "personal-root:v1",
+      "mime_type": "application/pdf",
+      "library_artifact_type": "other",
+      "file_size_bytes": 550292,
+      "delivered_sha256": "58d9e11cdf68ca9d3c7c10e0cea38ed63a0e37d5856b5f098b9a21d97ed3acf3",
+      "local_file_size_bytes": 550292,
+      "local_path": "/workspace/scratch/cf9398e3528c/major_revision_20261208/deliverables/Khan_Certified_Evidence_Technical_Supplement_20261208.pdf"
+    },
+    {
+      "operation": "create_library_file",
+      "status": "succeeded",
+      "path": "/Khan_Certified_Evidence_Major_Revision_Source_20261208.zip",
+      "file_id": "file_00000000457c8212b9c0196ac970a438",
+      "library_file_id": "libfile_fde3_f-511ebdd7763c81919869663f60f39a38_9f8036a8c5b08191a6b2f6b74c26401e",
+      "file_name": "Khan_Certified_Evidence_Major_Revision_Source_20261208.zip",
+      "current_version_number": 0,
+      "restored_from_version_number": null,
+      "xattrs": [
+        {
+          "name": "user.library-file-version",
+          "value": "0"
+        }
+      ],
+      "directory_id": "personal-root:v1",
+      "mime_type": "application/zip",
+      "library_artifact_type": "other",
+      "file_size_bytes": 230330,
+      "delivered_sha256": "a734621eb2ae798f6eb9eab6c3deaafa8bdc0486b23b8472966148fcd6af0aeb",
+      "local_file_size_bytes": 230330,
+      "local_path": "/workspace/scratch/cf9398e3528c/major_revision_20261208/deliverables/Khan_Certified_Evidence_Major_Revision_Source_20261208.zip"
+    },
+    {
+      "operation": "create_library_file",
+      "status": "succeeded",
+      "path": "/Response_to_Major_Review_20261208.md",
+      "file_id": "file_000000009478821294a9dc7ad33c7de5",
+      "library_file_id": "libfile_fde3_f-ae13ae29a0308191a984ce136c54dd6f_9f8036a8c5b08191a6b2f6b74c26401e",
+      "file_name": "Response_to_Major_Review_20261208.md",
+      "current_version_number": 0,
+      "restored_from_version_number": null,
+      "xattrs": [
+        {
+          "name": "user.library-file-version",
+          "value": "0"
+        }
+      ],
+      "directory_id": "personal-root:v1",
+      "mime_type": "text/markdown",
+      "library_artifact_type": "other",
+      "file_size_bytes": 17792,
+      "delivered_sha256": "f80e23d85648a49cd6118ca0c61116091b498c3f54b2ca78ae1a23171acbd826",
+      "local_file_size_bytes": 17792,
+      "local_path": "/workspace/scratch/cf9398e3528c/major_revision_20261208/deliverables/Response_to_Major_Review_20261208.md"
+    }
+  ],
+  "pdf_preservation": [
+    {
+      "file": "Khan_Certified_Evidence_Major_Revision_20261208.pdf",
+      "pages": 35,
+      "all_page_text_identical": true,
+      "selected_page_rendering_identical": {
+        "1": true,
+        "16": true,
+        "21": true,
+        "26": true
+      },
+      "compiled_sha256": "88d458e66ab19daeb6b43235b23b0b0a9e141b2716b8f1f85cb3e9506d22598d",
+      "retained_pdf_sha256": "9558c3e435f0039f9f565773ad0012a4ab07e4a199a0d0edcc97e739dabc1489"
+    },
+    {
+      "file": "Khan_Certified_Evidence_Technical_Supplement_20261208.pdf",
+      "pages": 61,
+      "all_page_text_identical": true,
+      "selected_page_rendering_identical": {
+        "2": true,
+        "47": true
+      },
+      "compiled_sha256": "288048eb905598f60f9f0f1f0685ae1fdfd6dfa2827f32a4ab581f59424b9716",
+      "retained_pdf_sha256": "58d9e11cdf68ca9d3c7c10e0cea38ed63a0e37d5856b5f098b9a21d97ed3acf3"
+    }
+  ]
+}

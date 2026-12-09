@@ -1,0 +1,212 @@
+\section{An attained finite-channel class and its fixed-confidence gap}
+\label{ncp:proof}
+
+\subsection{Posterior risk at every legal history}
+\label{ncp:posteriorproof}
+The map from $(Y,H_1,\ldots,H_{m-1})$ to
+$(Z_1,\ldots,Z_m)$ in the main text is a bijection, with inverse
+$H_j=Z_j$ for $j<m$ and $Y=\bigoplus_jZ_j$.
+The uniform world prior therefore makes the $Z_j$ independent fair bits.
+At a no-gold history $u$, let $S(u)$ be its queried weak-source set and
+$w_j$ the observed reports. Common policy action probabilities multiply
+every world's observation likelihood by the same factor and cancel from
+the posterior. This holds for arbitrary response-dependent query order,
+stopping and private randomization independent of the world.
+
+Conditional on $u$, the unobserved $Z_j$ remain independent fair bits.
+For every observed coordinate,
+\[
+ \Pr\{Z_j=w_j\mid u\}=1-\eta_j,
+ \qquad
+ \Pr\{Z_j\ne w_j\mid u\}=\eta_j,
+\]
+and the coordinate posterior factors. If $S(u)$ is a proper subset, at
+least one fair bit remains in $Y=\bigoplus_jZ_j$, so $Y$ is fair even after
+conditioning on $u$. Every terminal decision then has posterior error at
+least $1/2$.
+
+If $S(u)=\{1,\ldots,m\}$, the posterior errors
+$Z_j\mathbin{\oplus}w_j$ are independent Bernoulli variables with
+parameters $\eta_j$. The identity
+\[
+ \mathbb E\!\left[(-1)^{\sum_jE_j}\right]
+   =\prod_j(1-2\eta_j)
+\]
+gives odd-parity probability
+$r=[1-\prod_j(1-2\eta_j)]/2\in(0,1/2)$.
+Thus the Bayes decision is $\bigoplus_jw_j$ and its posterior error is
+exactly $r$ at every full response vector. For fixed $(Y,h)$, the same
+decision is wrong exactly when the fresh noise parity is odd, so its error
+is also $r$ separately in every world. An exact target query has zero
+error, and a fair randomized guess has error $1/2$ separately in every
+world. These facts, rather than prior-average feasibility alone, will
+establish attainability.
+
+\subsection{Proof of Theorem~\ref{main-ncp:frontier}}
+\label{ncp:frontierproof}
+After acquiring exact $Y$, stopping and returning $Y$ weakly improves any
+policy because subsequent queries have positive cost and cannot reduce
+error below zero. We may therefore stop immediately after gold without
+excluding an optimal policy. Classify terminal paths into: no gold with a
+proper weak subset; no gold with all weak sources; and gold purchased.
+Write their prior-average probabilities as $q_P,q_F,q_G$.
+They are nonnegative and sum to one. The preceding posterior calculation
+and the separate worldwise error requirements imply
+\begin{equation}
+ \frac12q_P+r q_F\le\delta.
+ \label{ncp:riskconstraint}
+\end{equation}
+Every path in the second category costs exactly $C$ before termination;
+every path in the third costs at least $G$; all other costs are nonnegative.
+Consequently every feasible policy has expected tariff at least
+\begin{equation}
+ \min_{q_P,q_F,q_G\ge0}
+ \left\{Cq_F+Gq_G:
+ q_P+q_F+q_G=1,\quad\frac12q_P+r q_F\le\delta\right\}.
+ \label{ncp:threepointlp}
+\end{equation}
+This lower bound applies to every adaptive common policy; no symmetry
+restriction or predetermined query order has been imposed on it.
+
+Conversely, take any feasible mixture in \eqref{ncp:threepointlp}.
+With probabilities $q_P,q_F,q_G$, respectively, make a fair guess without
+querying, acquire each weak source once and return the report parity, or
+query exact $Y$. All three protocols are legal under the stated caps,
+horizon and budget. In every world the mixture's error is exactly
+$q_P/2+r q_F$, and its expected tariff is $Cq_F+Gq_G$.
+Thus the three-point lower bound is attained with the separate worldwise
+guarantees, proving the full frontier characterization.
+
+For completeness, if $C<G(1-2r)$, the full-weak point lies below the
+gold--guess line. For $0\le\delta\le r$, the minimizing mixture is
+\[
+ (q_P,q_F,q_G)=(0,\delta/r,1-\delta/r).
+\]
+For $r\le\delta\le1/2$, it is
+\[
+ (q_P,q_F,q_G)=
+ \left(1-\frac{1/2-\delta}{1/2-r},
+       \frac{1/2-\delta}{1/2-r},0\right).
+\]
+These formulas give Eq.~\eqref{main-ncp:frontierformula}.
+When $C\ge G(1-2r)$, the mixture
+$(q_P,q_F,q_G)=(2\delta,0,1-2\delta)$ is optimal.
+Indeed every feasible point then satisfies
+\[
+ Cq_F+Gq_G\ge
+ G\{(1-2r)q_F+q_G\}
+ =G\{1-2(q_P/2+r q_F)\}\ge G(1-2\delta).
+\]
+At equality of the cost threshold either adjacent description is valid.
+Finally, since $q_P/2+r q_F\ge r(q_P+q_F)=r(1-q_G)$,
+\eqref{ncp:riskconstraint} gives $q_G\ge1-\delta/r$ whenever
+$\delta<r$. The low-error, low-tariff mixture attains this bound exactly.
+
+\subsection{Proof of Corollary~\ref{main-ncp:fixedgap}}
+\label{ncp:fixedgapproof}
+Fix two worlds with different target labels. Their transformed vectors
+$z,z'$ differ in a nonempty set $D$ (in fact of odd cardinality), because
+their coordinate parities are different. For $j\in D$, the two weak laws
+are mirror binary-symmetric laws, with
+\[
+ d_j=(1-2\eta_j)\log\frac{1-\eta_j}{\eta_j},
+ \qquad v_j=1-2\eta_j.
+\]
+For $j\notin D$, both divergences are zero. The function
+$g(x)=(1-2x)\log[(1-x)/x]$ is strictly decreasing on $(0,1/2)$, since
+\[
+ g'(x)=-2\log\frac{1-x}{x}
+       -\frac{1-2x}{x(1-x)}<0.
+\]
+For the vector $n_j=1$ and zero gold inclusion, any $j\in D$ therefore gives
+\[
+ \sum_{j\in D}d_j\ge g(\delta)
+   =\operatorname{kl}(1-\delta,\delta),
+ \qquad
+ \sum_{j\in D}v_j\ge1-2\delta.
+\]
+These are exactly the necessary KL and TV inequalities with zero
+separating-gold probability, and they hold for every ordered
+target-separated pair.
+
+Under an equal prior on the same pair, a history containing only a query
+of any $j\in D$ has posterior task error $\eta_j$ after either response.
+The pairwise finite-pool minimum $\beta_{\theta,\theta'}$ is therefore at
+most $\eta_j\le\delta$. Its required gold-inclusion floor
+$\max\{0,1-\delta/\beta_{\theta,\theta'}\}$ is zero as well.
+All histories have positive likelihood under both worlds, so this is
+consistent with the finite positive-support assumption and does not rely
+on a zero-probability response.
+
+The full weak vector obeys every individual cap, has $m$ queries within
+horizon $m+1$, and corresponds to a legal all-weak acquisition transcript
+distribution. Its failure is the absence of a common terminal decision
+with the required worldwise error. The pairwise tests allow a different
+binary distinction for each pair and do not detect the composite target
+error $r>\delta$.
+
+Let $A=\sum_ja_j$ and restrict $0<s\le1$. A single fixed path budget
+$B\ge G+A$ permits every query in the family. Denote the optimum of the
+declared pairwise count relaxation by $R_s$. Its feasible full weak vector
+gives $R_s\le sA$. For all sufficiently small $s$,
+$sA<G(1-2r)$, and Theorem~\ref{main-ncp:frontier} gives
+\[
+ V_s=G(1-\delta/r)+sA\delta/r
+     \longrightarrow G(1-\delta/r)>0.
+\]
+If $R_s>0$, then
+\[
+ \frac{V_s}{R_s}\ge
+ \frac{G(1-\delta/r)}{sA}\longrightarrow\infty;
+\]
+a zero relaxed value already gives an infinite gap. This proves the
+fixed-confidence claim with world space, observation laws, caps, horizon,
+perfect-query tariff and path budget all held fixed. For every
+$\delta\in(0,1/2)$, the choice $m=2$ and
+$\eta_1=\eta_2=\delta$ satisfies
+$r=2\delta(1-\delta)>\delta$, so the condition defines a nonempty family
+at every such confidence level.
+
+\subsection{Scope and reproducible mathematical checks}
+\label{ncp:verification}
+The argument supplies an exact benchmark within the stated finite-channel
+class. Its scalar target is the single label $Y$; the nuisance variables
+are channel states, not additional target labels that must be recovered.
+The source caps and uniform cost prior are material. Repeated weak calls,
+nonuniform priors, different targets or extra queries can change the
+posterior-risk categories and invalidate the three-protocol reduction.
+The theorem is not an optimality statement for the manuscript's general
+restricted controller. Noisy parity decision trees themselves are
+established \cite{fcqFeige1994}; the posterior-risk argument and the
+convexification of legal protocols are standard tools used here to obtain
+the exact finite tariff frontier and the specified relaxation separation.
+The separate worldwise errors average over policy randomization and fresh
+responses, as in the finite-policy objective. A mixture component need not
+satisfy the same error allowance conditional on that component being
+selected; the complete common policy must satisfy it in every world.
+For $0\le\epsilon<1/2$, a scalar estimate within $\epsilon$ of the true
+binary label rounds to that label. Rounding therefore maps any
+moment-feasible policy to an exact-label-feasible policy at the same cost;
+conversely an exact binary output meets the moment requirement on the same
+success event. This proves equality of the two acquisition-cost optima at
+those radii, including when the original scalar estimator was real-valued.
+
+The accompanying verification script enumerates every world and every
+unordered partial response pattern using rational probabilities. It checks
+the posterior-risk identities, the full weak protocol's error in each
+world and the constructive mixture's worldwise feasibility. Independently,
+it constructs ordered history-flow linear programs retaining every weak
+query order, response-dependent stopping decision and perfect-query choice,
+with a separate error row for every world. The protocol fixes the cases,
+cost regimes, error allowances and tolerances before execution. Numerical
+solutions serve as implementation checks; the posterior proof establishes
+the theorem for all stated parameters, and passing the checks is not a
+claim of historical novelty.
+All 78 frozen LP instances agree with the frontier: 60 cases covering
+both cost regimes and their boundary, 12 fixed-confidence separation
+cases, and six illustrative tariff values. The largest LP has 633 ordered
+no-gold histories, 2,215 realization variables and 16 separate worldwise
+error constraints. The maximum absolute objective discrepancy is
+$3.56\times10^{-15}$, the maximum flow residual is
+$3.78\times10^{-15}$ and the maximum error-constraint excess is
+$7.08\times10^{-16}$. No nonnegativity violation occurs.

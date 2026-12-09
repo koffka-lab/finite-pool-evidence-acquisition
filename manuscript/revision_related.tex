@@ -1,0 +1,89 @@
+\section{Related work and contribution boundary}
+\label{sec:related}
+Adaptive evidence acquisition for a task decision is established.
+Equivalence Class Edge Cutting (EC$^2$) selects costly tests to identify a
+relevant equivalence class, allowing unequal costs and correlated noise
+\cite{fcqGolovin2010}. Hyperedge Cutting (HEC) extends this idea to
+overlapping decision regions \cite{fcqJavdani2014}; both provide guarantees
+relative to an optimal adaptive policy. Controlled sensing studies the
+choice of observations in sequential testing
+\cite{nitinawarat2013controlled}, and decision-dependent information
+discovery is also studied in robust optimization
+\cite{vayanos2026information}. Our finite reference problem minimizes
+prior-averaged tariff subject to separate positive-error constraints in
+every world, finite source-call caps and perfect-label actions.
+
+Singular observations in sequential classification
+\cite{fcqTatsuoka2003} and noisy decision trees, including parity
+\cite{fcqFeige1994}, are longstanding subjects. The finite-pool analysis here
+derives censored KL and total-variation constraints before a separating
+perfect response, adapting stopped change of measure
+\cite{fcqKaufmann2016}. It then exhibits an unbounded gap for the stated
+pairwise KL--TV expected-count relaxation. The history-tree reference uses
+established sequence-form and
+finite reachable-belief optimization
+\cite{fcqKoller1994,fcqPoupart2015}; its role is an exact finite comparison,
+not a new general optimization method.
+
+Classical composite-testing theory distinguishes the hardest two-point
+subproblem from one test over whole hypothesis families: the latter
+depends on mixtures, or convex hulls, of their observation laws
+\cite[Section~2]{noveltyDonohoLiu1991}. Our composite posterior argument
+uses this established distinction. The added result is an exact attainable
+tariff frontier with one call per weak source and a priced perfect-target
+fallback (Theorem~\ref{ncp:frontier}). Its separation keeps confidence and
+noise fixed and survives every pairwise posterior floor
+(Corollary~\ref{ncp:fixedgap}). This concerns the declared pairwise count
+relaxation, not all count-based allocation methods.
+
+Loss correction under noisy supervision is established
+\cite{natarajan2013noisy}. Patrini et al.~\cite{patrini2016factorization}
+separate a label-dependent mean operator from label-free risk; our softmax
+moment is an instance of that factorization. Original prediction-powered
+inference already includes finite-population estimation and nonasymptotic
+confidence sets obtained from bounded rectifiers
+\cite{angelopoulos2023ppi}. Confidence sequences also permit optional
+stopping, including sampling without replacement
+\cite{howard2021confidence,waudbysmith2020wor}. The contribution therefore
+concerns which evidence to buy for the requested moment and when its
+certificate permits stopping. Channel identification still requires
+assumptions \cite{liu2023identifiability}; our certificate is conditional
+on the supplied finite channel model and the stated sampling protocol.
+
+MultiPPI jointly allocates observations and estimator weights across
+heterogeneous proxies. It gives known-covariance minimax results and
+finite-sample bounds for covariance-estimation error
+\cite{cowenbreen2026multipppi}. Its practical procedure in Section~4.2.1
+starts with a fixed, fully labeled sample supplied a priori and allocates
+additional proxy observations. Active MultiPPI (AM-PPI) additionally routes
+each instance to a predictor subset and samples gold labels according to
+estimated residual uncertainty. Version~2 explicitly treats its independent
+calibration labels as a separate resource outside the deployment budget
+\cite{brawand2026ampppi}. Multi-output multilevel best linear unbiased
+estimation also optimizes sampling and model combinations through conic
+programs \cite{croci2023mlblue}. Thus neither joint source allocation nor
+finite-sample analysis alone distinguishes the present work.
+
+Our executable policy charges semantic calibration and production to one
+budget, adapts calibration to the task-relevant channel distinctions, and
+retains an adequate certificate while the target is unchanged. These are
+specific operational choices within costly sequential inference. The
+finite-channel coverage guarantee is separate from the heuristic audit
+rule's expenditure: no general approximation guarantee is asserted for
+that rule. The funded covariance rectifier supplies a matched-interface
+comparison using a restricted estimator family and its own certificate;
+its results are not claims against unrestricted MultiPPI or AM-PPI.
+
+The secondary paired learner builds on corrected-gradient learning with
+online power tuning \cite{shoham2025ppssl}, fold-excluded label reuse
+\cite{zrnic2024cross}, and design-based prediction correction
+\cite{chernozhukov2026designbased}. Its finite-bank prediction results
+concern the declared jointly tuned reference and do not inherit the
+retained-moment certificate. Federated learning supplies the fixed
+client-weighted setting \cite{mcmahan2017federated}; Fed-PPI already combines
+weighted client imputations and rectifiers for finite-population objectives
+\cite{luo2024fedppi}. The simulated-client experiments establish neither
+privacy protection nor measured network deployment. The supplementary
+recorded-data correction and TOPSIS analyses are separate prediction and
+preference studies, with TOPSIS used as an established rule
+\cite{opricovic2004compromise}.

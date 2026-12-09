@@ -1,0 +1,18 @@
+\begin{table}[t]
+\centering\small
+\setlength{\tabcolsep}{3pt}
+\caption{Recorded solver computation for all 36 original OpenRCA2 paid-CV jobs. Four output transformations reuse each fit. Stage A is shared by the reference and structured selectors. The directional row is additional search; both primary and MCDM selectors use it.}
+\label{tab:revision-selector-resources}
+\begin{tabular}{lrrr}
+\toprule
+Component & Actual fits & CPU seconds & Solver wall sum \\
+\midrule
+Anchor and teacher search & 21,582 & 73.610 & 73.676 \\
+Normalized scalar search & 4,608 & 31.535 & 31.559 \\
+Literal PPI search & 1,536 & 10.709 & 10.717 \\
+Directional increment search & 56,436 & 436.771 & 437.096 \\
+\midrule
+All selected final refits & 148 & 0.967 & 0.969 \\
+\bottomrule
+\end{tabular}
+\end{table}

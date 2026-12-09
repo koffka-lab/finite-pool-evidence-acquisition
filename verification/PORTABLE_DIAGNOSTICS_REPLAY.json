@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "csv_byte_identity": {
+    "SELECTION_MARGINS.csv": true,
+    "MCDM_HELDOUT_CRITERIA_PER_SEED.csv": true,
+    "MCDM_HELDOUT_CRITERIA_PANELS.csv": true,
+    "RADIUS_VALIDATION_CURVES.csv": true,
+    "MEASURED_SELECTOR_RESOURCES.csv": true,
+    "MCDM_HELDOUT_CRITERIA_PAIRED.csv": true
+  },
+  "all36_exploratory_configs_identical": true,
+  "resources_and_criterion_counts_identical": true,
+  "portable_archive_sha256": "bf1a821e8599addb8fd6c99493474852031646343eb95e450f4a64656954a364",
+  "scope": "Explicit compact CV records reproduce all reported outputs without historical workspace paths or refitting; final/scoring bytes unchanged."
+}

@@ -1,0 +1,35 @@
+\subsection{Learning the task-relevant reliability quotient}
+\label{sec:task-quotient}
+
+The full-hypothesis information score can reward an audit for resolving semantics that the ontology discards. Targeting a downstream quantity of interest is established in goal-oriented experimental design~\cite{attia2018goal,zhong2026goal}. Our specialization defines that quantity through the ontology and the permitted evidence-correction library. We therefore consider an explicit revision of the planning score while retaining the original likelihoods, confidence sets, correction bank and cost accounting. For the permitted production sources $\mathcal A$ and their frozen correction libraries $\mathcal D_a$, associate each local hypothesis with the signature
+\begin{equation}
+ \Psi_C(h)=\left\{DQ_a^h,\;
+       \big(\|D(:,u)\|_2^2\big)_{u}^{\mathsf T}Q_a^h:
+       a\in\mathcal A,\ D\in\mathcal D_a\right\}.
+ \label{eq:task-reliability-signature}
+\end{equation}
+Let $G_C(h)$ denote its equivalence class. Including the second traces is necessary: identical corrected means alone need not imply identical sampling variance. The permitted library remains fixed. Newly synthesized corrections, including arbitrary averages of two corrections on the same source, require an expanded signature or additional cross-moment terms.
+
+\begin{proposition}[Relevance to the frozen moment-design criterion]
+\label{prop:quotient-relevance}
+If $\Psi_C(h)=\Psi_C(h')$, every permitted frozen correction has the same conditional task mean and squared-norm second moment under $h$ and $h'$, for every fine label. Consequently, for fixed features, labels, paid-label set and source counts, the corrected label-moment estimator has the same expectation and Frobenius variance under these two hypotheses. Distinguishing them cannot change the corresponding task-bias or trace-variance design criterion. This statement does not assert equality of the complete outcome laws or of every nonlinear prediction-risk functional.
+\end{proposition}
+
+\begin{proof}
+For a case with label $k$, the corrected mean is $DQ_a^he_k$ and its squared-norm second moment is the second signature component at $k$. Multiplication by $x_j^{\mathsf T}$ scales the latter by $\|x_j\|^2$. The finite-pool variance decomposition depends only on these quantities and the case-index sampling law. They agree at every case under the asserted signature equality. Independent source streams then preserve equality after summation. The robust bias and trace-variance bounds likewise take maxima over equal signature values.
+\end{proof}
+
+Let $\pi_t(h)$ be the full planning posterior. For an audit of source $a$ on an anchor with trusted label $k$, form
+\begin{equation}
+\begin{aligned}
+ P_t(g,u\mid a,k)&=\sum_{h:G_C(h)=g}\pi_t(h)Q_a^h(u,k),\\
+ I_C(a,k)&=\sum_{g,u}P_t(g,u\mid a,k)
+ \log\frac{P_t(g,u\mid a,k)}{P_t(g\mid a,k)P_t(u\mid a,k)}.
+\end{aligned}
+ \label{eq:quotient-information}
+\end{equation}
+The revised heuristic ranks $I_C(a,k)$ per incremental paid cost, averaging over the planning label distribution for a new anchor. It uses the full posterior to marginalize nuisance hypotheses, rather than replacing that posterior by an unjustified point estimate. By data processing, $I_C(a,k)\le I(H;U\mid a,k)$; they coincide when all quotient classes are singletons. This is a task-directed information heuristic, not an exact Bellman solution. A newly purchased trusted label also changes the exact known contribution and remaining population, a value not exhausted by either information score.
+
+The joint controller uses the signature of all permitted production sources. A fixed-source control uses its own production library. The no-transfer control uses the source-specific quotient for each investigated source and its source-specific posterior, so it does not pay for distinctions usable only by a different source. Every eligible fixed-production comparator receives the same quotient-aware new-anchor and refresh choices. Thus, any advantage over that control concerns production allocation rather than withholding efficient calibration from the reference.
+
+The implementation fingerprints signature coordinates to the nearest $10^{-10}$ bin and records the maximum within-class discrepancy. This numerical grouping is used only to plan audits. Original hypotheses and exact public kernels remain in all confidence and certificate calculations. In the declared eighteen-hypothesis dictionary, the joint coarse quotient has three classes, one per reliability profile, while the joint fine quotient has eighteen. For the medium or deep source alone, the two high-noise profiles coincide: the restricted quotient has two coarse classes or twelve fine classes. These grouping facts are verified before prediction outcomes are consulted. The revised experiment retains the full-state-information study as a distinct earlier evaluation.

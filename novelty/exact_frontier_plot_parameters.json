@@ -1,0 +1,12 @@
+{
+  "source": "Theorem ncp:frontier and Corollary ncp:fixedgap",
+  "G": 10.0,
+  "eta": [
+    0.1,
+    0.1
+  ],
+  "r": 0.18,
+  "left_total_weak_tariff": 1,
+  "right_fixed_delta": 0.1,
+  "right_relaxation_curve": "Feasible value C, an upper bound on relaxation optimum, not a claim of solving the relaxation."
+}

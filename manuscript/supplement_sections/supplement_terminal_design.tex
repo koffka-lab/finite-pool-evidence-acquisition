@@ -1,0 +1,27 @@
+\section{Earlier sampled-gradient terminal design}
+The terminal decision freezes corrections, sample counts and the model before fresh acquisition. For the original sampled-gradient design, let source masses obey $q_{ia}\ge0$, $\sum_aq_{ia}=1$, corrections obey $\mathbf1^{\mathsf T}Z_{ia}=q_{ia}\mathbf1^{\mathsf T}$ and $\|Z_{ia}(:,u)\|\le R_{\max}q_{ia}$, and impose
+\begin{align}
+ \left\|\left(\sum_a Z_{ia}Q^h_{ia}-C\right)e_k\right\|_2&\le\beta_i,
+ &&h\in\Theta_i,\ k\le K,\\
+ \|q_{ia}e_r-Z_{ia}e_u\|_2&\le h_{ia},
+ &&r\le R,\ u\le d_{ia}.
+\end{align}
+With $\|x_{ij}\|\le B_i$, a conservative minimum-tariff design is
+\begin{equation}
+ \begin{aligned}
+ \min_{Z,q,n,\beta,h}\quad&\sum_{ia}c_{ia}n_{ia}\\
+ \text{subject to}\quad&
+ \left(\sum_i p_i\alpha_i B_i\beta_i\right)^2+
+ \sum_{ia}(p_i\alpha_iB_i)^2\frac{h_{ia}^2}{n_{ia}}
+ \le\varepsilon^2,\\
+ &0\le n_{ia}\le M_i,
+ \end{aligned}
+ \label{eq:terminal-socp}
+\end{equation}
+together with the preceding constraints. Direct trusted labels have $Q_{i0}=I$, $Z_{i0}=q_{i0}C$ and their actual price. For supplied finite vertices and continuous counts, quadratic-over-linear epigraphs give a second-order cone representation. Positive counts are rounded upward, charged and checked against the remaining budget; inactive sources are removed and re-solved. A trusted census is compared separately, because a conservative sampling envelope need not recognize its exactness. The structural experiment in Table~\ref{tab:structural} executes this program. Its $\varepsilon^2$ is a sampled-gradient MSE tolerance, not the probability-radius constraint defining $\tau_C(s)$ at the same numerical $\varepsilon$. Optimality is confined to this continuous MSE design.
+
+The earlier retained-moment controller below ranks integer plans from a finite correction library by a task-bias and variance score, then recomputes the selected plan's label-moment radius below. The main noisy study uses acquisition caps; the staged study in Section~\ref{sec:drift-results} additionally executes a recorded-radius reuse gate. Neither minimizes tariff subject to a prescribed fresh-moment radius. The semantic examples evaluate declared exact-recovery policies by exhaustive prior sums, while Section~\ref{main-fcq:main} solves a separate scalar worldwise-error problem. These earlier routines do not implement the general terminal oracle $\tau_C(s)$ or solve Eq.~\eqref{main-eq:joint-design}. The later paired prediction variants are budgeted procedures without the retained-moment certificate. In particular, the sampled-gradient envelope in Eq.~\eqref{eq:terminal-socp} cannot replace the following exact-$H$ label-moment bound without rederivation.
+
+
+
+The norms defining $\beta_i$ and $h_{ia}$ are convex epigraph constraints. Introduce $v_{ia}\ge h_{ia}^2/n_{ia}$ through a rotated second-order cone, and $s\ge(\sum_i p_i\alpha_iB_i\beta_i)^2$ similarly. The error constraint becomes $s+\sum_{ia}(p_i\alpha_iB_i)^2v_{ia}\le\varepsilon^2$; all other mass, count and price constraints are linear or norm cones. This establishes the claimed continuous SOCP representation. Independently sampled full-gradient contributions have the robust bias bound and squared-norm variance envelope used in Eq.~\eqref{eq:terminal-socp}. Upward rounding weakens the variance terms, but its cost must be charged and its feasibility checked. This program's envelope is intentionally not substituted for the exact-$H$ label-moment bound.

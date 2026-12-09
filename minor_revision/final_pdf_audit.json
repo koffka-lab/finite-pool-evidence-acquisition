@@ -1,0 +1,52 @@
+{
+  "passed": true,
+  "checked_utc": "2026-12-09T00:52:19.069609+00:00",
+  "build_engine": "tectonic",
+  "documents": {
+    "manuscript": {
+      "pages": 35,
+      "sha256": "ffce9e410113f6ab88d0ad054374aa9fde7b064f04d78a48f51866a5f53bf674",
+      "bytes": 270979,
+      "build_log_problems": [],
+      "empty_text_pages": [],
+      "visually_inspected_pages": [
+        1,
+        4,
+        14,
+        15,
+        16,
+        18,
+        19,
+        29
+      ]
+    },
+    "supplement": {
+      "pages": 79,
+      "sha256": "b42a82784af98ed7e0106b5c2ee6d6f57a9d5b76bd662ecb9fdb5227ba3e2007",
+      "bytes": 498689,
+      "build_log_problems": [],
+      "empty_text_pages": [],
+      "visually_inspected_pages": [
+        16,
+        17
+      ]
+    }
+  },
+  "cross_reference_check": {
+    "updated_files": [],
+    "unresolved_references": [],
+    "labels": {
+      "main": 52,
+      "supplement": 133
+    },
+    "duplicate_labels": {
+      "main": {},
+      "supplement": {}
+    }
+  },
+  "visual_review": {
+    "passed": true,
+    "scope": "Rendered main pages 1, 4, 14, 15, 16, 18, 19, 29 and supplement pages 16, 17 inspected for readable new equations, text, citations, and layout. No clipping or overlaps observed on these pages. Every page also checked for nonempty extractable text; final logs have no overfull boxes, undefined references/citations, duplicate labels or missing characters."
+  },
+  "new_experiments": 0
+}

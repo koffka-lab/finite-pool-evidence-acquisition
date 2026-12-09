@@ -1,0 +1,184 @@
+\subsection{Corrections within native and shared semantic anchors}
+\label{sec:shared-semantic-anchor}
+
+The empirical anchor variant applies a target-moment correction without
+replacing the selected learner's representation or supervised support.
+It uses three anchor classes: a target-only native head, a target-only
+semantic head, and a semantic head with donor supervision. Within each
+domain, the original client weights and native output classes remain fixed.
+Adding donor losses or restricting the coefficient to a semantic
+parameterization changes the learning criterion relative to
+Eq.~\eqref{main-eq:fixed-target}. We therefore treat the shared model as an
+empirical transfer surrogate, separately from the certified fixed-target
+controller.
+
+\paragraph{The retained criterion.}
+For domain $s$, let $D_s\in\R^{K_s\times m}$ contain fixed public class
+signatures, let $q_s$ be a strictly positive native prior, and write its
+learned logits as $D_sAx$, where $A\in\R^{m\times d}$ and the last
+coordinate of $x$ is one. Native heads use $D_t=I$; semantic signatures
+encode declared parent or native class attributes in a common coordinate
+system. They are constructed from class definitions, without incident
+labels or empirical class frequencies. The native signatures have 27 binary
+coordinates: three parent, five physical-family, twelve mechanism, five
+execution-scope and two modifier attributes. Public inputs use either
+32 broad summaries or 56 service summaries with four availability
+indicators; appending the intercept gives 33 or 61 coefficient columns.
+The prior is native-uniform or
+allocates equal mass to each parent and uniformly among that parent's
+native classes.
+
+Client $i$ in domain $s$ has public fitting pool $U_{si}$ of size $N_{si}$,
+fixed weight $p_{si}$, and an acquired uniform sample $S_{si}$ of size
+$n_{si}>0$. Define the two unit-mass feature measures and the paid-label
+moment by
+\begin{align}
+ \mu_s^U&=\sum_i\frac{p_{si}}{N_{si}}
+                     \sum_{j\in U_{si}}\delta_{x_{sij}},
+ &\mu_s^S&=\sum_i\frac{p_{si}}{n_{si}}
+                     \sum_{j\in S_{si}}\delta_{x_{sij}},\\
+ M_s&=\sum_i\frac{p_{si}}{n_{si}}
+                     \sum_{j\in S_{si}}e_{y_{sij}}x_{sij}^{\mathsf T}.
+ \label{eq:shared-anchor-measures}
+\end{align}
+Here $y_{sij}$ is the native label for the declared task. With
+$\mathcal A_s(A;\mu)=\int\log\sum_{k=1}^{K_s}
+q_{sk}\exp((D_sAx)_k)\,d\mu(x)$, the sampled anchor minimizes
+\begin{equation}
+ \mathcal F_0(A)=\sum_s\alpha_s
+ \left\{\mathcal A_s(A;\mu_s^S)
+       -\langle D_s^{\mathsf T}M_s,A\rangle_F+c_s\right\}
+       +\frac{\rho}{2}\|A\|_F^2,
+ \qquad \rho>0.
+ \label{eq:shared-anchor-objective}
+\end{equation}
+The masses are nonnegative and sum to one. Target-only anchors have
+$\alpha_t=1$. The two joint alternatives have
+$\alpha_t=1/(1+r)$ and mass $r/[2(1+r)]$ on each of two donors, with
+$r\in\{0.1,1\}$. The constant
+$c_s=-\sum_k(M_s)_{kd}\log q_{sk}$ records the fixed-prior label loss.
+The selected anchor fixes its signatures, masses, prior and ridge.
+
+\paragraph{Target correction and class contrasts.}
+A teacher fitted only on purchased donor labels supplies native target
+probabilities $Q_t(x)$. Its auxiliary center $q_{\rm aux}$ is its own
+declared prior, which can differ from the anchor's prediction prior $q_t$.
+The correction uses the same paid target sample as $M_t$:
+\begin{equation}
+ \Delta_t=\int\{Q_t(x)-q_{\rm aux}\}x^{\mathsf T}
+                         \,d(\mu_t^U-\mu_t^S)(x),
+ \qquad M_{t,L}=M_t+L\Delta_t.
+ \label{eq:shared-anchor-delta}
+\end{equation}
+All donor terms remain unchanged. Conditional on a teacher, center,
+operator and public pool fixed independently of the target sample,
+uniform fixed-count sampling within clients gives $\E\Delta_t=0$.
+This design identity does not imply unbiased fitted coefficients or
+prediction loss, and does not extend to the adaptively selected recipe.
+
+For the original OpenRCA fine schemas, all three parents are represented.
+Let $C_t$ aggregate their native classes into resource, network and
+application runtime. This diagonal construction uses that three-parent
+assumption; OpenRCA2 instead uses the represented-parent transport basis
+defined below. Set
+$R_t=C_t^{\mathsf T}\operatorname{diag}(C_t\mathbf1)^{-1}$,
+$v_1=(1,-1,0)^{\mathsf T}/\sqrt2$ and
+$v_2=(1,1,-2)^{\mathsf T}/\sqrt6$. The signed operator is
+\begin{equation}
+ L(a,b,c)=R_t(av_1v_1^{\mathsf T}+bv_2v_2^{\mathsf T})C_t
+                  +c(I-R_tC_t).
+ \label{eq:shared-anchor-contrast}
+\end{equation}
+The first two terms adjust resource--network and
+infrastructure--runtime contrasts; the last adjusts within-parent
+differences. Coarse tasks use $C_t=I_3$ and omit the last term.
+The finite menu uses strengths $v\in\{-1,-0.1,0.1,1\}$ in patterns
+$(v,0,0)$, $(0,v,0)$ and $(v,-v,0)$, additionally
+$(v,v,0)$, $(0,0,v)$ and $(v,v,-v)$ for fine tasks.
+Scalar controls use $L=\lambda I$, with
+$\lambda\in\{0,-0.1,0.1,-1,1\}$, and receive the same teachers,
+supports and output transformations.
+
+\paragraph{Support controls and exact identities.}
+The target prediction measure is
+$\mu_t^\eta=(1-\eta)\mu_t^S+\eta\mu_t^U$.
+Uncorrected controls use $\eta\in\{0,0.1,1\}$; scalar and contrast
+corrections use sampled or full-public support, $\eta\in\{0,1\}$.
+The resulting objective $\mathcal F_{L,\eta}$ substitutes this measure
+and $M_{t,L}$ into Eq.~\eqref{eq:shared-anchor-objective}, with the
+corresponding prior constant. At $L=0$ and $\eta=0$, it is exactly the
+sampled anchor; its authenticated coefficient and predictions are reused.
+Full-public zero correction is a separate control because it changes the
+nonlinear term. Literal interpolated PPI instead uses
+$\eta=\lambda\in\{0.1,1\}$ and
+\[
+ M_t+\lambda\int Q_t(x)x^{\mathsf T}
+                            \,d(\mu_t^U-\mu_t^S)(x).
+\]
+This uncentered correction retains the feature-mean term removed in
+Eq.~\eqref{eq:shared-anchor-delta}.
+
+Only $D_t^{\mathsf T}L\Delta_t$ affects the fitted coefficient through
+the correction. Equal projected corrections with the same support and
+remaining criterion therefore have the same optimum. Parent-only target
+signatures annihilate sibling contrasts. A parent-only teacher with either
+declared prior also gives no within-parent auxiliary contrast. In either
+case, equal parent strengths reproduce the corresponding scalar correction.
+Such identities are retained as aliases rather than separate improvements.
+
+\begin{proposition}[Perturbation of a fixed anchor]
+\label{prop:shared-anchor-perturbation}
+Fix the nonnegative prediction measures, domain masses, signatures,
+priors and $\rho>0$. Let $A_{0,\eta}$ and $A_{L,\eta}$ minimize the
+uncorrected and corrected criteria with the same target support. Then
+both optima exist and are unique, and
+\begin{equation}
+ \|A_{L,\eta}-A_{0,\eta}\|_F
+ \leq\frac{\alpha_t}{\rho}
+                  \|D_t^{\mathsf T}L\Delta_t\|_F.
+ \label{eq:shared-anchor-displacement}
+\end{equation}
+\end{proposition}
+\begin{proof}
+Each log-partition term is convex. The positive all-coordinate ridge makes
+the finite-dimensional objective coercive and $\rho$-strongly convex,
+including when its affine moment is signed. Put
+$B=\alpha_tD_t^{\mathsf T}L\Delta_t$. The gradients satisfy
+$\nabla\mathcal F_{L,\eta}(A)=\nabla\mathcal F_{0,\eta}(A)-B$.
+Strong monotonicity between the two optima gives
+$\rho\|A_{L,\eta}-A_{0,\eta}\|_F^2
+\leq\langle B,A_{L,\eta}-A_{0,\eta}\rangle_F$;
+Cauchy--Schwarz proves the bound.
+\end{proof}
+For numerical solutions, adding the Frobenius norms of their two objective
+gradients to the numerator gives a residual-aware bound. This is a
+deterministic sensitivity statement for a fixed criterion, not a
+generalization bound or a prediction-improvement guarantee. Fit eligibility
+requires finite objective and predictions and gradient infinity norm at
+most $10^{-6}$; optimizer termination status is recorded separately.
+
+\paragraph{Prediction transforms and paid dependencies.}
+Every candidate and control receives all four output choices
+\begin{equation}
+ \begin{aligned}
+ p_{\sigma,h}(x)&=\operatorname{softmax}
+          \{\sigma(D_tAx-h)+\log q_t\},\\
+ \sigma&\in\{-1,1\},\qquad
+ h\in\left\{0,\int D_tAx\,d\mu_t^U(x)\right\}.
+ \end{aligned}
+ \label{eq:shared-anchor-output}
+\end{equation}
+Centering uses fitting-pool features only; the fixed prior is added after
+centering and sign reversal. These are prediction transformations after
+fitting, without a stationarity claim for the transformed coefficient.
+Intercept-only fitted controls and the analytic native prior distinguish
+feature-dependent corrections from constant predictions.
+
+Each evaluated recipe is charged for the union of the labels used by its
+anchor and donor teacher. A cached teacher retains its donor-label charge,
+and a zero or aliased correction does not refund consumed dependencies.
+The separately executed uncorrected anchor has its own economical charge;
+the analytic prior requires no label purchase. Equal acquisition tariffs
+alone do not establish equal computation or communication cost. All
+noncontrast controls remain in the comparison, while the native contrast
+variant is a candidate when assessing the added value of shared semantics.

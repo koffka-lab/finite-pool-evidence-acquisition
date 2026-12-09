@@ -1,0 +1,100 @@
+\contentsline {section}{\numberline {S1}Supporting proofs}{3}{section.3}%
+\contentsline {subsection}{\numberline {S1.1}Semantic orientation and the gold-count lower bound}{3}{subsection.4}%
+\contentsline {subsection}{\numberline {S1.2}Confidence under predictable paid audits}{3}{subsection.5}%
+\contentsline {subsection}{\numberline {S1.3}Finite-pool label-moment certificate}{4}{subsection.6}%
+\contentsline {section}{\numberline {S2}Finite-pool acquisition: formulation and proofs}{5}{section.7}%
+\contentsline {subsection}{\numberline {S2.1}Common realization flows}{5}{subsection.8}%
+\contentsline {subsection}{\numberline {S2.2}Proof of Proposition\nobreakspace {}\ref {main-fcq:censor}}{5}{subsection.11}%
+\contentsline {subsection}{\numberline {S2.3}Projection to the original matrix moment}{6}{subsection.13}%
+\contentsline {subsection}{\numberline {S2.4}Binary frontier and proof of Theorem\nobreakspace {}\ref {fcq:gap}}{6}{subsection.14}%
+\contentsline {subsection}{\numberline {S2.5}Multiworld envelope and exact shared-channel comparisons}{7}{subsection.20}%
+\contentsline {subsection}{\numberline {S2.6}The remaining finite configurations}{8}{subsection.22}%
+\contentsline {subsection}{\numberline {S2.7}Computational scope of the exact finite reference}{9}{subsection.25}%
+\contentsline {section}{\numberline {S3}An attained finite-channel class and its fixed-confidence gap}{10}{section.28}%
+\contentsline {subsection}{\numberline {S3.1}Posterior risk at every legal history}{10}{subsection.29}%
+\contentsline {subsection}{\numberline {S3.2}Proof of Theorem\nobreakspace {}\ref {main-ncp:frontier}}{10}{subsection.30}%
+\contentsline {subsection}{\numberline {S3.3}Proof of Corollary\nobreakspace {}\ref {main-ncp:fixedgap}}{11}{subsection.33}%
+\contentsline {subsection}{\numberline {S3.4}Scope and reproducible mathematical checks}{13}{subsection.34}%
+\contentsline {section}{\numberline {S4}Certificate for the executable multiple-proxy comparator}{13}{section.35}%
+\contentsline {paragraph}{Independent finite verification.}{15}{section*.36}%
+\contentsline {section}{\numberline {S5}Matched calibration stopping: resources and verification}{15}{section.37}%
+\contentsline {subsection}{\numberline {S5.1}Paired whole-world cost intervals}{16}{subsection.40}%
+\contentsline {paragraph}{Complete research workload.}{17}{section*.44}%
+\contentsline {section}{\numberline {S6}Prediction under paid evidence budgets}{17}{section.45}%
+\contentsline {subsection}{\numberline {S6.1}Joint reference selection and additional independent prediction evaluation}{18}{subsection.49}%
+\contentsline {subsection}{\numberline {S6.2}Independent prediction resources and price sensitivity}{20}{subsection.54}%
+\contentsline {paragraph}{Earlier calibration and recorded mechanism evidence.}{20}{section*.59}%
+\contentsline {section}{\numberline {S7}Directional correction on recorded incidents}{22}{section.62}%
+\contentsline {subsection}{\numberline {S7.1}Fixed anchor and normalized directions}{22}{subsection.63}%
+\contentsline {subsection}{\numberline {S7.2}Paid selection and the reserved evaluation}{23}{subsection.68}%
+\contentsline {subsection}{\numberline {S7.3}Matched direction controls after evaluation}{25}{subsection.71}%
+\contentsline {subsection}{\numberline {S7.4}Selection boundary, preference tradeoffs and resources}{26}{subsection.74}%
+\contentsline {paragraph}{Actual coefficient displacements.}{26}{section*.75}%
+\contentsline {paragraph}{A simple worst-namespace selector.}{27}{section*.78}%
+\contentsline {section}{\numberline {S8}Earlier sampled-gradient terminal design}{29}{section.83}%
+\contentsline {section}{\numberline {S9}An executable task-directed controller}{30}{section.87}%
+\contentsline {subsection}{\numberline {S9.1}Frozen correction candidates and production choices}{30}{subsection.88}%
+\contentsline {subsection}{\numberline {S9.2}Paid audit selection and stopping}{30}{subsection.89}%
+\contentsline {subsection}{\numberline {S9.3}Transfer, cache decisions, and comparators}{31}{subsection.90}%
+\contentsline {subsection}{\numberline {S9.4}Reusing the initial calibration sample}{32}{subsection.91}%
+\contentsline {subsection}{\numberline {S9.5}Learning the task-relevant reliability quotient}{33}{subsection.94}%
+\contentsline {subsection}{\numberline {S9.6}Paid-label reuse through finite-pool cross-fitting}{34}{subsection.98}%
+\contentsline {subsection}{\numberline {S9.7}A paired-gradient crossfit variant}{36}{subsection.101}%
+\contentsline {paragraph}{Paid power calibration.}{38}{section*.104}%
+\contentsline {subsection}{\numberline {S9.8}Reusing every purchased label with current-model calibration}{38}{subsection.105}%
+\contentsline {subsection}{\numberline {S9.9}Paired-residual terminal evidence design}{40}{subsection.107}%
+\contentsline {paragraph}{Compatibility with the task quotient.}{42}{section*.112}%
+\contentsline {subsection}{\numberline {S9.10}A valid sampled-prediction step for the paid PP-SSL control}{42}{subsection.114}%
+\contentsline {subsection}{\numberline {S9.11}Corrections within native and shared semantic anchors}{43}{subsection.115}%
+\contentsline {paragraph}{The retained criterion.}{43}{section*.116}%
+\contentsline {paragraph}{Target correction and class contrasts.}{44}{section*.120}%
+\contentsline {paragraph}{Support controls and exact identities.}{44}{section*.123}%
+\contentsline {paragraph}{Prediction transforms and paid dependencies.}{45}{section*.126}%
+\contentsline {paragraph}{Directed transport between ontology contrasts.}{46}{section*.128}%
+\contentsline {paragraph}{Normalization by the public sampling design.}{46}{section*.129}%
+\contentsline {paragraph}{Multiple-criteria selection.}{47}{section*.133}%
+\contentsline {section}{\numberline {S10}Experimental design}{47}{section.134}%
+\contentsline {subsection}{\numberline {S10.1}Structural and exact finite decision experiments}{48}{subsection.135}%
+\contentsline {subsection}{\numberline {S10.2}Controlled worlds and the retained-moment study}{48}{subsection.136}%
+\contentsline {subsection}{\numberline {S10.3}Independent evaluation of calibration-sample reuse}{50}{subsection.138}%
+\contentsline {subsection}{\numberline {S10.4}Reliability changes and retained information}{51}{subsection.141}%
+\contentsline {subsection}{\numberline {S10.5}Recorded transfer: fixed tasks and access contracts}{52}{subsection.142}%
+\contentsline {paragraph}{Reserved incidents and native tasks.}{52}{section*.145}%
+\contentsline {paragraph}{Public prediction inputs and paid supervision.}{53}{section*.146}%
+\contentsline {paragraph}{Frozen policies and common acquisition maxima.}{53}{section*.147}%
+\contentsline {paragraph}{Endpoints, resources and uncertainty.}{54}{section*.150}%
+\contentsline {subsection}{\numberline {S10.6}Measurements, uncertainty and implementation}{55}{subsection.151}%
+\contentsline {section}{\numberline {S11}Results}{56}{section.152}%
+\contentsline {subsection}{\numberline {S11.1}Task identification and the terminal optimizer}{56}{subsection.153}%
+\contentsline {subsection}{\numberline {S11.2}Exact paid decisions and semantic orientation}{57}{subsection.156}%
+\contentsline {subsection}{\numberline {S11.3}A controlled calibration-transfer mechanism}{57}{subsection.159}%
+\contentsline {paragraph}{The shared reliability model has a measured, task-dependent benefit.}{58}{section*.162}%
+\contentsline {paragraph}{The ontology changes which evidence is useful.}{58}{section*.163}%
+\contentsline {paragraph}{Calibration savings must be considered with controller overhead.}{59}{section*.166}%
+\contentsline {paragraph}{Prediction-powered controls and secondary endpoints.}{59}{section*.167}%
+\contentsline {paragraph}{Implementation verification and certificate interpretation.}{60}{section*.168}%
+\contentsline {subsection}{\numberline {S11.4}Reliability change and the value of retained evidence}{60}{subsection.169}%
+\contentsline {subsection}{\numberline {S11.5}Model violations and evidence provenance}{61}{subsection.172}%
+\contentsline {subsection}{\numberline {S11.6}Frozen RE1 transfer with native tasks}{62}{subsection.177}%
+\contentsline {paragraph}{RE1: lower mean loss and expenditure in all four tasks.}{62}{section*.178}%
+\contentsline {subsection}{\numberline {S11.7}Dataset-adapted ontology corrections on original OpenRCA}{64}{subsection.179}%
+\contentsline {paragraph}{Complete-reference comparisons.}{65}{section*.182}%
+\contentsline {paragraph}{Bank: transfer into represented parent directions.}{65}{section*.183}%
+\contentsline {paragraph}{Market: retain the useful shared anchor.}{66}{section*.184}%
+\contentsline {paragraph}{Telecom: signed scores and direction-specific correction.}{66}{section*.185}%
+\contentsline {paragraph}{MCDM selection and its measured tradeoffs.}{66}{section*.186}%
+\contentsline {paragraph}{Scope of the all-panel development result.}{67}{section*.187}%
+\contentsline {subsection}{\numberline {S11.8}Paid selection on the reserved OpenRCA2 panel}{67}{subsection.188}%
+\contentsline {paragraph}{Adapted tasks and reservation.}{67}{section*.189}%
+\contentsline {paragraph}{Public inputs and native signatures.}{68}{section*.192}%
+\contentsline {paragraph}{A shared paid bank for fitting and selection.}{68}{section*.194}%
+\contentsline {paragraph}{Paid namespace validation and matched menus.}{69}{section*.196}%
+\contentsline {paragraph}{Per-seed selectors and one-time scoring.}{69}{section*.198}%
+\contentsline {section}{\numberline {S12}Reserved OpenRCA2 secondary prediction measures}{70}{section.199}%
+\contentsline {section}{\numberline {S13}Informativeness of retained-moment certificates}{71}{section.202}%
+\contentsline {section}{\numberline {S14}Metered federated execution of auxiliary computations}{72}{section.205}%
+\contentsline {subsection}{\numberline {S14.1}Auxiliary teachers from purchased labels}{72}{subsection.206}%
+\contentsline {subsection}{\numberline {S14.2}Prediction updates and numerical evaluation}{73}{subsection.209}%
+\contentsline {subsection}{\numberline {S14.3}Implementation verification and scope}{73}{subsection.210}%
+\contentsline {section}{\numberline {S15}Complete synthetic uncertainty and resource sensitivity}{74}{section.211}%
+\contentsline {section}{\numberline {S16}RE1 transfer sensitivities and accounting}{75}{section.220}%

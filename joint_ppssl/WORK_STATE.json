@@ -1,0 +1,18 @@
+{
+  "status": "complete",
+  "development_scores": 63360,
+  "confirmation_worlds": 80,
+  "confirmation_seeds": [
+    8801,
+    8880
+  ],
+  "primary_policy_endpoints": 1920,
+  "same_bank_ablation_endpoints": 640,
+  "all_32_primary_intervals_retained": true,
+  "all_8_mixture_intervals_retained": true,
+  "source_and_analysis_frozen_before_confirmation": true,
+  "saved_analysis_cli": "python reproduce_saved.py --output REPLAY",
+  "full_saved_audit_cli": "python reproduce_saved.py --output REPLAY_AUDITED --audit --render",
+  "final_delivery_directory": "/dev/shm/major_revision_cf9398_ppssl/delivery/joint_ppssl",
+  "originals_unchanged": true
+}

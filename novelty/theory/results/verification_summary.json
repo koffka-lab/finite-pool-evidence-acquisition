@@ -1,0 +1,169 @@
+{
+  "status": "all_frozen_checks_passed",
+  "protocol_sha256": "f590601aece76496c9cf5aef84299a8f34e31dd6932b625b9e727352750fd2e6",
+  "script_sha256": "adf93921ef5cab77c2c53c72c3f916949f22d4d03e1101769f762bc5ad7abed0",
+  "python_version": "3.12.16",
+  "numpy_version": "2.3.5",
+  "scipy_version": "1.17.0",
+  "frontier_LP_instances": 60,
+  "fixed_confidence_LP_instances": 12,
+  "illustrative_frontier_LP_instances": 6,
+  "total_LP_instances": 78,
+  "maximum_absolute_objective_gap": 3.552713678800501e-15,
+  "maximum_flow_residual": 3.774758283725532e-15,
+  "maximum_worldwise_error_excess": 7.077671781985373e-16,
+  "maximum_nonnegative_violation": 0.0,
+  "largest_ordered_history_nodes": 633,
+  "largest_realization_variables": 2215,
+  "largest_world_error_constraints": 16,
+  "exact_posterior_checks": [
+    {
+      "name": "one_source",
+      "worlds": 2,
+      "partial_response_patterns": 3,
+      "full_risk_fraction": "1/5",
+      "worldwise_parity_errors_fraction": [
+        "1/5",
+        "1/5"
+      ]
+    },
+    {
+      "name": "two_sources_symmetric",
+      "worlds": 4,
+      "partial_response_patterns": 9,
+      "full_risk_fraction": "9/50",
+      "worldwise_parity_errors_fraction": [
+        "9/50",
+        "9/50",
+        "9/50",
+        "9/50"
+      ]
+    },
+    {
+      "name": "three_sources_heterogeneous",
+      "worlds": 8,
+      "partial_response_patterns": 27,
+      "full_risk_fraction": "3569/15625",
+      "worldwise_parity_errors_fraction": [
+        "3569/15625",
+        "3569/15625",
+        "3569/15625",
+        "3569/15625",
+        "3569/15625",
+        "3569/15625",
+        "3569/15625",
+        "3569/15625"
+      ]
+    },
+    {
+      "name": "four_sources_heterogeneous",
+      "worlds": 16,
+      "partial_response_patterns": 81,
+      "full_risk_fraction": "33899/156250",
+      "worldwise_parity_errors_fraction": [
+        "33899/156250",
+        "33899/156250",
+        "33899/156250",
+        "33899/156250",
+        "33899/156250",
+        "33899/156250",
+        "33899/156250",
+        "33899/156250",
+        "33899/156250",
+        "33899/156250",
+        "33899/156250",
+        "33899/156250",
+        "33899/156250",
+        "33899/156250",
+        "33899/156250",
+        "33899/156250"
+      ]
+    },
+    {
+      "name": "fixed_confidence_m2",
+      "worlds": 4,
+      "partial_response_patterns": 9,
+      "full_risk_fraction": "9/50",
+      "worldwise_parity_errors_fraction": [
+        "9/50",
+        "9/50",
+        "9/50",
+        "9/50"
+      ]
+    },
+    {
+      "name": "fixed_confidence_m3",
+      "worlds": 8,
+      "partial_response_patterns": 27,
+      "full_risk_fraction": "61/250",
+      "worldwise_parity_errors_fraction": [
+        "61/250",
+        "61/250",
+        "61/250",
+        "61/250",
+        "61/250",
+        "61/250",
+        "61/250",
+        "61/250"
+      ]
+    },
+    {
+      "name": "fixed_confidence_m4",
+      "worlds": 16,
+      "partial_response_patterns": 81,
+      "full_risk_fraction": "369/1250",
+      "worldwise_parity_errors_fraction": [
+        "369/1250",
+        "369/1250",
+        "369/1250",
+        "369/1250",
+        "369/1250",
+        "369/1250",
+        "369/1250",
+        "369/1250",
+        "369/1250",
+        "369/1250",
+        "369/1250",
+        "369/1250",
+        "369/1250",
+        "369/1250",
+        "369/1250",
+        "369/1250"
+      ]
+    }
+  ],
+  "pairwise_relaxation_checks": [
+    {
+      "m": 2,
+      "target_separated_unordered_pairs": 4,
+      "minimum_KL_slack": 0.0,
+      "minimum_TV_slack": 0.0,
+      "minimum_pair_floor_beta_fraction": "1/10",
+      "maximum_pair_floor_beta_fraction": "1/10",
+      "positive_pair_floors_require_gold": false,
+      "all_weak_zero_gold_vector_feasible_for_declared_relaxation": true
+    },
+    {
+      "m": 3,
+      "target_separated_unordered_pairs": 16,
+      "minimum_KL_slack": 0.0,
+      "minimum_TV_slack": 0.0,
+      "minimum_pair_floor_beta_fraction": "1/730",
+      "maximum_pair_floor_beta_fraction": "1/10",
+      "positive_pair_floors_require_gold": false,
+      "all_weak_zero_gold_vector_feasible_for_declared_relaxation": true
+    },
+    {
+      "m": 4,
+      "target_separated_unordered_pairs": 64,
+      "minimum_KL_slack": 0.0,
+      "minimum_TV_slack": 0.0,
+      "minimum_pair_floor_beta_fraction": "1/730",
+      "maximum_pair_floor_beta_fraction": "1/10",
+      "positive_pair_floors_require_gold": false,
+      "all_weak_zero_gold_vector_feasible_for_declared_relaxation": true
+    }
+  ],
+  "elapsed_seconds": 0.4391748279958847,
+  "interpretation": "Finite mathematical verification only. No empirical generalization, scalability, or historical novelty follows from passing these checks."
+}

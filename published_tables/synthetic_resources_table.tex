@@ -1,0 +1,44 @@
+\begin{table}[t]
+\centering\small
+\caption{Mean raw resources and the prespecified scalar cost over 80 independent worlds. Computation includes calibration, planning, auxiliary fitting, reconstruction and final training. Payload is logical serialized communication in decimal MB. The scalar $J$ is reported separately from its raw components.}
+\label{tab:synthetic-complete-resources}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llrrrr}
+\toprule
+Condition & Policy & Tariff & Computation (s) & Payload (MB) & $J$ \\
+\midrule
+0.30/coarse/5\% & Proposed & 18752.7 & 1.9281 & 3.992 & 18775.9 \\
+ & Gold & 20099.1 & 0.0464 & 0.763 & 20100.3 \\
+ & Matched PP-SSL & 20175.4 & 0.0460 & 1.499 & 20177.3 \\
+\addlinespace[2pt]
+0.30/coarse/10\% & Proposed & 32968.7 & 1.3713 & 3.877 & 32986.3 \\
+ & Gold & 40198.2 & 0.0569 & 1.458 & 40200.3 \\
+ & Matched PP-SSL & 40353.3 & 0.0922 & 2.825 & 40357.0 \\
+\addlinespace[2pt]
+0.30/fine/5\% & Proposed & 19704.5 & 0.8150 & 21.362 & 19734.0 \\
+ & Gold & 20099.1 & 0.0697 & 8.366 & 20108.2 \\
+ & Matched PP-SSL & 20175.4 & 0.3042 & 31.533 & 20209.9 \\
+\addlinespace[2pt]
+0.30/fine/10\% & Proposed & 39885.6 & 0.9919 & 21.397 & 39916.9 \\
+ & Gold & 40198.2 & 0.1321 & 16.665 & 40216.2 \\
+ & Matched PP-SSL & 40353.3 & 0.3955 & 31.554 & 40388.8 \\
+\addlinespace[2pt]
+0.50/coarse/5\% & Proposed & 18750.1 & 1.9293 & 2.800 & 18772.2 \\
+ & Gold & 20099.1 & 0.0427 & 0.256 & 20099.8 \\
+ & Matched PP-SSL & 20175.4 & 0.0253 & 0.541 & 20176.2 \\
+\addlinespace[2pt]
+0.50/coarse/10\% & Proposed & 32924.8 & 1.7848 & 2.963 & 32945.6 \\
+ & Gold & 40198.2 & 0.0433 & 0.260 & 40198.9 \\
+ & Matched PP-SSL & 40353.3 & 0.0388 & 0.910 & 40354.6 \\
+\addlinespace[2pt]
+0.50/fine/5\% & Proposed & 19734.0 & 0.8900 & 6.793 & 19749.7 \\
+ & Gold & 20099.1 & 0.0476 & 1.178 & 20100.8 \\
+ & Matched PP-SSL & 20175.4 & 0.0368 & 2.288 & 20178.0 \\
+\addlinespace[2pt]
+0.50/fine/10\% & Proposed & 39814.9 & 1.1044 & 7.009 & 39832.9 \\
+ & Gold & 40198.2 & 0.0566 & 2.150 & 40200.9 \\
+ & Matched PP-SSL & 40353.3 & 0.0676 & 4.137 & 40358.1 \\
+\addlinespace[2pt]
+\bottomrule
+\end{tabular}
+\end{table}

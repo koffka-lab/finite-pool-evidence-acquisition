@@ -1,0 +1,27 @@
+\begin{table}[htbp]
+\centering
+\small
+\setlength{\tabcolsep}{3pt}
+\caption{First OpenRCA adaptation: all twelve descriptive task outcomes over 30 paired acquisition seeds. Lower cross-entropy (CE, nats) is better. The new roster contains five newly selected matched reference families and applicable analytic nulls; the complete roster additionally contains all four historical references. Each reference column shows the smallest observed mean CE in that roster. The teacher increment is exact-zero-power CE minus candidate CE, using the same head, ridge and paid labels; it is secondary to the 126 primary contrasts. $\dagger$ denotes an analytic-null candidate. Full identities, aliases and intervals are retained in the companion data.}
+\label{tab:openrca-first-stabilized}
+\begin{tabular}{@{}llrrrr@{}}
+\toprule
+System & View/task & Candidate CE & \shortstack{New roster\\min. CE} & \shortstack{Complete roster\\min. CE} & \shortstack{Teacher\\increment} \\
+\midrule
+Bank & broad/coarse & 0.929343855 & 0.927449031 & 0.925167692 & +0.000513176 \\
+Bank & broad/fine & 2.006481514 & 2.004318146 & 1.959377056 & +0.000423187 \\
+Bank & service/coarse & 0.941437374 & 0.938837986 & 0.935717359 & +0.001179006 \\
+Bank & service/fine & 2.008110867 & 2.008817812 & 1.959463899 & +0.000752089 \\
+\addlinespace
+Market & broad/coarse & 0.757605496 & 0.753306240 & 0.753306240 & -0.004299257 \\
+Market$^{\dagger}$ & broad/fine & 2.708050201 & 2.708050201 & 2.708050201 & +0.000000000 \\
+Market & service/coarse & 0.767302885 & 0.765736883 & 0.765736883 & -0.000169716 \\
+Market$^{\dagger}$ & service/fine & 2.708050201 & 2.708050201 & 2.708050201 & +0.000000000 \\
+\addlinespace
+Telecom$^{\dagger}$ & broad/coarse & 1.098612289 & 1.098612289 & 1.098612289 & +0.000000000 \\
+Telecom$^{\dagger}$ & broad/fine & 1.552458657 & 1.552458657 & 1.552458657 & +0.000000000 \\
+Telecom$^{\dagger}$ & service/coarse & 1.098612289 & 1.098612289 & 1.098612289 & +0.000000000 \\
+Telecom$^{\dagger}$ & service/fine & 1.552458657 & 1.552458657 & 1.552458657 & +0.000000000 \\
+\bottomrule
+\end{tabular}
+\end{table}

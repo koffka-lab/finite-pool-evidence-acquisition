@@ -1,0 +1,205 @@
+{
+  "archive": "/dev/shm/major_revision_cf9398_certified/CERTIFIED_COLUMNS.sci",
+  "archive_bytes": 15867318,
+  "archive_sha256": "a30bb64bd5edbf461dd0ad051f04fcc79ee77e13c2a6f2051a5424db418d4066",
+  "source_archive": "/workspace/scratch/cf9398e3528c/major_revision_20261208/certified/CERTIFIED_SCIENTIFIC_RECORDS.tar.xz",
+  "source_archive_sha256": "97909117a0526389c2b64e8a3b6e559f3c7d9bff70d6d20505763c13f828e1a7",
+  "original_members": [
+    {
+      "path": "worlds/world_920260901.jsonl",
+      "bytes": 12418265,
+      "sha256": "65983505e18ae2437354952573d5baddf062db53c8e33c388bae53e3273714eb"
+    },
+    {
+      "path": "worlds/world_920260902.jsonl",
+      "bytes": 12863537,
+      "sha256": "4ec634f5ad31adf39a2c68df05317699c9c620b2acb739574d7121fdef08c206"
+    },
+    {
+      "path": "worlds/world_920260903.jsonl",
+      "bytes": 13185744,
+      "sha256": "0a332ec7ca630862127c7e51a7e78d66115012ff4a4cefeab9537d1815183c78"
+    },
+    {
+      "path": "worlds/world_920260904.jsonl",
+      "bytes": 13657035,
+      "sha256": "fa15a8afc8df13f2d8ff7f1ab2a62914a3736fb2bb4065fb1cfd13623d462bfd"
+    },
+    {
+      "path": "worlds/world_920260905.jsonl",
+      "bytes": 13803179,
+      "sha256": "2069c76ba00ac482994b3bdfe3c1171420f69c92d120c7e1eb44daa324d6042a"
+    },
+    {
+      "path": "worlds/world_920260906.jsonl",
+      "bytes": 12814202,
+      "sha256": "b8cc4d646faf988f70789001d12e6ddeb2d2e9e85e80d16ca8eecadca34d90c1"
+    },
+    {
+      "path": "worlds/world_920260907.jsonl",
+      "bytes": 12929003,
+      "sha256": "60867868562761c0e380ca4a92dd8f93f4f47a9d244eb3f2dfbfc22917e8893f"
+    },
+    {
+      "path": "worlds/world_920260908.jsonl",
+      "bytes": 13598107,
+      "sha256": "4d834954bc870a31f525442f133cd4349c9d7154f89a3ffda5252f680552662e"
+    },
+    {
+      "path": "worlds/world_920260909.jsonl",
+      "bytes": 12573121,
+      "sha256": "7d6d96ba7dafdbb30646e1e320af8fe60d171b2659fbd52c4ee066cae50bd893"
+    },
+    {
+      "path": "worlds/world_920260910.jsonl",
+      "bytes": 13580878,
+      "sha256": "74e471a3bae6cf7429e569af8adb813d30011a89ce9aac871ea834a534db978c"
+    },
+    {
+      "path": "worlds/world_920260911.jsonl",
+      "bytes": 12725510,
+      "sha256": "67ecc3f3fa73f44359fef59314f444c2e19554fd7a4194bec5009a58b91df8d2"
+    },
+    {
+      "path": "worlds/world_920260912.jsonl",
+      "bytes": 12827865,
+      "sha256": "8268ee194f13e13f78e58f556699750588ad55a35002c8bf2561c54038578cf8"
+    },
+    {
+      "path": "worlds/world_920260913.jsonl",
+      "bytes": 14074198,
+      "sha256": "c582f3349b5c39fd9c0a5b513d9f89f0144addcfb8c9861f869947a7dc9128ac"
+    },
+    {
+      "path": "worlds/world_920260914.jsonl",
+      "bytes": 12973743,
+      "sha256": "83bd154e926edd92810b2af8ffe590810d583f64ca66eac65ea457378c7d06ae"
+    },
+    {
+      "path": "worlds/world_920260915.jsonl",
+      "bytes": 13080435,
+      "sha256": "1c68f7a305fe9c716cd32f43c783551b20ca9d98f3053fad26829edfc1d90e94"
+    },
+    {
+      "path": "worlds/world_920260916.jsonl",
+      "bytes": 13820455,
+      "sha256": "7896b064c34bbce657b7cdfe75132dee9b427e2ef6a399de26552f725992ff24"
+    },
+    {
+      "path": "worlds/world_920260917.jsonl",
+      "bytes": 12890386,
+      "sha256": "60f3a8fda5bfb85c96cb8b3d0887c3ced1095343b32eb15559bd810272a9efb7"
+    },
+    {
+      "path": "worlds/world_920260918.jsonl",
+      "bytes": 13561228,
+      "sha256": "cb5ad4eb74b4d172fd8d075957e2fa03e5aeb787a87b85c2e3156db552fe5b76"
+    },
+    {
+      "path": "worlds/world_920260919.jsonl",
+      "bytes": 13727188,
+      "sha256": "7cd29cc891c987759ebeacf4b4e5a70d5d16d6135783dde451255eda4bbc88a4"
+    },
+    {
+      "path": "worlds/world_920260920.jsonl",
+      "bytes": 13251134,
+      "sha256": "b21048046150bd1c97a1ebba6e43e3ec4171a795385f60e22411db6e6fbf9ce3"
+    },
+    {
+      "path": "worlds/world_920260921.jsonl",
+      "bytes": 13851804,
+      "sha256": "620393c6fe9756605cb8790559e2257ec3370cf0da2b845f1b731f5a835504ba"
+    },
+    {
+      "path": "worlds/world_920260922.jsonl",
+      "bytes": 13437825,
+      "sha256": "2842f3e49364bd9bb160d37a1a74c76cd6c16b721f99ff6114b141bee2fbd6e2"
+    },
+    {
+      "path": "worlds/world_920260923.jsonl",
+      "bytes": 13338729,
+      "sha256": "b47a77723eafc4f43ffd0fb9d707dad90f3256333676cc7ef74c58f338d36451"
+    },
+    {
+      "path": "worlds/world_920260924.jsonl",
+      "bytes": 12671869,
+      "sha256": "9fbd2d140d6daf405d36f73edf128f897beb4f05e74c1f2a8185768575413d52"
+    },
+    {
+      "path": "worlds/world_920260925.jsonl",
+      "bytes": 13102366,
+      "sha256": "726cd6accd693f6ed238d049c9bb565e6d418b979e429d6e50ee5d10ee77bf69"
+    },
+    {
+      "path": "worlds/world_920260926.jsonl",
+      "bytes": 13739532,
+      "sha256": "b3b78f5ef9bcfdd7f8f3a8d06b5f5e4d2863865bdbc67d40b855c22b1bdc89f2"
+    },
+    {
+      "path": "worlds/world_920260927.jsonl",
+      "bytes": 12767644,
+      "sha256": "adb52d5080ca5fb05ac60a7b1c18f1113aab0e555efed79c27dade3ea851643e"
+    },
+    {
+      "path": "worlds/world_920260928.jsonl",
+      "bytes": 12633459,
+      "sha256": "a8a95eeb1f4b134d7727c73f3a9a2165c27331b17879bdd0d0486e34649ee96b"
+    },
+    {
+      "path": "worlds/world_920260929.jsonl",
+      "bytes": 13418162,
+      "sha256": "dc94e6a429cc695f9df46a1370f025cb4fe829cbe19247a2d6119922894a93d6"
+    },
+    {
+      "path": "worlds/world_920260930.jsonl",
+      "bytes": 13017548,
+      "sha256": "a2f8437e23335e76f6f7610f1a6f122ba3fa3aabfbd03cb2040a21ddfbd1b024"
+    },
+    {
+      "path": "worlds/world_920260931.jsonl",
+      "bytes": 12921478,
+      "sha256": "b3b3f9b3a893f130bf334b7706be7f736fb8589b77eaf40d498ea1c3a6176c91"
+    },
+    {
+      "path": "worlds/world_920260932.jsonl",
+      "bytes": 13120113,
+      "sha256": "7d2094068ee102f780770e1ef82a63fdfe921e0c6ca8e19fc045e9f5444c791a"
+    },
+    {
+      "path": "config.json",
+      "bytes": 6834,
+      "sha256": "203f99380b9ff3e62105b51010cb0a1143ddea4f8991a91596c12c5726748899"
+    },
+    {
+      "path": "all_rows.json",
+      "bytes": 4672608,
+      "sha256": "ec6414b35b177961521201de90cbba4a62eaa79a8dd396f1118bf6228512ff52"
+    },
+    {
+      "path": "world_compute_records.json",
+      "bytes": 10192,
+      "sha256": "7139ea206a39a93636299ebb86c408e3dda00b217eec37cfe5c4ccca42671692"
+    },
+    {
+      "path": "summary.json",
+      "bytes": 185283,
+      "sha256": "2d517c69122f4249234e8b48363c5cd185e53c7c1eb6827f4352f979f6d7976f"
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 1837,
+      "sha256": "daec702526229ce556a0f8bcf19e3fd7c8783065d4ae736b0c434870d7f47931"
+    },
+    {
+      "path": "COMPACTION_MANIFEST.json",
+      "bytes": 10008,
+      "sha256": "1017bff0ce7237212f7c8556df6330fda8d3e9ae7e9b117eaeeb5b7063740067"
+    }
+  ],
+  "member_count": 38,
+  "scope": "Every original scientific tar member restored byte for byte; no retained field omitted. Original scientific-projection omissions remain unchanged. Tar framing bytes are not preserved.",
+  "preset": 6,
+  "base_codec_sha256": "fe467e156d5c96a323d6e1f536bcf7b9aed94602fbd5b835c4e15f14defd324e",
+  "column_codec_sha256": "8862b33a39ff6e3038d882ba72d2c2d8df7a52cee67555a7332c98745fcbe5c5",
+  "elapsed_seconds": 97.34607672691345
+}

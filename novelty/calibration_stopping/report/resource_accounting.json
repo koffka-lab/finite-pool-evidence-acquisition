@@ -1,0 +1,18 @@
+{
+  "confirmation": {
+    "driver_process_cpu_seconds_sum": 0.04095697499999995,
+    "driver_wall_seconds_sum": 197.75385906700103,
+    "execution_invocations": 1,
+    "mean_setup_cpu_seconds_per_world": 0.035022828000001435,
+    "paid_record_bytes": 21227493,
+    "policy_cpu_seconds": 384.184176632,
+    "sum_world_cpu_seconds": 393.07002279499994
+  },
+  "development": {
+    "driver_process_cpu_seconds_sum": 14.900906384999999,
+    "driver_wall_seconds_sum": 102.92990692600142,
+    "execution_invocations": 2,
+    "paid_record_bytes": 10236837,
+    "sum_world_cpu_seconds": 176.40000414300002
+  }
+}

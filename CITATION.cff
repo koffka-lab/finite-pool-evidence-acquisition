@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: >-
+  Please cite the accompanying manuscript and identify this research-package
+  version when using the code, data or results. This record describes the
+  research package and does not assert journal acceptance or publication.
+title: "Finite-pool evidence acquisition: attainable costs and paid semantic calibration"
+authors:
+  - family-names: Khan
+    given-names: Koffka
+    affiliation: "The University of the West Indies, St. Augustine, Trinidad and Tobago"
+    orcid: "https://orcid.org/0000-0001-7712-1124"
+version: "kais-2026-12-08"
+repository-code: "https://github.com/koffka-lab/finite-pool-evidence-acquisition"
+url: "https://github.com/koffka-lab/finite-pool-evidence-acquisition"
+abstract: >-
+  Research code, data, complete results and technical supplement for a study of
+  attainable finite-pool evidence-acquisition costs and paid semantic
+  calibration. The package includes a finite-channel tariff-error frontier,
+  frozen mathematical verification cases, a matched calibration-stopping
+  experiment, retained certified-acquisition and prediction studies, and
+  saved-result replay and document-build entry points.
+keywords:
+  - evidence acquisition
+  - finite populations
+  - sequential decisions
+  - paid calibration
+  - task moments
+  - imperfect supervision

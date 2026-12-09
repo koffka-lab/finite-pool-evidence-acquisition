@@ -1,0 +1,36 @@
+\paragraph{Matched calibration-stopping comparison.}
+We isolate the calibration stopping decision by comparing the existing
+controller with a fixed audit-budget policy under the same supplied channel
+dictionary, task-equivalence action ranking, source options, tariffs,
+confidence construction, terminal decoder library and gold fallback.
+Both procedures calibrate first and freeze production before observing its
+outcomes. The fixed policy omits the adaptive optimistic terminal-cost
+stopping tests and instead purchases at most a selected number of audits per
+client, subject to the same 64-audit and calibration-tariff caps. It stops
+if no affordable positive-information action exists. The candidate counts
+are 0, 4, 8, 16, 24, 32, 48 and 64; zero permits immediate gold fallback.
+This is a matched stopping-rule intervention, not a globally optimized
+calibration policy or an implementation of an unrestricted covariance allocator.
+
+Twelve development worlds select a budget separately for each of the six
+task/radius cells. Selection first maximizes certified returns, then minimizes
+a score equal to actual census-normalized tariff on success and the full
+0.25 cap on failure, then actual tariff, with smaller budget breaking remaining
+ties. The failure penalty is a selection loss, not actual expenditure.
+Both tasks select 48 audits/client at radius 0.05 and 64 at radii 0.10 and
+0.20. These settings, the complete protocol and source hashes are frozen
+before generating 64 independent confirmation worlds. Only the first epoch
+is evaluated, preserving the original failure funding. Radius 0.10 is the
+prespecified mechanism regime motivated by the previously observed study;
+the entire original radius grid remains in the results.
+
+We report paired returns and actual tariff including failed requests.
+Cost contrasts among jointly successful worlds are explicitly conditional.
+Twenty thousand whole-world paired bootstrap samples give approximate
+simultaneous 95\% intervals across the estimable conditional cost
+contrasts in the six-cell family; a sparse joint-success cell remains
+descriptive. This is not an exact finite-sample guarantee. Return-rate and
+discordance intervals use pointwise exact binomial calculations. CPU,
+elapsed time and logical payload are reported separately from tariff.
+Supplement~\ref{S-sec:minor-calibration-bootstrap} specifies the resampling,
+standardization and treatment of the sparse conditional contrast.

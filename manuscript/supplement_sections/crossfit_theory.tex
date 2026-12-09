@@ -1,0 +1,48 @@
+\subsection{Paid-label reuse through finite-pool cross-fitting}
+\label{sec:paid-crossfit}
+
+The recorded-evidence revision reuses trusted labels for teacher fitting and residual correction by cross-fitting. This is an implementation of the established principle of cross-prediction-powered inference~\cite{zrnic2024cross}; we do not claim that fitting a predictor on other folds is new. The following finite-pool construction specifies how this principle preserves the original client weights, charges the pilot and private records, and accommodates a source and sample-count decision made after that pilot.
+
+Let $A_{i0}$ be the separately purchased pilot on client $i$. Conditional on all pilots, freeze the private source, a total number $n_i$ of additional trusted labels and the sizes of $K$ residual folds. Draw $G_i$ uniformly without replacement from the original pool excluding $A_{i0}$, and partition it into $R_{i1},\ldots,R_{iK}$ by a random assignment independent of labels. For fold $k$, set
+\[
+ A_{ik}=A_{i0}\cup(G_i\setminus R_{ik}),\qquad
+ U_{ik}=\{1,\ldots,N_i\}\setminus A_{ik},\qquad
+ \alpha_{ik}=|U_{ik}|/N_i.
+\]
+The teacher and its coefficients for fold $k$ may use all clients' $A_{ik}$ labels, but no label in any $R_{ik}$. Let $Z_{0,ijk}$ denote its freely computable public-feature task moment and let $D_{ijk}$ denote the difference between its private-feature and public-feature task moments. These are matrices of the same dimensions as $Ce_{y_{ij}}x_{ij}^{\mathsf T}$. A selected private source is acquired as a census of the relevant remaining pool; consequently the two teacher population means below are exactly computable. When the private source is not selected, $\lambda_{1,ik}=0$ and its census is omitted. All source choices precede the production labels.
+
+With $Y_{ij}=Ce_{y_{ij}}x_{ij}^{\mathsf T}$, the fold estimator is
+\begin{align}
+ \widehat M_k
+ =\sum_i p_i\Bigg\{&\frac1{N_i}\sum_{j\in A_{ik}}Y_{ij}
+   +\alpha_{ik}\left[
+    \lambda_{0,ik}\overline Z_{0,U_{ik},k}
+    +\lambda_{1,ik}\overline D_{U_{ik},k}\right.\nonumber\\[-2pt]
+   &\left.\hspace{24mm}+\frac1{|R_{ik}|}\sum_{j\in R_{ik}}
+      \big(Y_{ij}-\lambda_{0,ik}Z_{0,ijk}
+                  -\lambda_{1,ik}D_{ijk}\big)
+                    \right]\Bigg\}.
+ \label{eq:paid-crossfit-moment}
+\end{align}
+The final raw estimate is $K^{-1}\sum_k\widehat M_k$. Every purchased trusted label retains its original weight in the exact part of the folds where it is used for fitting. No client is renormalized by the number of labels bought.
+
+\begin{proposition}[Conditional identity for paid cross-fitting]
+\label{prop:paid-crossfit}
+For fixed original records, assume that production counts, sources and fold sizes are fixed using only the pilots, and that local index draws and fold assignments are independent of unobserved labels. Conditional on the pilots, frozen plan, all clients' fitting sets $(A_{ik})_i$ and their paid labels, public and acquired private records, and independent fitting randomness, the fold teacher and its coefficients must be fixed. They may not depend on which remaining indices belong to $(R_{ik})_i$ or on their residual labels. Then
+\[
+ \mathbb E[\widehat M_k\mid (A_{i0})_i]=
+ M:=\sum_i\frac{p_i}{N_i}\sum_{j=1}^{N_i}Y_{ij},
+ \qquad
+ \mathbb E\!\left[\frac1K\sum_k\widehat M_k
+                      \,\middle|\,(A_{i0})_i\right]=M.
+\]
+The equalities do not require a correct teacher or an accurate pilot variance model.
+\end{proposition}
+
+\begin{proof}
+Fix a fold $k$ and condition on the permitted fitting information in the proposition, including all clients' $A_{ik}$ sets and labels, while retaining the pilots and frozen plan. The joint uniform subset and independent fold-assignment construction makes $R_{ik}$ a uniform subset of $U_{ik}$ of the stipulated size. One can verify this directly: for any fixed admissible $G_i\setminus R_{ik}$, all disjoint residual subsets of the specified size have the same joint subset/partition probability. The residual-index exclusion fixes the teacher and both coefficients without fixing $R_{ik}$. Hence the expected residual sample mean is its finite-pool mean over $U_{ik}$. Its two teacher terms cancel the corresponding exact population means in~\eqref{eq:paid-crossfit-moment}. What remains is the exact $A_{ik}$ contribution plus the true $U_{ik}$ contribution with their original $p_i/N_i$ weights. This is $M$ for every conditioning set. Applying iterated expectation and then linearity proves both claims. Other clients' fitting labels do not change the argument because their index draws are independent conditional on the frozen pilot-based plan.
+\end{proof}
+
+The outer folds share labels and teachers and are dependent. In particular, this identity supplies neither a variance reduction by a factor of $K$ nor a confidence interval obtained by treating folds as independent replications. The separately recorded pilot variance surface is a planning surrogate. A source or count selected after examining production labels would require a different argument; the implemented acquisition plan does not do so. For the fixed recorded fields used here, overlaps are cached and charged once. Reusing a stochastic tool outcome across samples requires additional covariance accounting and is outside this deterministic-record result.
+
+Cross-fitting, coefficient selection, teacher prediction and the common final training procedure are timed. Baselines eligible to use the same paid records receive the same fitting and cross-fitting options. The ablation called unpooled outer teachers removes cross-client labels from each outer-fold teacher while retaining the declared pooled pilot allocation routine; it is not described as eliminating every form of sharing. The evidence for a useful paid private source must therefore come from comparison with the matched public-only endpoint and strong fixed-source controls, rather than from the conditional identity alone.

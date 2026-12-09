@@ -1,0 +1,32 @@
+[
+  {
+    "file": "vendor/incident_world.py",
+    "original_source": "/workspace/scratch/b683acda809c/recovered/KAIS_Synthetic_Revision_20261208/KAIS_Synthetic_Revision_20261208/results/kais_historical_recycling_confirmation_20261208/source_snapshot/incident_world.py",
+    "sha256": "c4475d5037618c230490cb71c811338e0045c08df12c2f880b46e9fb4afac788"
+  },
+  {
+    "file": "vendor/stochastic_evidence.py",
+    "original_source": "/workspace/scratch/b683acda809c/recovered/KAIS_Synthetic_Revision_20261208/KAIS_Synthetic_Revision_20261208/results/kais_historical_recycling_confirmation_20261208/source_snapshot/stochastic_evidence.py",
+    "sha256": "7e341b5d225ca0ebe56ee445ab7b383ef094a600ad2a6e8792b7f65d745276d8"
+  },
+  {
+    "file": "vendor/stochastic_calibration.py",
+    "original_source": "/workspace/scratch/b683acda809c/recovered/KAIS_Synthetic_Revision_20261208/KAIS_Synthetic_Revision_20261208/results/kais_historical_recycling_confirmation_20261208/source_snapshot/stochastic_calibration.py",
+    "sha256": "084558406e9e037b8763377d61da195464eaebe245c2833f43b84baeecaffec4"
+  },
+  {
+    "file": "vendor/stochastic_moments.py",
+    "original_source": "/workspace/scratch/b683acda809c/recovered/KAIS_Synthetic_Revision_20261208/KAIS_Synthetic_Revision_20261208/results/kais_historical_recycling_confirmation_20261208/source_snapshot/stochastic_moments.py",
+    "sha256": "ce51c1f21dcdf7f6f4bf56ee1abe5994f91e7619e919bb3e73d15fbedfdae7fb"
+  },
+  {
+    "file": "vendor/family_unknown_evidence.py",
+    "original_source": "/workspace/scratch/b683acda809c/recovered/KAIS_Synthetic_Revision_20261208/KAIS_Synthetic_Revision_20261208/results/kais_historical_recycling_confirmation_20261208/source_snapshot/family_unknown_evidence.py",
+    "sha256": "565f4e2637f6457cca7342df1432fe4b6669fcff6be7db112a21075477719b2e"
+  },
+  {
+    "file": "vendor/taskmoment_query_complexity_prototype_20261208.py",
+    "original_source": "/workspace/scratch/b683acda809c/recovered/KAIS_TaskMoment_Query_Complexity_Research_20261208/research/external_data/taskmoment_query_complexity_prototype_20261208.py",
+    "sha256": "a18ac55d80e7dc06045fde8474879aef6f5884b123af18538619e0c4b15784e3"
+  }
+]

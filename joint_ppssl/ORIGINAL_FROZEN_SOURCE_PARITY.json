@@ -1,0 +1,135 @@
+{
+  "records": [
+    {
+      "file": "HISTORICAL_RECYCLING_PROTOCOL_20261208.md",
+      "exists": true,
+      "matches_original_freeze": true
+    },
+    {
+      "file": "PILOT_RECYCLING_DEVELOPMENT_PROTOCOL.md",
+      "exists": true,
+      "matches_original_freeze": true
+    },
+    {
+      "file": "analyze_historical_confirmation_20261208.py",
+      "exists": true,
+      "matches_original_freeze": true
+    },
+    {
+      "file": "build_pilot_recycling_development.py",
+      "exists": true,
+      "matches_original_freeze": true
+    },
+    {
+      "file": "charged_multifidelity.py",
+      "exists": true,
+      "matches_original_freeze": true
+    },
+    {
+      "file": "committed_calibration_controller.py",
+      "exists": true,
+      "matches_original_freeze": true
+    },
+    {
+      "file": "family_quotient_controller.py",
+      "exists": true,
+      "matches_original_freeze": true
+    },
+    {
+      "file": "family_unknown_controller.py",
+      "exists": true,
+      "matches_original_freeze": true
+    },
+    {
+      "file": "family_unknown_evidence.py",
+      "exists": true,
+      "matches_original_freeze": true
+    },
+    {
+      "file": "feature_overlap_world.py",
+      "exists": true,
+      "matches_original_freeze": true
+    },
+    {
+      "file": "federated_learning.py",
+      "exists": true,
+      "matches_original_freeze": true
+    },
+    {
+      "file": "historical_pilot_recycling_20261208.py",
+      "exists": true,
+      "matches_original_freeze": true
+    },
+    {
+      "file": "incident_world.py",
+      "exists": true,
+      "matches_original_freeze": true
+    },
+    {
+      "file": "paired_control_variates.py",
+      "exists": true,
+      "matches_original_freeze": true
+    },
+    {
+      "file": "paired_gradient_replay.py",
+      "exists": true,
+      "matches_original_freeze": true
+    },
+    {
+      "file": "pilot_recycling_replay.py",
+      "exists": true,
+      "matches_original_freeze": true
+    },
+    {
+      "file": "pilot_recycling_stable_replay.py",
+      "exists": true,
+      "matches_original_freeze": true
+    },
+    {
+      "file": "pilot_residual_controller.py",
+      "exists": true,
+      "matches_original_freeze": true
+    },
+    {
+      "file": "ppssl_safe_step_replay.py",
+      "exists": true,
+      "matches_original_freeze": true
+    },
+    {
+      "file": "run_historical_confirmation_20261208.py",
+      "exists": true,
+      "matches_original_freeze": true
+    },
+    {
+      "file": "run_historical_recycling_20261208.py",
+      "exists": true,
+      "matches_original_freeze": true
+    },
+    {
+      "file": "run_pilot_recycling_development.py",
+      "exists": true,
+      "matches_original_freeze": true
+    },
+    {
+      "file": "stochastic_calibration.py",
+      "exists": true,
+      "matches_original_freeze": true
+    },
+    {
+      "file": "stochastic_evidence.py",
+      "exists": true,
+      "matches_original_freeze": true
+    },
+    {
+      "file": "stochastic_moments.py",
+      "exists": true,
+      "matches_original_freeze": true
+    },
+    {
+      "file": "task_quotient_information.py",
+      "exists": true,
+      "matches_original_freeze": true
+    }
+  ],
+  "all_match": true
+}

@@ -1,0 +1,18 @@
+\subsection{A valid sampled-prediction step for the paid PP-SSL control}
+\label{app:ppssl-safe-step}
+
+The stronger PP-SSL replay retains the purchased pilot, labeled and teacher-only banks and the original online power update~\cite{shoham2025ppssl}. Only its constant model step changes. Write $A_i,L_i,U_i$ for these banks and $\alpha_i=1-|A_i|/N_i$. For a frozen power $\lambda\in[0,1]$, the model-dependent prediction term is the exact pilot term plus $\alpha_i$ times the convex combination of the labeled and teacher-only empirical prediction terms. The trusted and predicted labels enter only the affine part of the objective. Thus define
+\begin{align*}
+ G_0&=\sum_i p_i\left(\frac1{N_i}\sum_{j\in A_i}x_{ij}x_{ij}^{\mathsf T}
+                    +\frac{\alpha_i}{|L_i|}\sum_{j\in L_i}x_{ij}x_{ij}^{\mathsf T}\right),\\
+ G_1&=\sum_i p_i\left(\frac1{N_i}\sum_{j\in A_i}x_{ij}x_{ij}^{\mathsf T}
+                    +\frac{\alpha_i}{|U_i|}\sum_{j\in U_i}x_{ij}x_{ij}^{\mathsf T}\right).
+\end{align*}
+For a client with a trusted-label-only fallback, its labeled-bank term replaces the teacher-only term in $G_1$. The softmax class covariance has operator norm at most $1/2$, and the maximum eigenvalue is convex. Consequently a single bound valid at every frozen power is
+\[
+ L_{\rm PP}=\tfrac12\max\{\lambda_{\max}(G_0),\lambda_{\max}(G_1)\},
+ \qquad \eta_{\rm PP}=1/L_{\rm PP}.
+\]
+This bound uses public features and the actual paid sample indices. It does not use hidden labels or select a step after observing clean prediction loss. It supplies a model-step justification for each fixed-power convex surrogate, not a convergence theorem for the changing-power, reused-bank procedure. The original sampled-prediction, common-public-step control and the exact-public-prediction adaptation are retained as separate comparisons.
+
+The replay's resource ledger preserves the original acquisition tariff and computation time and adds measured bank reconstruction and training. Its logical setup payload includes two full $d\times d$ float64 Gram matrices per client and one scalar step reply, $8(2Id^2+I)$ bytes. Per-round payload remains the declared two gradient components per client and common model vector. These are modeled communication payloads, not measurements from a deployed network. The paired empirical-gold control uses all of its own affordable trusted labels and matches the prediction and label terms on those same cases; it is not restricted to the smaller PP-SSL labeled bank.

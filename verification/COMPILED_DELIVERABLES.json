@@ -1,0 +1,22 @@
+[
+  {
+    "file": "Khan_Certified_Evidence_Major_Revision_20261208.pdf",
+    "bytes": 252247,
+    "sha256": "88d458e66ab19daeb6b43235b23b0b0a9e141b2716b8f1f85cb3e9506d22598d"
+  },
+  {
+    "file": "Khan_Certified_Evidence_Technical_Supplement_20261208.pdf",
+    "bytes": 422440,
+    "sha256": "288048eb905598f60f9f0f1f0685ae1fdfd6dfa2827f32a4ab581f59424b9716"
+  },
+  {
+    "file": "Khan_Certified_Evidence_Major_Revision_Source_20261208.zip",
+    "bytes": 230330,
+    "sha256": "a734621eb2ae798f6eb9eab6c3deaafa8bdc0486b23b8472966148fcd6af0aeb"
+  },
+  {
+    "file": "Response_to_Major_Review_20261208.md",
+    "bytes": 17792,
+    "sha256": "f80e23d85648a49cd6118ca0c61116091b498c3f54b2ca78ae1a23171acbd826"
+  }
+]

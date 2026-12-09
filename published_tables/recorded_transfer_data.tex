@@ -1,0 +1,28 @@
+\begin{table}[t]
+\centering
+\caption{Frozen recorded-transfer data and access contracts. Counts precede
+acquisition. Each dataset contributes both public views and both native
+ontologies, giving 16 primary tasks. Public dimensions exclude the appended
+bias; private dimensions describe the available payload, not the number of
+fields necessarily purchased (br./srv. denotes broad/service). RE1's broad recipes require no additional
+private payload. $B$ is the common acquisition maximum; the primary
+candidate receives $B-40$ and every gold/PP-SSL reference receives $B$.}
+\label{tab:recorded-transfer-data}
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Dataset & \shortstack{Cases\\train/test}
+& \shortstack{Groups\\train/test}
+& \shortstack{Classes\\fine/coarse}
+& \shortstack{Public $d$\\br./srv.}
+& \shortstack{Private $d$\\br./srv.}
+& $B$ \\
+\midrule
+RCAEval RE1 & 225/150 & 45/30 & 5/2 & 32/16 & ---/16 & 3,600 \\
+OpenRCA Bank & 62/56 & 25/22 & 8/3 & 32/32 & 8/20 & 960 \\
+OpenRCA Market & 49/43 & 45/40 & 15/3 & 32/32 & 8/20 & 760 \\
+OpenRCA Telecom & 24/27 & 11/10 & 5/3 & 32/32 & 8/20 & 360 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,59 @@
+\subsection{Reusing the initial calibration sample}
+\label{sec:pilot-recycling}
+The initial uniform calibration sample also contains supervised training
+information. We use a deterministic mixture to retain this information in the
+paired-gradient estimator. Let $g_i(W)$ be client $i$'s original finite-pool
+gradient, and let $P_i(W)$ be the ordinary gradient mean on its initial uniform
+sample of $m_i$ trusted labels. Write $G_i(W)$ for the calibrated paired-bank
+gradient. For the paid history $\mathcal F$ preceding production, define its
+remaining conditional correction bias by
+\[
+ \mathbb E[G_i(W)\mid\mathcal F]=g_i(W)+b_i(W,\mathcal F).
+\]
+For a coefficient $\gamma_i\in[0,1]$ fixed from public quantities before these
+labels are observed, the revised estimator is
+\begin{equation}
+ G_i^{\gamma}(W)=\gamma_iP_i(W)+(1-\gamma_i)G_i(W).
+ \label{eq:pilot-gradient-mixture}
+\end{equation}
+Uniform sampling gives $\mathbb E[P_i(W)]=g_i(W)$ for fixed $W$. Therefore
+\begin{equation}
+ \mathbb E\!\left[\sum_i p_iG_i^{\gamma}(W)\right]-\nabla F_C(W)
+ =\sum_i p_i(1-\gamma_i)\mathbb E[b_i(W,\mathcal F)].
+ \label{eq:pilot-mixture-bias}
+\end{equation}
+Conditionally on the pilot, the additional term is
+$\gamma_i\{P_i(W)-g_i(W)\}$. Thus Eq.~\eqref{eq:pilot-mixture-bias} is an
+unconditional fixed-model identity. It supplies neither the original
+persistent-moment certificate nor an unbiased-update statement at iterates
+trained on the reused bank. The pilot and original estimator errors need not
+be orthogonal when $b_i$ depends on the pilot. Its variance and prediction
+quality are consequently evaluated empirically.
+
+The coefficient library is fixed using the acquisition cap $a_i$ and its
+nominal trusted-label count $n_i^\star=\lfloor a_iN_i\rfloor$:
+\[
+ \gamma_i=\operatorname{clip}_{[0,1]}\!\left(
+ k\frac{m_i(N_i-n_i^\star)}{(N_i-m_i)n_i^\star}\right),
+ \qquad k\in\{0,\tfrac12,1,\tfrac32,2\}.
+\]
+The count is a public reference, not the realized stopping count. Only the
+original uniform pilot enters $P_i$; subsequently selected anchors retain
+their role in $G_i$. Every purchased label remains available in the bank.
+The exact conditional known-label decomposition belongs to $G_i$, whereas
+the mixture has the fixed-population expectation qualification above.
+
+The mixture retains nonnegative prediction weights summing to each original
+$p_i$. Its fixed surrogate has a positive semidefinite softmax Hessian bounded
+by one half of the largest eigenvalue of its weighted feature Gram matrix.
+We use the reciprocal of that bound and select the finite training checkpoint
+on development worlds. Signed affine target terms need not produce a surrogate
+with a finite minimizer.
+
+The matched PP-SSL control receives the same public coefficient library using
+its own paid pilot size. Both endpoint Grams include its pilot mixture. Its
+online power derivative uses the correspondingly scaled proxy-gradient
+difference, preserving the chain rule. Gamma zero recovers the unchanged
+PP-SSL implementation. Gold training uses the same sampled-Gram step rule.
+All calibration, reconstruction, curvature, training, serialization and
+logical payload costs are included in each deployed policy's resource record.

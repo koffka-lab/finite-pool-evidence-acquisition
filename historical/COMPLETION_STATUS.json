@@ -1,0 +1,51 @@
+{
+  "certified": {
+    "failed_branch_channel_exclusions": 3,
+    "failed_requests": 1103,
+    "failure_allowance_scope": "0.05 for each fixed policy/task/radius trajectory across two epochs; not entire comparison grid",
+    "fresh_estimates": 1553,
+    "protocol_sha256": "a4d17300260f63955b84e265b0e253db91152b6382747d3e3f843f8a9bb4b151",
+    "requests": 3456,
+    "retained_returns": 800,
+    "returned_certificate_misses": 0,
+    "worlds": 32
+  },
+  "joint_prediction": {
+    "additional_worlds": 80,
+    "changed_reference_recipes": 7,
+    "configuration_sha256": "2f63d8025d59c00f3470fdcd4b05c8c1ad929ffbaf6f381ac13a50958113faa7",
+    "development_scores": 63360,
+    "primary_executions": 1920,
+    "primary_family_size": 32,
+    "primary_favorable_intervals": 32,
+    "same_bank_continuations": 640,
+    "separate_mixture_family_size": 8,
+    "separate_mixture_favorable_intervals": 8
+  },
+  "main_pages": 35,
+  "new_experiments_complete": true,
+  "original_sources_preserved": 93,
+  "recorded_mechanism": {
+    "independent_new_test_incidents": 0,
+    "ontology_panel_gains_over_average_rotation": 9,
+    "ontology_panel_losses_over_average_rotation": 3,
+    "paid_bank_jobs": 36,
+    "post_evaluation": true,
+    "randomized_menus": 3,
+    "realized_rotations": 216
+  },
+  "requested_major_changes_implemented": true,
+  "revision_date": "2026-12-08",
+  "submission_or_publication_performed": false,
+  "supplement_pages": 61,
+  "validation": {
+    "byte_identical_output_checks": 49,
+    "certified_scientific_members_exactly_restored": 38,
+    "clean_source_build_passed": true,
+    "exact_direction_file_restorations": 268,
+    "fresh_moment_max_reconstruction_residual": 0.0,
+    "historical_workspace_access_blocked_during_replay": true,
+    "portable_replay_all_four_studies": true,
+    "projected_certified_trace_audit_passed": true
+  }
+}

@@ -1,0 +1,23 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Fine-task staged drift: all means use 20 paired worlds. Tariff is the percentage of trusted-census price; computation time includes controller overhead. Paired uncertainty is reported in the text and supplementary tables.}
+\label{tab:staged-drift}
+\begin{tabular}{llrrr}
+\hline
+Change & Policy & Clean CE & Tariff (\%) & Compute (s) \\
+\hline
+Permutation & Certificate gate & 0.43864 & 5.822 & 0.4125 \\
+Permutation & Current calibration & 0.43649 & 9.993 & 0.6216 \\
+Permutation & Fixed protocol & 0.45301 & 9.912 & 0.2187 \\
+Permutation & Gold prefix & 0.44114 & 9.961 & 0.1036 \\
+Permutation & Frozen decoder & 1.52691 & 9.985 & 0.3337 \\
+\hline
+Noise & Certificate gate & 0.43781 & 5.821 & 0.4128 \\
+Noise & Current calibration & 0.43644 & 9.994 & 0.6139 \\
+Noise & Fixed protocol & 0.45301 & 9.912 & 0.2208 \\
+Noise & Gold prefix & 0.44114 & 9.961 & 0.1034 \\
+Noise & Frozen decoder & 0.47556 & 9.985 & 0.3340 \\
+\hline
+\end{tabular}
+\end{table}

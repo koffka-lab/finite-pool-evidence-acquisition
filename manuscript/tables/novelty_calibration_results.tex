@@ -1,0 +1,17 @@
+\begin{table}[t]
+\centering\scriptsize\setlength{\tabcolsep}{3pt}
+\caption{All matched stopping-rule confirmation outcomes on 64 new worlds per cell. A/F denote adaptive/fixed-budget calibration. Costs are mean actual paid tariff as a percentage of census, including failed requests. The final column is fixed minus adaptive tariff among the $n_{\cap}$ jointly successful worlds, in census percentage points, with approximate simultaneous 95\% bootstrap intervals for the five estimable contrasts in the prespecified six-cell family. Fine at radius 0.05 has only three joint successes and no reported interval. A cheaper failed request is not a saving.}
+\label{tab:calibration-stopping-confirmation}
+\begin{tabular}{@{}lrrrrl@{}}
+\toprule
+Task & $\varepsilon$ & Returns A/F & Cost A/F (\%) & $n_{\cap}$ & Conditional difference [95\%] \\
+\midrule
+Coarse & 0.05 & 24/16 & 7.168/4.546 & 16 & 0.055 [0.049, 0.062] \\
+Coarse & 0.10 & 64/64 & 9.866/9.957 & 64 & 0.091 [0.089, 0.094] \\
+Coarse & 0.20 & 64/64 & 1.052/1.144 & 64 & 0.093 [0.090, 0.095] \\
+Fine & 0.05 & 3/9 & 1.357/3.502 & 3 & -1.756 -- \\
+Fine & 0.10 & 64/64 & 12.390/12.572 & 64 & 0.183 [0.170, 0.196] \\
+Fine & 0.20 & 64/64 & 4.759/4.945 & 64 & 0.186 [0.172, 0.200] \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,75 @@
+\subsection{Independent evaluation of calibration-sample reuse}
+\label{sec:confirmation-design}
+The main prediction evaluation uses the paired-gradient variant with the
+initial-calibration mixture in Section~\ref{sec:pilot-recycling}. Its channel
+dictionary has three replacement-probability profiles, ordered as the family
+report and three full reports:
+$(0.10,0.10,0.08,0.03)$, $(0.55,0.55,0.20,0.08)$ and
+$(0.65,0.65,0.20,0.08)$. Combining each profile with six supplied semantic
+permutations gives 18 local hypotheses. The actual hypothesis is sampled
+uniformly from these possibilities, independently across clients and
+independently of the feature-generating stream, and is hidden from every
+evaluated policy.
+The family report's reliability is therefore learned as part of the task.
+
+Eight conditions combine Gaussian feature SDs $0.30$ and $0.50$, coarse and
+fine ontologies, and reference acquisition caps of $5\%$ and $10\%$ of the
+complete trusted-label census. Candidate caps are fixed at $4.9\%$ and
+$9.9\%$, respectively. Within a world, the two feature regimes share labels,
+centers, Gaussian innovations, channel hypotheses and prices; only $\sigma$
+in Eq.~\eqref{eq:synthetic-feature-generator} changes. Prediction-time features and client
+weights are identical across methods within a task. The two regimes are
+paired conditions, not independent replications.
+
+Selection uses eight development worlds, numbered 7101--7108. The candidate
+library includes an adaptive policy and a committed calibrated source for
+each condition. All candidates purchase 16 uniform pilot labels per client,
+fit the auxiliary head for 150 updates, and use a maximum audit count of 64
+and an audit-budget share of $0.20$. The previously developed reference
+library includes efficient empirical-gold training and PP-SSL with all four
+sources, pilot sizes 8 and 16 and unlabelled-to-labelled ratios 1 and 4,
+together with its pilot-4, ratio-2 endpoints. The selected reference recipe
+is then given the same five public pilot-mixture multipliers as the candidate.
+Thus source, pilot and sampling-ratio selection precede mixture tuning;
+the comparison concerns this specified two-stage selected reference.
+Every family uses the checkpoint grid
+$1,2,5,10,20,40,75,150,300,600,1200$ and its stated Gram-based step.
+The final development comparison contains 256 independently acquired banks,
+1,024 trajectories and 11,264 saved checkpoints. Selection minimizes mean
+development cross-entropy, with complete computation, update count and the
+recipe identifier as tie-breaks. All alternatives finish before selection.
+The procedure selects a complete policy for each declared condition; it does
+not fit a gate using held-out outcomes.
+
+Table~\ref{tab:synthetic-frozen-settings} gives the resulting lookup. All
+selected candidates use the shared reliability dictionary. The coarse
+policies select a production source adaptively; the fine policies use the
+listed committed source. Their benefits are attributed to the complete
+selected policy. In particular, a committed policy's result does not isolate
+an effect of adaptive source choice. The selected PP-SSL recipe uses the
+family source, four pilot labels per client and an unlabelled-to-labelled
+ratio of two in every condition; its online power and pilot-mixture
+derivatives retain their corresponding scaling.
+
+\input{supplement_sections/tables/synthetic_selected_design_table}
+
+Eighty new worlds, numbered 7801--7880, are generated only after the recipes,
+source hashes, resource conversion and analysis are fixed. The evaluation
+contains $80\times8\times3=1,920$ complete policy executions. Its size is fixed
+in advance, with no outcome-dependent extension or stopping. The primary
+resource scenario is $J=c+10u+10^{-6}b$, where $c$ is the paid acquisition
+tariff, $u$ is complete computation in seconds and $b$ is the declared logical
+payload in bytes. The price sensitivity retains all combinations
+$\eta_u\in\{0,1,10,100,1000\}$ and
+$\eta_b\in\{0,10^{-6},10^{-4}\}$ in $c+\eta_uu+\eta_bb$.
+
+The primary uncertainty family consists of 16 candidate-minus-reference
+loss contrasts and their 16 primary-cost contrasts. A paired bootstrap uses
+20,000 common whole-world resamples for every coordinate. The critical value
+is the 95th percentile of the maximum absolute centered bootstrap mean
+divided by its original between-world standard error. A constant coordinate
+is flagged separately. These are approximate simultaneous intervals. The
+claim of lower loss and primary cost across all eight conditions requires
+every relevant upper bound to be below zero. Sensitivity scenarios and
+secondary prediction metrics are retained as descriptive results and do not
+replace the prespecified primary comparison.

@@ -1,0 +1,54 @@
+\subsection{Independent prediction resources and price sensitivity}
+\label{sec:novelty-prediction-resources}
+Table~\ref{tab:novelty-prediction-components} reports the raw components of the new eighty-world comparison. Tariffs count purchased labels and reports. Method time and logical payload are measured separately. The scenario $J=c+10u+10^{-6}b$ converts them into a common assigned unit; it is not a statement that every component decreases.
+\begin{table}[t]
+\centering\scriptsize\setlength{\tabcolsep}{3pt}
+\caption{Complete mean component resources for the independent prediction comparison. Logical MB uses $10^6$ bytes. Method time excludes the common evaluator; all original recorded costs are preserved.}
+\label{tab:novelty-prediction-components}
+\begin{tabular}{llrrrr}
+\toprule
+Condition & Policy & Tariff & Method seconds & Logical MB & Assigned $J$\\
+\midrule
+0.3/C/5\% & Candidate & 18891.04 & 1.1421 & 3.979 & 18906.44\\
+0.3/C/5\% & Gold & 20444.50 & 0.0297 & 0.763 & 20445.56\\
+0.3/C/5\% & Joint PP-SSL & 20521.53 & 0.0328 & 1.510 & 20523.37\\
+0.3/C/10\% & Candidate & 32313.93 & 0.7623 & 3.849 & 32325.40\\
+0.3/C/10\% & Gold & 40889.00 & 0.0367 & 1.458 & 40890.83\\
+0.3/C/10\% & Joint PP-SSL & 41046.50 & 0.0601 & 2.837 & 41049.94\\
+0.3/F/5\% & Candidate & 20052.16 & 0.4999 & 21.359 & 20078.52\\
+0.3/F/5\% & Gold & 20444.50 & 0.0441 & 8.366 & 20453.31\\
+0.3/F/5\% & Joint PP-SSL & 20521.65 & 0.1848 & 31.535 & 20555.03\\
+0.3/F/10\% & Candidate & 40573.63 & 0.6288 & 21.396 & 40601.31\\
+0.3/F/10\% & Gold & 40889.00 & 0.0833 & 16.665 & 40906.50\\
+0.3/F/10\% & Joint PP-SSL & 41046.50 & 0.2326 & 31.566 & 41080.39\\
+0.5/C/5\% & Candidate & 18892.95 & 1.1344 & 2.789 & 18907.08\\
+0.5/C/5\% & Gold & 20444.50 & 0.0258 & 0.256 & 20445.02\\
+0.5/C/5\% & Joint PP-SSL & 20521.65 & 0.0170 & 0.543 & 20522.36\\
+0.5/C/10\% & Candidate & 32205.01 & 1.0327 & 2.944 & 32218.28\\
+0.5/C/10\% & Gold & 40889.00 & 0.0270 & 0.260 & 40889.53\\
+0.5/C/10\% & Joint PP-SSL & 41046.27 & 0.0267 & 0.910 & 41047.45\\
+0.5/F/5\% & Candidate & 20072.93 & 0.5532 & 6.795 & 20085.26\\
+0.5/F/5\% & Gold & 20444.50 & 0.0304 & 1.178 & 20445.98\\
+0.5/F/5\% & Joint PP-SSL & 20521.53 & 0.0248 & 2.299 & 20524.08\\
+0.5/F/10\% & Candidate & 40506.57 & 0.6634 & 7.002 & 40520.21\\
+0.5/F/10\% & Gold & 40889.00 & 0.0354 & 2.150 & 40891.51\\
+0.5/F/10\% & Joint PP-SSL & 41038.56 & 0.0399 & 4.154 & 41043.11\\
+\bottomrule
+\end{tabular}
+\end{table}
+\begin{table}[t]
+\centering\small
+\caption{Number of the sixteen reference comparisons with lower mean assigned resource cost for the candidate as the time and byte prices vary. All underlying cell-level differences remain in the saved CSV. These are descriptive price scenarios, not additional statistical tests.}
+\label{tab:novelty-prediction-prices}
+\begin{tabular}{rrrr}
+\toprule
+Time price & Byte price 0 & Byte price $10^{-6}$ & Byte price $10^{-4}$\\
+\midrule
+0 & 16/16 & 16/16 & 11/16\\
+1 & 16/16 & 16/16 & 11/16\\
+10 & 16/16 & 16/16 & 11/16\\
+100 & 16/16 & 16/16 & 11/16\\
+1000 & 10/16 & 10/16 & 10/16\\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,290 @@
+[
+  {
+    "complete_cpu_seconds": 30.954030164,
+    "complete_wall_seconds": 31.908001691001118,
+    "rows": 108,
+    "seed": 920260901,
+    "setup_cpu_seconds": 0.042830332,
+    "world_record_bytes": 2145494,
+    "world_record_sha256": "1b5f96ff8c2de23849204833cc4d62a7858c6994e7c46625dd9376a9750272dc"
+  },
+  {
+    "complete_cpu_seconds": 31.069217698,
+    "complete_wall_seconds": 32.07278552599746,
+    "rows": 108,
+    "seed": 920260902,
+    "setup_cpu_seconds": 0.050508054,
+    "world_record_bytes": 2283502,
+    "world_record_sha256": "a5e4f1632ac23ce914b4baff0d7c5e93b3d9a49830edbd6ea2ee53e97019abf8"
+  },
+  {
+    "complete_cpu_seconds": 32.061026378,
+    "complete_wall_seconds": 32.3397708420016,
+    "rows": 108,
+    "seed": 920260903,
+    "setup_cpu_seconds": 0.033737239000000585,
+    "world_record_bytes": 2339607,
+    "world_record_sha256": "bdc93abe15af6ce661d7e7a991e7afa5caafd942783936079329df8b330d774b"
+  },
+  {
+    "complete_cpu_seconds": 33.506046472,
+    "complete_wall_seconds": 33.785130408999976,
+    "rows": 108,
+    "seed": 920260904,
+    "setup_cpu_seconds": 0.03475519900000279,
+    "world_record_bytes": 2382298,
+    "world_record_sha256": "60dc319eeb81ab83770ae17190e661b943cc215e3994bb7658df628f75fb38ef"
+  },
+  {
+    "complete_cpu_seconds": 33.874199237999996,
+    "complete_wall_seconds": 33.87850439599424,
+    "rows": 108,
+    "seed": 920260905,
+    "setup_cpu_seconds": 0.035126783999999134,
+    "world_record_bytes": 2433316,
+    "world_record_sha256": "e39917d5d79e011f32ef00a06376a5c34b69b0757a0c2c63a4fb69f050857cd3"
+  },
+  {
+    "complete_cpu_seconds": 31.383459692999992,
+    "complete_wall_seconds": 31.502780092996545,
+    "rows": 108,
+    "seed": 920260906,
+    "setup_cpu_seconds": 0.03405726699999434,
+    "world_record_bytes": 2267144,
+    "world_record_sha256": "9e7cc63c99c4708ffbfcef5bcfa222996bcaf8d17a8c95ffc1f6b1a665f9e889"
+  },
+  {
+    "complete_cpu_seconds": 31.869980112999997,
+    "complete_wall_seconds": 31.887300242000492,
+    "rows": 108,
+    "seed": 920260907,
+    "setup_cpu_seconds": 0.03375156100000254,
+    "world_record_bytes": 2244930,
+    "world_record_sha256": "6cddfd8eb6e2415d61299d06a4d1f41d942319fd2609cb3ba7a276b4edae50ec"
+  },
+  {
+    "complete_cpu_seconds": 33.60157025299999,
+    "complete_wall_seconds": 33.61573199299892,
+    "rows": 108,
+    "seed": 920260908,
+    "setup_cpu_seconds": 0.033296311000000856,
+    "world_record_bytes": 2364181,
+    "world_record_sha256": "bfd2e9a76bf827208db77184d083f3ecd497aebedb15190d2ca647acf5d342fa"
+  },
+  {
+    "complete_cpu_seconds": 34.11020877200001,
+    "complete_wall_seconds": 34.1125337850026,
+    "rows": 108,
+    "seed": 920260909,
+    "setup_cpu_seconds": 0.03431656400000804,
+    "world_record_bytes": 2144135,
+    "world_record_sha256": "a7db5a448b593183c5eaa50693423b15fc71947ff21f7a1566dddab71271bf03"
+  },
+  {
+    "complete_cpu_seconds": 34.967653393000006,
+    "complete_wall_seconds": 35.09091038900078,
+    "rows": 108,
+    "seed": 920260910,
+    "setup_cpu_seconds": 0.034167671999995264,
+    "world_record_bytes": 2434458,
+    "world_record_sha256": "fd9468140c266fa2397c450a6f5e76521292c19473c189998200574057936947"
+  },
+  {
+    "complete_cpu_seconds": 32.172045569000005,
+    "complete_wall_seconds": 32.173767114996735,
+    "rows": 108,
+    "seed": 920260911,
+    "setup_cpu_seconds": 0.05159239200000343,
+    "world_record_bytes": 2268006,
+    "world_record_sha256": "06266d0a4f3b2bbd35c5ba7f5e41cb862577d61913f4c7f3d824801d2a65d63d"
+  },
+  {
+    "complete_cpu_seconds": 32.39671848099999,
+    "complete_wall_seconds": 32.42053346600005,
+    "rows": 108,
+    "seed": 920260912,
+    "setup_cpu_seconds": 0.05375885000000835,
+    "world_record_bytes": 2264802,
+    "world_record_sha256": "dddaee2f0624df580c17dcb628d74205289552145e614b46b7d6edb88aa6c7ee"
+  },
+  {
+    "complete_cpu_seconds": 33.403330356,
+    "complete_wall_seconds": 33.40552976100298,
+    "rows": 108,
+    "seed": 920260913,
+    "setup_cpu_seconds": 0.03422740100000965,
+    "world_record_bytes": 2527787,
+    "world_record_sha256": "0aa2209ef59d616c55afb1025f6a71e202b04bc11fece7e8b35aeb7b4c82af2a"
+  },
+  {
+    "complete_cpu_seconds": 31.731299826000026,
+    "complete_wall_seconds": 31.829146729003696,
+    "rows": 108,
+    "seed": 920260914,
+    "setup_cpu_seconds": 0.03371763000001238,
+    "world_record_bytes": 2259608,
+    "world_record_sha256": "c53145630a6ff970ebf511e7cb5c6fc8f3e50f5a0a112ea4973433d35db57c01"
+  },
+  {
+    "complete_cpu_seconds": 31.98628175500002,
+    "complete_wall_seconds": 31.987929343005817,
+    "rows": 108,
+    "seed": 920260915,
+    "setup_cpu_seconds": 0.03359570800000711,
+    "world_record_bytes": 2294014,
+    "world_record_sha256": "d0915a545a7a11eb3877e15477977a715584f78f99e2bc3cb96f0019ccf6a3fb"
+  },
+  {
+    "complete_cpu_seconds": 33.533927758999965,
+    "complete_wall_seconds": 33.64025481900171,
+    "rows": 108,
+    "seed": 920260916,
+    "setup_cpu_seconds": 0.0359878090000052,
+    "world_record_bytes": 2420405,
+    "world_record_sha256": "aef5f017cbdb36802a9b3ffaa7b0ae4a7c44f02fc40003c161e1abec18dac9b5"
+  },
+  {
+    "complete_cpu_seconds": 30.994217522999975,
+    "complete_wall_seconds": 30.996291825998924,
+    "rows": 108,
+    "seed": 920260917,
+    "setup_cpu_seconds": 0.03446933199995783,
+    "world_record_bytes": 2254195,
+    "world_record_sha256": "aa201bd87fdd5e2cc765a8dd6fcf08afc81885f2ea3eabf0fa52f84ae62114eb"
+  },
+  {
+    "complete_cpu_seconds": 32.776034138,
+    "complete_wall_seconds": 32.901163012000325,
+    "rows": 108,
+    "seed": 920260918,
+    "setup_cpu_seconds": 0.04589504199998373,
+    "world_record_bytes": 2369401,
+    "world_record_sha256": "0ff0911d79819b6b2104293f126b2a24071d9fd9caff5b3859439cdc3994d314"
+  },
+  {
+    "complete_cpu_seconds": 33.41034921700003,
+    "complete_wall_seconds": 33.412082151000504,
+    "rows": 108,
+    "seed": 920260919,
+    "setup_cpu_seconds": 0.033728656999983286,
+    "world_record_bytes": 2421362,
+    "world_record_sha256": "1d2b801ff652868d7c15970a00a0ace5b4924e199daf0912b3a43e593c44d983"
+  },
+  {
+    "complete_cpu_seconds": 33.90881111799996,
+    "complete_wall_seconds": 34.0368503849968,
+    "rows": 108,
+    "seed": 920260920,
+    "setup_cpu_seconds": 0.03353680999998687,
+    "world_record_bytes": 2245152,
+    "world_record_sha256": "580c107485a6f6c2e81c57d1a9d9ab770e15444ff1f824eeda75fb2f0abd4683"
+  },
+  {
+    "complete_cpu_seconds": 34.07803294399997,
+    "complete_wall_seconds": 34.081689202001144,
+    "rows": 108,
+    "seed": 920260921,
+    "setup_cpu_seconds": 0.0509749699999702,
+    "world_record_bytes": 2385295,
+    "world_record_sha256": "9d9e67af06f535a477458781bcf7a9a83a90d28c20082d09ee976024c79d2f2c"
+  },
+  {
+    "complete_cpu_seconds": 32.03348060899998,
+    "complete_wall_seconds": 32.22161742499884,
+    "rows": 108,
+    "seed": 920260922,
+    "setup_cpu_seconds": 0.03333156499996903,
+    "world_record_bytes": 2394440,
+    "world_record_sha256": "8c90c3d00db57b7bd7098b119c3719a0d6b5ee8cfb9a59e2755e6af9493a7f78"
+  },
+  {
+    "complete_cpu_seconds": 32.28370293099999,
+    "complete_wall_seconds": 32.342021032003686,
+    "rows": 108,
+    "seed": 920260923,
+    "setup_cpu_seconds": 0.03405128800000057,
+    "world_record_bytes": 2348647,
+    "world_record_sha256": "2761eaef2bec0c42a96ce058b538d086a66b2e36e76c0e6de9293cc5203255ce"
+  },
+  {
+    "complete_cpu_seconds": 30.690172964,
+    "complete_wall_seconds": 30.744909735003603,
+    "rows": 108,
+    "seed": 920260924,
+    "setup_cpu_seconds": 0.03410856400000739,
+    "world_record_bytes": 2252756,
+    "world_record_sha256": "29a0f08726794d71d7d4dc64d7ed56a305eee721db55197b6b9a58b72b5dc83f"
+  },
+  {
+    "complete_cpu_seconds": 32.32237302799996,
+    "complete_wall_seconds": 32.39218624899513,
+    "rows": 108,
+    "seed": 920260925,
+    "setup_cpu_seconds": 0.03392644199999495,
+    "world_record_bytes": 2303890,
+    "world_record_sha256": "961ca01812e58fa0b3ac669d2fc42c3ed727fc945e8a38d87078ec9042316c05"
+  },
+  {
+    "complete_cpu_seconds": 33.878591788999984,
+    "complete_wall_seconds": 34.06479959900025,
+    "rows": 108,
+    "seed": 920260926,
+    "setup_cpu_seconds": 0.033385984999995344,
+    "world_record_bytes": 2438463,
+    "world_record_sha256": "80a400b932ca07c342e9856457bec570b900211b143447087583583927669668"
+  },
+  {
+    "complete_cpu_seconds": 31.332868953000002,
+    "complete_wall_seconds": 31.356274065001344,
+    "rows": 108,
+    "seed": 920260927,
+    "setup_cpu_seconds": 0.03892402100001391,
+    "world_record_bytes": 2220015,
+    "world_record_sha256": "123093633e23b5315e9e5b79a6c1b4ae79f755aec4c45a7cc9dd25817c234cfc"
+  },
+  {
+    "complete_cpu_seconds": 30.292740128000048,
+    "complete_wall_seconds": 30.357813385002373,
+    "rows": 108,
+    "seed": 920260928,
+    "setup_cpu_seconds": 0.03361453600001596,
+    "world_record_bytes": 2229629,
+    "world_record_sha256": "0beb464a7b259ccd169aaa21f63b6e32d11a99846733b046e737eaf670e494fa"
+  },
+  {
+    "complete_cpu_seconds": 33.000832653999964,
+    "complete_wall_seconds": 33.236082849995,
+    "rows": 108,
+    "seed": 920260929,
+    "setup_cpu_seconds": 0.03389874999999165,
+    "world_record_bytes": 2288360,
+    "world_record_sha256": "dc0db44886e4d7d2615b6eeb18e08a2ae5fa301d50774bdeb8e45e2cb5086a58"
+  },
+  {
+    "complete_cpu_seconds": 31.550097461999997,
+    "complete_wall_seconds": 31.663744480996684,
+    "rows": 108,
+    "seed": 920260930,
+    "setup_cpu_seconds": 0.03446924200000012,
+    "world_record_bytes": 2270251,
+    "world_record_sha256": "f517c0c03c275bd174eac040c54123f116e183b702acb0b690190b3f6bf1bfea"
+  },
+  {
+    "complete_cpu_seconds": 30.958689169000024,
+    "complete_wall_seconds": 30.963781696002115,
+    "rows": 108,
+    "seed": 920260931,
+    "setup_cpu_seconds": 0.03365018000005193,
+    "world_record_bytes": 2269762,
+    "world_record_sha256": "6f1696e35400be074c4758eb0ca648341b612d30e3492bcf9046e5a337b7f386"
+  },
+  {
+    "complete_cpu_seconds": 31.737408888999994,
+    "complete_wall_seconds": 31.743355216000054,
+    "rows": 108,
+    "seed": 920260932,
+    "setup_cpu_seconds": 0.03326139900002545,
+    "world_record_bytes": 2271047,
+    "world_record_sha256": "ad369e075d2b21904adb0f2d3620f51a6ba92dca60158aa071657d11b9b66cfd"
+  }
+]

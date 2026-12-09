@@ -1,0 +1,21 @@
+{
+  "checks": [
+    "scientific-record and archive hashes",
+    "common feature and target hashes",
+    "complete tariff ledger",
+    "caps",
+    "frozen production tariff",
+    "failure has no production",
+    "summary/receipt agreement",
+    "fixed arm uses unchanged upstream executor bytecode"
+  ],
+  "paid_receipt_only_decision_replays": 12,
+  "paid_records_checked": 768,
+  "passed": true,
+  "replay_scope": "Both selected arms for every task/radius in the selected confirmation world; next requested action and complete terminal plans must match saved records",
+  "replay_seed": 731208201,
+  "returned_certificate_misses_recorded": 0,
+  "source_hashes_sha256": "507eac2b5457204f15a6a85e371458cf7558c4eefc767a8de852717fa7f24ed4",
+  "stage": "confirmation",
+  "worlds": 64
+}

@@ -1,0 +1,185 @@
+\begin{thebibliography}{28}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{{#1}}
+\providecommand{\urlprefix}{URL }
+\providecommand{\doi}[1]{\url{https://doi.org/#1}}
+\providecommand{\eprint}[2][]{\url{#2}}
+ \bibcommenthead
+
+\bibitem[{Angelopoulos et~al.(2023)Angelopoulos, Bates, Fannjiang, Jordan, and
+  Zrnic}]{angelopoulos2023ppi}
+Angelopoulos AN, Bates S, Fannjiang C, et~al (2023) Prediction-powered
+  inference. Science 382(6671):669--674. \doi{10.1126/science.adi6000}
+
+\bibitem[{{anon-ops}(2026)}]{openrca2opslite2026}
+{anon-ops} (2026) {OpenRCA 2.0}: Process-level {RCA} benchmark for microservice
+  systems. Hugging Face dataset card,
+  \urlprefix\url{https://huggingface.co/datasets/anon-ops/ops-lite/blob/581eba39d0bfd2d397eded6cd7cbe3303255521a/README.md},
+  ops-lite, pinned revision 581eba39d0bfd2d397eded6cd7cbe3303255521a; accessed
+  8 December 2026
+
+\bibitem[{Brawand et~al.(2026)Brawand, Leclerc, Ngo, Peterson, Vishwanath,
+  Alhussein, and Wellner}]{brawand2026ampppi}
+Brawand N, Leclerc N, Ngo A, et~al (2026) Active multiple-prediction-powered
+  inference. \doi{10.48550/arXiv.2605.08429},
+  \urlprefix\url{https://arxiv.org/abs/2605.08429v2}, version 2, revised 27
+  November 2026, {\href{https://arxiv.org/abs/2605.08429}{{arXiv:2605.08429}}}
+
+\bibitem[{Chernozhukov et~al.(2026)Chernozhukov, Li, Ni, Horta{\c c}su, and
+  Zhang}]{chernozhukov2026designbased}
+Chernozhukov V, Li J, Ni A, et~al (2026) Design-based inference with {AI}
+  predictions. \urlprefix\url{https://arxiv.org/abs/2611.39336v1}, version 1,
+  submitted 29 November 2026,
+  {\href{https://arxiv.org/abs/2611.39336}{{arXiv:2611.39336}}}
+
+\bibitem[{Cowen-Breen et~al.(2026)Cowen-Breen, Agarwal, Bates, Cohen,
+  Eisenstein, Globerson, and Fisch}]{cowenbreen2026multipppi}
+Cowen-Breen C, Agarwal A, Bates S, et~al (2026) Multiple-prediction-powered
+  inference. In: International Conference on Learning Representations,
+  \urlprefix\url{https://proceedings.iclr.cc/paper_files/paper/2026/hash/d79ead018586772763ee1e486bd12b3a-Abstract-Conference.html}
+
+\bibitem[{Croci et~al.(2023)Croci, Willcox, and Wright}]{croci2023mlblue}
+Croci M, Willcox KE, Wright SJ (2023) Multi-output multilevel best linear
+  unbiased estimators via semidefinite programming. Computer Methods in Applied
+  Mechanics and Engineering 413:116130. \doi{10.1016/j.cma.2023.116130},
+  \urlprefix\url{https://arxiv.org/abs/2301.07831}
+
+\bibitem[{Donoho and Liu(1991)}]{noveltyDonohoLiu1991}
+Donoho DL, Liu RC (1991) Geometrizing rates of convergence, {II}. The Annals of
+  Statistics 19(2):633--667. \doi{10.1214/aos/1176348114},
+  \urlprefix\url{https://web.stanford.edu/dept/statistics/cgi-bin/donoho/wp-content/uploads/2018/08/GeoII.pdf}
+
+\bibitem[{Fang et~al.(2026)Fang, Yang, Shang, Lu, Xu, Wang, Zhang, Zhang, Yu,
+  and He}]{fang2026openrca2}
+Fang A, Yang Y, Shang J, et~al (2026) {OpenRCA 2.0}: From outcome labels to
+  causal process supervision. arXiv preprint arXiv:260627154
+  \doi{10.48550/arXiv.2606.27154},
+  \urlprefix\url{https://arxiv.org/abs/2606.27154}
+
+\bibitem[{Feige et~al.(1994)Feige, Raghavan, Peleg, and Upfal}]{fcqFeige1994}
+Feige U, Raghavan P, Peleg D, et~al (1994) Computing with noisy information.
+  SIAM Journal on Computing 23(5):1001--1018. \doi{10.1137/S0097539791195877},
+  \urlprefix\url{https://cadmo.ethz.ch/education/lectures/HS18/SAADS/papers/computing_noisy_information.pdf}
+
+\bibitem[{Golovin et~al.(2010)Golovin, Krause, and Ray}]{fcqGolovin2010}
+Golovin D, Krause A, Ray D (2010) Near-optimal {Bayesian} active learning with
+  noisy observations. In: Advances in Neural Information Processing Systems,
+  \urlprefix\url{https://proceedings.neurips.cc/paper_files/paper/2010/hash/1e6e0a04d20f50967c64dac2d639a577-Abstract.html}
+
+\bibitem[{Howard et~al.(2021)Howard, Ramdas, McAuliffe, and
+  Sekhon}]{howard2021confidence}
+Howard SR, Ramdas A, McAuliffe J, et~al (2021) Time-uniform, nonparametric,
+  nonasymptotic confidence sequences. The Annals of Statistics
+  49(2):1055--1080. \doi{10.1214/20-AOS1991},
+  \urlprefix\url{https://arxiv.org/abs/1810.08240}
+
+\bibitem[{Javdani et~al.(2014)Javdani, Chen, Karbasi, Krause, Bagnell, and
+  Srinivasa}]{fcqJavdani2014}
+Javdani S, Chen Y, Karbasi A, et~al (2014) Near optimal {Bayesian} active
+  learning for decision making. In: Proceedings of the Seventeenth
+  International Conference on Artificial Intelligence and Statistics,
+  Proceedings of Machine Learning Research, vol~33. PMLR, pp 430--438,
+  \urlprefix\url{https://proceedings.mlr.press/v33/javdani14.html}
+
+\bibitem[{Kaufmann et~al.(2016)Kaufmann, Capp{\'e}, and
+  Garivier}]{fcqKaufmann2016}
+Kaufmann E, Capp{\'e} O, Garivier A (2016) On the complexity of best-arm
+  identification in multi-armed bandit models. Journal of Machine Learning
+  Research 17(1):1--42.
+  \urlprefix\url{https://jmlr.org/papers/v17/kaufman16a.html}
+
+\bibitem[{Koller et~al.(1994)Koller, Megiddo, and von Stengel}]{fcqKoller1994}
+Koller D, Megiddo N, von Stengel B (1994) Fast algorithms for finding
+  randomized strategies in game trees. In: Proceedings of the Twenty-Sixth
+  Annual ACM Symposium on Theory of Computing. ACM, pp 750--759,
+  \urlprefix\url{https://theory.stanford.edu/~megiddo/pdf/stoc94.pdf}
+
+\bibitem[{Liu et~al.(2023)Liu, Cheng, and Zhang}]{liu2023identifiability}
+Liu Y, Cheng H, Zhang K (2023) Identifiability of label noise transition
+  matrix. In: Proceedings of the 40th International Conference on Machine
+  Learning, pp 21475--21496,
+  \urlprefix\url{https://proceedings.mlr.press/v202/liu23g.html}
+
+\bibitem[{Luo et~al.(2024)Luo, Deng, Wen, Sun, and Li}]{luo2024fedppi}
+Luo P, Deng X, Wen Z, et~al (2024) Federated prediction-powered inference from
+  decentralized data. \doi{10.48550/arXiv.2409.01730},
+  \urlprefix\url{https://arxiv.org/abs/2409.01730v1}, version 1, submitted 3
+  September 2024, {\href{https://arxiv.org/abs/2409.01730}{{arXiv:2409.01730}}}
+
+\bibitem[{McMahan et~al.(2017)McMahan, Moore, Ramage, Hampson, and {Ag{"u}era y
+  Arcas}}]{mcmahan2017federated}
+McMahan B, Moore E, Ramage D, et~al (2017) Communication-efficient learning of
+  deep networks from decentralized data. In: Proceedings of the 20th
+  International Conference on Artificial Intelligence and Statistics, pp
+  1273--1282, \urlprefix\url{https://proceedings.mlr.press/v54/mcmahan17a.html}
+
+\bibitem[{Natarajan et~al.(2013)Natarajan, Dhillon, Ravikumar, and
+  Tewari}]{natarajan2013noisy}
+Natarajan N, Dhillon IS, Ravikumar PK, et~al (2013) Learning with noisy labels.
+  In: Advances in Neural Information Processing Systems,
+  \urlprefix\url{https://proceedings.neurips.cc/paper/2013/hash/3871bd64012152bfb53fdf04b401193f-Abstract.html}
+
+\bibitem[{Nitinawarat et~al.(2013)Nitinawarat, Atia, and
+  Veeravalli}]{nitinawarat2013controlled}
+Nitinawarat S, Atia GK, Veeravalli VV (2013) Controlled sensing for
+  multihypothesis testing. IEEE Transactions on Automatic Control
+  58(10):2451--2464. \doi{10.1109/TAC.2013.2261188},
+  \urlprefix\url{https://vvv.ece.illinois.edu/papers/journal/niti-atia-veer-tac-2013.pdf}
+
+\bibitem[{Opricovic and Tzeng(2004)}]{opricovic2004compromise}
+Opricovic S, Tzeng GH (2004) Compromise solution by {MCDM} methods: A
+  comparative analysis of {VIKOR} and {TOPSIS}. European Journal of Operational
+  Research 156(2):445--455. \doi{10.1016/S0377-2217(03)00020-1}
+
+\bibitem[{Patrini et~al.(2016)Patrini, Nielsen, Nock, and
+  Carioni}]{patrini2016factorization}
+Patrini G, Nielsen F, Nock R, et~al (2016) Loss factorization, weakly
+  supervised learning and label noise robustness. In: Proceedings of the 33rd
+  International Conference on Machine Learning, pp 708--717,
+  \urlprefix\url{https://proceedings.mlr.press/v48/patrini16.html}
+
+\bibitem[{Poupart et~al.(2015)Poupart, Malhotra, Pei, Kim, Goh, and
+  Bowling}]{fcqPoupart2015}
+Poupart P, Malhotra A, Pei P, et~al (2015) Approximate linear programming for
+  constrained partially observable {Markov} decision processes. In: Proceedings
+  of the Twenty-Ninth AAAI Conference on Artificial Intelligence. AAAI Press,
+  pp 3342--3348,
+  \urlprefix\url{https://cs.uwaterloo.ca/~ppoupart/publications/constrained-pomdps/poupart-aaai15-calp.pdf}
+
+\bibitem[{Shoham et~al.(2025)Shoham, Dorfman, Shaer, Levy, and
+  Romano}]{shoham2025ppssl}
+Shoham N, Dorfman R, Shaer S, et~al (2025) Prediction-powered semi-supervised
+  learning with online power tuning. In: Advances in Neural Information
+  Processing Systems, \doi{10.52202/085713-3632},
+  \urlprefix\url{https://proceedings.neurips.cc/paper_files/paper/2025/hash/9cc0e5d8a29b755ef6e52a3b5322feb5-Abstract-Conference.html}
+
+\bibitem[{Tatsuoka and Ferguson(2003)}]{fcqTatsuoka2003}
+Tatsuoka C, Ferguson T (2003) Sequential classification on partially ordered
+  sets. Journal of the Royal Statistical Society: Series B (Statistical
+  Methodology) 65(1):143--157. \doi{10.1111/1467-9868.00377}
+
+\bibitem[{Vayanos et~al.(2026)Vayanos, Georghiou, and
+  Yu}]{vayanos2026information}
+Vayanos P, Georghiou A, Yu H (2026) Robust optimization with decision-dependent
+  information discovery. Management Science 72(2):1509--1528.
+  \doi{10.1287/mnsc.2021.00160}, first published online 20 June 2025
+
+\bibitem[{Waudby-Smith and Ramdas(2020)}]{waudbysmith2020wor}
+Waudby-Smith I, Ramdas A (2020) Confidence sequences for sampling without
+  replacement. In: Advances in Neural Information Processing Systems,
+  \urlprefix\url{https://proceedings.neurips.cc/paper/2020/hash/e96c7de8f6390b1e6c71556e4e0a4959-Abstract.html}
+
+\bibitem[{Xu et~al.(2025)Xu, Zhang, Zhong, He, Zhang, Lin, Pei, He, Zhang, and
+  Zhang}]{xu2025openrca}
+Xu J, Zhang Q, Zhong Z, et~al (2025) {OpenRCA}: Can large language models
+  locate the root cause of software failures? In: International Conference on
+  Learning Representations,
+  \urlprefix\url{https://proceedings.iclr.cc/paper_files/paper/2025/hash/d29b8d53678015079e1d245c023e49d2-Abstract-Conference.html}
+
+\bibitem[{Zrnic and Cand{\`e}s(2024)}]{zrnic2024cross}
+Zrnic T, Cand{\`e}s EJ (2024) Cross-prediction-powered inference. Proceedings
+  of the National Academy of Sciences 121(15):e2322083121.
+  \doi{10.1073/pnas.2322083121},
+  \urlprefix\url{https://arxiv.org/abs/2309.16598}
+
+\end{thebibliography}

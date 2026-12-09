@@ -1,0 +1,13 @@
+{
+  "archive": "CERTIFIED_SCIENTIFIC_RECORDS.tar.xz",
+  "bytes": 17695184,
+  "sha256": "97909117a0526389c2b64e8a3b6e559f3c7d9bff70d6d20505763c13f828e1a7",
+  "worlds": 32,
+  "complete_scientific_projection_verified": true,
+  "all_world_readbacks_verified": true,
+  "recompression_tar_bytes_identical": true,
+  "uncompressed_tar_sha256": "204a27492c5d2c8a27e7ccf4334484508bd0ba6513d6b2f70a02c8c51dde36cd",
+  "omission": "Only per-ledger-event cpu_seconds, wall_seconds and serialized_bytes. Aggregate policy and setup CPU/wall/logical payload remain.",
+  "preserved": "Every query identity, outcome, repeated-query index, tariff, audit decision, production decision, selected certificate and moment, retained/failure outcome, and per-policy/setup resource summary.",
+  "scope": "Derived scientific-projection archive; does not restore omitted raw event microtimings. Original full raw records remain in scratch."
+}

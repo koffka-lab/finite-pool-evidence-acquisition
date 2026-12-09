@@ -1,0 +1,101 @@
+\subsection{Reusing every purchased label with current-model calibration}
+\label{sec:all-paid-current-power}
+An additional recorded-evidence variant places every purchased trusted label
+in the cross-fitting construction. Its source and local sample counts are
+fixed from the full public pools before any random sample indices are drawn.
+This ordering matters: a count based on the public records remaining after a
+random pilot need not give a uniform complete paid sample conditional on the
+count. The implemented public allocation therefore uses the original full
+pool, and a static allocation uses prespecified purchase proportions. These
+proportions do not change the objective's original client weights.
+
+Let $S_i$ be a uniform sample of $n_i$ trusted labels from client $i$'s original
+pool of $N_i$ records. Partition $S_i$ randomly into nonempty residual folds
+$R_{ik}$ of fixed sizes $r_{ik}$, and set
+$A_{ik}=S_i\setminus R_{ik}$,
+$U_{ik}=\{1,\ldots,N_i\}\setminus A_{ik}$ and
+$\pi_{ik}=r_{ik}/n_i$. Fold $k$'s auxiliary predictor is fitted only with
+labels in $(A_{ik})_i$; every residual label in $(R_{ik})_i$ is excluded across
+all clients. With $g_{ij}$ and $h_{ijk}$ defined in
+Section~\ref{sec:paired-crossfit-variant}, write the local fold estimator as
+\[
+ \widehat g_{ik}(W)=\frac1{N_i}\sum_{j\in A_{ik}}g_{ij}(W)
+ +\frac{|U_{ik}|}{N_i}\left\{
+ \overline g_{R_{ik}}(W)+\lambda_{ik}(W)
+ [\overline h_{U_{ik},k}(W)-\overline h_{R_{ik},k}(W)]\right\}.
+\]
+The aggregate is $\widehat G(W)=\sum_i p_i\sum_k\pi_{ik}\widehat g_{ik}(W)$.
+Any private view required to evaluate the full teacher term is purchased as
+a census within the same acquisition cap; a public-only teacher needs no
+private census.
+
+\begin{proposition}[Fixed-model identity and the all-paid gold endpoint]
+\label{prop:all-paid-endpoint}
+Suppose source choices, $n_i$ and $r_{ik}$ are fixed before sampling indices.
+For a fixed $W$ and one outer fold $k$, its teacher and power are fixed
+conditional on $(A_{ik})_i$, their paid labels, the complete public and
+charged-private pools, and independent fitting randomness. In particular,
+they may not depend on which remaining indices belong to $(R_{ik})_i$ or on
+their residual labels. Then
+$\mathbb E[\widehat G(W)]=\nabla F_C(W)$.
+When every power is zero, the estimator is exactly
+\[
+ \widehat G_0(W)=\sum_i\frac{p_i}{n_i}\sum_{j\in S_i}g_{ij}(W),
+\]
+including when the residual folds have unequal sizes.
+\end{proposition}
+
+\begin{proof}
+Fix one outer fold $k$ and condition on that fold's fitting sets and labels
+across clients, together with the permitted public, private and fitting
+information. Then $R_{ik}$ is uniform within $U_{ik}$, and the teacher and
+power are fixed. Its expected gold-gradient mean is the population mean on
+$U_{ik}$, while its expected teacher-gradient mean equals the corresponding
+full-pool mean. Thus each local fold estimator has expectation equal to the
+original local gradient. The nonrandom fold weights sum to one for each
+client, so iterated expectation preserves the prescribed $p_i$.
+
+For the zero-power endpoint, consider a purchased record in residual fold
+$k$. Its total coefficient in its local gradient is
+\[
+ \sum_{\ell\ne k}\frac{\pi_{i\ell}}{N_i}
+ +\frac{\pi_{ik}(N_i-n_i+r_{ik})}{N_i r_{ik}}
+ =\frac{n_i-r_{ik}}{n_iN_i}
+  +\frac{N_i-n_i+r_{ik}}{n_iN_i}
+ =\frac1{n_i}.
+\]
+An unpurchased record has zero coefficient. Summing gives the stated exact
+empirical-gold identity.
+\end{proof}
+
+The current-model power uses paid out-of-fold predictions on $A_{ik}$.
+For its $m$ local fitting records define
+$v_j(W)=(p_W(x_j)-Ce_{y_j})x_j^{\mathsf T}$ and
+$u_j(W)=(p_W(x_j)-q_j^{\rm OOF})x_j^{\mathsf T}$.
+If $S$ is their $2\times2$ empirical trace-covariance matrix, the declared
+shrinkage is $\widetilde S=(1-1/m)S+(1/m)\operatorname{diag}(S)$, and
+\[
+ \lambda_{ik}(W)=
+ \begin{cases}
+ \operatorname{clip}_{[0,1]}
+     (\widetilde S_{vu}/\widetilde S_{uu}),
+      &m\ge2\text{ and }\widetilde S_{uu}>0,\\
+ 0,&\text{otherwise}.
+ \end{cases}
+\]
+The auxiliary fits and their out-of-fold predictions are reused; current
+probabilities and covariance sums are computed during each update. The same
+power rule is available to the matched split-sample PP-SSL controls.
+
+For fixed $W$, this power is measurable with respect to the allowed fitting
+information and satisfies Proposition~\ref{prop:all-paid-endpoint}.
+During training, however, $W$ depends on the reused residual labels. The
+identity therefore supplies no unbiased conditional update claim for the
+adaptive trajectory. Moreover, varying the power with $W$ introduces
+additional derivatives: the update need not be the gradient of one fixed
+convex surrogate. The experiments use their declared finite update schedule
+and step, without a convergence theorem for this evolving-power variant.
+The exact zero-power identity concerns prediction updates; a procedure that
+has already fitted teachers or purchased private evidence still pays for
+those operations. Its resource cost is not equated with that of an efficient
+gold-only control.

@@ -1,0 +1,71 @@
+{
+  "pass": true,
+  "development_only": true,
+  "seeds": [
+    7101
+  ],
+  "configuration_sha256": "e8512ca5b553d57b6587d9ee66ab3712f0fdf06a0cd1e8004572ae4498f1603f",
+  "source_sha256": {
+    "run_joint_ppssl.py": "9498c4190eb665031ca8c0d45ff62119dc2f7695d092004a6b0f077ead9f4c9b",
+    "source/analyze_historical_confirmation_20261208.py": "2a70315f2795ff04cc30c24cb8080849dbb654cd66744a4017fc1b45caf5a947",
+    "source/analyze_historical_recycling_20261208.py": "adf77394781a4db9f4e9d405ebc5b35082104684faa9150c15da70c998e6dd96",
+    "source/audit_historical_recycling_20261208.py": "c41fee4d5e481c9cf604223e4a1f14ecfe2b096f494edb0d48138cd88f4c8aaa",
+    "source/build_manuscript_synthetic_20261208.py": "42ed2f052b1f3421380336b55b38ade548e0ed970ee33105bd3b6d8699dc2017",
+    "source/build_pilot_recycling_development.py": "eb648551f54662712e6ca72e1a6261732b92e48d0aac4e1cde443bafc9f23f54",
+    "source/charged_multifidelity.py": "ce291ee485bb5abf2bf054fb434139239a2c3c7522b34a6e5511ea797e31a855",
+    "source/committed_calibration_controller.py": "aa0bef80d1204a07dbf6f3f97c0fe9328657f2613e2ba4a4a50862a398bf4a90",
+    "source/family_quotient_controller.py": "d24670117788d42ec767d239720de4081f2de9a9c62ab1e9f17b1e9ca99c6ffe",
+    "source/family_unknown_controller.py": "c5d0b69d25dff50b59b3baa35d3151b763a655ed6a039f518fe0ff7536c9c45d",
+    "source/family_unknown_evidence.py": "565f4e2637f6457cca7342df1432fe4b6669fcff6be7db112a21075477719b2e",
+    "source/feature_overlap_world.py": "77009574a9fdf2b48e5b7831f005ebc41e8bd6ff1fbb2483ed8f74d7caaf3dd3",
+    "source/federated_learning.py": "87dbaa08ff15e6b16f971845d2e5813386d161ee68ec0a96f4552ddb9378a20f",
+    "source/historical_pilot_recycling_20261208.py": "0d3ef23f76634ec733899ff6056033199497724d2e75f64bc3504d3c733583c5",
+    "source/incident_world.py": "c4475d5037618c230490cb71c811338e0045c08df12c2f880b46e9fb4afac788",
+    "source/paired_control_variates.py": "42a70319a97c24a4451cdfd18c849416369cb3a07b34e237930c545fadf3d8f4",
+    "source/paired_gradient_replay.py": "b6b889914a7f65cfac962ef6043ee2f6614bcd69334496bfb6e5844d8172ef0a",
+    "source/pilot_recycling_replay.py": "17f7d9550c83d35daabf572cda69f83820f2500a7caf4776ceff0420e3ed1712",
+    "source/pilot_recycling_stable_replay.py": "9f19faed3288f450aa90f4276650c5a87d610f9c20c96f78982562679aa23512",
+    "source/pilot_residual_controller.py": "7a9d9d9522dfc06514a533850139c1fab0b09a723a5eceb95ed7a8749e3283aa",
+    "source/ppssl_safe_step_replay.py": "6ddd1910b4848e17b555737d5b7159621ed2bcefbef2ea12a7abcfa5e2fdce1f",
+    "source/render_historical_compact_20261208.py": "f598ed94cb6c31dee82337c70103b956f2dfa7b5fee0909611779386b626c851",
+    "source/render_historical_confirmation_20261208.py": "e51efe8ce3b751f829d7b4822b20730ace8e8f6dccb71da3e332d06d5c62af12",
+    "source/run_historical_confirmation_20261208.py": "6a3a026ed092db6ac812118182a976e79f86e7eecfbdc050e3e149e7a0a0f7ce",
+    "source/run_historical_recycling_20261208.py": "0416c513127196b366da3e2ac59852b4c09a80418513237c8003afe6e80661b5",
+    "source/run_pilot_recycling_development.py": "b4273cc7a88c1d301e2a628822d5f7a80a823a8a7e3b2065f75ec11691ec13b6",
+    "source/stochastic_calibration.py": "084558406e9e037b8763377d61da195464eaebe245c2833f43b84baeecaffec4",
+    "source/stochastic_evidence.py": "7e341b5d225ca0ebe56ee445ab7b383ef094a600ad2a6e8792b7f65d745276d8",
+    "source/stochastic_moments.py": "ce51c1f21dcdf7f6f4bf56ee1abe5994f91e7619e919bb3e73d15fbedfdae7fb",
+    "source/task_quotient_information.py": "a98f8126e8022405d1f6153cf09ef7fcb84b3521c4716842235546a30de5ec77"
+  },
+  "independent_objective_and_power_checks": [
+    {
+      "task": "coarse",
+      "source": 0,
+      "pilot": 4,
+      "ratio": 2.0,
+      "zero_gradient_max_error": 0.0,
+      "objective_derivative_max_error": 1.9102603179832478e-11,
+      "power_derivative_max_error": 2.1568424130036234e-13,
+      "whole_five_mixture_bank_cpu_seconds": 1.7360908290000001,
+      "continuation_cpu_seconds": 1.572392578,
+      "budget_and_ledger_match": true,
+      "bank_unchanged_by_all_mixtures": true
+    },
+    {
+      "task": "fine",
+      "source": 3,
+      "pilot": 16,
+      "ratio": 4.0,
+      "zero_gradient_max_error": 0.0,
+      "objective_derivative_max_error": 2.1390799721798803e-11,
+      "power_derivative_max_error": 2.524274192450271e-13,
+      "whole_five_mixture_bank_cpu_seconds": 1.5385364089999998,
+      "continuation_cpu_seconds": 1.3572100629999997,
+      "budget_and_ledger_match": true,
+      "bank_unchanged_by_all_mixtures": true
+    }
+  ],
+  "candidate_zero_mixture_recovers_base_moment_and_gram": true,
+  "cpu_seconds": 3.7605228970000004,
+  "elapsed_seconds": 3.7729144079930848
+}

@@ -1,0 +1,164 @@
+% Frozen design: RESERVED_TRANSFER_LOCK_20261208.json
+% SHA256 aca29c2bc20dea319fa958920562ec3b28dafc2af43feaf73b8e0cb3e87eaeb8
+% Integration dependencies: copy recorded_transfer_data.tex and
+% recorded_transfer_settings.tex to tables/.
+% This subsection reports the design; it contains no reserved prediction outcomes.
+\subsection{Recorded transfer: fixed tasks and access contracts}
+\label{sec:recorded-transfer-design}
+Recipe selection uses the original RCAEval RE2/RE3 partition: 218 training
+and 70 development incidents from the 360 archived cases
+\cite{pham2025rcaeval,pham2025rcaevaldata}. The original 72 test cases were
+exposed in an earlier evaluation and provide no fresh confirmation here.
+Grouping by system, service and mechanism keeps related repetitions together.
+The eleven native mechanisms and three coarse families are retained.
+Online Boutique, Sock Shop and Train Ticket define three simulated clients.
+All transfer recipes, source choices, allocation rules and update checkpoints
+are fixed from this development partition before prediction on the reserved
+RE1 and OpenRCA panels. The reserved panels have no development split.
+
+\input{supplement_sections/tables/recorded_transfer_data}
+
+\paragraph{Reserved incidents and native tasks.}
+RE1 retains all 375 incidents, split into 225 training and 150 test cases
+by the previously reserved seed 99401. Each system--service--mechanism group
+contains all five repetitions and belongs to one partition. CPU, memory and
+disk faults form the resource family; delay and loss form the network family.
+The predetermined exclusion checks find neither a source-file hash duplicate
+nor positive-duration same-system timestamp overlap with RE2/RE3, so no group
+is removed or replaced.
+
+For OpenRCA \cite{xu2025openrca}, duplicate questions about the same query
+window are coalesced. Of 298 distinct windows, 37 with multiple annotated
+failures are excluded; the 261 eligible windows contain one annotated failure
+each. Bank, Market and Telecom retain separate native ontologies, with
+8, 15 and 5 fine mechanisms and the declared resource, network and application
+runtime families. Their fine classes are not pooled. The frozen split
+(seed 99601) groups repeated component--mechanism combinations within the
+original system or cloudbed. For each mechanism, approximately 60\% of its
+groups enter training while retaining a test group whenever possible;
+the resulting counts are in Table~\ref{tab:recorded-transfer-data}.
+Three simulated client shards per system are assigned by a hash of the
+opaque incident-window identifier, without using the cause annotation.
+Every client has fixed objective weight $1/3$.
+
+\paragraph{Public prediction inputs and paid supervision.}
+Both declared access views use summaries of actual recorded metrics from
+the first and last thirds of each incident window. RE1 retains the original
+32-dimensional broad summary and its 16-dimensional service subset.
+OpenRCA uses separate 32-dimensional broad and service views. The broad view
+summarizes CPU, memory, disk, network, workload, error/rate, latency and runtime
+measurements; the service view summarizes response rate, success rate,
+request count and response latency. Its absent Telecom response-rate block
+remains zero. Extraction uses the recorded windows rather than annotated
+injection times. Centering and scaling use training cases only; standardized
+values are clipped to $[-4,4]$ and divided by $4\sqrt d$. Appending a common
+bias and dividing the whole vector by $\sqrt2$ gives norm at most one.
+All arms within a task use identical public prediction inputs.
+
+The service access contract permits additional local host summaries:
+16 for RE1 and 20, including runtime summaries, for OpenRCA. These quantities
+are already public in the broad view and are not charged there as additional
+evidence. OpenRCA's broad contract instead offers eight distinct volatility
+summaries. RE1's selected broad policies need no additional private payload.
+The fixed source menu costs 1, 4 or 12 units per distinct case and source;
+a trusted label costs 40 units. Requested private censuses, calibration labels
+and training labels are charged within the acquisition cap, with repeated
+deterministic readings reused through the declared field cache. Private
+measurements support auxiliary supervision and never enter the final public
+softmax predictor. This experiment uses metric telemetry; it does not acquire
+the benchmarks' logs or traces.
+
+\paragraph{Frozen policies and common acquisition maxima.}
+The selected broad/coarse policy uses fixed free-source cross-fitting;
+service/coarse uses fixed private-source cross-fitting. Both fine policies
+reuse all purchased labels with current-model covariance powers, as described
+in Section~\ref{sec:all-paid-current-power}. These adaptive powers are
+heuristics; their evaluation does not assume a fixed global potential or a
+convergence guarantee. Auxiliary teachers are shared across the constructed
+clients. Each task retains empirical-gold and current-model PP-SSL controls
+\cite{shoham2025ppssl}, each under both public-feature allocation and uniform
+client priority. Client-specific development proportions become uniform
+priority on transfer, and all arms share the same label-blind canonical
+ordering, public maximum-row-norm step bound and final checkpoint of
+1,200 updates.
+No external score selects among these four reference endpoints.
+Table~\ref{tab:recorded-transfer-settings} gives the exact selected teacher,
+power and sampling settings before the count-only adaptations below; the
+full records retain every panel's feasibility checks and adapted settings.
+
+\input{supplement_sections/tables/recorded_transfer_settings}
+
+For $N_{\rm train}$ reserved training cases, the common maximum is
+$B=40\lfloor 0.40N_{\rm train}\rfloor$. The primary candidate retains the
+development policy's one-label-price reserve and receives acquisition cap
+$B-40$; each reference receives $B$. The reserve reduces the permitted
+acquisition expenditure by 40 units; it is not a credit for measured
+computation or an assumed resource advantage. The same selected candidate
+at cap $B$ is a descriptive mechanism endpoint in every task. A private
+candidate additionally has a matched free-source comparison with the same
+adapted teacher, pilot and folds, at the same $B-40$ cap; its allocator can
+spend the full affordable cap. RE1's originally reserved 20\% and 80\% census
+budgets, with common maxima 1,800 and 7,200, remain descriptive sensitivities.
+These endpoints cannot replace the primary candidate after evaluation.
+
+Small-pool adaptations use only counts, prices and the actual arm's cap.
+In descending order, permitted pilot sizes are the selected value and
+applicable members of $\{4,2,0\}$; at each size $a$, the selected fold count
+is tried before two folds. A cross-fit configuration requires
+$N_i\geq a+K$ for every client and
+$c_{\rm private}N_{\rm train}+120(a+K)$ within the cap.
+If no paid-source configuration fits, the same ordered checks use a free
+source, followed by an explicit empirical-gold fallback if necessary.
+The inherited pilot field of the all-paid variant is a minimum-count offset,
+not a separately retained pilot. PP-SSL requires a pilot and at least one
+production label per client; at pilot zero, its constant teacher uses no
+private source. Caps are never relaxed. A gold fallback is an identity only
+when its sampling policy, cap and predictions coincide with a reference.
+
+\paragraph{Endpoints, resources and uncertainty.}
+The frozen design comprises 150 arm/task/budget settings and 30 paired
+acquisition seeds per setting, for 4,500 complete policies. Seeds are
+99501--99530 for RE1 and 99701--99730 for OpenRCA. The primary quality endpoint
+is test cross-entropy, averaged within each client and then across clients
+with weights $1/3$. Final model weights, per-case test losses, acquisition
+ledgers and typed-message receipts are retained.
+
+The original larger frozen study and its fixed-policy Market input
+correction remain authenticated in the research records. The article keeps
+the unchanged RE1 outcomes and their original multiplicity adjustment.
+Subsequent original-TRAIN OpenRCA development uses separate model menus,
+expanded service inputs and comparison records described in
+Section~\ref{sec:openrca-contrast-results}; it is not a replacement test
+sample for the original frozen study.
+
+Method computation includes canonical ordering, the common step calculation,
+acquisition and calibration, shared and out-of-fold teacher fitting,
+current local covariance calculations and final training. Input extraction
+and preprocessing, evaluation and checkpoint serialization are timed
+separately. Communication counts serialized numerical payloads of the
+simulated federation, rather than physical-network traffic. Tariff $c$,
+method computation seconds $u$ and payload bytes $b$ are reported separately, with
+the assigned primary scenario $J=c+10u+10^{-6}b$ and all 15 combinations of
+second prices $\{0,1,10,100,1000\}$ and byte prices
+$\{0,10^{-6},10^{-4}\}$.
+
+The 16 primary tasks yield 64 candidate--reference cross-entropy contrasts.
+Paired acquisition-seed differences receive approximate two-sided Student-$t$
+intervals at pointwise 95\% and Bonferroni-adjusted familywise 95\% levels over these
+64 quality coordinates.
+Their sampling unit is an acquisition seed conditional on the fixed incident
+split, not a new incident population. Separately, descriptive 95\% intervals
+use 10,000 paired bootstrap resamples of whole test-incident groups after
+averaging losses over the 30 acquisitions. Group multiplicities are shared
+across views, ontologies and client shards within each system; each client's
+original $1/3$ weight is restored after resampling. Resamples omitting a
+client are redrawn. This analysis does not
+refit the models and conditions on the fitted acquisitions. Resource
+differences, joint mean quality-and-$J$ advantages, the matched-source
+comparisons and the additional budgets are descriptive; the 64-coordinate
+confidence family covers cross-entropy alone. Every primary task and
+reference is retained regardless of its outcome. The corrected Market
+analysis retains the same 64-coordinate arithmetic and exactly reproduces
+the original incident-group bootstrap weights before applying them to the
+corrected losses. It does not treat the correction as a new independent
+incident sample.

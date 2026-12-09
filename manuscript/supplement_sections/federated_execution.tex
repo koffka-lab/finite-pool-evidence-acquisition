@@ -1,0 +1,43 @@
+\section{Metered federated execution of auxiliary computations}
+\label{app:federated-execution}
+An in-process client--server implementation serializes every declared numerical message and records its type, dimensions, byte count and hash. Local training rows and individual purchased labels remain in client objects. A simulation adapter partitions the benchmark arrays into these objects; that adapter is not a message in the protocol. The implementation measures computation and numerical payloads. Physical network latency, transport headers, encryption and privacy protection lie outside this measurement scope.
+
+\subsection{Auxiliary teachers from purchased labels}
+An auxiliary teacher is fitted only on the purchased labels permitted by its crossfit fold. Let $Z_i$ and $Y_i$ denote those local auxiliary features and task labels. The teacher features can include a private view only where that view has been paid for. Clients first send counts, feature sums and target sums. After the coordinator broadcasts their global means, clients send centered squared-feature sums; the resulting scale is broadcast in a second step. Thus the normalization uses precisely the permitted teacher-training cases. Neither an unpurchased private view nor the residual fold's labels contributes to these statistics.
+
+For standardized features $A_i$ and global purchased-target mean $\bar y$, ridge fitting transmits
+\[
+ G_i=A_i^{\mathsf T}A_i,\qquad
+ T_i=A_i^{\mathsf T}(Y_i-\mathbf 1\bar y^{\mathsf T}).
+\]
+The coordinator solves
+\begin{equation}
+ B=\left(\sum_iG_i+\lambda I\right)^{-1}\sum_iT_i
+ \label{eq:federated-teacher-ridge}
+\end{equation}
+and broadcasts $B$. Clients calculate $\bar y+A_iB$ and project each predicted row onto the task simplex locally. Equation~\eqref{eq:federated-teacher-ridge} is the primal sufficient-statistic form of the dual ridge solve used in development; it is not a new estimator. The allocation pilot's existing ridge recipe centers its features without standardizing them and applies its declared private-view scaling before fitting. A separate centered-only mode preserves that recipe and skips the variance and scale messages; it does not silently substitute the standardized outer teacher. Auxiliary fitting uses its specified pooled-label objective. It does not replace the original $p_i/N_i$ weighting of the final prediction target.
+
+For the logistic teacher, a coordinator runs L-BFGS-B while each trial objective and gradient is evaluated on the clients. With $n$ purchased training cases and logistic regularization parameter $\gamma>0$, its objective is
+\begin{equation}
+ \frac1n\sum_i\sum_{j\in A_i}
+ \ell_{\mathrm{logistic}}(B,b;z_{ij},y_{ij})
+ +\frac{\|B\|_F^2}{2\gamma n}.
+ \label{eq:federated-teacher-logistic}
+\end{equation}
+The intercept is unpenalized. Every trial broadcasts parameters and receives a local loss sum and gradient sum. The penalty is added once at the coordinator. Binary and multiclass parameterizations, stopping tolerances and line-search limits match the pinned centralized reference. A single observed class gives a constant teacher. Model parameters are sent once more after fitting, and subsequent teacher predictions remain local until their required moment summaries are formed. The numerical reduction order can change a finite-precision optimizer iterate; a bitwise identity is not assumed.
+
+\subsection{Prediction updates and numerical evaluation}
+For final retained-moment training, clients send their weighted prediction terms and the coordinator subtracts the previously aggregated moment. For empirical-gold training, local purchased-label moments are sent once, after which prediction terms use the same purchased cases. The prediction-powered realization similarly aggregates its initial local trusted-label contributions and receives two local prediction-gradient components per update. The coordinator keeps the online power state, since those components do not require its value. Every updated model is serialized to each participating client. Checkpoint scoring is outside the training routine, and checkpoint-copying time is recorded separately.
+
+The control component is evaluated locally from $(p_W(x)-q(x))x^{\mathsf T}$ before aggregation. This centered expression avoids subtracting nearly equal aggregate moments. When the teacher and initial prediction are both uniform, their exact control gradient is zero; direct local evaluation preserves this cancellation before updating the power accumulator. The implementation introduces no additional epsilon or tuning parameter.
+
+For current-model power calibration, each client reuses its permitted paid
+out-of-fold predictions, calculates the covariance powers from its current
+model, and sends the resulting local gradient and power values. The server
+aggregates these gradients with their original client contributions and
+broadcasts the updated model. Every covariance update, repeated fold fit,
+optimizer trial, allocation message and model delivery is charged. Message
+accounting does not imply secure aggregation or privacy protection.
+
+\subsection{Implementation verification and scope}
+The auxiliary-teacher preflight uses 36 synthetic fixtures, including both ridge normalization modes, missing ontology classes, a client with no training cases, a constant feature and fewer labelled cases than feature dimensions. It passes 12,678 numerical and message-accounting checks against independent centralized ridge and logistic references. A further 16-fixture prediction-trajectory check passes 32,664 assertions against an independently centered centralized calculation and the exact serialized payload sizes. Focused all-paid tests check count selection before sampling, exclusion of every residual label across clients and the unequal-fold gold identity. Its zero-power trajectory agrees with independently calculated empirical-gold updates to $3.33\times10^{-16}$ in the inspected fixture. These checks validate implementation identities and accounting; they are not additional benchmark replications or evidence of a prediction-quality advantage.

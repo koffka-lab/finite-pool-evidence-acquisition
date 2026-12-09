@@ -1,0 +1,84 @@
+\section{Prediction under paid evidence budgets}
+\label{sec:prediction-extension}
+The paired learner replaces the exact public prediction term $H(W)$ by
+its weighted value on the same sampled cases used for the label correction.
+For a frozen acquisition plan it uses
+\begin{equation}
+ \begin{aligned}
+ \widehat H(W)&=\sum_i\frac{p_i}{N_i}\sum_{j\in A_i}
+ p_W(x_{ij})x_{ij}^{\mathsf T}
+ +\sum_i p_i\alpha_i\sum_a\frac{q_{ia}}{n_{ia}}
+ \sum_{j\in S_{ia}}p_W(x_{ij})x_{ij}^{\mathsf T},
+ \\
+ \widehat g(W)&=\widehat H(W)-\widehat M_C.
+ \end{aligned}
+ \label{eq:paired-H}
+\end{equation}
+For fixed $W$, the sampled public term has expectation $H(W)$.
+Its random error varies with $W$, so this procedure does not inherit the
+retained-moment certificate. The initial uniform paid pilot also contributes
+a gradient $P_i(W)$ through
+$G_i^\gamma(W)=\gamma_iP_i(W)+(1-\gamma_i)G_i(W)$.
+The public coefficient is
+\[
+ \gamma_i=\operatorname{clip}_{[0,1]}
+ \left[k\frac{m_i(N_i-n_i^\star)}{(N_i-m_i)n_i^\star}\right],
+ \qquad k\in\{0,\tfrac12,1,\tfrac32,2\},
+ \quad n_i^\star=\lfloor a_iN_i\rfloor.
+\]
+Here $m_i$ is the pilot size and $a_i$ the declared acquisition-cap fraction.
+Only the initial uniform pilot enters $P_i$; later adaptive anchors retain
+their exact role in the calibrated bank. For fixed $W$ and public
+$\gamma_i$, the uniform pilot is unbiased for the client's original risk
+$F_i$, so $\E[G_i^\gamma(W)-\nabla F_i(W)]=(1-\gamma_i)
+\E[G_i(W)-\nabla F_i(W)]$. The mixture retains any base-bank bias.
+This is an unconditional fixed-model identity, not unbiasedness at
+iterates trained on that bank. The finite-checkpoint learner uses the
+reciprocal of a valid weighted feature-Gram smoothness bound. Signed targets
+need not give its unregularized surrogate a finite minimizer.
+
+The synthetic prediction worlds contain eight clients, each with 1,024
+training and 512 held-out cases, 32 fixed features, 12 fine labels and a
+four-class coarse ontology. Two feature-noise SDs, two tasks and two
+reference caps give eight conditions. Reference caps are 5\% and 10\% of a
+trusted-label census; candidate caps are 4.9\% and 9.9\%.
+Each local channel is hidden among 18 hypotheses formed from three
+replacement-probability profiles and six semantic permutations. Candidate
+policies use a 16-label uniform pilot per client, up to 64 audits, and a
+20\% audit-budget share. The coarse policy compares production sources
+after calibration; the fine policy uses its development-selected committed
+source while retaining shared calibration.
+
+The earlier evaluation generated 80 independent worlds after freezing
+complete recipes. Its PP-SSL reference selected source, pilot and sampling
+ratio before tuning the pilot mixture. Table~\ref{tab:synthetic-confirmed}
+retains all eight original outcomes. Both loss and declared $J$ improve
+against each reference, with favorable approximate simultaneous bounds
+over the original 32-coordinate family. This establishes performance
+against that specified two-stage reference. The new joint selection and
+independent evaluation below address interactions that the earlier procedure
+could miss; the original outcomes are not replaced.
+
+\input{supplement_sections/novelty_tables/synthetic_results_table}
+
+\input{supplement_sections/novelty_revision_joint_ppssl_results}
+
+\paragraph{Earlier calibration and recorded mechanism evidence.}
+The retained-moment fine-task calibration-transfer comparison improves
+mean CE by 0.02633 nats against its source-specific no-transfer control,
+with a simultaneous interval $[0.00286,0.04979]$. This evidence concerns
+that retained controller, separately from the paired learner.
+The RE1 transfer study retains all four primary tasks and four controls
+(Table~\ref{tab:frozen-native-transfer}). All four mean candidate losses
+and primary resource costs are lower, but the original 64-coordinate
+quality adjustment supports only part of this pattern. Broad/coarse
+has favorable adjusted intervals against all controls; neither fine task
+establishes lower loss under that simultaneous procedure. Service/coarse
+improves over a matched free-source candidate by 0.02280 nats, with a
+separate descriptive acquisition-seed interval $[0.01008,0.03552]$.
+These findings and all original secondary budgets remain in the supplement.
+Dictionary misspecification and unsignaled drift are also retained there;
+their failures restrict the operating assumptions rather than demonstrate
+robustness beyond the supplied channel model.
+
+\input{supplement_sections/tables/recorded_transfer_primary_table}

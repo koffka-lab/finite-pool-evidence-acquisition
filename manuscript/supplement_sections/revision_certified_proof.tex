@@ -1,0 +1,97 @@
+\section{Certificate for the executable multiple-proxy comparator}
+\label{app:revision-certified-proof}
+
+Condition on the paid history and the complete frozen plan. The remaining
+labels and features are fixed. A single stream samples distinct indices
+uniformly without replacement; streams have independent index draws. Every
+weak call is fresh, and source outcomes are independent conditional on the
+world and case. These are the same production assumptions used by the
+retained-moment certificate.
+
+For source $a$, decoder $D_a$ and candidate channel $h$, define
+\[
+ \mu_a(h,k)=D_aQ_a^he_k,\qquad
+ \omega_a(h,k)=\sum_u Q_a^h(u,k)\|D_ae_u\|_2^2
+                         -\|\mu_a(h,k)\|_2^2.
+\]
+The paired residual in Eq.~\eqref{main-eq:revision-covariance-rectifier} has
+conditional class-vector mean
+$Ce_k-\sum_a\lambda_a\mu_a(h,k)$ and conditional trace variance
+$\sum_a\lambda_a^2\omega_a(h,k)$. A singleton proxy stream has conditional
+mean $\lambda_a\mu_a(h,k)$ and variance
+$\lambda_a^2\omega_a(h,k)$. The within-case cross terms vanish because the
+fresh source outcomes are conditionally independent. Multiplication by
+$x_j^{\mathsf T}$ multiplies a trace variance by $\|x_j\|^2$.
+
+Uniform sampling makes each stream mean unbiased for its remaining-pool
+conditional mean. Summing the residual and proxy means cancels all proxy
+terms, leaving the exact task moment on that population. Adding the known
+labels with coefficients $p_i/N_i$ therefore preserves the original
+finite-population target in conditional expectation. This statement holds for
+any frozen decoder or signed powers, including choices made from a paid
+pilot. It does not treat that pilot's covariance as a correct population
+covariance.
+
+For a stream of size $n$ from a remaining pool of size $M>1$, with
+conditional matrix means $z_j$, the exact between-case trace variance is
+\[
+ \frac{M-n}{n(M-1)}\frac1M
+                 \sum_j\|z_j-\overline z\|_F^2.
+\]
+Omitting centering and maximizing the squared class-vector mean over the
+confidence set and possible labels bounds it by the first term of
+Eq.~\eqref{main-eq:revision-terminal-variance}. Averaging the within-case
+variances over uniformly selected indices gives the second term. The same
+argument applies separately to the paired residual and each proxy-only
+stream. Independent stream draws and fresh outcomes make their centered
+covariances zero, including when their index sets overlap. Their variance
+bounds therefore add.
+
+On the channel-coverage event, the resulting $V$ bounds the conditional
+mean squared Frobenius error of the complete unbiased rectifier. Markov's
+inequality gives failure probability at most $\delta_M$ at radius
+$\sqrt{V/\delta_M}$. The single-source decoder version adds its explicit
+conditional bias bound before this radius. The planner may compare many
+candidate coefficients and counts using its paid history; only one
+complete plan is selected before production. Consequently no multiplicity
+allowance for those unobserved production candidates is needed. Each fresh
+estimate, rather than each considered plan, receives its declared failure
+allowance.
+
+For fixed powers, write the bound as
+$V(n)=\sum_g(a_g/n_g-b_g)$, where $a_g,b_g\ge0$. Minimizing
+$\sum_g c_g n_g$ subject to $V(n)\le v$, $1\le n_g\le M_g$, is a convex
+continuous allocation problem. Its interior stationarity equation is
+$n_g=\sqrt{\lambda a_g/c_g}$; clipping at the bounds and searching for the
+multiplier gives the implemented allocation. Rounding upward decreases
+$V$ and is charged before the cap check. It can cost more than the best
+integer allocation; that stronger claim is not made. The same calculation
+allocates the pure gold reference across clients with heterogeneous $M_g$
+and $c_g$.
+
+For a fixed policy, task and requested radius, the channel likelihood-ratio
+construction reserves 0.01 across all clients
+and both scheduled epochs. Conditional production contributes at most 0.02
+per fresh estimate. A union bound therefore gives whole-run failure at most
+0.05 for the event of any erroneous return, as formalized in
+Eq.~\eqref{main-eq:returned-certificate-contract}. A failed request has no returned
+estimate and does not establish global infeasibility. The bound gives
+neither a guaranteed return probability nor conditional coverage after
+selecting only successful requests. Pure gold instead uses two allowances
+of 0.025. Reusing an estimate
+does not create another estimation event. The guarantee remains a statement
+about the fixed target under dictionary membership and the declared
+sampling assumptions; it supplies neither global acquisition optimality nor
+test-loss improvement.
+
+\paragraph{Independent finite verification.}
+A separate enumerator uses three cases with unequal feature norms, two
+independent noisy sources, imperfect signed decoders, powers $(0.8,-0.35)$,
+and stream counts $(2,2,1)$. It enumerates all 3,456 joint outcomes rather
+than reusing the planner's variance function. The enumerated variance is
+$0.07154712577599984$, the analytic variance is $0.07154712577600002$, and
+the conservative bound is $0.10810260165600002$. It also checks the exact
+matrix expectation and additive independent-stream variances. A separate
+heterogeneous-cap enumeration verifies allocation feasibility and charged
+rounding, while a paid old-world execution verifies the zero-increment
+retention endpoint and complete cumulative resource records.

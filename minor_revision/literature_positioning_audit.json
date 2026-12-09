@@ -1,0 +1,35 @@
+{
+  "task": "concise_composite_testing_literature_positioning",
+  "source": {
+    "authors": ["David L. Donoho", "Richard C. Liu"],
+    "title": "Geometrizing Rates of Convergence, II",
+    "year": 1991,
+    "journal": "The Annals of Statistics",
+    "volume": 19,
+    "issue": 2,
+    "pages": "633--667",
+    "doi": "10.1214/aos/1176348114",
+    "primary_pdf_url": "https://web.stanford.edu/dept/statistics/cgi-bin/donoho/wp-content/uploads/2018/08/GeoII.pdf",
+    "pdf_sha256": "839a99dcfb4efe52b91b8813e4eb12c4dcb74a4bc4276618d1cd4f9edec1dac2",
+    "evidence_locator": "Section 2, printed page 636; context checked on page 637",
+    "verification": "Published bibliographic heading and scanned source pages read using in-memory OCR; DOI resolved to publisher article.",
+    "supported_claim": "Composite testing can require mixtures over hypothesis families beyond their hardest original pair."
+  },
+  "bibliography_key_added": "noveltyDonohoLiu1991",
+  "manuscript_files_changed": [
+    "manuscript/revision_related.tex",
+    "manuscript/novelty_references.bib"
+  ],
+  "change_scope": "Short literature-boundary paragraph and one primary reference; existing frontier description consolidated into that paragraph.",
+  "new_theory_claims": false,
+  "new_experiments": false,
+  "experimental_records_changed": false,
+  "scope_boundary": "Exact attained priced/capped frontier and fixed-confidence separation for the declared pairwise relaxation; no first-result or universal count-allocation claim.",
+  "validation": {
+    "related_work_word_count_approximate": 633,
+    "related_work_citation_keys": 25,
+    "missing_citation_keys": [],
+    "missing_cross_reference_labels": [],
+    "new_bibliography_key_occurrences": 1
+  }
+}

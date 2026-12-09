@@ -1,0 +1,62 @@
+\subsection{Paired-residual terminal evidence design}
+\label{sec:paired-residual-design}
+
+Label-moment error and prediction-gradient error lead to different acquisition criteria. A supervised empirical gradient evaluates its prediction and trusted-label terms on the same cases. Their covariance can reduce its variance. A label-moment-only allocation criterion does not account for this cancellation. Variance-oriented gradient correction is central to prediction-powered semi-supervised learning~\cite{shoham2025ppssl}, while trace-of-covariance design is an A-optimal, task-oriented criterion~\cite{attia2018goal}. We apply those principles to terminal evidence allocation while retaining the paid accounting and fixed federated target.
+
+Fit a pilot predictor $W_0$ using only the already paid calibration history, then freeze it before production acquisition. Let $s_{ij}=\operatorname{softmax}(W_0x_{ij})$. For client $i$, a source $a$ has nonnegative mass $q_{ia}$, correction matrix $Z_{ia}$ whose column sums equal that mass, and a uniform production sample of size $n_{ia}$ from the remaining pool $U_i$. Require $\sum_a q_{ia}=1$. At a sampled case, define the paired residual matrix
+\begin{equation}
+ R_{ia,j}(u)=\big(q_{ia}s_{ij}-Z_{ia}e_u\big)x_{ij}^{\mathsf T}.
+ \label{eq:paired-residual}
+\end{equation}
+The exact original-weight gradient contribution of all paid labels in $A_i$ is retained. Together with the sampled residuals, this gives
+\begin{equation}
+\begin{aligned}
+ \widehat g(W_0)={}&\sum_i \frac{p_i}{N_i}
+     \sum_{j\in A_i}(s_{ij}-Ce_{y_{ij}})x_{ij}^{\mathsf T}\\
+  &+\sum_i p_i\alpha_i\sum_a\frac1{n_{ia}}
+     \sum_{j\in S_{ia}}R_{ia,j}(U_{ia,j}),
+ \qquad \alpha_i=|U_i|/N_i.
+\end{aligned}
+ \label{eq:paired-pilot-gradient}
+\end{equation}
+For this frozen $W_0$, the prediction term is conditionally unbiased for the original full-pool prediction term. The remaining gradient bias is exactly the negative of the correction's label-moment bias. A correct task decoder therefore preserves the original fixed gradient in conditional expectation; an uncertain decoder retains its previously stated task-bias qualification.
+
+For a fixed true hypothesis $h$ and the fixed labels in $U_i$, write $m_i=|U_i|$ and
+\[
+ B_{ia,j}^{h}=\big(q_{ia}s_{ij}-Z_{ia}Q_{ia}^{h}e_{y_{ij}}\big)x_{ij}^{\mathsf T},
+ \qquad \overline B_{ia}^{h}=m_i^{-1}\sum_{j\in U_i}B_{ia,j}^{h}.
+\]
+Write the within-case output variance as
+\begin{equation}
+ \sigma_{ia,j}^{2,h}=\sum_u Q_{ia}^{h}(u,y_{ij})\|Z_{ia}e_u\|_2^2
+              -\|Z_{ia}Q_{ia}^{h}e_{y_{ij}}\|_2^2.
+\end{equation}
+Independent source-index draws and independent fresh tool outputs give the exact conditional trace variance
+\begin{align}
+ V_{\rm res}(W_0;h)={}&
+ \sum_{i,a}(p_i\alpha_i)^2
+  \frac{m_i-n_{ia}}{n_{ia}(m_i-1)}
+       \frac1{m_i}\sum_{j\in U_i}
+             \|B_{ia,j}^{h}-\overline B_{ia}^{h}\|_F^2
+       \nonumber\\
+ &+\sum_{i,a}\frac{(p_i\alpha_i)^2}{n_{ia}m_i}
+       \sum_{j\in U_i}\|x_{ij}\|_2^2\sigma_{ia,j}^{2,h}.
+ \label{eq:paired-residual-variance}
+\end{align}
+The first term is zero when $m_i=1$. It is the finite-population variation of the conditional residual means. The second term is output noise within cases and is unchanged by subtracting the deterministic prediction. In particular, a noisy census does not eliminate it. For trusted labels, take $Q=I$ and $Z=qC$; this second term vanishes, while the first can be small if the pilot already predicts the task accurately.
+
+The terminal planner minimizes a paid-history estimate of~\eqref{eq:paired-residual-variance}, optionally together with the task-bias penalty, over the declared correction library, source choices and feasible counts. It includes trusted-label acquisition as an endpoint. The chosen count/source plan and $W_0$ are frozen before any production outcome is observed. Every eligible fixed-production control uses the same pilot-fitting and residual-scoring procedure. Source/count optimality refers only to the finite supplied planning surface, not to unknown test risk or the complete sequential calibration policy.
+
+The exact expression~\eqref{eq:paired-residual-variance} is a theoretical identity, not a quantity available to the controller. Calibration anchors may be selected by label or information value, and $W_0$ is fitted using paid labels. Their empirical residual covariance need not estimate the remaining-pool covariance without bias. Accordingly, the implementation's pilot covariance is explicitly a planning surrogate; fitting or cross-fitting on the pilot does not turn it into a confidence certificate. A conservative alternative can bound the between-case term using public features and the maximum over possible labels and admissible channel hypotheses. That valid envelope may lose the practical variance cancellation that motivates the pilot score. Neither choice permits hidden labels or the true channel hypothesis to enter acquisition.
+
+\paragraph{Compatibility with the task quotient.}
+The quotient of Section~\ref{sec:task-quotient} remains sufficient for this frozen-prediction criterion. For any source, label $k$ and fixed $s$,
+\begin{equation}
+ \mathbb E_h\|qs-Ze_U\|_2^2
+   =q^2\|s\|_2^2-2q s^{\mathsf T}ZQ^h e_k
+       +\sum_u Q^h(u,k)\|Ze_u\|_2^2.
+ \label{eq:residual-quotient-second}
+\end{equation}
+The conditional residual mean and second trace therefore depend on $h$ only through the same corrected means and second traces already in the signature. Equal signatures imply equal frozen paired-residual means and trace variances. This does not imply equality of complete outcome laws or of the final prediction losses.
+
+After acquisition, the paired empirical surrogate can be optimized with the saved sample Gram smoothness $L_S=\tfrac12\lambda_{\max}(G_S)$. A step $1/L_S$ is justified for that fixed convex surrogate; signed corrected targets can still prevent a finite minimizer. Reusing the bank as the model changes does not make every adaptive update conditionally unbiased, and it does not inherit the exact-public-prediction, uniform-in-model moment certificate. Finite stopping checkpoints are selected on development data and frozen for the independent evaluation, with efficient supervised and prediction-powered controls.

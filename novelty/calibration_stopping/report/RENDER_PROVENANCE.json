@@ -1,0 +1,17 @@
+{
+  "files": [
+    "RESULTS.md",
+    "all_development_candidates.csv",
+    "calibration_stopping_methods.tex",
+    "calibration_stopping_resource_text.tex",
+    "calibration_stopping_resources_table.tex",
+    "calibration_stopping_results_table.tex",
+    "calibration_stopping_results_text.tex",
+    "confirmation_outcomes.csv",
+    "descriptive_mechanism_decomposition.json",
+    "resource_accounting.json"
+  ],
+  "input_rows_sha256": "ef82fd2e1b174884ec830db4186acfcdaf4f55ec7f52c41d9891e915a1276b9a",
+  "input_summary_sha256": "cbd77296db56506acd8534f70b4819771e084b86e73b89ea990866f0448d67fd",
+  "protocol_sha256": "b6120e5de13396e949ce6d754324de77a8b2dce2e74a739550b58abb74916149"
+}

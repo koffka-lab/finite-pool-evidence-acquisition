@@ -1,0 +1,33 @@
+\section{Complete synthetic uncertainty and resource sensitivity}
+\label{app:confirmation-secondary}
+Table~\ref{tab:synthetic-simultaneous} gives the complete primary uncertainty
+family for the 80-world evaluation. The same world indices are resampled
+across both feature regimes, all tasks and both references. No client, round,
+or individual incident is counted as an additional independent world.
+All 32 upper bounds are negative.
+\input{supplement_sections/tables/synthetic_simultaneous_intervals}
+
+Table~\ref{tab:synthetic-complete-resources} gives raw resource means.
+The candidate uses more computation in every comparison and less payload in
+only two of the sixteen comparisons. Its acquisition tariff is lower in all
+sixteen. The reduction in the declared primary cost is therefore a measured
+tradeoff between resource components. Table~\ref{tab:synthetic-price-sensitivity}
+reports all 15 prespecified price combinations. All sixteen observed cost
+reductions persist for computation weights $0$, $1$, $10$ and $100$ at byte
+weights $0$ and $10^{-6}$. Larger computation or communication weights change
+which complete policies are preferable. These sensitivity counts describe
+mean differences; they do not claim simultaneous significance at every price.
+\input{supplement_sections/tables/synthetic_resources_table}
+\input{supplement_sections/tables/synthetic_price_sensitivity}
+
+Table~\ref{tab:synthetic-secondary} retains the secondary accuracy, macro-F1,
+Brier-score and calibration-error comparisons. They concern the same frozen
+policies and worlds. Mean accuracy, macro-F1 and Brier-score changes favor the
+candidate in all sixteen comparisons, while calibration-error changes have
+mixed signs. These mean effects do not extend the primary simultaneous
+claim to every prediction metric. Per-world values, pointwise intervals,
+aggregate macro recall and complete model arrays are supplied with the
+reproducibility records. The saved models and seeded worlds permit additional
+class-specific or client-level evaluation; those endpoints are not part of
+the stored primary analysis.
+\input{supplement_sections/tables/synthetic_secondary_endpoints}

@@ -1,0 +1,70 @@
+{
+  "status": "finalized_at_agent_handoff",
+  "algorithm": "SHA-256",
+  "files": [
+    {
+      "path": "novelty/theory/README.md",
+      "bytes": 7782,
+      "sha256": "149a3f25cd23a5f20175178fb66f6008d1730418ac60faac5e1636b369173b99"
+    },
+    {
+      "path": "novelty/theory/abstention_contract.md",
+      "bytes": 3300,
+      "sha256": "0a53898692c4cd989001e1607dd3c5918533ae36afc7262b9922f1a43c4484a5"
+    },
+    {
+      "path": "novelty/theory/frozen_verification_protocol.json",
+      "bytes": 3087,
+      "sha256": "f590601aece76496c9cf5aef84299a8f34e31dd6932b625b9e727352750fd2e6"
+    },
+    {
+      "path": "novelty/theory/verify_constructive_policy.py",
+      "bytes": 16084,
+      "sha256": "adf93921ef5cab77c2c53c72c3f916949f22d4d03e1101769f762bc5ad7abed0"
+    },
+    {
+      "path": "manuscript/novelty_constructive_policy.tex",
+      "bytes": 4801,
+      "sha256": "8af2af613d70ef7335a2447df972f86349753b5d4c80abee246f51a66c903e63"
+    },
+    {
+      "path": "manuscript/supplement_sections/novelty_constructive_policy_proof.tex",
+      "bytes": 10075,
+      "sha256": "d921f19ab107922ae4071a870fd8d66918fd902124e8c6dc88d05917b8d0847b"
+    },
+    {
+      "path": "novelty/theory/results/verification_summary.json",
+      "bytes": 4700,
+      "sha256": "dd821e2dee6280c73c20431618dc1588a21441630025adf4c5b2788f71a03a34"
+    },
+    {
+      "path": "novelty/theory/results/frontier_lp_checks.csv",
+      "bytes": 10610,
+      "sha256": "19ea4b2e0b0c01d8270790078d64cb0485b081d1069afca482f96272c4dce78d"
+    },
+    {
+      "path": "novelty/theory/results/fixed_confidence_separation.csv",
+      "bytes": 3109,
+      "sha256": "79e40ae8cb5e26619e6fddd947f3051cae763e9eac0fff18e9866835e7c62fd5"
+    },
+    {
+      "path": "novelty/theory/results/illustrative_frontier.csv",
+      "bytes": 1498,
+      "sha256": "b81e91405dd6afbebc860d6f24ca1548cff62c3889044d3ac5d05cd26d87e256"
+    }
+  ],
+  "scope": "Only the listed theory deliverables; parent integration files and bibliography are managed separately.",
+  "primary_precedent": {
+    "title": "Computing with Noisy Information",
+    "authors": [
+      "Uriel Feige",
+      "Prabhakar Raghavan",
+      "David Peleg",
+      "Eli Upfal"
+    ],
+    "year": 1994,
+    "doi": "10.1137/S0097539791195877",
+    "primary_pdf": "https://cadmo.ethz.ch/education/lectures/HS18/SAADS/papers/computing_noisy_information.pdf"
+  },
+  "verification_status": "78 frozen full ordered-history LP checks passed; exact rational posterior and per-world checks passed; no outstanding concrete theorem-validity issue identified."
+}

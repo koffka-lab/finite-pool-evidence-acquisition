@@ -1,0 +1,305 @@
+{
+  "analysis_source_sha256": "5a7bedb4429e72156e988dcd2a7e7ee9cf60d2eafcfe21e54906a56607f7a961",
+  "authentication": {
+    "hs__broad32__coarse__20261801": {
+      "cv_commit": "361fa3d5271ae42b89ba8d6391dfcc782660fbb2ea4cf606352a3b70039ea2f7",
+      "final_commit": "982c08dbbd391c5ef85b291a3aaf407508eb7993e00ad5d0635d384675d7ac44"
+    },
+    "hs__broad32__coarse__20261802": {
+      "cv_commit": "e6eeb6085ffd4f125c6d6ee11d208d032a0faaed713b096c0fc73f001d827530",
+      "final_commit": "112b8f720884a110e096a6717b6bb1a638903dff152e3ff7990f23c1d9a9992a"
+    },
+    "hs__broad32__coarse__20261803": {
+      "cv_commit": "60c8d903dce99ee077f9ab2058125596fe60a7c4dddffedca937359ab9a15ed5",
+      "final_commit": "48473a596f0af6562139199fdd8920e871413fe4542f8c1a1e9bb12851fa92c5"
+    },
+    "hs__broad32__fine__20261801": {
+      "cv_commit": "8c0b645f101937758e969a536e0798570cd9c1a3f35fdcfd64beb1a9a6342bfe",
+      "final_commit": "64612ae4268d1ee8d753cc5b5a3c6c4d1955ea886191b99ce2df2048a277f1b4"
+    },
+    "hs__broad32__fine__20261802": {
+      "cv_commit": "3180b46f2cd1be35b8b2bc9e4d5943a4e035cdeae08028efaf2dbd89e575113f",
+      "final_commit": "414ca4462e2be8156a306d7b230348121b7c55b25f5b3d7ebdab2f9138ff04da"
+    },
+    "hs__broad32__fine__20261803": {
+      "cv_commit": "b4ed01dd63b835b4b9d15785785c03f5ba7c07e34676fc4a73e5e5448f794399",
+      "final_commit": "f81be41d5d412bbae38cb7d7432ea4e50a4bb843d06ea461bdf774a33764a469"
+    },
+    "hs__service32__coarse__20261801": {
+      "cv_commit": "aace68097146dc2d870e0afd6a37b8e0453214cc469b84e21a2e61f746f0ab7c",
+      "final_commit": "0b0b9e50b3d4ab4ead88ec84448b22aab912b651f997a12ef382b0243bd57812"
+    },
+    "hs__service32__coarse__20261802": {
+      "cv_commit": "4d709317f2c66724ca91fdd8e63c61e44d17d43d504d761786bfd9dc31720a2d",
+      "final_commit": "72ec8a9800501e5eecbf3c0163725593b762ef3bd7ae7f7651a89dcfc89d2c9a"
+    },
+    "hs__service32__coarse__20261803": {
+      "cv_commit": "55e88450c465313df8ef7637e118e80a17cca46db387b73a73422142129218c7",
+      "final_commit": "9fa4eda75e4a0723b5820d49cb63e8fed1dd1c83f04a4c4da6bfbc1581db143f"
+    },
+    "hs__service32__fine__20261801": {
+      "cv_commit": "dc086fecfb6227944c7d3921e5c31ff9271fa497ab05d211bf099f148d814ee6",
+      "final_commit": "eae689fd4b346cb660e59d13a5f980ab30a6a396fd573b3c4b31a901aa304ff1"
+    },
+    "hs__service32__fine__20261802": {
+      "cv_commit": "3172a771ceb7741535db00e261d8468606cfd83f02a5934c73bd28cb0ed8d28d",
+      "final_commit": "1c87084cb28cecb81f263039982be791c5ba04382e41a87c3ffe7b52992ffda2"
+    },
+    "hs__service32__fine__20261803": {
+      "cv_commit": "67e58603a5c258855c00374907db8232fd0250daa66683f3c68aae665d2d2a64",
+      "final_commit": "760a9b9b99852b01746027bf7a331f7be65062bbd1a4935394bd105d7f2397be"
+    },
+    "otel-demo__broad32__coarse__20261801": {
+      "cv_commit": "c24c8bcfd3e388fa56741276fa40a03204f325b01f42d43008985108c3a939de",
+      "final_commit": "66e3205c0dfc6a6beb470cca03e3eeffa90808664c391f83468f1e18ddafa6be"
+    },
+    "otel-demo__broad32__coarse__20261802": {
+      "cv_commit": "ed2cf12de3ecb31f32468e14ccdd78d88b37a95b55b8761e22a6889526733fd3",
+      "final_commit": "273bdb868bd04cb6cc2d3f66cfba6cbd48dfed78aec8353e2bb1123c713093c2"
+    },
+    "otel-demo__broad32__coarse__20261803": {
+      "cv_commit": "3b4180310b73572b56bed03620c4629da16b5f4987d9570b2dc0da4402aa1621",
+      "final_commit": "33a1637e733b0ccecb8c0274adcea175e9999ea1744a7673df3dbaf30981c2cc"
+    },
+    "otel-demo__broad32__fine__20261801": {
+      "cv_commit": "b12327571a04662deef5ebf93afb6a947e424dc65567100d2ed0d25e6c59b0dc",
+      "final_commit": "260fc48784002a103752839e95c82e86fe3bdc27d0112832e942b8cc7a6e2c67"
+    },
+    "otel-demo__broad32__fine__20261802": {
+      "cv_commit": "577d192f6eb6265d3ad0f742ffb03f5f2a0a15954efdb47cec1e310ae61c8fb4",
+      "final_commit": "da888cc45d76cb1eec02041c0cc8e1cd250be355f2f8d3690f7cabbb5b68dafe"
+    },
+    "otel-demo__broad32__fine__20261803": {
+      "cv_commit": "d38c17d3c84b4a54924b8063e4adf1be85ae6412156459e708b85ae780498162",
+      "final_commit": "20621951b9ed66e30c69f54f7fc7edf58f4358d0e0c477f7dc9dccb176759d2f"
+    },
+    "otel-demo__service32__coarse__20261801": {
+      "cv_commit": "72a11c1861a9ee3e1f35124cbafa9029a20ad8e93c1b6ed3d00cdb01a53e0081",
+      "final_commit": "cfc8ed38780f44346038d9ddd3141bff3c54dfa72112c04abdd94e42d6639ece"
+    },
+    "otel-demo__service32__coarse__20261802": {
+      "cv_commit": "f0d9f08d990b4fb688e8af65faf01fdd6bd5d51fba0fcc3d46b71db37c0a7440",
+      "final_commit": "c372650a8b5699db2ad8d9d2c58a693ef9df8f3c2cd0ccd8ab1925347f95a445"
+    },
+    "otel-demo__service32__coarse__20261803": {
+      "cv_commit": "2b9146b8ee5d973503fc4b4da973342c2d6b09d3e7d85f6599c667bf3279ea61",
+      "final_commit": "ba0a6e2fdea9ced35759f76a03131f40853ba89f808e0de90d3157cb1068774e"
+    },
+    "otel-demo__service32__fine__20261801": {
+      "cv_commit": "793827ac265e25b56ae01a602d65278ca4d63422e5e2bc533e379f4fc132bee9",
+      "final_commit": "8d298d0c250ba10b71ea8c138d59b4e5bab14076489a4326dcf019ea2a544029"
+    },
+    "otel-demo__service32__fine__20261802": {
+      "cv_commit": "290a694f29f0fc2a06eb595f927808103a19e853427331de0de30a690a100260",
+      "final_commit": "13dd4f365091b3a2bc5667a0f10e224ef36dca2bf0a0b918e3eba065699d43f3"
+    },
+    "otel-demo__service32__fine__20261803": {
+      "cv_commit": "d15ba62f4a539fb8fd51e30e65800679cc812999a2c99c7dca3fe2454fc3d5cc",
+      "final_commit": "677ed48ac0b9da4c4ee21da772c8f9d68298b73baca5c7673d32c78d0dd84cb6"
+    },
+    "ts__broad32__coarse__20261801": {
+      "cv_commit": "879c34cb436673257c2da8efd509a96c12068e70423cfaeac8b7f7035f423781",
+      "final_commit": "a1fb2455db0dafed353ee0d34347e3add84fa3eae55a2cf8a56c85ec8c7585ad"
+    },
+    "ts__broad32__coarse__20261802": {
+      "cv_commit": "0416bcc68064b3c8e880dd3cb5fd3c38d18e4c5fa8ec9546325c3da612499362",
+      "final_commit": "324bf10779d4bc8e3daf6b21a3b4bde9136ae8309eed3fd02fa9c9384b003866"
+    },
+    "ts__broad32__coarse__20261803": {
+      "cv_commit": "2b6692d6170699b34178a9b196fdeaf17d849f24fca36f3d13010855d47480ee",
+      "final_commit": "f1cce4b6f8965ee2e9a768699d716d2562a52410c9a30832db284e2ff2f3f6b5"
+    },
+    "ts__broad32__fine__20261801": {
+      "cv_commit": "7418875fde0113fab8e8d2f4237ebf66ca1911aaebebff7e1aa99d70187fd290",
+      "final_commit": "644a6ef2f62e12e8569b3b1e8427052a5b47fb51a3db0f4b0372b762b0571553"
+    },
+    "ts__broad32__fine__20261802": {
+      "cv_commit": "e55d0c8fecbc951b5cd7fb0ed6725e4bd7ad12c940924110e70b8d834772a7ca",
+      "final_commit": "8905277d920af3478fc90dd9bc7a5e6d0a7cb131af0889f928442316b08a39aa"
+    },
+    "ts__broad32__fine__20261803": {
+      "cv_commit": "65b882f18ab752ff9114eea44af4416b2e5fbb49d044c49c8fbc36dbc6ae8f49",
+      "final_commit": "ae22233fa4ef18c27f5115276205379c57e04e5ad0a4cf3caf149e0a9fe3c3eb"
+    },
+    "ts__service32__coarse__20261801": {
+      "cv_commit": "f084c8d0d3a6e88d7acca4524db82ef72001a7a934d8944a575ac7f57b576198",
+      "final_commit": "7a18ab214321ee4bc55834237d939abf9519905f63bbfeb5565c7a4c5f798b09"
+    },
+    "ts__service32__coarse__20261802": {
+      "cv_commit": "77ea17a518c326f3cc4eb764efb942c260fdd2430b5a5f0a6e3d67e3cfc50e0f",
+      "final_commit": "9ff49091360ea04df01b1766360dc410ff571692c219ff11f18099e00ccb720f"
+    },
+    "ts__service32__coarse__20261803": {
+      "cv_commit": "e68624d2f2c6d63f1428a8a452618071497d7380f96f46990d60a94301f7ba22",
+      "final_commit": "6f88e5a28e6566e0340c7bcb89a455713b906d0d496306a5d26c67cc203b5acb"
+    },
+    "ts__service32__fine__20261801": {
+      "cv_commit": "974036feba4fe2c0fe712e4118a7db1a99072de9387e4eef616bdbb14d000d60",
+      "final_commit": "dc0556a23755850cb70af55f3b7c3d14429259edbd700eadd09b7f694858d701"
+    },
+    "ts__service32__fine__20261802": {
+      "cv_commit": "b74db6887f1f77a6d94a7d09ff75e00da7403e0f02713360c68770c954a06293",
+      "final_commit": "043185586d71d64f91bf98ff82bea2489232a5a1e3626d95f30063be462c4251"
+    },
+    "ts__service32__fine__20261803": {
+      "cv_commit": "665d06986b6b9fb3f2bf947f00cba52ff6f26cd9d15e2c9734fc98090a6f1b86",
+      "final_commit": "aed2ad99f4c4020431d2ffbb7a48ee032d5553cdfb1baafabbfdfb898f8fa1fd"
+    }
+  },
+  "counts": {
+    "guarded_fallback": 8,
+    "guarded_radius_maximum": 28,
+    "guarded_structured": 28,
+    "mcdm_fallback": 8,
+    "mcdm_radius_maximum": 28,
+    "mcdm_structured": 28,
+    "sum_job_elapsed_milliseconds": 692070.7868699612
+  },
+  "cv_elapsed_sum_seconds": 692.0707868699612,
+  "cv_optimizer_wall_sum_seconds": 553.048019951173,
+  "cv_other_wall_sum_seconds": 139.0227669187882,
+  "mcdm_criterion_counts": {
+    "guarded_to_mcdm": {
+      "mean_ce": {
+        "gain": 2,
+        "loss": 7,
+        "tie": 3
+      },
+      "namespace_sd": {
+        "gain": 6,
+        "loss": 3,
+        "tie": 3
+      },
+      "worst_namespace_ce": {
+        "gain": 2,
+        "loss": 7,
+        "tie": 3
+      }
+    },
+    "reference_to_guarded": {
+      "mean_ce": {
+        "gain": 9,
+        "loss": 3
+      },
+      "namespace_sd": {
+        "gain": 6,
+        "loss": 6
+      },
+      "worst_namespace_ce": {
+        "gain": 7,
+        "loss": 5
+      }
+    },
+    "reference_to_mcdm": {
+      "mean_ce": {
+        "gain": 6,
+        "loss": 6
+      },
+      "namespace_sd": {
+        "gain": 6,
+        "loss": 6
+      },
+      "worst_namespace_ce": {
+        "gain": 6,
+        "loss": 6
+      }
+    }
+  },
+  "numpy": "2.3.5",
+  "python": "3.12.16",
+  "resources": {
+    "final_refit/guarded_increment": {
+      "cpu_seconds": 0.2022488109999997,
+      "fits": 28,
+      "optimizer_evaluations": 921,
+      "optimizer_wall_seconds": 0.203099447004206,
+      "reuses": 0
+    },
+    "final_refit/guarded_teacher": {
+      "cpu_seconds": 0.03820320599999971,
+      "fits": 7,
+      "optimizer_evaluations": 174,
+      "optimizer_wall_seconds": 0.03821895299915923,
+      "reuses": 0
+    },
+    "final_refit/mcdm_increment": {
+      "cpu_seconds": 0.0702867680000005,
+      "fits": 12,
+      "optimizer_evaluations": 334,
+      "optimizer_wall_seconds": 0.0703398590121651,
+      "reuses": 0
+    },
+    "final_refit/mcdm_teacher": {
+      "cpu_seconds": 0.0038868520000001627,
+      "fits": 1,
+      "optimizer_evaluations": 20,
+      "optimizer_wall_seconds": 0.0038883410015841946,
+      "reuses": 0
+    },
+    "final_refit/reference_base": {
+      "cpu_seconds": 0.2436064400000006,
+      "fits": 32,
+      "optimizer_evaluations": 1071,
+      "optimizer_wall_seconds": 0.24376192600175273,
+      "reuses": 0
+    },
+    "final_refit/reference_fit": {
+      "cpu_seconds": 0.020744967000000614,
+      "fits": 4,
+      "optimizer_evaluations": 98,
+      "optimizer_wall_seconds": 0.02075946400873363,
+      "reuses": 0
+    },
+    "final_refit/reference_increment": {
+      "cpu_seconds": 0.17275611599999963,
+      "fits": 24,
+      "optimizer_evaluations": 775,
+      "optimizer_wall_seconds": 0.1737161449927953,
+      "reuses": 0
+    },
+    "final_refit/reference_literal_ppi": {
+      "cpu_seconds": 0.0507180180000012,
+      "fits": 8,
+      "optimizer_evaluations": 285,
+      "optimizer_wall_seconds": 0.05073180600447813,
+      "reuses": 0
+    },
+    "final_refit/reference_teacher": {
+      "cpu_seconds": 0.16483324600000132,
+      "fits": 32,
+      "optimizer_evaluations": 832,
+      "optimizer_wall_seconds": 0.1649062720243819,
+      "reuses": 0
+    },
+    "paid_CV/A_shared_reference_search": {
+      "cpu_seconds": 73.6100947809993,
+      "fits": 21582,
+      "optimizer_evaluations": 352509,
+      "optimizer_wall_seconds": 73.6763123057608,
+      "reuses": 5490
+    },
+    "paid_CV/B_PPI_reference": {
+      "cpu_seconds": 10.708589934000234,
+      "fits": 1536,
+      "optimizer_evaluations": 49076,
+      "optimizer_wall_seconds": 10.717002557103115,
+      "reuses": 0
+    },
+    "paid_CV/B_directional_increment": {
+      "cpu_seconds": 436.7708610440027,
+      "fits": 56436,
+      "optimizer_evaluations": 2235903,
+      "optimizer_wall_seconds": 437.0961055204971,
+      "reuses": 15996
+    },
+    "paid_CV/B_scalar_reference": {
+      "cpu_seconds": 31.534865915999944,
+      "fits": 4608,
+      "optimizer_evaluations": 148552,
+      "optimizer_wall_seconds": 31.558599567812053,
+      "reuses": 0
+    }
+  },
+  "runtime_scope": "Recorded solver CPU and summed per-job elapsed time; not concurrent launch latency. Overhead is pooled, not attributed to individual families. Final fits deduplicated by selected recipe. No measured network deployment.",
+  "scope": "Secondary diagnostics; frozen predictions and original selectors unchanged. Namespace criteria calculated per acquisition and averaged over the three seeds, not over pooled ensembles."
+}

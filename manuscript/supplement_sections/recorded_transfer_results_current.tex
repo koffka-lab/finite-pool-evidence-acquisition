@@ -1,0 +1,61 @@
+\subsection{Frozen RE1 transfer with native tasks}
+\label{sec:frozen-native-transfer-results}
+The RE1 evaluation transfers the development-selected recipes without
+external outcome-based teacher, source or reference selection.
+Table~\ref{tab:frozen-native-transfer} reports all four RE1 primary tasks
+and all four controls. These outcomes and their uncertainty calculations
+are unchanged from the original frozen study. The multiplicity adjustment
+retains its original 64-coordinate family; displaying the RE1 tasks does
+not recompute a more favorable family. The original OpenRCA panel has
+since been used for method development. Its final adapted comparison is
+reported separately in Section~\ref{sec:openrca-contrast-results}, without
+relabeling development scores as the original reserved-test estimates.
+
+% The complete table is displayed once in the prediction-extension section above.
+
+\paragraph{RE1: lower mean loss and expenditure in all four tasks.}
+The selected policy has lower mean cross-entropy and primary resource cost
+than all four controls on each RE1 task. Relative to empirical gold, the
+cross-entropy improvements are $0.006946$, $0.004252$, $0.021605$ and
+$0.000201$ nats for broad/coarse, broad/fine, service/coarse and service/fine,
+respectively. These correspond to approximately $5.00\%$, $0.53\%$,
+$3.59\%$ and $0.015\%$ of the reference means. The fine service-view effect
+is therefore small. The smallest primary-cost saving against any of the four
+references is $39.40$, $34.87$, $41.92$ and $35.87$ units, respectively.
+These are observed complete-policy effects under the declared conversion.
+Several public/uniform reference endpoints coincide numerically on RE1;
+the paired comparisons are not independent confirmations, and the
+Bonferroni procedure does not require them to be independent.
+
+The uncertainty results distinguish these mean comparisons. Broad/coarse
+has favorable acquisition-seed intervals against all four references after
+the predeclared adjustment across 64 quality contrasts. The corresponding
+improvement interval against public-allocation gold is
+$[0.00184,0.01205]$ nats. Service/coarse also has adjusted quality intervals
+above zero against both gold allocations, but its improvement over PP-SSL
+has interval $[-0.00342,0.00807]$ nats. Broad/fine and service/fine do not
+establish lower loss under that simultaneous procedure. In particular,
+the service/fine gold improvement has interval $[-0.00512,0.00552]$.
+The separately descriptive incident-group bootstrap supports all four
+comparisons in the two broad-view tasks; it conditions on the fitted
+acquisitions and does not combine incident and training uncertainty.
+Resource differences remain descriptive rather than members of this quality
+confidence family.
+
+The service/coarse matched mechanism comparison provides a measured private
+evidence increment. Relative to the same adapted policy using only its free
+source, the private-source policy improves mean loss by $0.02280$ nats and
+reduces primary cost by $15.13$ units. Its descriptive acquisition-seed
+interval is $[0.01008,0.03552]$ nats and its descriptive incident-group
+interval is $[0.01327,0.03306]$. These mechanism intervals are outside the
+64-coordinate primary family. The two fine-task candidates use free
+auxiliary views, so their effects concern reuse of paid labels.
+
+
+The matched free-source controls and RE1's reserved $20\%$ and $80\%$
+budget panels remain descriptive sensitivities. At each secondary budget,
+three of the four tasks retain lower mean loss and primary cost against
+every reference; service/fine does not.
+Appendix~\ref{app:recorded-sensitivities} gives all eight secondary outcomes
+and raw primary resources. These endpoints do not replace the primary
+candidate after evaluation.

@@ -1,0 +1,132 @@
+\section{Directional correction on recorded incidents}
+\label{sec:recorded-extension}
+This extension asks whether a structured correction improves a strong
+supervised anchor after a fixed paid bank is available. It changes neither
+the anchor's representation nor its retained training support during a
+matched correction, but the anchor itself may include donor supervision.
+Consequently it is a transfer surrogate, not another estimator of the
+certified target in Eq.~\eqref{main-eq:fixed-target}.
+
+\subsection{Fixed anchor and normalized directions}
+For domain $s$, let $D_s$ contain public class signatures, $q_s$ a
+positive native-class prior, and $\mu_s$ the selected sampled or public
+feature measure. With paid-label moment $M_s$, the retained objective is
+\begin{equation}
+ \begin{aligned}
+ \mathcal F_0(A)={}&\sum_s\alpha_s
+ \left[\int\log\sum_kq_{sk}\exp((D_sAx)_k)\,d\mu_s(x)
+ -\langle D_s^{\mathsf T}M_s,A\rangle_F\right]
+ \\
+ &+\frac\rho2\|A\|_F^2, \qquad \rho>0.
+ \end{aligned}
+ \label{recorded-eq:shared-anchor-objective}
+\end{equation}
+Terms independent of $A$ are omitted. Native heads use $D_t=I$;
+semantic heads use fixed parent or native class attributes. Target-only
+anchors have $\alpha_t=1$; joint alternatives assign target mass
+$1/(1+r)$ and mass $r/[2(1+r)]$ to each of two donors, for
+$r\in\{0.1,1\}$. Priors are uniform over native classes or uniform
+over represented parents and then their classes. All coordinates,
+including the intercept, are regularized.
+
+A donor-only teacher supplies $Q_t(x)$ and its own prior $q_{\rm aux}$.
+For the target's public and paid-sample measures, set
+\begin{equation}
+ \Delta_t=\int\{Q_t(x)-q_{\rm aux}\}x^{\mathsf T}
+                       d(\mu_t^U-\mu_t^S)(x),
+ \qquad M_t\longmapsto M_t+\gamma T\Delta_t.
+ \label{recorded-eq:shared-anchor-delta}
+\end{equation}
+The ontology orders an orthonormal basis $B$ of class-sum-zero contrasts:
+represented-parent contrasts followed by within-parent Helmert contrasts.
+The scalar control uses $BB^{\mathsf T}$. Directional candidates use axis
+projectors $b_ib_i^{\mathsf T}$ or cross operators $b_ib_j^{\mathsf T}$
+whose source or receiving axis is a parent contrast. Equal projected
+updates $D_t^{\mathsf T}T\Delta_t$ with the same objective are aliases,
+including directions annihilated by the anchor or teacher. They cannot
+count as improvements.
+
+For stratum $g$, population size $N_g$, paid size $n_g$, mass $p_g$, and
+$Z_j=[D_t^{\mathsf T}T\{Q_t(x_j)-q_{\rm aux}\}]x_j^{\mathsf T}$,
+the fixed-design variance is
+\begin{equation}
+ V(T)=\sum_g p_g^2\left(\frac1{n_g}-\frac1{N_g}\right)
+ \frac{\sum_{j\in U_g}\|Z_j-\overline Z_g\|_F^2}{N_g-1}.
+ \label{recorded-eq:transport-design-variance}
+\end{equation}
+A singleton census contributes zero. The recipe sets
+$\gamma=\sigma\rho r/(\alpha_t\sqrt{V(T)})$ for
+$\sigma\in\{-1,1\}$ and $r\in\{0.01,0.1,1\}$; a zero projected
+variance reuses the anchor. Strong convexity gives
+\begin{equation}
+ \|A_\gamma-A_0\|_F\le
+ \frac{\alpha_t|\gamma|}{\rho}\|D_t^{\mathsf T}T\Delta_t\|_F,
+ \qquad \E\|A_\gamma-A_0\|_F^2\le r^2.
+ \label{recorded-eq:shared-anchor-displacement}
+\end{equation}
+The first inequality follows by taking the inner product of the gradient
+difference with $A_\gamma-A_0$; the second substitutes the finite-population
+variance. These are supporting sensitivity calculations for fixed recipes.
+Adaptive teacher, direction and radius selection does not inherit the
+expectation bound, and neither inequality guarantees better prediction.
+The full proof and residual-aware numerical bound are in the supplement.
+
+\subsection{Paid selection and the reserved evaluation}
+\label{sec:openrca2-paid-results}
+The original OpenRCA development panels were repeatedly used to construct
+the method. Their final union has lower mean CE in all 12 panels against
+the declared complete noncontrast menu at equal evaluated-recipe tariff:
+ten transport selections and two retained shared-anchor selections.
+All panels contain adverse incident groups, and only five improve in
+every acquisition seed. This is development evidence; its 12 wins do
+not supply independent confirmation.
+
+The reserved OpenRCA2 adaptation uses an authenticated publisher revision
+with 437 eligible single-required-fault cases: 291 TRAIN and 146 TEST.
+Hotel Reservation, OpenTelemetry Demo and TrainTicket retain 5, 7 and 20
+fine classes, including classes absent from TRAIN. Both views have 32
+public summaries plus an intercept, and semantic signatures have 41 binary
+attributes. The endpoint is fault-kind classification from fixed features,
+not the benchmarks' original root-cause-localization or causal-process
+agent endpoint~\cite{xu2025openrca,fang2026openrca2}.
+
+Each of three acquisition seeds pays for 35, 10 and 70 target labels across
+the systems, sampled within namespaces. The full 115-label bank is charged
+to each standalone pipeline at 40 units per label, hence 4,600 units,
+including donor fitting, validation and reference fallbacks. Within each
+domain the three client weights remain equal. Paid leave-one-namespace-out
+validation excludes the entire target validation namespace from fitting,
+normalization and support. Horvitz--Thompson validation weights preserve
+the original client masses. This common bank is larger than the earlier
+budgets; it measures prediction after acquisition, not label savings.
+
+Stage A selects the target-containing anchor and raw/centered donor-only
+teachers from native, semantic, joint, intercept and prior alternatives.
+Stage B preserves that anchor and considers normalized scalar and
+directional updates, plus literal interpolated PPI. Every eligible
+family receives raw/centered and positive/negative learned-score
+transformations, with its prior retained. The complete reference minimizes
+paid-CV mean CE over Stage A, scalar and PPI endpoints. The primary selector
+admits a distinct directional endpoint only for strictly lower CV mean CE;
+otherwise it returns the exact reference. The secondary selector uses
+the same gate and alias removal, followed by exact Pareto screening and
+TOPSIS with weights $(0.7,0.2,0.1)$ on mean CE, worst-namespace CE and
+namespace-loss sample SD. Source, recipe and prediction locks precede
+TEST scoring. The original primary and TOPSIS selectors remain unchanged
+after that evaluation.
+
+\input{supplement_sections/novelty_tables/openrca2_frozen_ce}
+
+The primary selector improves mean CE in nine of 12 panels: all six coarse
+and all three broad/fine panels. All three service/fine panels worsen.
+Only three panels improve in all three acquisition seeds; the 72 paired
+seed comparisons for the two selectors are retained in the supplement.
+Primary accuracy improves in two panels, ties in six and decreases in four.
+For example, OpenTelemetry broad/fine CE improves while accuracy decreases.
+The strongest Hotel Reservation broad/coarse gain is 0.016436 nats and is
+positive in every acquisition and all seven TEST namespaces. Small positive
+means elsewhere are not equivalent evidence. The 22 TEST namespaces share
+infrastructure, and reused incidents make panel counts dependent.
+
+\input{supplement_sections/novelty_revision_direction_results}
+\input{supplement_sections/novelty_revision_saved_diagnostics}

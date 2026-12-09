@@ -1,0 +1,35 @@
+{
+  "branches": [
+    {
+      "source": "revision_prediction_extension",
+      "mapping": {
+        "revision_prediction_extension": "supplement_sections/novelty_revision_prediction_extension",
+        "tables/synthetic_results_table": "supplement_sections/novelty_tables/synthetic_results_table",
+        "revision_joint_ppssl_results": "supplement_sections/novelty_revision_joint_ppssl_results",
+        "tables/recorded_transfer_primary_table": "supplement_sections/tables/recorded_transfer_primary_table"
+      },
+      "renamed_duplicate_labels": {}
+    },
+    {
+      "source": "revision_recorded_extension",
+      "mapping": {
+        "revision_recorded_extension": "supplement_sections/novelty_revision_recorded_extension",
+        "tables/openrca2_frozen_ce": "supplement_sections/novelty_tables/openrca2_frozen_ce",
+        "revision_direction_results": "supplement_sections/novelty_revision_direction_results",
+        "tables/revision_direction_primary": "supplement_sections/novelty_tables/revision_direction_primary",
+        "revision_saved_diagnostics": "supplement_sections/novelty_revision_saved_diagnostics",
+        "revision_displacement_results": "supplement_sections/novelty_revision_displacement_results",
+        "tables/revision_mcdm_criteria": "supplement_sections/novelty_tables/revision_mcdm_criteria",
+        "revision_worst_selector_results": "supplement_sections/novelty_revision_worst_selector_results",
+        "tables/revision_selector_resources": "supplement_sections/novelty_tables/revision_selector_resources"
+      },
+      "renamed_duplicate_labels": {
+        "eq:shared-anchor-objective": "recorded-eq:shared-anchor-objective",
+        "eq:shared-anchor-delta": "recorded-eq:shared-anchor-delta",
+        "eq:transport-design-variance": "recorded-eq:transport-design-variance",
+        "eq:shared-anchor-displacement": "recorded-eq:shared-anchor-displacement"
+      }
+    }
+  ],
+  "outcomes_removed": false
+}

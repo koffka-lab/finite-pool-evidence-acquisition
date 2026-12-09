@@ -1,0 +1,35 @@
+{
+  "changed_manuscript_files": [
+    "revision_abstract.tex",
+    "revision_discussion.tex",
+    "revision_conclusion.tex",
+    "novelty_calibration_stopping_results.tex",
+    "novelty_calibration_stopping_methods.tex"
+  ],
+  "cohort_comparison": {
+    "radius": 0.05,
+    "coarse": [
+      {
+        "returned": 21,
+        "worlds": 32
+      },
+      {
+        "returned": 24,
+        "worlds": 64
+      }
+    ],
+    "fine": [
+      {
+        "returned": 7,
+        "worlds": 32
+      },
+      {
+        "returned": 3,
+        "worlds": 64
+      }
+    ]
+  },
+  "new_numerical_analysis": false,
+  "resource_term": "mean per-request process CPU",
+  "resource_scope": "method execution per request, not deployment latency or development/tuning expenditure"
+}
