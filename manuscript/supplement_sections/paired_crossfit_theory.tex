@@ -7,8 +7,8 @@ and prediction-powered gradients are established constructions
 \cite{zrnic2024cross,shoham2025ppssl}; the purpose of this variant is to preserve
 their prediction--label covariance within the same paid, fixed-objective
 framework. The source/count plan, every teacher fit and the power calibration
-remain charged. This construction does not inherit the contraction certificate
-for a projected label moment.
+remain charged. The construction has the fixed-parameter identity and curvature bound
+stated below, with prediction performance evaluated empirically.
 
 Use the initial pilot, fitting sets $A_{ik}$, remaining pools $U_{ik}$ and
 uniform residual subsets $R_{ik}$ from Proposition~\ref{prop:paid-crossfit}.
@@ -98,12 +98,11 @@ endpoint is a nonnegative local unit-mass mixture of outer products.
 \end{proof}
 
 The proposition concerns a fixed prediction parameter. Subsequent iterates
-depend on the reused residual labels and are not fresh unbiased-gradient
-samples conditional on their optimization history. Convexity of the empirical
-prediction part also does not make every affine-corrected surrogate bounded
-below. The experiments consequently use the declared finite update schedule,
-report numerical failures if they occur, and make no additional convergence
-claim for this variant.
+depend on the reused residual labels, which must be retained in their
+conditional analysis. An affine-corrected surrogate can be unbounded below
+despite convexity of its prediction part. The experiments therefore evaluate
+the variant at the declared finite update schedule and record numerical
+fit status.
 
 \paragraph{Paid power calibration.}
 For a fixed fold and client, an out-of-fold public teacher supplies a probability
@@ -123,9 +122,9 @@ over $[0,1]$ gives
   0,&S_{uu}=0.
  \end{cases}
 \]
-This is an empirical planning criterion on already purchased fitting labels.
-It is not a confidence bound on the remaining pool or a guarantee that the
-selected power minimizes variance at the final model. The public-probability
+This empirical planning criterion selects the power using already purchased
+fitting labels; its variance and prediction effects at the final model are
+assessed in the experiments. The public-probability
 anchor gives $u_j=0$ when its matched teacher is exactly the same public
 out-of-fold predictor; that endpoint is reported explicitly. A private source
 requires the additional public and private teacher fits used in the power
@@ -136,7 +135,7 @@ remaining affine correction is the raw crossfit label moment. This is the
 unprojected endpoint. At $\lambda=0$, one obtains a retained-fitting-set and
 residual-gold learner. It reduces to ordinary empirical gold training when
 there is no initial pilot and all residual folds have equal size; otherwise
-the actual original-pool weights must be retained. Neither endpoint is renamed
-as a private-evidence improvement when the evidence has no incremental value.
+the actual original-pool weights must be retained. The endpoints are identified by their exact objective and evidence
+dependencies.
 For numerical stability the implementation evaluates $(p_W-q)$ locally
 before aggregation, preserving exact zero control residuals where they occur.

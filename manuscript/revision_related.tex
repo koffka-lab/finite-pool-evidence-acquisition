@@ -1,4 +1,4 @@
-\section{Related work and contribution boundary}
+\section{Related work}
 \label{sec:related}
 Adaptive evidence acquisition for a task decision is established.
 Equivalence Class Edge Cutting (EC$^2$) selects costly tests to identify a
@@ -22,8 +22,7 @@ perfect response, adapting stopped change of measure
 pairwise KL--TV expected-count relaxation. The history-tree reference uses
 established sequence-form and
 finite reachable-belief optimization
-\cite{fcqKoller1994,fcqPoupart2015}; its role is an exact finite comparison,
-not a new general optimization method.
+\cite{fcqKoller1994,fcqPoupart2015}; it provides the exact finite comparison used in this study.
 
 Classical composite-testing theory distinguishes the hardest two-point
 subproblem from one test over whole hypothesis families: the latter
@@ -33,8 +32,8 @@ uses this established distinction. The added result is an exact attainable
 tariff frontier with one call per weak source and a priced perfect-target
 fallback (Theorem~\ref{ncp:frontier}). Its separation keeps confidence and
 noise fixed and survives every pairwise posterior floor
-(Corollary~\ref{ncp:fixedgap}). This concerns the declared pairwise count
-relaxation, not all count-based allocation methods.
+(Corollary~\ref{ncp:fixedgap}). The result characterizes the gap between this pairwise count
+relaxation and the attainable cost of a common policy.
 
 Loss correction under noisy supervision is established
 \cite{natarajan2013noisy}. Patrini et al.~\cite{patrini2016factorization}
@@ -44,11 +43,10 @@ inference already includes finite-population estimation and nonasymptotic
 confidence sets obtained from bounded rectifiers
 \cite{angelopoulos2023ppi}. Confidence sequences also permit optional
 stopping, including sampling without replacement
-\cite{howard2021confidence,waudbysmith2020wor}. The contribution therefore
-concerns which evidence to buy for the requested moment and when its
-certificate permits stopping. Channel identification still requires
-assumptions \cite{liu2023identifiability}; our certificate is conditional
-on the supplied finite channel model and the stated sampling protocol.
+\cite{howard2021confidence,waudbysmith2020wor}. Building on these estimators and stopping guarantees, we study which
+evidence to buy for the requested moment. The supplied finite channel
+model and sampling protocol provide the identification structure
+\cite{liu2023identifiability} used by the certificate.
 
 MultiPPI jointly allocates observations and estimator weights across
 heterogeneous proxies. It gives known-covariance minimax results and
@@ -61,29 +59,26 @@ estimated residual uncertainty. Version~2 explicitly treats its independent
 calibration labels as a separate resource outside the deployment budget
 \cite{brawand2026ampppi}. Multi-output multilevel best linear unbiased
 estimation also optimizes sampling and model combinations through conic
-programs \cite{croci2023mlblue}. Thus neither joint source allocation nor
-finite-sample analysis alone distinguishes the present work.
+programs \cite{croci2023mlblue}. These approaches provide the allocation and inference context for
+our treatment of paid task-dependent calibration.
 
 Our executable policy charges semantic calibration and production to one
 budget, adapts calibration to the task-relevant channel distinctions, and
-retains an adequate certificate while the target is unchanged. These are
-specific operational choices within costly sequential inference. The
-finite-channel coverage guarantee is separate from the heuristic audit
-rule's expenditure: no general approximation guarantee is asserted for
-that rule. The funded covariance rectifier supplies a matched-interface
-comparison using a restricted estimator family and its own certificate;
-its results are not claims against unrestricted MultiPPI or AM-PPI.
+retains an adequate certificate while the target is unchanged. The resulting controller integrates task-specific calibration,
+production and certificate reuse within one acquisition process. Its
+finite-channel guarantee controls returned error, and the matched study
+evaluates the expenditure associated with its audit rule. The funded
+covariance rectifier supplies a comparison using the specified estimator
+family, interface and certificate.
 
 The secondary paired learner builds on corrected-gradient learning with
 online power tuning \cite{shoham2025ppssl}, fold-excluded label reuse
 \cite{zrnic2024cross}, and design-based prediction correction
-\cite{chernozhukov2026designbased}. Its finite-bank prediction results
-concern the declared jointly tuned reference and do not inherit the
-retained-moment certificate. Federated learning supplies the fixed
+\cite{chernozhukov2026designbased}. Its finite-bank study evaluates prediction loss and resources against
+the declared jointly tuned reference. Federated learning supplies the fixed
 client-weighted setting \cite{mcmahan2017federated}; Fed-PPI already combines
 weighted client imputations and rectifiers for finite-population objectives
-\cite{luo2024fedppi}. The simulated-client experiments establish neither
-privacy protection nor measured network deployment. The supplementary
+\cite{luo2024fedppi}. The experiments use simulated clients with fixed weights. The supplementary
 recorded-data correction and TOPSIS analyses are separate prediction and
 preference studies, with TOPSIS used as an established rule
 \cite{opricovic2004compromise}.

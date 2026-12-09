@@ -1,0 +1,119 @@
+{
+  "audit": "Recovered public-deposit inventory, provenance and scientific-preservation audit",
+  "checked_utc": "2026-12-09T05:41:56.420004+00:00",
+  "passed": true,
+  "scope": "Recreated after the temporary execution workspace restarted. Current checksum and plain-text checks are distinguished below from the earlier full decoded-content inspection. This receipt does not verify public GitHub download availability or a final package manifest.",
+  "repository": "https://github.com/koffka-lab/finite-pool-evidence-acquisition",
+  "intended_release_tag": "kais-2026-12-08",
+  "current_checks": {
+    "archives": [
+      {
+        "filename": "KAIS_Minor_Revision_Research_Package_20261208.zip",
+        "bytes": 82615025,
+        "sha256": "777366643b55d936f6e33c13099935685eaba97474b6c5c941cf4d7321482e5a",
+        "matches_recorded_identity": true,
+        "outer_file_members": 608,
+        "outer_expanded_file_bytes": 94716325,
+        "unsafe_archive_paths": []
+      },
+      {
+        "filename": "OpenRCA2_Frozen_Evaluation_Reproducibility_20261208.zip",
+        "bytes": 95805461,
+        "sha256": "512045d248ded00132fd01d4d4ea44cfcd5514fb6c23d679c4e66a80edcda67c",
+        "matches_recorded_identity": true,
+        "outer_file_members": 46,
+        "outer_expanded_file_bytes": 96740497,
+        "unsafe_archive_paths": []
+      },
+      {
+        "filename": "OpenRCA2_Authenticated_Features_and_Reservation_20261208.zip",
+        "bytes": 50525709,
+        "sha256": "d443759b05d8cf4e469bd2ca5181e8ed22b2a85e28e7e96d1f345666ebfce155",
+        "matches_recorded_identity": true,
+        "outer_file_members": 922,
+        "outer_expanded_file_bytes": 932752394,
+        "unsafe_archive_paths": []
+      }
+    ],
+    "baseline_manifest_entries_verified": 607,
+    "baseline_manifest_sha256": "e3f45db8b977c4d0688cc743b946d8e362a73d4830d8154ab3eaf692dbd80b8d",
+    "baseline_manifest_mismatches": [],
+    "protected_scientific_files_verified": 401,
+    "protected_scientific_file_mismatches": [],
+    "frozen_calibration_source_files_verified": 10,
+    "frozen_calibration_source_mismatches": [],
+    "computational_assistance_declaration_unchanged": true,
+    "recovered_public_documentation": [
+      {
+        "path": "CITATION.cff",
+        "bytes": 1308,
+        "sha256": "123ac32111d289c44784cbb2082b35b5027f72d3ae910a221dd45a86b6218733",
+        "matches_recovered_public_blob": true
+      },
+      {
+        "path": "DATA_PROVENANCE.md",
+        "bytes": 10135,
+        "sha256": "3c366ca942cbcab8e8cb51c873ff787b7439d131a95108859063b9cfae21cbb5",
+        "matches_recovered_public_blob": true
+      },
+      {
+        "path": "ORIGINAL_REFIT_INPUTS.md",
+        "bytes": 1998,
+        "sha256": "d5155bf40b94ee5fbe54947b505f09f9543b5d67ad33219702e46e2e43534b0a",
+        "matches_recovered_public_blob": true
+      },
+      {
+        "path": "PUBLICATION_CONTENTS.md",
+        "bytes": 13853,
+        "sha256": "0538f5364081d720151ca766ade4d2a937b7350aa6e1538f75b0b8594decfb88",
+        "matches_recovered_public_blob": true
+      },
+      {
+        "path": "README.md",
+        "bytes": 13336,
+        "sha256": "97420bd1d896dac73a7eef0fb7b58d6ebf05ca57d73cdd0024bd34945e46ea75",
+        "matches_recovered_public_blob": true
+      },
+      {
+        "path": "THIRD_PARTY_NOTICES.md",
+        "bytes": 17498,
+        "sha256": "9c3efca8b0c8f1c18522a99efe007099a3957aabf429c6b9be3e6fc350c5e7a0",
+        "matches_recovered_public_blob": true
+      }
+    ],
+    "upstream_attribution_and_license_notices_present": true,
+    "author_created_work_not_relicensed": true,
+    "pinned_openrca2_revision_recorded": "581eba39d0bfd2d397eded6cd7cbe3303255521a",
+    "prepublication_manifest_preserved": "historical/publication_preparation/PACKAGE_INPUT_HASHES_prepublication.json",
+    "preserved_manifest_matches_baseline": true,
+    "plain_utf8_files_scanned": 507,
+    "plain_utf8_bytes_scanned": 13988558,
+    "credential_pattern_findings": [],
+    "inventory_snapshot_before_receipt": {
+      "files": 614,
+      "bytes": 94831696,
+      "note": "The manuscript rebuild and other publication receipts may still be in progress; this is not the final release inventory."
+    }
+  },
+  "prior_full_decoded_scan": {
+    "source": "Completed publication audit reported in this task before the workspace restart; its temporary receipt is no longer present. The enclosing archives and the six recovered public documentation files have been reauthenticated above.",
+    "prior_receipt_sha256_reported": "50ce8258b7ada5183c22218db34eafca86183ecf3363948e2fa62d79c3d5d99c",
+    "decoded_volume_reported": "approximately 2.17 GB",
+    "gzip_members_reported": 80,
+    "nested_zip_npz_archives_reported": 6,
+    "farc_containers_reported": 2,
+    "reported_result": "No actual credentials, private keys, literal bearer tokens, signed transfer URLs, or unrelated personal files. Email-pattern matches were limited to the manuscript author correspondence address and Python matrix-multiplication expressions.",
+    "reused_for_unchanged_bytes": true,
+    "full_decoded_scan_repeated_in_this_recovery": false,
+    "reason": "Exact SHA-256 identity of the restored baseline package, both original input archives and recovered public documentation preserves the inspected bytes; a current focused plain-text scan additionally covers the working tree."
+  },
+  "new_experiments": 0,
+  "models_refitted": 0,
+  "policies_retuned": 0,
+  "root_package_manifest_updated_by_this_audit": false,
+  "limitations": [
+    "The focused current plain-text scan is not a new exhaustive secret-detection guarantee.",
+    "Final document layout and links are validated separately by the publication PDF audit.",
+    "Remote public repository, release asset and tag availability require the final publication verification."
+  ]
+}

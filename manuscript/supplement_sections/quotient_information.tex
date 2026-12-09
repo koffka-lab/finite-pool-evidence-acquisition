@@ -12,7 +12,7 @@ Let $G_C(h)$ denote its equivalence class. Including the second traces is necess
 
 \begin{proposition}[Relevance to the frozen moment-design criterion]
 \label{prop:quotient-relevance}
-If $\Psi_C(h)=\Psi_C(h')$, every permitted frozen correction has the same conditional task mean and squared-norm second moment under $h$ and $h'$, for every fine label. Consequently, for fixed features, labels, paid-label set and source counts, the corrected label-moment estimator has the same expectation and Frobenius variance under these two hypotheses. Distinguishing them cannot change the corresponding task-bias or trace-variance design criterion. This statement does not assert equality of the complete outcome laws or of every nonlinear prediction-risk functional.
+If $\Psi_C(h)=\Psi_C(h')$, every permitted frozen correction has the same conditional task mean and squared-norm second moment under $h$ and $h'$, for every fine label. Consequently, for fixed features, labels, paid-label set and source counts, the corrected label-moment estimator has the same expectation and Frobenius variance under these two hypotheses. Distinguishing them cannot change the corresponding task-bias or trace-variance design criterion. The equivalence is defined by the stated moment-design criterion.
 \end{proposition}
 
 \begin{proof}
@@ -28,7 +28,7 @@ Let $\pi_t(h)$ be the full planning posterior. For an audit of source $a$ on an 
 \end{aligned}
  \label{eq:quotient-information}
 \end{equation}
-The revised heuristic ranks $I_C(a,k)$ per incremental paid cost, averaging over the planning label distribution for a new anchor. It uses the full posterior to marginalize nuisance hypotheses, rather than replacing that posterior by an unjustified point estimate. By data processing, $I_C(a,k)\le I(H;U\mid a,k)$; they coincide when all quotient classes are singletons. This is a task-directed information heuristic, not an exact Bellman solution. A newly purchased trusted label also changes the exact known contribution and remaining population, a value not exhausted by either information score.
+The revised heuristic ranks $I_C(a,k)$ per incremental paid cost, averaging over the planning label distribution for a new anchor. It uses the full posterior to marginalize nuisance hypotheses. By data processing, $I_C(a,k)\le I(H;U\mid a,k)$; they coincide when all quotient classes are singletons. This task-directed information heuristic supplies the audit ranking used by the executable policy. A newly purchased trusted label also changes the exact known contribution and remaining population, a value not exhausted by either information score.
 
 The joint controller uses the signature of all permitted production sources. A fixed-source control uses its own production library. The no-transfer control uses the source-specific quotient for each investigated source and its source-specific posterior, so it does not pay for distinctions usable only by a different source. Every eligible fixed-production comparator receives the same quotient-aware new-anchor and refresh choices. Thus, any advantage over that control concerns production allocation rather than withholding efficient calibration from the reference.
 

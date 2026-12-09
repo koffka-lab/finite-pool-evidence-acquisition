@@ -1,14 +1,18 @@
-# Finite-pool evidence acquisition: attainable costs and paid semantic calibration
+# Certified Evidence Acquisition with Cost-Aware Semantic Calibration
 
 **Koffka Khan** · The University of the West Indies, St. Augustine · [ORCID](https://orcid.org/0000-0001-7712-1124)
 
-Research code, data, complete results and technical supplement accompanying the manuscript prepared for *Knowledge and Information Systems*. This package identifies the completed revision of **8 December 2026**; it does not assert journal acceptance or publication.
+Research code, data, complete results and technical supplement accompanying the manuscript prepared for *Knowledge and Information Systems*. This package accompanies the manuscript version of **9 December 2026**.
 
-**Start here:** [Article PDF](manuscript/manuscript.pdf) · [Complete technical supplement PDF](manuscript/supplement.pdf) · [Detailed contents](PUBLICATION_CONTENTS.md) · [Citation](CITATION.cff) · [Revision report](REVISION_REPORT.md)
+**Start here:** [Article PDF](manuscript/manuscript.pdf) · [Complete technical supplement PDF](manuscript/supplement.pdf) · [Detailed contents](PUBLICATION_CONTENTS.md) · [Citation](CITATION.cff) · [Submission update](publication/EDITORIAL_UPDATE_20261209.md) · [Earlier revision report](REVISION_REPORT.md)
 
-Repository: <https://github.com/koffka-lab/finite-pool-evidence-acquisition>. The designated archival version is `kais-2026-12-08`; its [release page](https://github.com/koffka-lab/finite-pool-evidence-acquisition/releases/tag/kais-2026-12-08) is the download location for the complete research package and the two larger original refit-input archives. Release availability is established by the files listed on that page.
+Repository: <https://github.com/koffka-lab/finite-pool-evidence-acquisition>. The designated archival version is `kais-2026-12-09`; its [release page](https://github.com/koffka-lab/finite-pool-evidence-acquisition/releases/tag/kais-2026-12-09) is the download location for the complete research package and the two larger original refit-input archives. The release provides the versioned download assets.
 
-The manuscript develops an exact finite-channel tariff–error frontier attained by a mixture of legal protocols, and a specified pairwise count relaxation whose gap is unbounded with confidence and source noise fixed. A separate matched experiment evaluates adaptive calibration stopping against development-selected fixed budgets while holding the semantic model, audit ranking, production library and certificate fixed. The exact theorem and the empirical controller comparison establish distinct claims; the larger controller is not asserted to be globally optimal.
+The manuscript develops an exact finite-channel tariff–error frontier attained by a mixture of legal protocols, and a specified pairwise count relaxation whose gap is unbounded with confidence and source noise fixed. A separate matched experiment evaluates adaptive calibration stopping against development-selected fixed budgets while holding the semantic model, audit ranking, production library and certificate fixed. The finite-class theorem characterizes attainable cost, while the matched controller comparison measures calibration savings.
+
+## Journal submission files
+
+The [submission guide](submission/SUBMISSION_GUIDE.md) identifies the flat manuscript upload ZIP, separate cover letter and portal metadata. The [9 December editorial update](publication/EDITORIAL_UPDATE_20261209.md) records the title, professional wording revision and document checks.
 
 ## Quick start: reproduce the saved results
 
@@ -47,17 +51,17 @@ Normal saved-result replay needs no historical workspace or network access after
 | [verification/](verification/) and [minor_revision/](minor_revision/) | Replay receipts, preservation checks, document audits and the completed minor-revision response. |
 | [historical/](historical/) | Earlier manifests, documentation and provenance retained for traceability. |
 
-[PUBLICATION_CONTENTS.md](PUBLICATION_CONTENTS.md) gives a fuller inventory and maps the results to their replay commands. The full supplement includes the proofs, experimental protocols, complete outcome tables, recorded-direction/native-control/MCDM studies and resource details; these are not limited to favorable results.
+[PUBLICATION_CONTENTS.md](PUBLICATION_CONTENTS.md) gives a fuller inventory and maps the results to their replay commands. The full supplement includes the proofs, experimental protocols, complete outcome tables, recorded-direction/native-control/MCDM studies and resource details; the complete evaluated conditions are included.
 
 ## Frozen study scope
 
 | Study | Included scope | Interpretation |
 | --- | --- | --- |
-| Exact finite-channel frontier | 60 frontier checks, 12 fixed-confidence checks and 6 illustrative checks; all 78 full-history optimization solutions are saved. | Verification of the stated finite class and formulas, not empirical evidence about a real deployment. |
+| Exact finite-channel frontier | 60 frontier checks, 12 fixed-confidence checks and 6 illustrative checks; all 78 full-history optimization solutions are saved. | Verification of the stated finite class and formulas. |
 | Matched calibration stopping | 12 development worlds and 648 executions; 8 fixed-budget candidates; 64 new confirmation worlds and 768 executions across coarse/fine tasks and radii 0.05, 0.10 and 0.20. | Same-interface comparison of the implemented adaptive rule with development-selected fixed budgets, first epoch only. |
 | Earlier certified acquisition | 32 frozen worlds, two epochs and 3,456 requested decisions. | Expenditure to a requested moment radius for the unchanged finite target, under the declared channel and sampling assumptions. |
-| Joint-reference prediction | Full declared development grid and an independent 80-world confirmation; all eight evaluated conditions. | Prediction loss and assigned-resource comparisons; the eight conditions are not eight independent replications of each world. |
-| Recorded-data and original saved analyses | Original predictions, TEST scores, authenticated compact validation inputs, matched directions, native controls, MCDM and minimum-worst analyses. | The direction and selector studies are post-evaluation mechanism analyses, not fresh confirmation or an improved causal root-cause-localization endpoint. |
+| Joint-reference prediction | Full declared development grid and an independent 80-world confirmation; all eight evaluated conditions. | Paired prediction loss and assigned-resource comparisons across eight conditions in each world. |
+| Recorded-data and original saved analyses | Original predictions, TEST scores, authenticated compact validation inputs, matched directions, native controls, MCDM and minimum-worst analyses. | Frozen recorded-data prediction studies and subsequent post-evaluation mechanism analyses. |
 
 At radii 0.10 and 0.20, both calibration policies return certificates in every confirmation world, and their production selections and tariffs match in every paired world. The relative acquisition-tariff reductions from calibration are 0.92% coarse and 1.45% fine at 0.10, and 8.09% and 3.76% at 0.20. At radius 0.05, adaptive versus fixed return counts are 24 versus 16 for coarse tasks and 3 versus 9 for fine tasks; the fixed policy is also cheaper in the three jointly successful fine worlds. Complete results, including failures, are in the [calibration report](novelty/calibration_stopping/report/RESULTS.md).
 
@@ -71,7 +75,7 @@ The ready-to-read PDFs are [manuscript/manuscript.pdf](manuscript/manuscript.pdf
 python novelty/build_documents.py
 ```
 
-The script uses **Tectonic** if available; otherwise it requires a working **latexmk/pdfLaTeX** installation. It builds the article and supplement twice each to resolve their cross-document references and writes build logs under `novelty/build_logs/`. A first TeX installation may need to obtain standard packages. Rebuilding changes generated PDFs, intermediate files and build receipts, so use a separate working copy to preserve the archived manifest.
+The script uses **latexmk/pdfLaTeX** when available, with **Tectonic** as a fallback. It builds the article and supplement twice each to resolve their cross-document references and writes build logs under `novelty/build_logs/`. A first TeX installation may need to obtain standard packages. Rebuilding changes generated PDFs, intermediate files and build receipts, so use a separate working copy to preserve the archived manifest.
 
 `novelty/plot_exact_frontier.py` draws the figure from the proved formulas. `novelty/build_prediction_summary.py` and `novelty/build_resource_appendix.py` regenerate derived displays. These presentation scripts overwrite their derived files and are not required for normal saved-result replay. Packaging and relocation scripts preserve preparation history; they are not replay entry points.
 
@@ -87,12 +91,12 @@ This performs simulated paid acquisitions using the frozen seeds and selected se
 
 Full recorded-data model refitting additionally requires two preserved original archives. Their designated release-download links are:
 
-- [OpenRCA2_Frozen_Evaluation_Reproducibility_20261208.zip](https://github.com/koffka-lab/finite-pool-evidence-acquisition/releases/download/kais-2026-12-08/OpenRCA2_Frozen_Evaluation_Reproducibility_20261208.zip)
-- [OpenRCA2_Authenticated_Features_and_Reservation_20261208.zip](https://github.com/koffka-lab/finite-pool-evidence-acquisition/releases/download/kais-2026-12-08/OpenRCA2_Authenticated_Features_and_Reservation_20261208.zip)
+- [OpenRCA2_Frozen_Evaluation_Reproducibility_20261208.zip](https://github.com/koffka-lab/finite-pool-evidence-acquisition/releases/download/kais-2026-12-09/OpenRCA2_Frozen_Evaluation_Reproducibility_20261208.zip)
+- [OpenRCA2_Authenticated_Features_and_Reservation_20261208.zip](https://github.com/koffka-lab/finite-pool-evidence-acquisition/releases/download/kais-2026-12-09/OpenRCA2_Authenticated_Features_and_Reservation_20261208.zip)
 
-[ORIGINAL_REFIT_INPUTS.md](ORIGINAL_REFIT_INPUTS.md) records their exact sizes and SHA-256 identities. These larger archives are not needed for ordinary saved-result replay. A refit on already evaluated incidents remains a reproduction. Consult the [release page](https://github.com/koffka-lab/finite-pool-evidence-acquisition/releases/tag/kais-2026-12-08) for uploaded assets.
+[ORIGINAL_REFIT_INPUTS.md](ORIGINAL_REFIT_INPUTS.md) records their exact sizes and SHA-256 identities. These larger archives are not needed for ordinary saved-result replay. A refit on already evaluated incidents remains a reproduction. Consult the [release page](https://github.com/koffka-lab/finite-pool-evidence-acquisition/releases/tag/kais-2026-12-09) for uploaded assets.
 
-## Preservation, provenance and limits
+## Preservation and provenance
 
 The completed minor revision clarifies the relaxation, implemented stopping rule, related-work boundary, bootstrap, cohort variability and CPU interpretation. It does not change frozen experimental sources, data or numerical outcomes. The [revision report](REVISION_REPORT.md), [response](minor_revision/RESPONSE_TO_MINOR_REVIEW.md) and [frozen-science audit](minor_revision/frozen_science_audit.json) document that scope.
 

@@ -89,13 +89,13 @@ power rule is available to the matched split-sample PP-SSL controls.
 
 For fixed $W$, this power is measurable with respect to the allowed fitting
 information and satisfies Proposition~\ref{prop:all-paid-endpoint}.
-During training, however, $W$ depends on the reused residual labels. The
-identity therefore supplies no unbiased conditional update claim for the
-adaptive trajectory. Moreover, varying the power with $W$ introduces
-additional derivatives: the update need not be the gradient of one fixed
-convex surrogate. The experiments use their declared finite update schedule
-and step, without a convergence theorem for this evolving-power variant.
+During training, $W$ depends on the reused residual labels, so the
+fixed-model identity and the conditional adaptive trajectory require
+distinct analyses. Varying the power with $W$ also introduces additional
+derivatives, allowing an update rule that differs from the gradient of a
+fixed convex surrogate. The experiments evaluate this evolving-power rule
+under the declared finite update schedule and step.
 The exact zero-power identity concerns prediction updates; a procedure that
 has already fitted teachers or purchased private evidence still pays for
-those operations. Its resource cost is not equated with that of an efficient
+those operations. The resource ledger retains those costs when comparing with the efficient
 gold-only control.

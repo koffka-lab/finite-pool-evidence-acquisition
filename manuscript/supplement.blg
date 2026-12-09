@@ -1,5 +1,5 @@
-This is BibTeX, Version 0.99d
-Capacity: max_strings=35307, hash_size=35307, hash_prime=30011
+This is BibTeX, Version 0.99d (TeX Live 2025/dev/Debian)
+Capacity: max_strings=200000, hash_size=200000, hash_prime=170003
 The top-level auxiliary file: supplement.aux
 The style file: sn-basic.bst
 Database file #1: theory_references.bib
@@ -12,3 +12,45 @@ Database file #7: contrast_references.bib
 Database file #8: openrca2_references.bib
 Database file #9: novelty_references.bib
 sn-basic.bst [2024/07/19 v1.1 bibliography style]
+Reallocated wiz_functions (elt_size=4) to 6000 items from 3000.
+You've used 16 entries,
+            3567 wiz_defined-function locations,
+            848 strings with 9857 characters,
+and the built_in function-call counts, 13540 in all, are:
+= -- 1258
+> -- 606
+< -- 7
++ -- 230
+- -- 181
+* -- 1190
+:= -- 1981
+add.period$ -- 27
+call.type$ -- 16
+change.case$ -- 158
+chr.to.int$ -- 16
+cite$ -- 16
+duplicate$ -- 971
+empty$ -- 1054
+format.name$ -- 231
+if$ -- 2819
+int.to.chr$ -- 1
+int.to.str$ -- 1
+missing$ -- 115
+newline$ -- 57
+num.names$ -- 64
+pop$ -- 350
+preamble$ -- 1
+purify$ -- 130
+quote$ -- 0
+skip$ -- 347
+stack$ -- 0
+substring$ -- 984
+swap$ -- 301
+text.length$ -- 2
+text.prefix$ -- 0
+top$ -- 1
+type$ -- 144
+warning$ -- 0
+while$ -- 77
+width$ -- 0
+write$ -- 204

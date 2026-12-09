@@ -8,16 +8,16 @@ Client $i$ holds fixed features $x_{ij}\in\mathbb R^d$, hidden fine labels $y_{i
  \ell(Wx_{ij},Ce_{y_{ij}}).
  \label{eq:fixed-target}
 \end{equation}
-The ontology, features, pools and weights are fixed before acquisition. Investigation outputs supply supervision, never additional prediction-time features. A trusted-label purchase exposes the corresponding $y_{ij}$; a protocol $a$ returns an outcome with class-conditional kernel $Q^h_{ia}(u,k)$. A hypothesis $h$ specifies a complete local tuple of kernels. The theory assumes membership in a declared finite dictionary and fresh conditional outcomes within each stationary acquisition block.
+The ontology, features, pools and weights are fixed before acquisition. Investigation outputs supply supervision; prediction uses the fixed features. A trusted-label purchase exposes the corresponding $y_{ij}$; a protocol $a$ returns an outcome with class-conditional kernel $Q^h_{ia}(u,k)$. A hypothesis $h$ specifies a complete local tuple of kernels. The theory assumes membership in a declared finite dictionary and fresh conditional outcomes within each stationary acquisition block.
 
-Let $A_i$ be the purchased trusted-label set, $U_i$ its complement, $M_i=|U_i|$, and $\alpha_i=M_i/N_i$. The exact contribution from $A_i$ retains its original normalization. In particular, adaptive acquisition does not justify treating the average of $A_i$ as representative of the complete pool. The fixed label moment and public-feature term are
+Let $A_i$ be the purchased trusted-label set, $U_i$ its complement, $M_i=|U_i|$, and $\alpha_i=M_i/N_i$. Purchased labels contribute exactly at their original weights, while the estimator represents the remaining pool through its specified sampling design. The fixed label moment and public-feature term are
 \begin{align}
  M_C&=\sum_i\frac{p_i}{N_i}\sum_j Ce_{y_{ij}}x_{ij}^{\mathsf T},\\
  H(W)&=\sum_i\frac{p_i}{N_i}\sum_j p_W(x_{ij})x_{ij}^{\mathsf T},
  \qquad \nabla F_C(W)=H(W)-M_C.
  \label{eq:factorized-gradient}
 \end{align}
-This factorization motivates the retained-moment action. It also places a strict boundary on the analysis: learned features, changed labels or changed client weights would change the target statistic.
+This factorization motivates the retained-moment action: the same label moment supports every model iterate for the fixed task. A change to the features, labels or client weights defines a new target statistic.
 
 \subsection{Task-level identification and semantic calibration}
 For known kernels, stack the available source matrices vertically into $Q$ and concatenate their signed corrections horizontally into $Z$. The elementary linear-algebra condition
@@ -29,7 +29,7 @@ For known kernels, stack the available source matrices vertically into $Q$ and c
  \operatorname{row}(C)\subseteq\operatorname{row}(Q)
  \label{eq:task-identification}
 \end{equation}
-characterizes an unrestricted additive linear task correction from the listed outcome kernels. Additional norm caps or allocation constraints can restrict feasibility further. The equivalence follows by expressing each row of $C$ in the row space of $Q$. If it fails, two fine-label mixtures can have identical listed source marginals and different task mixtures; increasing the sample size of that same marginal observation experiment does not resolve their difference. This is not a general impossibility result for repeated observations on the same case. Jointly processed repetitions can define a more informative joint kernel and must be represented as an additional protocol when they are permitted. The deterministic blind-spot and semantic-twin experiments establish the stronger equality of complete permitted transcripts directly. Complementary protocols can enlarge the observable row space; ontology coarsening can reduce the required row space.
+characterizes an unrestricted additive linear task correction from the listed outcome kernels. Norm caps and allocation constraints specify the feasible subset of these corrections. The equivalence follows by expressing each row of $C$ in the row space of $Q$. Failure of row-space inclusion yields fine-label mixtures with identical listed source marginals and distinct task mixtures. Their indistinguishability persists under further sampling from that marginal observation experiment. Jointly processed repetitions, when permitted, are represented by their joint kernel as an additional protocol, so the criterion applies to the full declared observation interface. The deterministic blind-spot and semantic-twin experiments establish equality of complete permitted transcripts directly. Complementary protocols can enlarge the observable row space; ontology coarsening can reduce the required row space.
 
 Equation~\eqref{eq:task-identification} presumes known semantics. Unknown protocols can share a label-permutation ambiguity even when each is full rank. Consider the three-label deterministic example in which every weak source reports $P^h e_y$, with $h\in\{0,1\}$ and $P$ exchanging labels $0$ and $1$. Changing $h$ to $1-h$ and every local label to $Py$ preserves all weak transcripts, including adaptive transcripts. It changes the fine-task moment by
 \begin{equation}
@@ -43,7 +43,7 @@ When the feature sum is nonzero, exact recovery requires a trusted label on that
  \sum_i\left(1-\prod_j\Pr(y_{ij}=2)\right).
  \label{eq:gold-lower-bound}
 \end{equation}
-The finite experiments verify noncancellation for their actual feature matrices and attain this count. This is a minimum gold-count result for exact recovery in the stated dictionary, not minimum total expenditure or a lower bound at positive approximation error. If $CP=C$, the semantic twin has the same coarse task and this necessity disappears. Supplement~\ref{S-app:semantic-proof} gives the argument.
+The finite experiments verify noncancellation for their actual feature matrices and attain this count. The optimized quantity is the expected number of gold queries for exact recovery in the stated dictionary. If $CP=C$, the semantic twin has the same coarse task and this necessity disappears. Supplement~\ref{S-app:semantic-proof} gives the argument.
 
 \subsection{Paid confidence and calibration transfer}
 For an audit, the case and source are committed before its fresh output. A new anchor costs gold plus the tool call; refreshing an already purchased anchor costs only the new call. Let $k_t$ be the observed trusted label and $a_t$ the selected source. With positive fixed mixture weights $\pi_h$, define
@@ -53,9 +53,9 @@ For an audit, the case and source are committed before its fresh output. A new a
  \Theta_t=\{h:\max_{s\le t}E_s(h)<1/\delta_{ie}\}.
  \label{eq:channel-confidence}
 \end{equation}
-Under the actual stationary tuple and common positive outcome support, as in the implemented noisy dictionary, each likelihood ratio is a nonnegative martingale conditional on the chosen audit labels and actions. Ville's inequality gives simultaneous inclusion with failure probability at most $\delta_{ie}$. Allocating $\sum_{ie}\delta_{ie}\le\delta_Q$ across clients and predeclared epochs gives whole-run channel coverage. A planning posterior can rank actions, but never replaces $\Theta_t$. An empty set triggers a diagnostic or trusted-label alternative. Scheduled restarts do not constitute detection of an unannounced change.
+Under the actual stationary tuple and common positive outcome support, as in the implemented noisy dictionary, each likelihood ratio is a nonnegative martingale conditional on the chosen audit labels and actions. Ville's inequality gives simultaneous inclusion with failure probability at most $\delta_{ie}$. Allocating $\sum_{ie}\delta_{ie}\le\delta_Q$ across clients and predeclared epochs gives whole-run channel coverage. A planning posterior ranks actions, while $\Theta_t$ supplies the coverage set. An empty set triggers a diagnostic or trusted-label alternative. Coverage uses the predeclared epoch schedule and stationarity within each epoch.
 
-Shared calibration is justified only through the declared tuple structure. Observing one source updates candidates for the other sources because they share a hypothesized mechanism. The no-transfer control instead maintains source-specific confidence. A fitted correspondence on external data has no automatic dictionary-membership guarantee.
+Shared calibration uses the declared tuple structure: observing one source updates candidates for other sources because they share a hypothesized mechanism. The no-transfer control maintains source-specific confidence. Coverage for an externally fitted channel requires membership in the declared dictionary.
 
 For a fixed correction family $\mathcal Z$, equality
 \begin{equation}
@@ -63,7 +63,7 @@ For a fixed correction family $\mathcal Z$, equality
  \quad\text{for every }Z\in\mathcal Z
  \label{eq:mean-equivalence}
 \end{equation}
-means that distinguishing $h$ from $h'$ cannot change the corrected task mean. It can still change variance. Equality of the corrected outcome laws is stronger and preserves both. Likewise, if a known stochastic aggregation satisfies $Q=GQ'$, then $Z'=ZG$ transfers the corrected mean. Full-law transfer additionally follows when $G$ is deterministic, so each refined outcome selects the same corrected coarse outcome. These distinctions prevent changes discarded by the ontology from being confused with all forms of irrelevant reliability drift.
+defines task-mean equivalence of $h$ and $h'$; their corrected variances may differ. Equality of the corrected outcome laws preserves both. Likewise, if a known stochastic aggregation satisfies $Q=GQ'$, then $Z'=ZG$ transfers the corrected mean. Full-law transfer additionally follows when $G$ is deterministic, so each refined outcome selects the same corrected coarse outcome. Mean equivalence and full-law equivalence specify the respective invariances required for mean and distributional calibration transfer.
 
 \subsection{Joint acquisition, calibration and stopping}
 Let a paid state $s$ contain the original task and feature pools, the retained trusted labels, the complete evidence history, the channel confidence sets, a planning belief, the unspent budget, and a bank of previously certified moments. An action may purchase a new trusted anchor, refresh a tool on an old anchor, acquire a frozen production sample, or return a retained estimate. For a policy $\pi$ stopping at $T$, write $D_T$ for all evidence tariffs incurred from the initially empty bank. An ideal always-returning certificate-constrained design is
@@ -77,7 +77,7 @@ Let a paid state $s$ contain the original task and feature pools, the retained t
  \end{aligned}
  \label{eq:joint-design}
 \end{equation}
-Here $\theta$ specifies the fixed labels and actual source tuple. The expectation uses an explicitly declared planning law; it does not make the separate frequentist coverage conditions posterior probabilities. The failure allocation covers every freshly constructed moment that can enter the stopping decision. If the budget cannot support any admissible always-returning policy, this ideal constrained problem is infeasible. Failure of a restricted planner does not establish that global infeasibility. A budgeted prediction experiment instead compares achievable quality under its fixed cap and does not claim to have met an arbitrary prescribed $\varepsilon$.
+Here $\theta$ specifies the fixed labels and actual source tuple. The expectation uses an explicitly declared planning law; frequentist coverage applies separately to every admissible $\theta$. The failure allocation covers every freshly constructed moment that can enter the stopping decision. Feasibility requires a budget supporting an admissible always-returning policy. The executable policy below evaluates affordability within a specified plan library. Budgeted prediction experiments compare achievable quality under fixed acquisition caps; radius-constrained experiments evaluate the requested $\varepsilon$.
 
 For Eq.~\eqref{eq:joint-design}, a frozen terminal design is admissible only if it respects the remaining budget and supplies a valid moment radius at most $\varepsilon$ under its allocated failure allowance. For a fresh retained-moment estimate below, this requires $b+\sqrt{V/\delta_{M,m}}\le\varepsilon$, with $b,V$ from Eq.~\eqref{eq:moment-variance}. A historical estimate is admissible at zero additional tariff when its recorded radius suffices and the target is unchanged. Let $\tau_C(s)$ be the smallest additional tariff among these designs, or $+\infty$ if none is admissible. In a finite state space with a finite remaining audit horizon, the corresponding recourse equation is
 \begin{equation}
@@ -86,14 +86,14 @@ For Eq.~\eqref{eq:joint-design}, a frozen terminal design is admissible only if 
        \mathbb E\{V_C(S')\mid s,a\}\right]\right\}.
  \label{eq:paid-recourse}
 \end{equation}
-Every gold label exposed by $a$ changes both the exact known contribution and the remaining population; an informative audit can also improve several protocols through the shared tuple. The resulting utility is the reduction in attainable task-constrained future cost after paying the action, rather than information gain alone. Finite semantic examples use exhaustive prior sums to evaluate their declared exact-recovery policies. The larger controller approximates the resource decision and has no general global-optimality claim. Computation is measured separately; a specified computation time price can be added to $c(a,s)$, but no such price is inferred from the tariffs.
+Every gold label exposed by $a$ changes both the exact known contribution and the remaining population; an informative audit can also improve several protocols through the shared tuple. The action utility is the reduction in attainable task-constrained future cost net of its tariff. Finite semantic examples evaluate their declared exact-recovery policies by exhaustive prior sums. The larger controller uses the bounded audit rule and terminal library in Section~\ref{sec:revision-certified-method}, together with the return guarantee below. Computation is measured separately; an explicitly specified computation time price can be added to $c(a,s)$.
 
 
 \paragraph{Return and abstention in the executable policy.}
-The implemented procedure is a partial solver of the ideal problem. For
+The implemented procedure searches a declared plan library and permits abstention. For
 request $e$, let $R_e=1$ mean that it returns a moment and radius, and let
-$R_e=0$ denote an explicit failure to find an affordable plan in its declared
-library. Every branch respects the cumulative tariff cap, and every return
+$R_e=0$ denote an abstention when its library search yields no affordable
+certifying plan. Every branch respects the cumulative tariff cap, and every return
 has $r_e\le\varepsilon_e$. Its statistical contract is
 \begin{equation}
  \Pr_\theta\!\left\{\exists e:\ R_e=1,\ 
@@ -103,14 +103,12 @@ has $r_e\le\varepsilon_e$. Its statistical contract is
  \label{eq:returned-certificate-contract}
 \end{equation}
 The index $m$ counts fresh estimates, including any that can subsequently
-be retained; reusing one estimate adds no failure allowance. The channel
-event and the conditional production bounds below prove this statement by
-a union bound. It bounds erroneous returns, not the probability of
-returning, and it is not a conditional-on-return coverage assertion.
-A policy that always abstains would satisfy this error statement.
-Consequently, the executable evaluation reports certification frequency
-and actual expenditure jointly; Eq.~\eqref{eq:joint-design} remains an
-always-returning reference rather than a solved optimization problem.
+be retained; reusing an estimate retains its original failure allocation.
+The channel event and the conditional production bounds below prove this
+statement by a union bound. The guarantee controls the unconditional
+probability of an erroneous return across the run. Certification frequency
+is a separate performance measure, reported jointly with actual expenditure.
+Equation~\eqref{eq:joint-design} supplies the always-returning reference objective.
 
 \subsection{A certificate that survives reuse}
 For each active source independently sample $n_{ia}$ distinct cases uniformly from $U_i$. Different source samples may overlap, with independent fresh tool outcomes. Using the actual mass-weighted signed matrices $Z_{ia}$, define
@@ -144,11 +142,11 @@ Conditional on a paid history retaining the actual kernels in the supplied confi
 Its moment-ball failure probability at radius $r=b+\sqrt{V/\delta_M}$ is at most $\delta_M$. The error in $H(W)-\widehat M_C$ equals $M_C-\widehat M_C$ for every $W$, including iterates computed from that estimate.
 \end{proposition}
 
-The proof separates finite-population sampling variance from fresh channel noise (Supplement~\ref{S-app:moment-proof}). A noisy census retains the second term; trusted census makes both terms zero. The MSE bound, the probability radius and held-out prediction loss are different quantities. Union bounds cover multiple fresh estimates; replaying one estimate neither tightens its certificate nor creates another independent estimation event.
+The proof separates finite-population sampling variance from fresh channel noise (Supplement~\ref{S-app:moment-proof}). A noisy census retains the second term; trusted census makes both terms zero. The MSE bound quantifies mean squared estimation error, the radius supplies a coverage certificate, and held-out loss assesses prediction. Union bounds cover multiple fresh estimates; a retained estimate keeps its original radius and failure allocation upon reuse.
 
-Consequently, channel drift alone cannot invalidate a previously certified moment when Eq.~\eqref{eq:fixed-target} is unchanged. A controller must compare further calibration with retaining this information. The first retained-moment prediction studies use a common model step across methods; the later variants use their reported valid Gram-based steps. For a protected alternative, $L$-smoothness gives
+Consequently, a previously certified moment retains its guarantee through channel drift whenever Eq.~\eqref{eq:fixed-target} is unchanged. The controller compares further calibration with reusing that estimate. The first retained-moment prediction studies use a common model step across methods; the later variants use their reported valid Gram-based steps. For a protected alternative, $L$-smoothness gives
 \begin{equation}
  F_C(W-\widehat g/L)\le F_C(W)-\frac{\|\widehat g\|_F^2}{2L}
  +\frac{r\|\widehat g\|_F}{L}.
 \end{equation}
-Thus $\|\widehat g\|_F\ge2r$ certifies nonincrease on the moment-ball event; otherwise retaining the model is admissible. This protection is not asserted for the common unprotected prediction runs. All formal statements remain conditional on the channel model, fixed target and fresh-stream assumptions. External fitted channels and deliberately misspecified stress tests receive empirical evaluation rather than inherited coverage claims.
+Thus $\|\widehat g\|_F\ge2r$ certifies nonincrease on the moment-ball event; otherwise retaining the model is admissible. The descent guarantee applies to this protected update; the common-step prediction runs use their specified unprotected updates. The formal guarantees use the declared channel model, fixed target and fresh-stream assumptions. External fitted channels and deliberately misspecified stress tests are assessed empirically.

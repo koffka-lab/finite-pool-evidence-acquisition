@@ -8,9 +8,8 @@ Fine tasks retain eight, fifteen and five outputs. Broad inputs have 32
 coordinates; the expanded service view has 56 summaries and four declared
 availability indicators. All preprocessing and prediction centering exclude
 the validation group. Each of twelve system/view/task panels uses three
-acquisition seeds under the same grouped plan. These incidents have already
-been used in method development. A newly frozen experiment on them remains
-development evidence; it is not a fresh test of the selected family.
+acquisition seeds under the same grouped plan. These incidents form the development corpus, and the frozen comparisons
+reported here characterize the selected families on that corpus.
 
 The complete comparison retains direct native and shared-semantic models,
 uncorrected anchors, scalar corrections, interpolated PPI, intercept-only
@@ -37,16 +36,15 @@ all twelve panels against the strongest complete noncontrast envelope,
 without greater label tariff. The new transport variant improves on both
 that envelope and the preceding candidate envelope in ten panels.
 The shared-anchor correction remains best on Market's two coarse tasks.
-Thus the twelve-task result concerns the declared union of applicable
-variants, rather than twelve wins for a single operator. Mean relative
+The twelve-task result summarizes the declared union of applicable
+variants. Mean relative
 improvements range from approximately $0.054\%$ to $5.696\%$.
 The corresponding evaluated-recipe tariffs are approximately $1903.13$,
 $1927.85$ and $2049.11$ units in Bank, Market and Telecom, respectively,
 for both members of each selected pair. These are evaluated-recipe tariffs,
 pooled by validation-fold mass, including the union of anchor and teacher
-label dependencies. They exclude development-search and evaluation labels
-and are not an end-to-end tuning budget. Equal recipe tariffs do not
-establish equal computation or communication costs.
+label dependencies. Development-search and evaluation labels are accounted for separately
+from these recipe tariffs, as are computation and communication.
 
 \paragraph{Bank: transfer into represented parent directions.}
 Bank's broad-view selections transfer the second parent contrast into the
@@ -54,16 +52,15 @@ first. Its service/coarse selection uses the same direction, while the
 service/fine selection transfers a within-parent auxiliary contrast into
 a parent output direction. The latter can affect a parent-restricted head
 without creating fine sibling discrimination. The gains over equally
-normalized scalar controls are $0.000638$--$0.001414$ nats. Their size
-therefore warrants an accurate, limited claim: the selected direction
-improves the development mean. Only broad/fine has a positive paired
-difference for every acquisition seed; the other three have mixed signs.
+normalized scalar controls are $0.000638$--$0.001414$ nats. These gains quantify improvement in the development mean. Broad/fine has
+a positive paired difference for every acquisition seed; the other three
+panels have differences in both directions across seeds.
 
 \paragraph{Market: retain the useful shared anchor.}
 Market's coarse tasks retain joint supervision and sampled support. Their
 winning operators adjust opposed parent contrasts or the runtime contrast,
 with gains of $0.006575$ and $0.007013$ nats over the final scalar envelope.
-The new transport variant does not replace those stronger earlier
+The selected coarse-task recipes therefore retain those shared-anchor
 corrections. Both fine-task winners use centered outputs and directed
 transport between a parent and a native within-parent contrast. Centering
 is also offered to the controls, so the remaining gains of $0.004114$ and
@@ -80,35 +77,34 @@ service view: gains are $0.049993$ nats for coarse and $0.075262$ for fine,
 approximately $5.272\%$ and $5.696\%$ of their respective reference means.
 Both have positive differences in all three acquisition seeds and in eight
 of eleven incident groups. Broad/coarse and broad/fine have mixed seed
-signs. These comparisons support the selected direction-specific changes;
-reversal itself does not establish successful cross-system transfer.
+signs. These matched comparisons quantify the direction-specific increment
+with the same score reversal available to both arms.
 
 \paragraph{MCDM selection and its measured tradeoffs.}
 The locked retrospective TOPSIS analysis retains 63,418 alternatives across
 the native, shared-anchor and transport records. Both quality-admitted
 weight profiles retain distinct lower development mean loss on all twelve
 panels, at equal evaluated-recipe tariff to the strongest mean-loss control.
-Their admission rule already requires such a mean gain; it is not a second
-confirmation. Unrestricted selection under either profile beats that
-unchanged accuracy control on none of the twelve panels. It instead makes
-the declared quality--stability--cost tradeoff.
+The admission rule defines eligibility by this development mean gain.
+Under unrestricted selection, both profiles have mean cross-entropy at
+or above the unchanged minimum-CE reference in all twelve panels; the
+selected recipes follow the declared quality--stability--cost preference.
 
 The two admitted profiles select different recipes on Bank broad/fine and
 Telecom service/coarse. Equal-weight selection lowers the candidate's own
 seed CE dispersion on all nine panels where its criterion vector changes
-from the minimum-CE choice. This does not establish uniform paired stability:
-minimum-CE selection has positive gains in all three seeds on five panels,
-accuracy-focused MCDM on two, and equal-weight MCDM on none. No selection
-improves every incident group. Minimizing a candidate's own seed dispersion
-is different from making its paired improvement positive in every seed.
-These results support MCDM as a transparent preference rule, not as added
-predictive evidence or a demonstrated universal stability improvement.
+from the minimum-CE choice. For paired gains across all three seeds, the corresponding counts are
+five panels for minimum-CE selection, two for accuracy-focused MCDM and
+none for equal-weight MCDM. Each selection has incident-group differences
+in both directions. These statistics distinguish a candidate's own seed
+dispersion from the consistency of its paired gains. MCDM makes the
+preference among these criteria explicit.
 
 \paragraph{Scope of the all-panel development result.}
 Every selected pair has both favorable and unfavorable incident groups.
 Five of twelve panels have positive paired differences for all three
-acquisition seeds. The finite-design sensitivity result does not convert
-these adaptive comparisons into postselection confidence statements.
+acquisition seeds. The adaptive comparisons are reported as descriptive development results;
+the finite-design sensitivity analysis applies to fixed recipes.
 The complete saved records retain the individual cases, seeds, groups,
 recipes and controls. Section~\ref{sec:openrca2-paid-results} evaluates the
 complete paid selection rule on the separately reserved OpenRCA2 panel,

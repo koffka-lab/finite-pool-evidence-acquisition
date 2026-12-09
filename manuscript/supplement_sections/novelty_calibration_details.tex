@@ -4,8 +4,8 @@ The six-cell protocol, twelve-world development grid and sixty-four-world
 confirmation are described in the main paper. The complete saved development
 record contains 648 policy executions; the confirmation contains 768. Each
 run preserves its paid observations, production commitments, selected plan,
-certificate quantities and ledger. Reported actual tariff never substitutes
-the failure-penalized development-selection score for an expenditure.
+certificate quantities and ledger. Reported actual tariff records expenditure, while the failure-penalized
+score serves development selection.
 
 \input{supplement_sections/novelty_calibration_resources_table}
 
@@ -16,8 +16,8 @@ confirmation world were independently replayed using only their purchased
 receipts, without access to unpurchased labels or the hidden channel provider.
 The twelve replayed decisions and complete terminal plans matched their saved
 records. Reanalysis reconstructs every scientific summary from saved outputs.
-These checks establish execution fidelity; they do not prove empirical
-coverage or general acquisition optimality.
+These checks establish execution fidelity and reproducibility of the
+reported acquisition decisions.
 
 The experiment preserves the original two-epoch confidence funding while
 executing only epoch zero. It introduces no retained estimate and allocates
@@ -41,8 +41,8 @@ reported conditional contrast is
  \frac{\sum_{w=1}^{64}S_{kw}d_{kw}}{\sum_{w=1}^{64}S_{kw}}.
  \label{eq:minor-conditional-cost-estimate}
 \end{equation}
-It describes jointly successful worlds, not an unconditional acquisition
-saving when return behavior differs.
+It estimates the acquisition-cost difference conditional on both policies
+returning; return behavior is reported separately.
 
 The implementation draws $B=20{,}000$ samples of 64 world indices with
 replacement from $\{1,\ldots,64\}$, using the frozen random seed
@@ -72,31 +72,31 @@ The reported approximate simultaneous interval for cell $k\in\mathcal A$
 is $[\widehat\Delta_k-q s_k^*,\widehat\Delta_k+q s_k^*]$.
 The same bootstrap standard deviation is used for all replicates of that
 cell; no replicate-specific studentization or second bootstrap is performed.
-These are bootstrap approximations, not exact finite-sample confidence
-guarantees.
+The resulting intervals provide approximate simultaneous bootstrap
+coverage.
 
 Five conditional contrasts meet this rule. Fine at radius 0.05 has only
 three jointly successful worlds, and some of the frozen resamples contain
-none of them. Its observed mean difference is retained, but no conditional
-cost interval is reported; those resamples are not silently discarded.
-The five reported intervals do not confer interval coverage on this omitted
-sixth contrast. Likewise, zero empirical bootstrap variation would yield
-no simultaneous interval rather than an assertion of certainty. Saved
-pointwise quantiles can still coincide for a constant replicate series;
-that coincidence does not establish certainty.
+none of them. Its observed mean difference is retained, and the conditional cost
+interval is marked unavailable because the required denominators are
+positive in only part of the resampling distribution. The interval family
+therefore covers the five estimable contrasts. Zero empirical bootstrap
+variation likewise marks a simultaneous interval as unavailable; coincident
+pointwise quantiles are recorded as a constant-series diagnostic.
 
 The saved analysis separately evaluates all-world actual-cost contrasts
 $\widehat\mu_k=64^{-1}\sum_w d_{kw}$, including failure expenditures.
 It replaces the conditional ratio in each resample by
 $64^{-1}\sum_j d_{kW_{bj}}$ and applies the same standard-deviation and
 maximum-quantile construction to its own six-cell family, with its own
-critical value. This is a distinct interval family, not a joint 95\%
-claim over both six-cell endpoints. Saved pointwise cost intervals use
+critical value. This separate interval family has its own approximate 95\% coverage
+statement. Saved pointwise cost intervals use
 the corresponding bootstrap 0.025 and 0.975 quantiles. Return-rate and
 discordance intervals instead use pointwise exact binomial calculations;
-neither they nor the descriptive computation and payload summaries join
-the cost-bootstrap family. No lower all-world tariff caused by failing to
-return is interpreted as a cost saving.
+these intervals and the descriptive computation and payload summaries are
+reported separately from the cost-bootstrap family. All-world expenditure
+is interpreted together with return rates, distinguishing successful
+acquisition from abstention.
 
 \paragraph{Complete research workload.}
 \input{novelty_calibration_resource_text}

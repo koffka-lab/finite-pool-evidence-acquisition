@@ -27,7 +27,7 @@ Every common policy supplies such flows.  Conversely, normalize outgoing
 weights at each reached node to obtain one behavioral policy; zero-flow nodes
 can be assigned arbitrarily.  Induction on depth gives history probabilities
 equal to the common action weight times $L_\theta(u)$ in every world.
-Thus the constraints do not permit a different policy for each true world.
+The same policy therefore governs every true world.
 Budgets, caps and actual source prerequisites are enforced when constructing
 the tree.  This is an application of the realization-weight construction
 \cite{fcqKoller1994} and finite constrained-policy optimization
@@ -295,6 +295,5 @@ terminal-probability residual is at most $2.3\times10^{-16}$, and the
 worldwise error-constraint violation is at most $7.0\times10^{-17}$.
 The largest absolute primal--dual objective gap is at most
 $3.6\times10^{-15}$ tariff units and the largest negative reduced-cost
-violation is at most $1.8\times10^{-15}$.  These rounded-up numerical
-residuals describe the archived solutions; they do not supply a complexity
-bound for larger history trees or a guarantee for the heuristic controller.
+violation is at most $1.8\times10^{-15}$.  These rounded-up numerical residuals quantify the feasibility and optimality
+precision of the archived finite-instance solutions.

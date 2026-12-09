@@ -1,0 +1,77 @@
+{
+  "review_date": "2026-12-09",
+  "status": "pass",
+  "scope": "Visual inspection of the listed PDF pages, plus document-wide link-destination and font checks.",
+  "renderer": "Poppler pdftoppm at 110 dpi; MuPDF also used to diagnose the initial cover-font issue.",
+  "documents": [
+    {
+      "path": "manuscript/manuscript.pdf",
+      "sha256": "d53303221d28c5a233ec5af8e145514a1e78d8b8d723c4ef5d87dfb177150487",
+      "page_count": 34,
+      "visually_inspected_pages": [
+        1,
+        2,
+        28,
+        29,
+        30,
+        31
+      ],
+      "visual_result": "pass",
+      "used_text_fonts_embedded": true,
+      "valid_internal_link_destinations": 68,
+      "invalid_internal_link_destinations": [],
+      "observed_defects": [],
+      "used_text_font_count": 29
+    },
+    {
+      "path": "manuscript/supplement.pdf",
+      "sha256": "b8658abd3d479db72e7230eaaabedf376fc893394ebbc22e4b050ecb03ac5ebf",
+      "page_count": 77,
+      "visually_inspected_pages": [
+        1,
+        2,
+        3,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        64,
+        65,
+        66,
+        68,
+        69
+      ],
+      "visual_result": "pass",
+      "used_text_fonts_embedded": true,
+      "valid_internal_link_destinations": 163,
+      "invalid_internal_link_destinations": [],
+      "observed_defects": [],
+      "used_text_font_count": 36
+    },
+    {
+      "path": "submission/Cover_Letter.pdf",
+      "sha256": "a3e96a31a0f99713d1117bfb4bcd28ba385202ca6c48dc92970947192c6262f9",
+      "page_count": 1,
+      "visually_inspected_pages": [
+        1
+      ],
+      "visual_result": "pass",
+      "used_text_fonts_embedded": true,
+      "valid_internal_link_destinations": 0,
+      "invalid_internal_link_destinations": [],
+      "observed_defects": [],
+      "font_note": "All rendered text uses embedded LiberationSerif. An unused Helvetica resource remains declared.",
+      "used_text_font_count": 1,
+      "text_font": "LiberationSerif"
+    }
+  ],
+  "resolved_findings": [
+    "Cover letter regenerated with embedded Liberation Serif; final Poppler rendering has normal spacing.",
+    "Supplement affiliation has spaces after commas."
+  ],
+  "final_shortcomings": [],
+  "inspected_page_count": 21,
+  "external_link_network_availability": "Outside visual-review scope; annotation structure and visible wrapping were inspected."
+}

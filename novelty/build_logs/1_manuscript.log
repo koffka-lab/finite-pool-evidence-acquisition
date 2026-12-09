@@ -1,514 +1,335 @@
-note: generating format "latex"
-note: downloading tectonic-format-latex.tex
-note: downloading xelatex.ini
-note: downloading latex.ltx
-note: downloading texsys.cfg
-note: downloading expl3.ltx
-note: downloading expl3-code.tex
-note: downloading cmr10.tfm
-note: downloading UnicodeData.txt
-note: downloading CaseFolding.txt
-note: downloading SpecialCasing.txt
-note: downloading fonttext.cfg
-note: downloading fonttext.ltx
-note: downloading omlenc.def
-note: downloading omsenc.def
-note: downloading ot1enc.def
-note: downloading t1enc.def
-note: downloading ts1enc.def
-note: downloading tuenc.def
-note: downloading tulmr.fd
-note: downloading tulmss.fd
-note: downloading tulmtt.fd
-note: downloading ts1lmr.fd
-note: downloading t1cmr.fd
-note: downloading ot1cmr.fd
-note: downloading ot1cmss.fd
-note: downloading ot1cmtt.fd
-note: downloading fontmath.cfg
-note: downloading fontmath.ltx
-note: downloading omlcmm.fd
-note: downloading omscmsy.fd
-note: downloading omxcmex.fd
-note: downloading ucmr.fd
-note: downloading preload.cfg
-note: downloading preload.ltx
-note: downloading cmex10.tfm
-note: downloading line10.tfm
-note: downloading linew10.tfm
-note: downloading lcircle10.tfm
-note: downloading lcirclew10.tfm
-note: downloading cmr5.tfm
-note: downloading cmr7.tfm
-note: downloading cmmi5.tfm
-note: downloading cmmi7.tfm
-note: downloading cmmi10.tfm
-note: downloading cmsy5.tfm
-note: downloading cmsy7.tfm
-note: downloading cmsy10.tfm
-note: downloading atveryend.sty
-note: downloading atveryend-ltx.sty
-note: downloading atbegshi.sty
-note: downloading atbegshi-ltx.sty
-note: downloading load-unicode-data.tex
-note: downloading hyphen.cfg
-note: downloading xebabel.def
-note: downloading language.dat
-note: downloading hyphen.tex
-note: downloading dumyhyph.tex
-note: downloading zerohyph.tex
-note: downloading dehypht-x-2022-03-16.tex
-note: downloading dehypht-x-2022-03-16.pat
-note: downloading dehyphn-x-2022-03-16.tex
-note: downloading dehyphn-x-2022-03-16.pat
-note: downloading loadhyph-af.tex
-note: downloading hyph-af.tex
-note: downloading hyph-quote-af.tex
-note: downloading loadhyph-grc.tex
-note: downloading hyph-grc.tex
-note: downloading ibyhyph.tex
-note: downloading loadhyph-hy.tex
-note: downloading hyph-hy.tex
-note: downloading loadhyph-eu.tex
-note: downloading hyph-eu.tex
-note: downloading loadhyph-be.tex
-note: downloading hyph-be.tex
-note: downloading hyph-quote-be.tex
-note: downloading loadhyph-bg.tex
-note: downloading hyph-bg.tex
-note: downloading loadhyph-ca.tex
-note: downloading hyph-ca.tex
-note: downloading loadhyph-zh-latn-pinyin.tex
-note: downloading hyph-zh-latn-pinyin.tex
-note: downloading loadhyph-cu.tex
-note: downloading hyph-cu.tex
-note: downloading loadhyph-cop.tex
-note: downloading hyph-cop.tex
-note: downloading loadhyph-hr.tex
-note: downloading hyph-hr.tex
-note: downloading loadhyph-cs.tex
-note: downloading hyph-cs.tex
-note: downloading loadhyph-da.tex
-note: downloading hyph-da.tex
-note: downloading loadhyph-nl.tex
-note: downloading hyph-nl.tex
-note: downloading loadhyph-en-gb.tex
-note: downloading hyph-en-gb.tex
-note: downloading loadhyph-en-us.tex
-note: downloading hyph-en-us.tex
-note: downloading loadhyph-eo.tex
-note: downloading hyph-eo.tex
-note: downloading loadhyph-et.tex
-note: downloading hyph-et.tex
-note: downloading loadhyph-mul-ethi.tex
-note: downloading hyph-mul-ethi.tex
-note: downloading loadhyph-fi.tex
-note: downloading hyph-fi.tex
-note: downloading loadhyph-fi-x-school.tex
-note: downloading hyph-fi-x-school.tex
-note: downloading loadhyph-fr.tex
-note: downloading hyph-fr.tex
-note: downloading hyph-quote-fr.tex
-note: downloading loadhyph-fur.tex
-note: downloading hyph-fur.tex
-note: downloading hyph-quote-fur.tex
-note: downloading loadhyph-gl.tex
-note: downloading hyph-gl.tex
-note: downloading loadhyph-ka.tex
-note: downloading hyph-ka.tex
-note: downloading loadhyph-de-1901.tex
-note: downloading hyph-de-1901.tex
-note: downloading loadhyph-de-1996.tex
-note: downloading hyph-de-1996.tex
-note: downloading loadhyph-de-ch-1901.tex
-note: downloading hyph-de-ch-1901.tex
-note: downloading loadhyph-el-polyton.tex
-note: downloading hyph-el-polyton.tex
-note: downloading loadhyph-el-monoton.tex
-note: downloading hyph-el-monoton.tex
-note: downloading loadhyph-hu.tex
-note: downloading hyph-hu.tex
-note: downloading loadhyph-is.tex
-note: downloading hyph-is.tex
-note: downloading loadhyph-as.tex
-note: downloading hyph-as.tex
-note: downloading loadhyph-bn.tex
-note: downloading hyph-bn.tex
-note: downloading loadhyph-gu.tex
-note: downloading hyph-gu.tex
-note: downloading loadhyph-hi.tex
-note: downloading hyph-hi.tex
-note: downloading loadhyph-kn.tex
-note: downloading hyph-kn.tex
-note: downloading loadhyph-ml.tex
-note: downloading hyph-ml.tex
-note: downloading loadhyph-mr.tex
-note: downloading hyph-mr.tex
-note: downloading loadhyph-or.tex
-note: downloading hyph-or.tex
-note: downloading loadhyph-pi.tex
-note: downloading hyph-pi.tex
-note: downloading loadhyph-pa.tex
-note: downloading hyph-pa.tex
-note: downloading loadhyph-ta.tex
-note: downloading hyph-ta.tex
-note: downloading loadhyph-te.tex
-note: downloading hyph-te.tex
-note: downloading loadhyph-id.tex
-note: downloading hyph-id.tex
-note: downloading loadhyph-ia.tex
-note: downloading hyph-ia.tex
-note: downloading loadhyph-ga.tex
-note: downloading hyph-ga.tex
-note: downloading loadhyph-it.tex
-note: downloading hyph-it.tex
-note: downloading hyph-quote-it.tex
-note: downloading loadhyph-kmr.tex
-note: downloading hyph-kmr.tex
-note: downloading loadhyph-la-x-classic.tex
-note: downloading hyph-la-x-classic.tex
-note: downloading loadhyph-la.tex
-note: downloading hyph-la.tex
-note: downloading loadhyph-la-x-liturgic.tex
-note: downloading hyph-la-x-liturgic.tex
-note: downloading loadhyph-lv.tex
-note: downloading hyph-lv.tex
-note: downloading loadhyph-lt.tex
-note: downloading hyph-lt.tex
-note: downloading loadhyph-mk.tex
-note: downloading hyph-mk.tex
-note: downloading loadhyph-mn-cyrl.tex
-note: downloading hyph-mn-cyrl.tex
-note: downloading loadhyph-mn-cyrl-x-lmc.tex
-note: downloading hyph-mn-cyrl-x-lmc.tex
-note: downloading loadhyph-nb.tex
-note: downloading hyph-nb.tex
-note: downloading hyph-no.tex
-note: downloading loadhyph-nn.tex
-note: downloading hyph-nn.tex
-note: downloading loadhyph-oc.tex
-note: downloading hyph-oc.tex
-note: downloading hyph-quote-oc.tex
-note: downloading loadhyph-pms.tex
-note: downloading hyph-pms.tex
-note: downloading hyph-quote-pms.tex
-note: downloading loadhyph-pl.tex
-note: downloading hyph-pl.tex
-note: downloading loadhyph-pt.tex
-note: downloading hyph-pt.tex
-note: downloading loadhyph-ro.tex
-note: downloading hyph-ro.tex
-note: downloading loadhyph-rm.tex
-note: downloading hyph-rm.tex
-note: downloading hyph-quote-rm.tex
-note: downloading loadhyph-ru.tex
-note: downloading hyph-ru.tex
-note: downloading loadhyph-sa.tex
-note: downloading hyph-sa.tex
-note: downloading loadhyph-sr-latn.tex
-note: downloading hyph-sh-latn.tex
-note: downloading hyph-sh-cyrl.tex
-note: downloading loadhyph-sr-cyrl.tex
-note: downloading loadhyph-sk.tex
-note: downloading hyph-sk.tex
-note: downloading loadhyph-sl.tex
-note: downloading hyph-sl.tex
-note: downloading loadhyph-es.tex
-note: downloading hyph-es.tex
-note: downloading loadhyph-sv.tex
-note: downloading hyph-sv.tex
-note: downloading loadhyph-th.tex
-note: downloading hyph-th.tex
-note: downloading loadhyph-tr.tex
-note: downloading hyph-tr.tex
-note: downloading loadhyph-tk.tex
-note: downloading hyph-tk.tex
-note: downloading loadhyph-uk.tex
-note: downloading hyph-uk.tex
-note: downloading hyph-quote-uk.tex
-note: downloading loadhyph-hsb.tex
-note: downloading hyph-hsb.tex
-note: downloading loadhyph-cy.tex
-note: downloading hyph-cy.tex
-note: downloading latex2e-first-aid-for-external-files.ltx
-note: Running TeX ...
-note: downloading xr-hyper.sty
-note: downloading article.cls
-note: downloading fleqn.clo
-note: downloading size10.clo
-note: downloading lmroman10-regular.otf
-note: downloading tex-text.tec
-note: downloading geometry.sty
-note: downloading keyval.sty
-note: downloading ifvtex.sty
-note: downloading iftex.sty
-note: downloading cuted.sty
-note: downloading rotating.sty
-note: downloading graphicx.sty
-note: downloading graphics.sty
-note: downloading trig.sty
-note: downloading graphics.cfg
-note: downloading xetex.def
-note: downloading ifthen.sty
-note: downloading threeparttable.sty
-note: downloading appendix.sty
-note: downloading hyperref.sty
-note: downloading ltxcmds.sty
-note: downloading pdftexcmds.sty
-note: downloading infwarerr.sty
-note: downloading kvsetkeys.sty
-note: downloading kvdefinekeys.sty
-note: downloading pdfescape.sty
-note: downloading hycolor.sty
-note: downloading letltxmacro.sty
-note: downloading auxhook.sty
-note: downloading kvoptions.sty
-note: downloading pd1enc.def
-note: downloading intcalc.sty
-note: downloading etexcmds.sty
-note: downloading puenc.def
-note: downloading url.sty
-note: downloading pzdr.tfm
-note: downloading bitset.sty
-note: downloading bigintcalc.sty
-note: downloading hxetex.def
-note: downloading stringenc.sty
-note: downloading rerunfilecheck.sty
-note: downloading uniquecounter.sty
-note: downloading wrapfig.sty
-note: downloading amsthm.sty
-note: downloading fix-cm.sty
-note: downloading natbib.sty
-note: downloading amsmath.sty
-note: downloading amsopn.sty
-note: downloading amstext.sty
-note: downloading amsgen.sty
-note: downloading amsbsy.sty
-note: downloading amssymb.sty
-note: downloading amsfonts.sty
-note: downloading booktabs.sty
-note: downloading array.sty
-note: downloading multirow.sty
-note: downloading algorithm.sty
-warning: algorithm.sty:11: 
-Invalid UTF-8 byte or sequence at line 11 replaced by U+FFFD.
-note: downloading float.sty
-note: downloading algpseudocode.sty
-note: downloading algorithmicx.sty
-note: downloading microtype.sty
-note: downloading etoolbox.sty
-note: downloading microtype-xetex.def
-note: downloading microtype.cfg
-note: downloading l3backend-xetex.def
-note: downloading color.sty
-note: downloading color.cfg
-note: downloading nameref.sty
-note: downloading refcount.sty
-note: downloading gettitlestring.sty
-note: downloading mt-LatinModernRoman.cfg
-note: downloading lmroman8-regular.otf
-note: downloading lmroman17-regular.otf
-note: downloading lmroman12-regular.otf
-note: downloading cmbx12.tfm
-note: downloading mt-cmr.cfg
-note: downloading cmbx8.tfm
-note: downloading cmbx6.tfm
-note: downloading cmmib10.tfm
-note: downloading cmmib7.tfm
-note: downloading cmbsy10.tfm
-note: downloading cmbsy7.tfm
-note: downloading cmex8.tfm
-note: downloading cmex7.tfm
-note: downloading umsa.fd
-note: downloading msam10.tfm
-note: downloading mt-msa.cfg
-note: downloading msam7.tfm
-note: downloading umsb.fd
-note: downloading msbm10.tfm
-note: downloading mt-msb.cfg
-note: downloading msbm7.tfm
-note: downloading cmbx10.tfm
-note: downloading cmbx7.tfm
-note: downloading cmbx5.tfm
-note: downloading cmmib5.tfm
-note: downloading cmbsy5.tfm
-note: downloading msam5.tfm
-note: downloading msbm5.tfm
-note: downloading lmroman9-regular.otf
-note: downloading lmroman9-bold.otf
-note: downloading lmroman8-bold.otf
-note: downloading lmroman10-bold.otf
-note: downloading lmmono10-regular.otf
-warning: revision_introduction:1: Underfull \vbox (badness 10000) has occurred while \output is active
-note: downloading lmroman12-bold.otf
-warning: revision_introduction:57: Underfull \vbox (badness 10000) has occurred while \output is active
-note: downloading cmr9.tfm
-note: downloading cmmi9.tfm
-note: downloading cmsy9.tfm
-note: downloading cmex9.tfm
-warning: revision_related:38: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: revision_related:66: Underfull \vbox (badness 10000) has occurred while \output is active
-note: downloading cmss10.tfm
-note: downloading cmss8.tfm
-warning: revision_fixed_target:19: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: revision_fixed_target:45: Underfull \vbox (badness 10000) has occurred while \output is active
-note: downloading lmroman7-regular.otf
-note: downloading lmroman5-regular.otf
-warning: revision_fixed_target:70: Underfull \vbox (badness 10000) has occurred while \output is active
-note: downloading lmroman10-bolditalic.otf
-warning: revision_fixed_target:98: Underfull \vbox (badness 10000) has occurred while \output is active
-note: downloading lmroman10-italic.otf
-warning: revision_fixed_target:145: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: finite_pool_query_complexity:31: Underfull \vbox (badness 10000) has occurred while \output is active
-note: downloading lmroman7-italic.otf
-warning: finite_pool_query_complexity:95: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: novelty_constructive_policy:9: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: novelty_constructive_policy:68: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: minor_count_relaxation:32: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: minor_count_relaxation:73: Underfull \vbox (badness 10000) has occurred while \output is active
-note: downloading cmr8.tfm
-note: downloading cmr6.tfm
-note: downloading cmmi8.tfm
-note: downloading cmmi6.tfm
-note: downloading cmsy8.tfm
-note: downloading cmsy6.tfm
-warning: finite_pool_query_complexity:174: Underfull \vbox (badness 10000) has occurred while \output is active
-note: downloading cmbx9.tfm
-note: downloading cmss9.tfm
-warning: revision_certified_method:26: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: revision_certified_method:80: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: revision_certified_method:141: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: revision_certified_method:197: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: revision_experimental_contract:33: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: revision_certified_results:24: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: revision_certified_results:55: Underfull \hbox (badness 2503) in paragraph at lines 45--55
-warning: revision_certified_results:56: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: revision_certified_results:95: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: novelty_calibration_stopping_methods:27: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: novelty_calibration_stopping_results:28: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: revision_prediction_extension:45: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: revision_discussion:31: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: revision_conclusion:1: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: revision_declarations:18: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: revision_reproducibility:46: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: manuscript.bbl:20: Underfull \hbox (badness 10000) in paragraph at lines 15--20
-warning: manuscript.bbl:20: Underfull \hbox (badness 10000) in paragraph at lines 15--20
-warning: manuscript.bbl:20: Underfull \hbox (badness 10000) in paragraph at lines 15--20
-warning: manuscript.bbl:20: Underfull \hbox (badness 2662) in paragraph at lines 15--20
-warning: manuscript.bbl:20: Underfull \hbox (badness 1389) in paragraph at lines 15--20
-warning: manuscript.bbl:40: Underfull \hbox (badness 10000) in paragraph at lines 37--40
-warning: manuscript.bbl:40: Underfull \hbox (badness 10000) in paragraph at lines 37--40
-warning: manuscript.bbl:51: Underfull \hbox (badness 4819) in paragraph at lines 48--51
-warning: manuscript.bbl:51: Underfull \hbox (badness 10000) in paragraph at lines 48--51
-warning: manuscript.bbl:51: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: manuscript.bbl:63: Underfull \hbox (badness 3701) in paragraph at lines 60--63
-warning: manuscript.bbl:63: Underfull \hbox (badness 2452) in paragraph at lines 60--63
-warning: manuscript.bbl:115: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: manuscript.bbl:121: Underfull \hbox (badness 10000) in paragraph at lines 118--121
-warning: manuscript.bbl:121: Underfull \hbox (badness 10000) in paragraph at lines 118--121
-warning: manuscript.bbl:121: Underfull \hbox (badness 10000) in paragraph at lines 118--121
-warning: manuscript.bbl:148: Underfull \hbox (badness 1694) in paragraph at lines 143--148
-warning: manuscript.bbl:155: Underfull \hbox (badness 1442) in paragraph at lines 151--155
-warning: manuscript.bbl:155: Underfull \hbox (badness 2961) in paragraph at lines 151--155
-warning: manuscript.bbl:155: Underfull \hbox (badness 10000) in paragraph at lines 151--155
-warning: manuscript.bbl:155: Underfull \hbox (badness 10000) in paragraph at lines 151--155
-warning: manuscript.bbl:171: Underfull \hbox (badness 2744) in paragraph at lines 168--171
-warning: manuscript.bbl:171: Underfull \hbox (badness 10000) in paragraph at lines 168--171
-warning: manuscript.bbl:171: Underfull \hbox (badness 10000) in paragraph at lines 168--171
-warning: manuscript.bbl:173: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: manuscript.tex:33: Underfull \vbox (badness 10000) has occurred while \output is active
-note: Running BibTeX on manuscript.aux ...
-note: Rerunning TeX because bibtex was run ...
-warning: algorithm.sty:11: 
-Invalid UTF-8 byte or sequence at line 11 replaced by U+FFFD.
-warning: revision_introduction:1: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: revision_introduction:57: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: revision_related:38: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: revision_related:66: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: revision_fixed_target:19: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: revision_fixed_target:45: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: revision_fixed_target:70: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: revision_fixed_target:98: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: revision_fixed_target:145: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: finite_pool_query_complexity:31: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: finite_pool_query_complexity:95: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: novelty_constructive_policy:9: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: novelty_constructive_policy:68: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: minor_count_relaxation:32: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: minor_count_relaxation:73: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: finite_pool_query_complexity:174: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: revision_certified_method:26: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: revision_certified_method:80: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: revision_certified_method:141: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: revision_certified_method:197: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: revision_experimental_contract:33: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: revision_certified_results:24: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: revision_certified_results:55: Underfull \hbox (badness 2503) in paragraph at lines 45--55
-warning: revision_certified_results:56: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: revision_certified_results:95: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: novelty_calibration_stopping_methods:27: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: novelty_calibration_stopping_results:28: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: revision_prediction_extension:45: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: revision_discussion:31: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: revision_conclusion:1: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: revision_declarations:18: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: revision_reproducibility:46: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: manuscript.bbl:20: Underfull \hbox (badness 10000) in paragraph at lines 15--20
-warning: manuscript.bbl:20: Underfull \hbox (badness 10000) in paragraph at lines 15--20
-warning: manuscript.bbl:20: Underfull \hbox (badness 10000) in paragraph at lines 15--20
-warning: manuscript.bbl:20: Underfull \hbox (badness 2662) in paragraph at lines 15--20
-warning: manuscript.bbl:20: Underfull \hbox (badness 1389) in paragraph at lines 15--20
-warning: manuscript.bbl:40: Underfull \hbox (badness 10000) in paragraph at lines 37--40
-warning: manuscript.bbl:40: Underfull \hbox (badness 10000) in paragraph at lines 37--40
-warning: manuscript.bbl:51: Underfull \hbox (badness 4819) in paragraph at lines 48--51
-warning: manuscript.bbl:51: Underfull \hbox (badness 10000) in paragraph at lines 48--51
-warning: manuscript.bbl:51: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: manuscript.bbl:63: Underfull \hbox (badness 3701) in paragraph at lines 60--63
-warning: manuscript.bbl:63: Underfull \hbox (badness 2452) in paragraph at lines 60--63
-warning: manuscript.bbl:115: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: manuscript.bbl:121: Underfull \hbox (badness 10000) in paragraph at lines 118--121
-warning: manuscript.bbl:121: Underfull \hbox (badness 10000) in paragraph at lines 118--121
-warning: manuscript.bbl:121: Underfull \hbox (badness 10000) in paragraph at lines 118--121
-warning: manuscript.bbl:148: Underfull \hbox (badness 1694) in paragraph at lines 143--148
-warning: manuscript.bbl:155: Underfull \hbox (badness 1442) in paragraph at lines 151--155
-warning: manuscript.bbl:155: Underfull \hbox (badness 2961) in paragraph at lines 151--155
-warning: manuscript.bbl:155: Underfull \hbox (badness 10000) in paragraph at lines 151--155
-warning: manuscript.bbl:155: Underfull \hbox (badness 10000) in paragraph at lines 151--155
-warning: manuscript.bbl:171: Underfull \hbox (badness 2744) in paragraph at lines 168--171
-warning: manuscript.bbl:171: Underfull \hbox (badness 10000) in paragraph at lines 168--171
-warning: manuscript.bbl:171: Underfull \hbox (badness 10000) in paragraph at lines 168--171
-warning: manuscript.bbl:173: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: manuscript.tex:33: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: warnings were issued by the TeX engine; use --print and/or --keep-logs for details.
-note: Running xdvipdfmx ...
-note: downloading pdftex.map
-note: downloading kanjix.map
-note: downloading ckx.map
-note: downloading texglyphlist.txt
-note: downloading pdfglyphlist.txt
-note: downloading glyphlist.txt
-note: downloading cmr7.pfb
-note: downloading cmmi10.pfb
-note: downloading cmmi7.pfb
-note: downloading cmsy10.pfb
-note: downloading msbm10.pfb
-note: downloading cmr10.pfb
-note: downloading cmex10.pfb
-note: downloading cmsy7.pfb
-note: downloading cmmi5.pfb
-note: downloading cmss8.pfb
-note: downloading cmbx10.pfb
-note: downloading cmsy5.pfb
-note: downloading cmex7.pfb
-note: downloading cmmi8.pfb
-note: downloading cmr6.pfb
-note: downloading cmr8.pfb
-note: downloading cmsy8.pfb
-note: downloading cmmi9.pfb
-note: downloading cmr9.pfb
-note: Writing `manuscript.out` (8.9296875 KiB)
-note: Writing `manuscript.bbl` (9.9248046875 KiB)
-note: Writing `manuscript.aux` (21.470703125 KiB)
-note: Writing `manuscript.pdf` (268.2353515625 KiB)
-note: Writing `manuscript.blg` (606 B)
-note: Writing `manuscript.log` (29.4873046875 KiB)
+Rc files read:
+  /etc/LatexMk
+Latexmk: This is Latexmk, John Collins, 11 Dec. 2024. Version 4.86.
+Latexmk: applying rule 'pdflatex'...
+Rule 'pdflatex':  Reasons for rerun
+Changed files or newly in use/created:
+  supplement.tex
+Category 'changed_user':
+  supplement.tex
+
+------------
+Run number 1 of rule 'pdflatex'
+------------
+------------
+Running 'pdflatex  -interaction=nonstopmode -halt-on-error -recorder  "manuscript.tex"'
+------------
+This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian) (preloaded format=pdflatex)
+ restricted \write18 enabled.
+entering extended mode
+(./manuscript.tex
+LaTeX2e <2024-11-01> patch level 2
+L3 programming layer <2025-01-18>
+(./preamble.tex (/usr/share/texlive/texmf-dist/tex/latex/hyperref/xr-hyper.sty)
+ (./sn-jnl.cls
+Document Class: sn-jnl 2019/11/18 v0.1: An authoring template for Springer Jour
+nal articles
+(/usr/share/texlive/texmf-dist/tex/latex/base/article.cls
+Document Class: article 2024/06/29 v1.4n Standard LaTeX document class
+(/usr/share/texlive/texmf-dist/tex/latex/base/fleqn.clo)
+(/usr/share/texlive/texmf-dist/tex/latex/base/size10.clo))
+(/usr/share/texlive/texmf-dist/tex/latex/geometry/geometry.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/keyval.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/iftex/ifvtex.sty
+(/usr/share/texlive/texmf-dist/tex/generic/iftex/iftex.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/sttools/cuted.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/rotating.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/graphicx.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/graphics.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/trig.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/graphics.cfg)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-def/pdftex.def)))
+(/usr/share/texlive/texmf-dist/tex/latex/base/ifthen.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/threeparttable/threeparttable.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/appendix/appendix.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/hyperref.sty
+(/usr/share/texlive/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/pdfescape/pdfescape.sty
+(/usr/share/texlive/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
+(/usr/share/texlive/texmf-dist/tex/generic/infwarerr/infwarerr.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/hycolor/hycolor.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/nameref.sty
+(/usr/share/texlive/texmf-dist/tex/latex/refcount/refcount.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/gettitlestring/gettitlestring.sty
+(/usr/share/texlive/texmf-dist/tex/latex/kvoptions/kvoptions.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/etoolbox/etoolbox.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/stringenc/stringenc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/pd1enc.def)
+(/usr/share/texlive/texmf-dist/tex/generic/intcalc/intcalc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/puenc.def)
+(/usr/share/texlive/texmf-dist/tex/latex/url/url.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/bitset/bitset.sty
+(/usr/share/texlive/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/base/atbegshi-ltx.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/hpdftex.def
+(/usr/share/texlive/texmf-dist/tex/latex/base/atveryend-ltx.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty
+(/usr/share/texlive/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/wrapfig/wrapfig.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/amscls/amsthm.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/base/fix-cm.sty
+(/usr/share/texlive/texmf-dist/tex/latex/base/ts1enc.def))
+(/usr/share/texlive/texmf-dist/tex/latex/natbib/natbib.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsmath.sty
+For additional information on amsmath, use the `?' option.
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amstext.sty
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsgen.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsbsy.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsopn.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amssymb.sty
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amsfonts.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/booktabs/booktabs.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/tools/array.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/multirow/multirow.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/microtype.sty
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/microtype-pdftex.def)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/microtype.cfg)))
+(/usr/share/texlive/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def)
+(./manuscript.aux)
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+(/usr/share/texlive/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+) (/usr/share/texlive/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
+(/usr/share/texlive/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg))
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/color.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/color.cfg)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/mathcolor.ltx))
+(./manuscript.out) (./manuscript.out)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/mt-cmr.cfg)
+(./revision_abstract.tex)
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsa.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/mt-msa.cfg)
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/mt-msb.cfg)
+
+Underfull \vbox (badness 10000) has occurred while \output is active [1{/worksp
+ace/scratch/cf9398e3528c/texlive_local/texmf/fonts/map/pdftex/updmap/pdftex.map
+}] (./revision_introduction.tex
+
+Underfull \vbox (badness 10000) has occurred while \output is active [2]
+(./tables/revision_procedure_scope.tex)) (./revision_related.tex
+
+Underfull \vbox (badness 10000) has occurred while \output is active [3]
+
+Underfull \vbox (badness 10000) has occurred while \output is active [4])
+(./revision_fixed_target.tex
+
+Underfull \vbox (badness 10000) has occurred while \output is active [5]
+
+Underfull \vbox (badness 10000) has occurred while \output is active [6]
+
+Underfull \vbox (badness 10000) has occurred while \output is active [7]
+
+Package hyperref Warning: Difference (2) between bookmark levels is greater 
+(hyperref)                than one, level fixed on input line 92.
+
+
+
+Underfull \vbox (badness 10000) has occurred while \output is active [8]
+
+Underfull \vbox (badness 10000) has occurred while \output is active [9])
+(./finite_pool_query_complexity.tex
+
+Underfull \vbox (badness 10000) has occurred while \output is active [10]
+
+Underfull \vbox (badness 10000) has occurred while \output is active [11]
+(./novelty_constructive_policy.tex
+
+Underfull \vbox (badness 10000) has occurred while \output is active [12]
+
+Underfull \vbox (badness 10000) has occurred while \output is active [13])
+(./minor_count_relaxation.tex
+
+Package hyperref Warning: Difference (2) between bookmark levels is greater 
+(hyperref)                than one, level fixed on input line 1.
+
+
+
+Underfull \vbox (badness 10000) has occurred while \output is active [14]
+
+Underfull \vbox (badness 10000) has occurred while \output is active [15])
+(./novelty_frontier_figure.tex)
+
+Underfull \vbox (badness 10000) has occurred while \output is active [16 <../fi
+gures/novelty_exact_frontier.pdf>]) (./revision_certified_method.tex
+
+Package hyperref Warning: Difference (3) between bookmark levels is greater 
+(hyperref)                than one, level fixed on input line 15.
+
+
+
+Underfull \vbox (badness 10000) has occurred while \output is active [17]
+
+Package hyperref Warning: Difference (2) between bookmark levels is greater 
+(hyperref)                than one, level fixed on input line 49.
+
+
+
+Underfull \vbox (badness 10000) has occurred while \output is active [18]
+
+Underfull \vbox (badness 10000) has occurred while \output is active [19]
+
+Underfull \vbox (badness 10000) has occurred while \output is active [20])
+(./revision_experimental_contract.tex
+
+Underfull \vbox (badness 10000) has occurred while \output is active [21]
+
+Package hyperref Warning: Difference (3) between bookmark levels is greater 
+(hyperref)                than one, level fixed on input line 42.
+
+) (./revision_certified_results.tex (./tables/certified_epoch_1.tex)
+(./tables/certified_epoch_2.tex)
+
+Underfull \vbox (badness 10000) has occurred while \output is active [22]
+
+Package hyperref Warning: Difference (3) between bookmark levels is greater 
+(hyperref)                than one, level fixed on input line 60.
+
+
+
+Underfull \vbox (badness 10000) has occurred while \output is active [23]
+(./tables/revision_certified_resources.tex)
+
+Package hyperref Warning: Difference (2) between bookmark levels is greater 
+(hyperref)                than one, level fixed on input line 75.
+
+(./tables/revision_finite_policy_gaps.tex)) (./novelty_calibration_stopping.tex
+(./novelty_calibration_stopping_methods.tex
+
+Package hyperref Warning: Difference (3) between bookmark levels is greater 
+(hyperref)                than one, level fixed on input line 1.
+
+
+
+Underfull \vbox (badness 10000) has occurred while \output is active [24])
+(./tables/novelty_calibration_results.tex)
+(./novelty_calibration_stopping_results.tex
+
+Package hyperref Warning: Difference (2) between bookmark levels is greater 
+(hyperref)                than one, level fixed on input line 1.
+
+
+
+Underfull \vbox (badness 10000) has occurred while \output is active [25]))
+(./revision_prediction_extension.tex
+
+Underfull \vbox (badness 10000) has occurred while \output is active [26]
+(./tables/novelty_prediction_summary.tex)) (./revision_discussion.tex
+
+Underfull \vbox (badness 10000) has occurred while \output is active [27]
+
+Underfull \vbox (badness 10000) has occurred while \output is active [28])
+(./revision_conclusion.tex) (./revision_declarations.tex
+
+Package hyperref Warning: Difference (3) between bookmark levels is greater 
+(hyperref)                than one, level fixed on input line 2.
+
+
+Package hyperref Warning: Difference (2) between bookmark levels is greater 
+(hyperref)                than one, level fixed on input line 3.
+
+
+
+Underfull \vbox (badness 10000) has occurred while \output is active [29])
+(./revision_reproducibility.tex
+
+Underfull \vbox (badness 10000) has occurred while \output is active [30])
+(./manuscript.bbl
+Underfull \hbox (badness 10000) in paragraph at lines 37--40
+\OT1/cmr/m/n/10 (+20) infer-ence. In: Inter-na-tional Con-fer-ence on Learn-ing
+ Rep-re-sen-ta-
+
+Underfull \hbox (badness 10000) in paragraph at lines 37--40
+\OT1/cmr/m/n/10 (+20) tions, URL [][]$https : / / proceedings . iclr . cc / pap
+er[]^^Lles / paper / 2026 / hash /
+
+Underfull \hbox (badness 2573) in paragraph at lines 48--51
+\OT1/cmr/m/n/10 (+20) of Statis-tics 19(2):633--667. [][]$https : / / doi . org
+ / 10 . 1214 / aos / 1176348114$[][], URL
+
+
+Underfull \vbox (badness 10000) has occurred while \output is active [31]
+
+Underfull \vbox (badness 10000) has occurred while \output is active [32]
+Underfull \hbox (badness 1038) in paragraph at lines 151--155
+[]\OT1/cmr/m/n/10 (+20) Shoham N, Dorf-man R, Shaer S, et al (2025) Prediction-
+powered semi-
+
+Underfull \hbox (badness 2197) in paragraph at lines 151--155
+\OT1/cmr/m/n/10 (+20) supervised learn-ing with online power tun-ing. In: Advan
+ces in Neu-ral
+
+Underfull \hbox (badness 10000) in paragraph at lines 151--155
+\OT1/cmr/m/n/10 (+20) Infor-ma-tion Pro-cess-ing Sys-tems, [][]$https : / / doi
+ . org / 10 . 52202 / 085713-[]3632$[][],
+
+Underfull \hbox (badness 10000) in paragraph at lines 151--155
+\OT1/cmr/m/n/10 (+20) URL [][]$https : / / proceedings . neurips . cc / paper[]
+^^Lles / paper / 2025 / hash /
+
+Underfull \hbox (badness 1953) in paragraph at lines 168--171
+[]\OT1/cmr/m/n/10 (+20) Waudby-Smith I, Ram-das A (2020) Con-fi-dence sequences
+ for sam-pling
+
+Underfull \hbox (badness 10000) in paragraph at lines 168--171
+\OT1/cmr/m/n/10 (+20) with-out replace-ment. In: Advances in Neu-ral Infor-ma-t
+ion Pro-cess-
+
+Underfull \hbox (badness 10000) in paragraph at lines 168--171
+\OT1/cmr/m/n/10 (+20) ing Sys-tems, URL [][]$https : / / proceedings . neurips 
+. cc / paper / 2020 / hash /
+
+
+Underfull \vbox (badness 10000) has occurred while \output is active [33])
+
+Underfull \vbox (badness 10000) has occurred while \output is active [34]
+(./manuscript.aux) )
+(see the transcript file for additional information)</usr/share/texlive/texmf-d
+ist/fonts/type1/public/amsfonts/cm/cmbx10.pfb></usr/share/texlive/texmf-dist/fo
+nts/type1/public/amsfonts/cm/cmbx12.pfb></usr/share/texlive/texmf-dist/fonts/ty
+pe1/public/amsfonts/cm/cmbx8.pfb></usr/share/texlive/texmf-dist/fonts/type1/pub
+lic/amsfonts/cm/cmbx9.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/ams
+fonts/cm/cmbxti10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfont
+s/cm/cmex10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cmex
+tra/cmex7.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmm
+i10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi5.pfb
+></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi7.pfb></usr/
+share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi8.pfb></usr/share/t
+exlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi9.pfb></usr/share/texlive/
+texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb></usr/share/texlive/texmf-d
+ist/fonts/type1/public/amsfonts/cm/cmr12.pfb></usr/share/texlive/texmf-dist/fon
+ts/type1/public/amsfonts/cm/cmr17.pfb></usr/share/texlive/texmf-dist/fonts/type
+1/public/amsfonts/cm/cmr6.pfb></usr/share/texlive/texmf-dist/fonts/type1/public
+/amsfonts/cm/cmr7.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfont
+s/cm/cmr8.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr
+9.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmss8.pfb><
+/usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/s
+hare/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy5.pfb></usr/share/te
+xlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy7.pfb></usr/share/texlive/t
+exmf-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb></usr/share/texlive/texmf-di
+st/fonts/type1/public/amsfonts/cm/cmti10.pfb></usr/share/texlive/texmf-dist/fon
+ts/type1/public/amsfonts/cm/cmti7.pfb></usr/share/texlive/texmf-dist/fonts/type
+1/public/amsfonts/cm/cmtt10.pfb></usr/share/texlive/texmf-dist/fonts/type1/publ
+ic/amsfonts/symbols/msbm10.pfb>
+Output written on manuscript.pdf (34 pages, 504231 bytes).
+Transcript written on manuscript.log.
+Latexmk: Getting log file 'manuscript.log'
+Latexmk: Examining 'manuscript.fls'
+Latexmk: Examining 'manuscript.log'
+Latexmk: Found input bbl file 'manuscript.bbl'
+Latexmk: Log file says output to 'manuscript.pdf'
+Latexmk: Found bibliography file(s):
+  ./additional_references.bib
+  ./continued_references.bib
+  ./contrast_references.bib
+  ./finite_pool_query_references.bib
+  ./novelty_references.bib
+  ./openrca2_references.bib
+  ./projection_references.bib
+  ./revision_references.bib
+  ./theory_references.bib
+Latexmk: All targets (manuscript.pdf) are up-to-date
+

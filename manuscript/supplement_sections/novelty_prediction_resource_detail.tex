@@ -1,6 +1,6 @@
 \subsection{Independent prediction resources and price sensitivity}
 \label{sec:novelty-prediction-resources}
-Table~\ref{tab:novelty-prediction-components} reports the raw components of the new eighty-world comparison. Tariffs count purchased labels and reports. Method time and logical payload are measured separately. The scenario $J=c+10u+10^{-6}b$ converts them into a common assigned unit; it is not a statement that every component decreases.
+Table~\ref{tab:novelty-prediction-components} reports the raw components of the new eighty-world comparison. Tariffs count purchased labels and reports. Method time and logical payload are measured separately. The scenario $J=c+10u+10^{-6}b$ converts them into a common assigned unit, making the tradeoff among the individually reported resource components explicit.
 \begin{table}[t]
 \centering\scriptsize\setlength{\tabcolsep}{3pt}
 \caption{Complete mean component resources for the independent prediction comparison. Logical MB uses $10^6$ bytes. Method time excludes the common evaluator; all original recorded costs are preserved.}
@@ -38,7 +38,7 @@ Condition & Policy & Tariff & Method seconds & Logical MB & Assigned $J$\\
 \end{table}
 \begin{table}[t]
 \centering\small
-\caption{Number of the sixteen reference comparisons with lower mean assigned resource cost for the candidate as the time and byte prices vary. All underlying cell-level differences remain in the saved CSV. These are descriptive price scenarios, not additional statistical tests.}
+\caption{Number of the sixteen reference comparisons with lower mean assigned resource cost for the candidate as the time and byte prices vary. All underlying cell-level differences remain in the saved CSV. These descriptive scenarios summarize sensitivity to the assigned resource prices.}
 \label{tab:novelty-prediction-prices}
 \begin{tabular}{rrrr}
 \toprule

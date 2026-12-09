@@ -3,7 +3,7 @@ from pathlib import Path
 import subprocess,shutil,json,time
 ROOT=Path(__file__).resolve().parents[1];M=ROOT/'manuscript';logs=ROOT/'novelty/build_logs';logs.mkdir(exist_ok=True)
 def main():
-    engine='tectonic' if shutil.which('tectonic') else 'latexmk'
+    engine='latexmk' if shutil.which('latexmk') else 'tectonic'
     runs=[]
     for i,name in enumerate(('manuscript','supplement','manuscript','supplement'),1):
         command=([engine,'--keep-logs','--keep-intermediates',name+'.tex'] if engine=='tectonic' else [engine,'-pdf','-interaction=nonstopmode','-halt-on-error',name+'.tex'])

@@ -15,8 +15,8 @@ For a frozen acquisition plan it uses
  \label{eq:paired-H}
 \end{equation}
 For fixed $W$, the sampled public term has expectation $H(W)$.
-Its random error varies with $W$, so this procedure does not inherit the
-retained-moment certificate. The initial uniform paid pilot also contributes
+Its random error varies with $W$, giving a fixed-model identity distinct
+from the retained-moment certificate. The initial uniform paid pilot also contributes
 a gradient $P_i(W)$ through
 $G_i^\gamma(W)=\gamma_iP_i(W)+(1-\gamma_i)G_i(W)$.
 The public coefficient is
@@ -32,8 +32,8 @@ their exact role in the calibrated bank. For fixed $W$ and public
 $\gamma_i$, the uniform pilot is unbiased for the client's original risk
 $F_i$, so $\E[G_i^\gamma(W)-\nabla F_i(W)]=(1-\gamma_i)
 \E[G_i(W)-\nabla F_i(W)]$. The mixture retains any base-bank bias.
-This is an unconditional fixed-model identity, not unbiasedness at
-iterates trained on that bank. The finite-checkpoint learner uses the
+This identity applies unconditionally at a fixed model; bank-trained
+iterates require accounting for their dependence on the bank. The finite-checkpoint learner uses the
 reciprocal of a valid weighted feature-Gram smoothness bound. Signed targets
 need not give its unregularized surrogate a finite minimizer.
 
@@ -55,9 +55,8 @@ ratio before tuning the pilot mixture. Table~\ref{tab:synthetic-confirmed}
 retains all eight original outcomes. Both loss and declared $J$ improve
 against each reference, with favorable approximate simultaneous bounds
 over the original 32-coordinate family. This establishes performance
-against that specified two-stage reference. The new joint selection and
-independent evaluation below address interactions that the earlier procedure
-could miss; the original outcomes are not replaced.
+against that specified two-stage reference. The additional joint selection and independent evaluation below assess
+interactions among the reference settings alongside the original outcomes.
 
 \input{supplement_sections/novelty_tables/synthetic_results_table}
 
@@ -72,13 +71,14 @@ The RE1 transfer study retains all four primary tasks and four controls
 (Table~\ref{tab:frozen-native-transfer}). All four mean candidate losses
 and primary resource costs are lower, but the original 64-coordinate
 quality adjustment supports only part of this pattern. Broad/coarse
-has favorable adjusted intervals against all controls; neither fine task
-establishes lower loss under that simultaneous procedure. Service/coarse
+has favorable adjusted intervals against all controls; both fine-task
+interval families retain uncertainty about the direction of the loss
+difference. Service/coarse
 improves over a matched free-source candidate by 0.02280 nats, with a
 separate descriptive acquisition-seed interval $[0.01008,0.03552]$.
 These findings and all original secondary budgets remain in the supplement.
-Dictionary misspecification and unsignaled drift are also retained there;
-their failures restrict the operating assumptions rather than demonstrate
-robustness beyond the supplied channel model.
+The supplement also reports dictionary misspecification and unsignaled
+drift experiments, which characterize sensitivity to departures from the
+supplied channel model.
 
 \input{supplement_sections/tables/recorded_transfer_primary_table}

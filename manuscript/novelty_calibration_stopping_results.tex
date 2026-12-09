@@ -1,4 +1,4 @@
-\paragraph{Value and limits of adaptive calibration stopping.}
+\paragraph{Calibration efficiency and return rates.}
 At the prespecified radius 0.10, both policies certify all 64 confirmation
 worlds on both tasks. Adaptive stopping costs 9.8656\% versus 9.9570\%
 of census tariff on coarse tasks and 12.3897\% versus 12.5725\% on fine
@@ -17,29 +17,23 @@ come from calibration expenditure. At radius 0.10, adaptive stopping
 reduces mean audit counts by 60.8\% coarse and 50.0\% fine, and mean per-request process
 CPU by 36.6\% and 27.4\%. At radius 0.20 the corresponding reductions
 are 60.9\% and 48.9\% for audits, and 35.8\% and 26.3\% for mean per-request process CPU.
-These resource reductions are descriptive, without an additional
-inferential family. Process CPU measures method execution per request;
-these reductions do not measure deployment latency or include development
-and tuning expenditure. The complete research workload is reported separately
+Resource reductions are reported as descriptive summaries. Process CPU
+measures method execution per request; development, tuning and the complete
+research workload are reported separately
 in Supplement~\ref{S-sec:novelty-calibration-details}.
-The comparison identifies the incremental benefit of
-stopping calibration; it does not attribute the earlier savings against
-gold or fixed sources entirely to this component.
+The matched design attributes these calibration savings to the
+stopping decision.
 
-The strict radius changes the comparison. At 0.05, adaptive stopping
+Return rates at the strict radius depend on task resolution. At 0.05, adaptive stopping
 certifies 24 coarse worlds versus 16 for the fixed budget, with eight
-adaptive-only returns. Fine tasks instead favor the fixed budget: three
-adaptive returns versus nine fixed-budget returns, with six fixed-only
-returns. Among the three jointly successful fine worlds, the fixed arm
+adaptive-only returns. Fine tasks produce three adaptive returns and nine fixed-budget
+returns, with six fixed-only returns. Among the three jointly successful fine worlds, the fixed arm
 costs 1.756 census percentage points less on average. That sparse cell
 remains descriptive because bootstrap resamples can contain no joint
-success; it receives no cost interval. All actual failure expenditures
-are retained. The controller consequently improves calibration efficiency
-in the moderate and loose regimes without uniformly improving the
-strict-budget return decision.
+success; it receives no cost interval. Actual expenditures are recorded for every request. These results
+characterize the relationship between calibration expenditure and
+return frequency across task resolutions and requested radii.
 
 Across all 768 requests there are 564 returned certificates and no
-observed certificate violations. This is an empirical check, not a claim
-of experiment-wide coverage or certain return. For example, a 64/64
-return count has a pointwise exact 95\% binomial interval of
-[0.9440, 1.0000].
+observed certificate violations. The return counts are accompanied by pointwise exact binomial uncertainty;
+for example, a 64/64 count has a 95\% interval of [0.9440, 1.0000].

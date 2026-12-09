@@ -1,0 +1,23 @@
+{
+  "title": "Certified Evidence Acquisition with Cost-Aware Semantic Calibration",
+  "article_type": "Research article",
+  "journal": "Knowledge and Information Systems",
+  "author": "Koffka Khan",
+  "corresponding_email": "koffka.khan@sta.uwi.edu",
+  "orcid": "https://orcid.org/0000-0001-7712-1124",
+  "affiliation": "Department of Computing and Information Technology, Faculty of Science and Technology, The University of the West Indies, St. Augustine, Trinidad and Tobago",
+  "abstract": "Evidence acquisition combines noisy observations, trusted labels and information about how sources relate to a learning task. We study the cost of acquiring fixed task moments when semantic calibration and perfect-label queries share one budget. For a structured finite-channel class, we derive an exact tariff-error frontier over all common adaptive policies and construct an attaining mixture of three legal protocols. In a fixed-confidence subfamily, every target-separated pair satisfies the stated Kullback-Leibler, total-variation and posterior-floor count constraints without a perfect query, although every valid policy requires positive perfect-query expenditure. Scaling weak tariffs yields an unbounded relaxation gap while confidence and source noise remain fixed. Censored information bounds and finite-history optimization support this analysis. A practical controller acquires fixed-feature learning moments with a returned-error certificate under a supplied channel dictionary. On 64 independent worlds, a matched comparison with development-selected calibration budgets isolates the value of adaptive stopping. At radius 0.10, both policies certify every world. Adaptive stopping reduces tariff by 0.92% for coarse tasks and 1.45% for fine tasks, audit counts by 60.8% and 50.0%, and mean per-request process computation time by 36.6% and 27.4%, with identical production tariffs. Tighter-radius return rates depend on task resolution. The results connect exact attainable costs with measurable savings from task-aware calibration.",
+  "abstract_words": 206,
+  "keywords": [
+    "Evidence acquisition",
+    "Finite populations",
+    "Sequential decisions",
+    "Paid calibration",
+    "Task moments",
+    "Imperfect supervision"
+  ],
+  "funding": "No external funding was received for this work.",
+  "competing_interests": "The author declares no competing interests.",
+  "author_contributions": "Koffka Khan is the sole author and is responsible for the study design, analysis, interpretation and manuscript.",
+  "repository_release": "https://github.com/koffka-lab/finite-pool-evidence-acquisition/releases/tag/kais-2026-12-09"
+}

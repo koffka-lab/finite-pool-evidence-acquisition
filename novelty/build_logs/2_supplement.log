@@ -1,214 +1,470 @@
-note: Running TeX ...
-warning: algorithm.sty:11: 
-Invalid UTF-8 byte or sequence at line 11 replaced by U+FFFD.
-warning: supplement.toc:12: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement.toc:87: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/theory_appendix:17: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/theory_appendix:30: Underfull \hbox (badness 4595) in paragraph at lines 28--30
-warning: supplement_sections/finite_pool_query_complexity_proofs:11: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/finite_pool_query_complexity_proofs:72: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/finite_pool_query_complexity_proofs:121: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/finite_pool_query_complexity_proofs:194: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/finite_pool_query_complexity_proofs:269: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/novelty_constructive_policy_proof:1: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/novelty_constructive_policy_proof:55: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/novelty_constructive_policy_proof:114: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/novelty_constructive_policy_proof:193: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/revision_certified_proof:16: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/revision_certified_proof:86: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/novelty_calibration_details:21: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/novelty_calibration_details:77: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/novelty_revision_prediction_extension:23: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/novelty_revision_joint_ppssl_results:55: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/novelty_revision_joint_ppssl_results:55: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/novelty_revision_prediction_extension:83: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/novelty_revision_recorded_extension:9: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/novelty_revision_recorded_extension:48: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/novelty_revision_recorded_extension:103: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/novelty_revision_direction_results:6: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/novelty_revision_saved_diagnostics:1: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/novelty_revision_saved_diagnostics:16: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/novelty_revision_worst_selector_results:6: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/supplement_terminal_design:3: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/operational_method:1: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/operational_method:15: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/calibration_label_reuse:10: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/quotient_information:1: Underfull \vbox (badness 10000) has occurred while \output is active
-note: downloading lmroman9-italic.otf
-warning: supplement_sections/quotient_information:30: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/crossfit_theory:11: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/crossfit_theory:44: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/paired_crossfit_theory:36: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/paired_crossfit_theory:98: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/all_paid_current_power:11: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/all_paid_current_power:85: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/residual_design:23: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/residual_design:59: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/safe_step_baseline:18: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/shared_semantic_anchor_method:47: Underfull \hbox (badness 4647) in paragraph at lines 43--47
-warning: supplement_sections/shared_semantic_anchor_method:54: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/shared_semantic_anchor_method:117: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/contrast_transport_method:1: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/contrast_transport_method:56: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/experiment_design:6: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/experiment_design:37: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/confirmation_design_new:14: Underfull \hbox (badness 4001) in paragraph at lines 3--14
-warning: supplement_sections/confirmation_design_new:14: Underfull \hbox (badness 2564) in paragraph at lines 3--14
-warning: supplement_sections/confirmation_design_new:14: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/confirmation_design_new:66: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/recorded_transfer_methods:18: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/recorded_transfer_methods:57: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/recorded_transfer_methods:103: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/recorded_transfer_methods:133: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/experiment_design:59: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/structural_results:26: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/tables/primary_table:19: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/noisy_results:26: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/noisy_results:29: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/drift_results:9: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/stress_results:10: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/recorded_transfer_results_current:29: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/recorded_transfer_results_current:44: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/tables/openrca_contrast_primary:23: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/openrca_contrast_results:62: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/openrca2_paid_method:1: Underfull \vbox (badness 10000) has occurred while \output is active
-note: downloading lmmono8-regular.otf
-warning: supplement_sections/openrca2_paid_method:64: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/openrca2_paid_method:114: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/openrca2_paid_method:166: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/retained_certificate_diagnostics:11: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/federated_execution:1: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/federated_execution:28: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/confirmation_secondary_new:9: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/recorded_sensitivity:1: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement.bbl:1: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement.bbl:20: Underfull \hbox (badness 10000) in paragraph at lines 15--20
-warning: supplement.bbl:20: Underfull \hbox (badness 10000) in paragraph at lines 15--20
-warning: supplement.bbl:20: Underfull \hbox (badness 10000) in paragraph at lines 15--20
-warning: supplement.bbl:20: Underfull \hbox (badness 2662) in paragraph at lines 15--20
-warning: supplement.bbl:20: Underfull \hbox (badness 1389) in paragraph at lines 15--20
-warning: supplement.bbl:33: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement.bbl:38: Underfull \hbox (badness 3701) in paragraph at lines 35--38
-warning: supplement.bbl:38: Underfull \hbox (badness 2452) in paragraph at lines 35--38
-warning: supplement.bbl:45: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement.bbl:75: Underfull \hbox (badness 1694) in paragraph at lines 70--75
-warning: supplement.bbl:82: Underfull \hbox (badness 1442) in paragraph at lines 78--82
-warning: supplement.bbl:82: Underfull \hbox (badness 2961) in paragraph at lines 78--82
-warning: supplement.bbl:82: Underfull \hbox (badness 10000) in paragraph at lines 78--82
-warning: supplement.bbl:82: Underfull \hbox (badness 10000) in paragraph at lines 78--82
-warning: supplement.bbl:82: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement.tex:69: Underfull \vbox (badness 10000) has occurred while \output is active
-note: Running BibTeX on supplement.aux ...
-note: Rerunning TeX because bibtex was run ...
-warning: algorithm.sty:11: 
-Invalid UTF-8 byte or sequence at line 11 replaced by U+FFFD.
-warning: supplement.toc:12: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement.toc:87: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/theory_appendix:17: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/theory_appendix:30: Underfull \hbox (badness 4595) in paragraph at lines 28--30
-warning: supplement_sections/finite_pool_query_complexity_proofs:11: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/finite_pool_query_complexity_proofs:72: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/finite_pool_query_complexity_proofs:121: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/finite_pool_query_complexity_proofs:194: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/finite_pool_query_complexity_proofs:269: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/novelty_constructive_policy_proof:1: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/novelty_constructive_policy_proof:55: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/novelty_constructive_policy_proof:114: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/novelty_constructive_policy_proof:193: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/revision_certified_proof:16: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/revision_certified_proof:86: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/novelty_calibration_details:21: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/novelty_calibration_details:77: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/novelty_revision_prediction_extension:23: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/novelty_revision_joint_ppssl_results:55: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/novelty_revision_joint_ppssl_results:55: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/novelty_revision_prediction_extension:83: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/novelty_revision_recorded_extension:9: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/novelty_revision_recorded_extension:48: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/novelty_revision_recorded_extension:103: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/novelty_revision_direction_results:6: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/novelty_revision_saved_diagnostics:1: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/novelty_revision_saved_diagnostics:16: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/novelty_revision_worst_selector_results:6: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/supplement_terminal_design:3: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/operational_method:1: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/operational_method:15: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/calibration_label_reuse:10: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/quotient_information:1: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/quotient_information:30: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/crossfit_theory:11: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/crossfit_theory:44: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/paired_crossfit_theory:36: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/paired_crossfit_theory:98: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/all_paid_current_power:11: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/all_paid_current_power:85: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/residual_design:23: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/residual_design:59: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/safe_step_baseline:18: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/shared_semantic_anchor_method:47: Underfull \hbox (badness 4647) in paragraph at lines 43--47
-warning: supplement_sections/shared_semantic_anchor_method:54: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/shared_semantic_anchor_method:117: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/contrast_transport_method:1: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/contrast_transport_method:56: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/experiment_design:6: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/experiment_design:37: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/confirmation_design_new:14: Underfull \hbox (badness 4001) in paragraph at lines 3--14
-warning: supplement_sections/confirmation_design_new:14: Underfull \hbox (badness 2564) in paragraph at lines 3--14
-warning: supplement_sections/confirmation_design_new:14: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/confirmation_design_new:66: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/recorded_transfer_methods:18: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/recorded_transfer_methods:57: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/recorded_transfer_methods:103: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/recorded_transfer_methods:133: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/experiment_design:59: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/structural_results:26: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/tables/primary_table:19: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/noisy_results:26: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/noisy_results:29: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/drift_results:9: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/stress_results:10: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/recorded_transfer_results_current:29: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/recorded_transfer_results_current:44: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/tables/openrca_contrast_primary:23: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/openrca_contrast_results:62: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/openrca2_paid_method:1: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/openrca2_paid_method:64: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/openrca2_paid_method:114: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/openrca2_paid_method:166: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/retained_certificate_diagnostics:11: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/federated_execution:1: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/federated_execution:28: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/confirmation_secondary_new:9: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement_sections/recorded_sensitivity:1: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement.bbl:1: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement.bbl:20: Underfull \hbox (badness 10000) in paragraph at lines 15--20
-warning: supplement.bbl:20: Underfull \hbox (badness 10000) in paragraph at lines 15--20
-warning: supplement.bbl:20: Underfull \hbox (badness 10000) in paragraph at lines 15--20
-warning: supplement.bbl:20: Underfull \hbox (badness 2662) in paragraph at lines 15--20
-warning: supplement.bbl:20: Underfull \hbox (badness 1389) in paragraph at lines 15--20
-warning: supplement.bbl:33: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement.bbl:38: Underfull \hbox (badness 3701) in paragraph at lines 35--38
-warning: supplement.bbl:38: Underfull \hbox (badness 2452) in paragraph at lines 35--38
-warning: supplement.bbl:45: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement.bbl:75: Underfull \hbox (badness 1694) in paragraph at lines 70--75
-warning: supplement.bbl:82: Underfull \hbox (badness 1442) in paragraph at lines 78--82
-warning: supplement.bbl:82: Underfull \hbox (badness 2961) in paragraph at lines 78--82
-warning: supplement.bbl:82: Underfull \hbox (badness 10000) in paragraph at lines 78--82
-warning: supplement.bbl:82: Underfull \hbox (badness 10000) in paragraph at lines 78--82
-warning: supplement.bbl:82: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: supplement.tex:69: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: warnings were issued by the TeX engine; use --print and/or --keep-logs for details.
-note: Running xdvipdfmx ...
-note: downloading msbm7.pfb
-note: downloading cmr5.pfb
-note: downloading cmsy9.pfb
-note: downloading msam10.pfb
-note: downloading cmex9.pfb
-note: downloading cmex8.pfb
-note: Writing `supplement.log` (34.326171875 KiB)
-note: Writing `supplement.out` (27.4462890625 KiB)
-note: Writing `supplement.toc` (10.0556640625 KiB)
-note: Writing `supplement.bbl` (5.5205078125 KiB)
-note: Writing `supplement.aux` (53.501953125 KiB)
-note: Writing `supplement.blg` (606 B)
-note: Writing `supplement.pdf` (488.2451171875 KiB)
+Rc files read:
+  /etc/LatexMk
+Latexmk: This is Latexmk, John Collins, 11 Dec. 2024. Version 4.86.
+Latexmk: applying rule 'pdflatex'...
+Rule 'pdflatex':  Reasons for rerun
+Changed files or newly in use/created:
+  supplement.tex
+Category 'changed_user':
+  supplement.tex
+
+------------
+Run number 1 of rule 'pdflatex'
+------------
+------------
+Running 'pdflatex  -interaction=nonstopmode -halt-on-error -recorder  "supplement.tex"'
+------------
+This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian) (preloaded format=pdflatex)
+ restricted \write18 enabled.
+entering extended mode
+(./supplement.tex
+LaTeX2e <2024-11-01> patch level 2
+L3 programming layer <2025-01-18>
+(./preamble.tex (/usr/share/texlive/texmf-dist/tex/latex/hyperref/xr-hyper.sty)
+ (./sn-jnl.cls
+Document Class: sn-jnl 2019/11/18 v0.1: An authoring template for Springer Jour
+nal articles
+(/usr/share/texlive/texmf-dist/tex/latex/base/article.cls
+Document Class: article 2024/06/29 v1.4n Standard LaTeX document class
+(/usr/share/texlive/texmf-dist/tex/latex/base/fleqn.clo)
+(/usr/share/texlive/texmf-dist/tex/latex/base/size10.clo))
+(/usr/share/texlive/texmf-dist/tex/latex/geometry/geometry.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/keyval.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/iftex/ifvtex.sty
+(/usr/share/texlive/texmf-dist/tex/generic/iftex/iftex.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/sttools/cuted.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/rotating.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/graphicx.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/graphics.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/trig.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/graphics.cfg)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-def/pdftex.def)))
+(/usr/share/texlive/texmf-dist/tex/latex/base/ifthen.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/threeparttable/threeparttable.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/appendix/appendix.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/hyperref.sty
+(/usr/share/texlive/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/pdfescape/pdfescape.sty
+(/usr/share/texlive/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
+(/usr/share/texlive/texmf-dist/tex/generic/infwarerr/infwarerr.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/hycolor/hycolor.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/nameref.sty
+(/usr/share/texlive/texmf-dist/tex/latex/refcount/refcount.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/gettitlestring/gettitlestring.sty
+(/usr/share/texlive/texmf-dist/tex/latex/kvoptions/kvoptions.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/etoolbox/etoolbox.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/stringenc/stringenc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/pd1enc.def)
+(/usr/share/texlive/texmf-dist/tex/generic/intcalc/intcalc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/puenc.def)
+(/usr/share/texlive/texmf-dist/tex/latex/url/url.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/bitset/bitset.sty
+(/usr/share/texlive/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/base/atbegshi-ltx.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/hpdftex.def
+(/usr/share/texlive/texmf-dist/tex/latex/base/atveryend-ltx.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty
+(/usr/share/texlive/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/wrapfig/wrapfig.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/amscls/amsthm.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/base/fix-cm.sty
+(/usr/share/texlive/texmf-dist/tex/latex/base/ts1enc.def))
+(/usr/share/texlive/texmf-dist/tex/latex/natbib/natbib.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsmath.sty
+For additional information on amsmath, use the `?' option.
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amstext.sty
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsgen.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsbsy.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsopn.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amssymb.sty
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amsfonts.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/booktabs/booktabs.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/tools/array.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/multirow/multirow.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/microtype.sty
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/microtype-pdftex.def)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/microtype.cfg)))
+(/usr/share/texlive/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def)
+(./supplement.aux)
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+(/usr/share/texlive/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+) (/usr/share/texlive/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
+(/usr/share/texlive/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg))
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/color.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/color.cfg)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/mathcolor.ltx))
+(./supplement.out) (./supplement.out)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/mt-cmr.cfg)
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsa.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/mt-msa.cfg)
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/mt-msb.cfg)
+(./supplement.toc
+
+Underfull \vbox (badness 10000) has occurred while \output is active [1{/worksp
+ace/scratch/cf9398e3528c/texlive_local/texmf/fonts/map/pdftex/updmap/pdftex.map
+}]
+
+Underfull \vbox (badness 10000) has occurred while \output is active [2])
+(./supplement_sections/theory_appendix.tex
+
+Underfull \vbox (badness 10000) has occurred while \output is active [3]
+Underfull \hbox (badness 3557) in paragraph at lines 28--30
+\OT1/cmr/m/n/10 (+20) Omitting the cen-ter-ing bounds this by the finite-popula
+tion fac-tor times
+) (./supplement_sections/finite_pool_query_complexity_proofs.tex
+
+Underfull \vbox (badness 10000) has occurred while \output is active [4]
+
+Underfull \vbox (badness 10000) has occurred while \output is active [5]
+(./supplement_sections/novelty_original_count_gap_statement.tex)
+
+Underfull \vbox (badness 10000) has occurred while \output is active [6]
+
+Underfull \vbox (badness 10000) has occurred while \output is active [7]
+
+Underfull \vbox (badness 10000) has occurred while \output is active [8]
+(./supplement_sections/tables/finite_pool_lp_diagnostics.tex))
+(./supplement_sections/novelty_constructive_policy_proof.tex
+
+Underfull \vbox (badness 10000) has occurred while \output is active [9]
+
+Underfull \vbox (badness 10000) has occurred while \output is active [10]
+
+Underfull \vbox (badness 10000) has occurred while \output is active [11]
+
+Underfull \vbox (badness 10000) has occurred while \output is active [12])
+(./supplement_sections/revision_certified_proof.tex
+
+Underfull \vbox (badness 10000) has occurred while \output is active [13]
+
+Underfull \vbox (badness 10000) has occurred while \output is active [14]
+
+Package hyperref Warning: Difference (3) between bookmark levels is greater 
+(hyperref)                than one, level fixed on input line 86.
+
+) (./supplement_sections/novelty_calibration_details.tex
+(./supplement_sections/novelty_calibration_resources_table.tex)
+
+Underfull \vbox (badness 10000) has occurred while \output is active [15]
+
+Underfull \vbox (badness 10000) has occurred while \output is active [16]
+
+Package hyperref Warning: Difference (2) between bookmark levels is greater 
+(hyperref)                than one, level fixed on input line 101.
+
+(./novelty_calibration_resource_text.tex))
+(./supplement_sections/novelty_revision_prediction_extension.tex
+
+Underfull \vbox (badness 10000) has occurred while \output is active [17]
+(./supplement_sections/novelty_tables/synthetic_results_table.tex)
+(./supplement_sections/novelty_revision_joint_ppssl_results.tex
+
+Underfull \vbox (badness 10000) has occurred while \output is active [18]
+
+Underfull \vbox (badness 10000) has occurred while \output is active [19]
+(./supplement_sections/novelty_prediction_resource_detail.tex))
+
+Package hyperref Warning: Difference (2) between bookmark levels is greater 
+(hyperref)                than one, level fixed on input line 65.
+
+(./supplement_sections/tables/recorded_transfer_primary_table.tex))
+(./supplement_sections/novelty_revision_recorded_extension.tex
+
+Underfull \vbox (badness 10000) has occurred while \output is active [20]
+
+Underfull \vbox (badness 10000) has occurred while \output is active [21]
+
+Underfull \vbox (badness 10000) has occurred while \output is active [22]
+
+Underfull \vbox (badness 10000) has occurred while \output is active [23]
+(./supplement_sections/novelty_tables/openrca2_frozen_ce.tex)
+(./supplement_sections/novelty_revision_direction_results.tex
+
+Underfull \vbox (badness 10000) has occurred while \output is active [24]
+(./supplement_sections/novelty_tables/revision_direction_primary.tex))
+(./supplement_sections/novelty_revision_saved_diagnostics.tex
+
+Underfull \vbox (badness 10000) has occurred while \output is active [25]
+(./supplement_sections/novelty_revision_displacement_results.tex
+
+Package hyperref Warning: Difference (2) between bookmark levels is greater 
+(hyperref)                than one, level fixed on input line 1.
+
+)
+
+Underfull \vbox (badness 10000) has occurred while \output is active [26]
+(./supplement_sections/novelty_tables/revision_mcdm_criteria.tex)
+(./supplement_sections/novelty_revision_worst_selector_results.tex)
+
+Underfull \vbox (badness 10000) has occurred while \output is active [27]
+(./supplement_sections/novelty_tables/revision_selector_resources.tex)))
+(./supplement_sections/supplement_terminal_design.tex
+
+Underfull \vbox (badness 10000) has occurred while \output is active [28])
+(./supplement_sections/operational_method.tex
+
+Underfull \vbox (badness 10000) has occurred while \output is active [29]
+
+Underfull \vbox (badness 10000) has occurred while \output is active [30])
+(./supplement_sections/calibration_label_reuse.tex
+
+Underfull \vbox (badness 10000) has occurred while \output is active [31])
+(./supplement_sections/quotient_information.tex
+
+Underfull \vbox (badness 10000) has occurred while \output is active [32]
+
+Underfull \vbox (badness 10000) has occurred while \output is active [33])
+(./supplement_sections/crossfit_theory.tex
+
+Underfull \vbox (badness 10000) has occurred while \output is active [34])
+(./supplement_sections/paired_crossfit_theory.tex
+
+Underfull \vbox (badness 10000) has occurred while \output is active [35]
+
+Underfull \vbox (badness 10000) has occurred while \output is active [36]
+
+Package hyperref Warning: Difference (2) between bookmark levels is greater 
+(hyperref)                than one, level fixed on input line 107.
+
+
+
+Underfull \vbox (badness 10000) has occurred while \output is active [37])
+(./supplement_sections/all_paid_current_power.tex
+
+Underfull \vbox (badness 10000) has occurred while \output is active [38])
+(./supplement_sections/residual_design.tex
+
+Underfull \vbox (badness 10000) has occurred while \output is active [39]
+
+Underfull \vbox (badness 10000) has occurred while \output is active [40]
+
+Package hyperref Warning: Difference (2) between bookmark levels is greater 
+(hyperref)                than one, level fixed on input line 52.
+
+) (./supplement_sections/safe_step_baseline.tex
+
+Underfull \vbox (badness 10000) has occurred while \output is active [41])
+(./supplement_sections/shared_semantic_anchor_method.tex
+
+Package hyperref Warning: Difference (2) between bookmark levels is greater 
+(hyperref)                than one, level fixed on input line 15.
+
+
+
+Underfull \vbox (badness 10000) has occurred while \output is active [42]
+Underfull \hbox (badness 4096) in paragraph at lines 43--47
+\OT1/cmr/m/n/10 (+20) Here $\OML/cmm/m/it/10.03749 y[]$ \OT1/cmr/m/n/10 (+20) i
+s the native label for the declared task. With $\OMS/cmsy/m/n/10.03749 A[]\OT1/
+cmr/m/n/10 (+20) (\OML/cmm/m/it/10.03749 A\OT1/cmr/m/n/10 (+20) ; \OML/cmm/m/it
+/10.03749 ^^V\OT1/cmr/m/n/10 (+20) ) =
+
+
+Underfull \vbox (badness 10000) has occurred while \output is active [43]
+
+Underfull \vbox (badness 10000) has occurred while \output is active [44])
+(./supplement_sections/contrast_transport_method.tex
+
+Underfull \vbox (badness 10000) has occurred while \output is active [45])
+(./supplement_sections/experiment_design.tex
+
+Underfull \vbox (badness 10000) has occurred while \output is active [46]
+
+Underfull \vbox (badness 10000) has occurred while \output is active [47]
+
+Underfull \vbox (badness 10000) has occurred while \output is active [48]
+(./supplement_sections/confirmation_design_new.tex
+Underfull \hbox (badness 3039) in paragraph at lines 3--14
+\OT1/cmr/m/n/10 (+20) The main pre-dic-tion eval-u-a-tion uses the paired-gradi
+ent vari-ant with the
+
+Underfull \hbox (badness 1852) in paragraph at lines 3--14
+\OT1/cmr/m/n/10 (+20) initial-calibration mix-ture in Section [][]S9.4[][]. Its
+ chan-nel dic-tio-nary has three
+
+
+Underfull \vbox (badness 10000) has occurred while \output is active [49]
+(./supplement_sections/tables/synthetic_selected_design_table.tex))
+
+Underfull \vbox (badness 10000) has occurred while \output is active [50]
+(./supplement_sections/recorded_transfer_methods.tex
+(./supplement_sections/tables/recorded_transfer_data.tex)
+
+Package hyperref Warning: Difference (2) between bookmark levels is greater 
+(hyperref)                than one, level fixed on input line 21.
+
+
+
+Underfull \vbox (badness 10000) has occurred while \output is active [51]
+
+Underfull \vbox (badness 10000) has occurred while \output is active [52]
+(./supplement_sections/tables/recorded_transfer_settings.tex)
+
+Underfull \vbox (badness 10000) has occurred while \output is active [53])
+
+Underfull \vbox (badness 10000) has occurred while \output is active [54])
+(./supplement_sections/structural_results.tex
+
+Underfull \vbox (badness 10000) has occurred while \output is active [55])
+(./supplement_sections/noisy_results.tex
+
+Underfull \vbox (badness 10000) has occurred while \output is active [56]
+(./supplement_sections/tables/primary_table.tex)
+
+Package hyperref Warning: Difference (2) between bookmark levels is greater 
+(hyperref)                than one, level fixed on input line 9.
+
+
+
+Underfull \vbox (badness 10000) has occurred while \output is active [57]
+
+Underfull \vbox (badness 10000) has occurred while \output is active [58 <./fig
+ures/Fig2.pdf>]) (./supplement_sections/drift_results.tex
+(./supplement_sections/tables/noisy_drift_table.tex)
+
+Underfull \vbox (badness 10000) has occurred while \output is active [59])
+(./supplement_sections/stress_results.tex
+(./supplement_sections/tables/stress_table.tex)
+
+Underfull \vbox (badness 10000) has occurred while \output is active [60])
+(./supplement_sections/recorded_transfer_results_current.tex
+
+Package hyperref Warning: Difference (2) between bookmark levels is greater 
+(hyperref)                than one, level fixed on input line 15.
+
+
+
+Underfull \vbox (badness 10000) has occurred while \output is active [61]
+
+Underfull \vbox (badness 10000) has occurred while \output is active [62 <./fig
+ures/Fig3.pdf>]) (./supplement_sections/openrca_contrast_results.tex
+(./supplement_sections/tables/openrca_contrast_primary.tex)
+
+Package hyperref Warning: Difference (2) between bookmark levels is greater 
+(hyperref)                than one, level fixed on input line 33.
+
+
+
+Underfull \vbox (badness 10000) has occurred while \output is active [63]
+
+Underfull \vbox (badness 10000) has occurred while \output is active [64])
+(./supplement_sections/openrca2_paid_method.tex
+
+Package hyperref Warning: Difference (2) between bookmark levels is greater 
+(hyperref)                than one, level fixed on input line 4.
+
+
+
+Underfull \vbox (badness 10000) has occurred while \output is active [65]
+
+Underfull \vbox (badness 10000) has occurred while \output is active [66]
+
+Underfull \vbox (badness 10000) has occurred while \output is active [67])
+(./supplement_sections/openrca2_paid_secondary.tex
+
+Underfull \vbox (badness 10000) has occurred while \output is active [68]
+(./supplement_sections/tables/openrca2_frozen_accuracy.tex))
+(./supplement_sections/retained_certificate_diagnostics.tex
+(./supplement_sections/tables/retained_certificate_informativeness.tex)
+
+Underfull \vbox (badness 10000) has occurred while \output is active [69])
+(./supplement_sections/federated_execution.tex
+
+Underfull \vbox (badness 10000) has occurred while \output is active [70]
+
+Underfull \vbox (badness 10000) has occurred while \output is active [71])
+(./supplement_sections/confirmation_secondary_new.tex
+(./supplement_sections/tables/synthetic_simultaneous_intervals.tex)
+(./supplement_sections/tables/synthetic_resources_table.tex)
+(./supplement_sections/tables/synthetic_price_sensitivity.tex)
+(./supplement_sections/tables/synthetic_secondary_endpoints.tex))
+(./supplement_sections/recorded_sensitivity.tex
+
+Underfull \vbox (badness 10000) has occurred while \output is active [72]
+(./supplement_sections/tables/recorded_primary_resources.tex)
+(./supplement_sections/tables/recorded_re1_budget_sensitivity.tex))
+(./supplement.bbl
+
+Underfull \vbox (badness 10000) has occurred while \output is active [73]
+
+Underfull \vbox (badness 10000) has occurred while \output is active [74]
+
+Underfull \vbox (badness 10000) has occurred while \output is active [75]
+Underfull \hbox (badness 1038) in paragraph at lines 78--82
+[]\OT1/cmr/m/n/10 (+20) Shoham N, Dorf-man R, Shaer S, et al (2025) Prediction-
+powered semi-
+
+Underfull \hbox (badness 2197) in paragraph at lines 78--82
+\OT1/cmr/m/n/10 (+20) supervised learn-ing with online power tun-ing. In: Advan
+ces in Neu-ral
+
+Underfull \hbox (badness 10000) in paragraph at lines 78--82
+\OT1/cmr/m/n/10 (+20) Infor-ma-tion Pro-cess-ing Sys-tems, [][]$https : / / doi
+ . org / 10 . 52202 / 085713-[]3632$[][],
+
+Underfull \hbox (badness 10000) in paragraph at lines 78--82
+\OT1/cmr/m/n/10 (+20) URL [][]$https : / / proceedings . neurips . cc / paper[]
+^^Lles / paper / 2025 / hash /
+
+
+Underfull \vbox (badness 10000) has occurred while \output is active [76])
+
+Underfull \vbox (badness 10000) has occurred while \output is active [77]
+(./supplement.aux) )
+(see the transcript file for additional information)</usr/share/texlive/texmf-d
+ist/fonts/type1/public/amsfonts/cm/cmbx10.pfb></usr/share/texlive/texmf-dist/fo
+nts/type1/public/amsfonts/cm/cmbx12.pfb></usr/share/texlive/texmf-dist/fonts/ty
+pe1/public/amsfonts/cm/cmbx8.pfb></usr/share/texlive/texmf-dist/fonts/type1/pub
+lic/amsfonts/cm/cmbx9.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/ams
+fonts/cm/cmbxti10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfont
+s/cm/cmex10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cmex
+tra/cmex7.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cmextr
+a/cmex8.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cmextra/
+cmex9.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.
+pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi5.pfb></u
+sr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi7.pfb></usr/shar
+e/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi8.pfb></usr/share/texli
+ve/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi9.pfb></usr/share/texlive/texm
+f-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb></usr/share/texlive/texmf-dist/
+fonts/type1/public/amsfonts/cm/cmr12.pfb></usr/share/texlive/texmf-dist/fonts/t
+ype1/public/amsfonts/cm/cmr17.pfb></usr/share/texlive/texmf-dist/fonts/type1/pu
+blic/amsfonts/cm/cmr5.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/ams
+fonts/cm/cmr7.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm
+/cmr8.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr9.pf
+b></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmss8.pfb></usr
+/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/share
+/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy5.pfb></usr/share/texliv
+e/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy7.pfb></usr/share/texlive/texmf
+-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb></usr/share/texlive/texmf-dist/f
+onts/type1/public/amsfonts/cm/cmsy9.pfb></usr/share/texlive/texmf-dist/fonts/ty
+pe1/public/amsfonts/cm/cmti10.pfb></usr/share/texlive/texmf-dist/fonts/type1/pu
+blic/amsfonts/cm/cmti7.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/am
+sfonts/cm/cmti9.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/
+cm/cmtt10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmt
+t8.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/symbols/msam1
+0.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm10
+.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm7.p
+fb>
+Output written on supplement.pdf (77 pages, 764697 bytes).
+Transcript written on supplement.log.
+Latexmk: Getting log file 'supplement.log'
+Latexmk: Examining 'supplement.fls'
+Latexmk: Examining 'supplement.log'
+Latexmk: Found input bbl file 'supplement.bbl'
+Latexmk: Log file says output to 'supplement.pdf'
+Latexmk: Found bibliography file(s):
+  ./additional_references.bib
+  ./continued_references.bib
+  ./contrast_references.bib
+  ./finite_pool_query_references.bib
+  ./novelty_references.bib
+  ./openrca2_references.bib
+  ./projection_references.bib
+  ./revision_references.bib
+  ./theory_references.bib
+Latexmk: All targets (supplement.pdf) are up-to-date
+

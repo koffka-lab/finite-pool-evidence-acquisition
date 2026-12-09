@@ -1,23 +1,22 @@
 \section{Informativeness of retained-moment certificates}
 \label{app:certificate-informativeness}
 The coverage summaries in Section~\ref{sec:noisy-results} establish whether
-saved radii contain the realized moment errors; they do not indicate how
-tightly those radii constrain acquisition.  Table~\ref{tab:retained-certificate-informativeness}
-therefore describes the full retained-moment controller across all six
+saved radii contain the realized moment errors.
+Table~\ref{tab:retained-certificate-informativeness} complements those
+summaries by describing the radii's acquisition relevance for the full retained-moment controller across all six
 original caps and both ontologies.  It uses the existing twenty worlds and
 their frozen estimates, with $\delta_Q=0.01$ and $\delta_M=0.05$.
-The summaries and radius formula are reconstructed from the saved records;
-no policy is rerun or selected by this analysis.
+The summaries and radius formula are reconstructed from the saved records
+for the original frozen policies.
 
 \input{supplement_sections/tables/retained_certificate_informativeness}
 
 The median ratio of radius to realized Frobenius error ranges from 4.34 to
-5.69 across the twelve task--cap combinations.  These ratios quantify
-conservatism in this sample; they are not additional coverage estimates or
-prediction-risk guarantees.  On the coarse task, the radius falls from
+5.69 across the twelve task--cap combinations.  These ratios quantify the conservatism of the moment-error radii in this
+sample.  On the coarse task, the radius falls from
 0.06892 at the 1\% cap to 0.02072 once the family-source census is affordable
-at 2.5\%.  The five larger-cap entries then have exactly the same per-world
-estimates and radii, rather than supplying additional independent evidence.
+at 2.5\%.  The five larger-cap entries share exactly the same per-world estimates and
+radii.
 
 For the fine task, the median radius decreases from 0.49780 at the 1\% cap to
 0.07762 at 10\% and 0.03059 at 40\%.  At 10\%, the realized-error median is
@@ -30,10 +29,8 @@ the expenditure.
 
 The displayed thresholds $(0.05,0.10,0.20)$ are post hoc reporting
 sensitivities.  They were not stopping tolerances in the original budgeted
-experiment, whose saved terminal plans specify no target radius.  Comparing
-a saved radius with these values describes its available certificate; it
-does not establish the minimum cost of reaching that tolerance or the
-trajectory of a different adaptive stopping policy.  The staged study in
+experiment, whose saved terminal plans specify no target radius.  Comparing a saved radius with these values describes the certificate
+available at the recorded acquisition cost.  The staged study in
 Section~\ref{sec:drift-results} separately executes its declared reuse gate.
 The forty exact trusted censuses are excluded from the radius/error ratios:
 their mathematical error and radius are zero, while saved squared floating

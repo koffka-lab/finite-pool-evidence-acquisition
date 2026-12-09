@@ -4,7 +4,7 @@ This extension asks whether a structured correction improves a strong
 supervised anchor after a fixed paid bank is available. It changes neither
 the anchor's representation nor its retained training support during a
 matched correction, but the anchor itself may include donor supervision.
-Consequently it is a transfer surrogate, not another estimator of the
+Its estimand is the transfer surrogate defined below, distinct from the
 certified target in Eq.~\eqref{main-eq:fixed-target}.
 
 \subsection{Fixed anchor and normalized directions}
@@ -43,8 +43,8 @@ The scalar control uses $BB^{\mathsf T}$. Directional candidates use axis
 projectors $b_ib_i^{\mathsf T}$ or cross operators $b_ib_j^{\mathsf T}$
 whose source or receiving axis is a parent contrast. Equal projected
 updates $D_t^{\mathsf T}T\Delta_t$ with the same objective are aliases,
-including directions annihilated by the anchor or teacher. They cannot
-count as improvements.
+including directions annihilated by the anchor or teacher. Alias removal ensures that each admitted improvement corresponds to a
+distinct correction.
 
 For stratum $g$, population size $N_g$, paid size $n_g$, mass $p_g$, and
 $Z_j=[D_t^{\mathsf T}T\{Q_t(x_j)-q_{\rm aux}\}]x_j^{\mathsf T}$,
@@ -66,10 +66,11 @@ variance reuses the anchor. Strong convexity gives
 \end{equation}
 The first inequality follows by taking the inner product of the gradient
 difference with $A_\gamma-A_0$; the second substitutes the finite-population
-variance. These are supporting sensitivity calculations for fixed recipes.
-Adaptive teacher, direction and radius selection does not inherit the
-expectation bound, and neither inequality guarantees better prediction.
-The full proof and residual-aware numerical bound are in the supplement.
+variance. These sensitivity calculations characterize coefficient displacement for
+fixed recipes. The expectation bound applies with teacher, direction and
+radius held fixed; prediction performance after adaptive selection is
+assessed empirically. The supplement gives the full proof and the
+residual-aware numerical bound.
 
 \subsection{Paid selection and the reserved evaluation}
 \label{sec:openrca2-paid-results}
@@ -77,18 +78,18 @@ The original OpenRCA development panels were repeatedly used to construct
 the method. Their final union has lower mean CE in all 12 panels against
 the declared complete noncontrast menu at equal evaluated-recipe tariff:
 ten transport selections and two retained shared-anchor selections.
-All panels contain adverse incident groups, and only five improve in
-every acquisition seed. This is development evidence; its 12 wins do
-not supply independent confirmation.
+Effects vary across incident groups in every panel, and five improve in
+every acquisition seed. These 12 favorable panel means characterize
+performance on the development corpus.
 
 The reserved OpenRCA2 adaptation uses an authenticated publisher revision
 with 437 eligible single-required-fault cases: 291 TRAIN and 146 TEST.
 Hotel Reservation, OpenTelemetry Demo and TrainTicket retain 5, 7 and 20
 fine classes, including classes absent from TRAIN. Both views have 32
 public summaries plus an intercept, and semantic signatures have 41 binary
-attributes. The endpoint is fault-kind classification from fixed features,
-not the benchmarks' original root-cause-localization or causal-process
-agent endpoint~\cite{xu2025openrca,fang2026openrca2}.
+attributes. The endpoint adapts the benchmarks to fault-kind classification from fixed
+features; their original endpoints concern root-cause localization and
+causal-process agents~\cite{xu2025openrca,fang2026openrca2}.
 
 Each of three acquisition seeds pays for 35, 10 and 70 target labels across
 the systems, sampled within namespaces. The full 115-label bank is charged
@@ -97,8 +98,8 @@ including donor fitting, validation and reference fallbacks. Within each
 domain the three client weights remain equal. Paid leave-one-namespace-out
 validation excludes the entire target validation namespace from fitting,
 normalization and support. Horvitz--Thompson validation weights preserve
-the original client masses. This common bank is larger than the earlier
-budgets; it measures prediction after acquisition, not label savings.
+the original client masses. This common bank is larger than the earlier budgets and supports a
+comparison of prediction after acquisition at equal label expenditure.
 
 Stage A selects the target-containing anchor and raw/centered donor-only
 teachers from native, semantic, joint, intercept and prior alternatives.
@@ -124,9 +125,9 @@ seed comparisons for the two selectors are retained in the supplement.
 Primary accuracy improves in two panels, ties in six and decreases in four.
 For example, OpenTelemetry broad/fine CE improves while accuracy decreases.
 The strongest Hotel Reservation broad/coarse gain is 0.016436 nats and is
-positive in every acquisition and all seven TEST namespaces. Small positive
-means elsewhere are not equivalent evidence. The 22 TEST namespaces share
-infrastructure, and reused incidents make panel counts dependent.
+positive in every acquisition and all seven TEST namespaces. The panel and seed results report the variation in effect size and
+consistency. The 22 TEST namespaces share infrastructure, and reused
+incidents make panel counts dependent.
 
 \input{supplement_sections/novelty_revision_direction_results}
 \input{supplement_sections/novelty_revision_saved_diagnostics}

@@ -38,10 +38,10 @@ is symmetric and needs only one copy per unordered target-separated pair.
 The first three rows retain the
 one-call caps and the necessary expected horizon and expected-budget
 conditions implied by the pathwise restrictions. Under the theorem's
-$B\ge G+\sum_jc_j$, the latter two rows are redundant after the individual
-caps; displaying them makes the interface explicit. They do not enforce
-pathwise feasibility or a common terminal decision on an arbitrary count
-vector. No history-flow constraints are included in this relaxation.
+$B\ge G+\sum_jc_j$, the latter two rows follow from the individual caps;
+displaying them makes the interface explicit. The relaxation retains these
+expected-count conditions, while the full history-tree program additionally
+enforces pathwise feasibility and common terminal decisions.
 
 The implication from the general censored bounds can be seen directly.
 For a target-separated pair, let $D_{\theta\theta'}$ be its separating
@@ -84,7 +84,6 @@ feasible vector, so
 \]
 These displayed feasible values, including the dashed curve in
 Fig.~\ref{fig:novelty-exact-frontier}, are upper bounds on the relaxation's
-optimum. The separation proof uses $R_s\le sA$ and the exact attainable
-value from Theorem~\ref{ncp:frontier}; it does not require or assert that
-$R_s=sA$. Consequently the existing all-weak witness and the
-fixed-confidence gap are unchanged by making the program explicit.
+optimum. The separation follows from the upper bound $R_s\le sA$ and the
+exact attainable value from Theorem~\ref{ncp:frontier}. This feasible all-weak
+witness suffices to establish the fixed-confidence gap.

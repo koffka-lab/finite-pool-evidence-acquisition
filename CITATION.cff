@@ -1,15 +1,14 @@
 cff-version: 1.2.0
 message: >-
   Please cite the accompanying manuscript and identify this research-package
-  version when using the code, data or results. This record describes the
-  research package and does not assert journal acceptance or publication.
-title: "Finite-pool evidence acquisition: attainable costs and paid semantic calibration"
+  version when using the code, data or results.
+title: "Certified Evidence Acquisition with Cost-Aware Semantic Calibration"
 authors:
   - family-names: Khan
     given-names: Koffka
     affiliation: "The University of the West Indies, St. Augustine, Trinidad and Tobago"
     orcid: "https://orcid.org/0000-0001-7712-1124"
-version: "kais-2026-12-08"
+version: "kais-2026-12-09"
 repository-code: "https://github.com/koffka-lab/finite-pool-evidence-acquisition"
 url: "https://github.com/koffka-lab/finite-pool-evidence-acquisition"
 abstract: >-

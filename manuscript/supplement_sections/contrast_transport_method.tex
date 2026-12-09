@@ -16,8 +16,8 @@ sibling axis remains invisible to that head.
 
 The transport variant starts at the strongest selected noncontrast anchor,
 retaining its entire objective, including any existing scalar correction.
-It adds $\gamma T\Delta_t$ to the target moment; it does not discard donor
-supervision or replace sampled support with full-public support. Its scalar
+It adds $\gamma T\Delta_t$ to the target moment while retaining donor
+supervision and the anchor's sampled or full-public support. Its scalar
 increment receives the same teacher, normalization, radii and prediction
 transforms. Earlier eligible controls remain in the comparison.
 
@@ -54,10 +54,9 @@ fixed design, yields
  \E\|A_\gamma-A_0\|_F^2\le r^2.
  \label{eq:transport-mean-square}
 \end{equation}
-This is an exact-optimum coefficient sensitivity bound for a fixed recipe,
-not an almost-sure radius or a prediction-improvement guarantee. Adaptive
-teacher, direction and radius selection does not inherit the expectation
-statement. Numerical gradient residuals enter the pointwise bound as stated
+This bound controls the expected squared displacement of exact-optimum
+coefficients for a fixed teacher, direction and radius. Adaptive recipe
+selection and its prediction effects are evaluated empirically. Numerical gradient residuals enter the pointwise bound as stated
 above. Matrix control variates and strong-convexity sensitivity are
 established ingredients; the empirical question is whether this specified
 ontology operator and retained objective improve the matched comparison.
@@ -68,8 +67,8 @@ variance consistent with structural zero at its arithmetic scale, recording
 the raw value, propagated roundoff tolerance and reason separately. There
 is no fixed absolute variance floor. Roundoff-close projected corrections
 can reuse an eligible coefficient only after its gradient is rechecked
-under the actual objective. Such numerical aliases remain distinct from
-mathematical identities and never create a new-method gain.
+under the actual objective. Numerical aliases are recorded separately from mathematical identities
+and are excluded from the set of distinct method improvements.
 
 \paragraph{Multiple-criteria selection.}
 TOPSIS supplies a declared tradeoff rule among already fitted alternatives;
@@ -86,6 +85,6 @@ Euclidean closeness to the coordinatewise cost ideal rather than the
 anti-ideal. Unrestricted selection permits quality--stability--cost
 tradeoffs. The separate quality-admitted version first requires lower
 development mean loss than the strongest unchanged noncontrast endpoint.
-An empty admission set remains empty. This requirement defines eligibility;
-it does not independently validate a prediction advantage. Both the raw
+An empty admission set remains empty. This requirement defines
+development-stage eligibility for the subsequent prediction comparison. Both the raw
 minimum-loss reference and the complete criterion vectors remain reported.

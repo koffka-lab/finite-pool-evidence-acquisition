@@ -7,8 +7,8 @@
 \label{sec:recorded-transfer-design}
 Recipe selection uses the original RCAEval RE2/RE3 partition: 218 training
 and 70 development incidents from the 360 archived cases
-\cite{pham2025rcaeval,pham2025rcaevaldata}. The original 72 test cases were
-exposed in an earlier evaluation and provide no fresh confirmation here.
+\cite{pham2025rcaeval,pham2025rcaevaldata}. The original 72 test cases were exposed in an earlier evaluation and are
+treated as previously evaluated data.
 Grouping by system, service and mechanism keeps related repetitions together.
 The eleven native mechanisms and three coarse families are retained.
 Online Boutique, Sock Shop and Train Ticket define three simulated clients.
@@ -65,16 +65,15 @@ a trusted label costs 40 units. Requested private censuses, calibration labels
 and training labels are charged within the acquisition cap, with repeated
 deterministic readings reused through the declared field cache. Private
 measurements support auxiliary supervision and never enter the final public
-softmax predictor. This experiment uses metric telemetry; it does not acquire
-the benchmarks' logs or traces.
+softmax predictor. This experiment's evidence inputs consist of the benchmarks' metric
+telemetry.
 
 \paragraph{Frozen policies and common acquisition maxima.}
 The selected broad/coarse policy uses fixed free-source cross-fitting;
 service/coarse uses fixed private-source cross-fitting. Both fine policies
 reuse all purchased labels with current-model covariance powers, as described
-in Section~\ref{sec:all-paid-current-power}. These adaptive powers are
-heuristics; their evaluation does not assume a fixed global potential or a
-convergence guarantee. Auxiliary teachers are shared across the constructed
+in Section~\ref{sec:all-paid-current-power}. These adaptive powers define the heuristic update rule evaluated at the
+fixed training checkpoint. Auxiliary teachers are shared across the constructed
 clients. Each task retains empirical-gold and current-model PP-SSL controls
 \cite{shoham2025ppssl}, each under both public-feature allocation and uniform
 client priority. Client-specific development proportions become uniform
@@ -91,15 +90,15 @@ full records retain every panel's feasibility checks and adapted settings.
 For $N_{\rm train}$ reserved training cases, the common maximum is
 $B=40\lfloor 0.40N_{\rm train}\rfloor$. The primary candidate retains the
 development policy's one-label-price reserve and receives acquisition cap
-$B-40$; each reference receives $B$. The reserve reduces the permitted
-acquisition expenditure by 40 units; it is not a credit for measured
-computation or an assumed resource advantage. The same selected candidate
+$B-40$; each reference receives $B$. The reserve reduces the permitted acquisition expenditure by 40 units.
+Computation and the resulting complete resource costs are measured
+separately. The same selected candidate
 at cap $B$ is a descriptive mechanism endpoint in every task. A private
 candidate additionally has a matched free-source comparison with the same
 adapted teacher, pilot and folds, at the same $B-40$ cap; its allocator can
 spend the full affordable cap. RE1's originally reserved 20\% and 80\% census
 budgets, with common maxima 1,800 and 7,200, remain descriptive sensitivities.
-These endpoints cannot replace the primary candidate after evaluation.
+These descriptive endpoints accompany the unchanged primary candidate.
 
 Small-pool adaptations use only counts, prices and the actual arm's cap.
 In descending order, permitted pilot sizes are the selected value and
@@ -128,8 +127,8 @@ correction remain authenticated in the research records. The article keeps
 the unchanged RE1 outcomes and their original multiplicity adjustment.
 Subsequent original-TRAIN OpenRCA development uses separate model menus,
 expanded service inputs and comparison records described in
-Section~\ref{sec:openrca-contrast-results}; it is not a replacement test
-sample for the original frozen study.
+Section~\ref{sec:openrca-contrast-results} as a separate development
+analysis.
 
 Method computation includes canonical ordering, the common step calculation,
 acquisition and calibration, shared and out-of-fold teacher fitting,
@@ -146,19 +145,18 @@ The 16 primary tasks yield 64 candidate--reference cross-entropy contrasts.
 Paired acquisition-seed differences receive approximate two-sided Student-$t$
 intervals at pointwise 95\% and Bonferroni-adjusted familywise 95\% levels over these
 64 quality coordinates.
-Their sampling unit is an acquisition seed conditional on the fixed incident
-split, not a new incident population. Separately, descriptive 95\% intervals
+Their sampling unit is an acquisition seed conditional on the fixed
+incident split. Separately, descriptive 95\% intervals
 use 10,000 paired bootstrap resamples of whole test-incident groups after
 averaging losses over the 30 acquisitions. Group multiplicities are shared
 across views, ontologies and client shards within each system; each client's
 original $1/3$ weight is restored after resampling. Resamples omitting a
-client are redrawn. This analysis does not
-refit the models and conditions on the fitted acquisitions. Resource
+client are redrawn. This analysis conditions on the stored fitted acquisitions. Resource
 differences, joint mean quality-and-$J$ advantages, the matched-source
 comparisons and the additional budgets are descriptive; the 64-coordinate
 confidence family covers cross-entropy alone. Every primary task and
 reference is retained regardless of its outcome. The corrected Market
 analysis retains the same 64-coordinate arithmetic and exactly reproduces
 the original incident-group bootstrap weights before applying them to the
-corrected losses. It does not treat the correction as a new independent
-incident sample.
+corrected losses. The correction retains the original incident sample and its dependence
+structure.

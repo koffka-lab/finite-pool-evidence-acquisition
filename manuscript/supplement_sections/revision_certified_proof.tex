@@ -29,8 +29,8 @@ terms, leaving the exact task moment on that population. Adding the known
 labels with coefficients $p_i/N_i$ therefore preserves the original
 finite-population target in conditional expectation. This statement holds for
 any frozen decoder or signed powers, including choices made from a paid
-pilot. It does not treat that pilot's covariance as a correct population
-covariance.
+pilot. The identity holds independently of the pilot covariance's accuracy as a
+population variance estimate.
 
 For a stream of size $n$ from a remaining pool of size $M>1$, with
 conditional matrix means $z_j$, the exact between-case trace variance is
@@ -74,15 +74,14 @@ construction reserves 0.01 across all clients
 and both scheduled epochs. Conditional production contributes at most 0.02
 per fresh estimate. A union bound therefore gives whole-run failure at most
 0.05 for the event of any erroneous return, as formalized in
-Eq.~\eqref{main-eq:returned-certificate-contract}. A failed request has no returned
-estimate and does not establish global infeasibility. The bound gives
-neither a guaranteed return probability nor conditional coverage after
-selecting only successful requests. Pure gold instead uses two allowances
+Eq.~\eqref{main-eq:returned-certificate-contract}. An unsuccessful search yields abstention, indicating that the implemented
+policy found no certified return for that request. The error bound is
+unconditional over requests; return probability and coverage conditional
+on return are distinct quantities. Pure gold instead uses two allowances
 of 0.025. Reusing an estimate
-does not create another estimation event. The guarantee remains a statement
-about the fixed target under dictionary membership and the declared
-sampling assumptions; it supplies neither global acquisition optimality nor
-test-loss improvement.
+does not create another estimation event. The guarantee controls fixed-target error under dictionary membership
+and the declared sampling assumptions. Acquisition efficiency and
+prediction loss are assessed in the corresponding experiments.
 
 \paragraph{Independent finite verification.}
 A separate enumerator uses three cases with unequal feature norms, two

@@ -1,0 +1,101 @@
+{
+  "passed": true,
+  "scope": "Publication-only link and availability edits. Local document verification does not establish remote release availability; public links must be checked after upload.",
+  "authorized_source_changes": [
+    "manuscript/manuscript.tex",
+    "manuscript/preamble.tex",
+    "manuscript/revision_declarations.tex",
+    "manuscript/revision_reproducibility.tex",
+    "manuscript/supplement.tex"
+  ],
+  "protected_scientific_files": 401,
+  "protected_files_unchanged": true,
+  "calibration_frozen_source_files": 10,
+  "calibration_source_hashes_match": true,
+  "computational_assistance_declaration_unchanged": true,
+  "new_experiments": 0,
+  "build": {
+    "engine": "tectonic",
+    "runs": [
+      {
+        "document": "manuscript",
+        "returncode": 0,
+        "elapsed_seconds": 103.48014271299996,
+        "log": "novelty/build_logs/1_manuscript.log"
+      },
+      {
+        "document": "supplement",
+        "returncode": 0,
+        "elapsed_seconds": 11.761721776999934,
+        "log": "novelty/build_logs/2_supplement.log"
+      },
+      {
+        "document": "manuscript",
+        "returncode": 0,
+        "elapsed_seconds": 1.8944641589999947,
+        "log": "novelty/build_logs/3_manuscript.log"
+      },
+      {
+        "document": "supplement",
+        "returncode": 0,
+        "elapsed_seconds": 2.5634222380000438,
+        "log": "novelty/build_logs/4_supplement.log"
+      }
+    ]
+  },
+  "final_log_issues": {
+    "3_manuscript.log": [],
+    "4_supplement.log": []
+  },
+  "documents": {
+    "manuscript": {
+      "pages": 35,
+      "sha256": "c1783779634bc0397940e652f18bbfb739b06d91941a6823b642fa94cfd30fb2",
+      "external_annotations": 91,
+      "cross_document_links": 15,
+      "unresolved_markers": false,
+      "all_pages_extractable": true
+    },
+    "supplement": {
+      "pages": 79,
+      "sha256": "49ac7cde70cfd0da581a615451caf5c571888819a4a87af04ac79676d06bb61e",
+      "external_annotations": 66,
+      "cross_document_links": 29,
+      "unresolved_markers": false,
+      "all_pages_extractable": true
+    }
+  },
+  "cross_document_fragments_resolve": true,
+  "visual_pages_inspected": [
+    {
+      "document": "manuscript",
+      "page": 1
+    },
+    {
+      "document": "manuscript",
+      "page": 2
+    },
+    {
+      "document": "manuscript",
+      "page": 30
+    },
+    {
+      "document": "manuscript",
+      "page": 31
+    },
+    {
+      "document": "manuscript",
+      "page": 32
+    },
+    {
+      "document": "supplement",
+      "page": 1
+    },
+    {
+      "document": "supplement",
+      "page": 2
+    }
+  ],
+  "visual_inspection_passed": true,
+  "visual_findings": "Added public links, availability statements and reproduction pointers are legible. No clipping, overlap or malformed text was observed on the inspected pages. Existing template underfull-box warnings are nonblocking."
+}

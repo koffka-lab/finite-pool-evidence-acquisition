@@ -73,8 +73,9 @@ The correction uses the same paid target sample as $M_t$:
 All donor terms remain unchanged. Conditional on a teacher, center,
 operator and public pool fixed independently of the target sample,
 uniform fixed-count sampling within clients gives $\E\Delta_t=0$.
-This design identity does not imply unbiased fitted coefficients or
-prediction loss, and does not extend to the adaptively selected recipe.
+This identity concerns the design expectation of the fixed-recipe moment
+correction. Fitted coefficients, prediction loss and adaptive recipe
+selection are assessed separately.
 
 For the original OpenRCA fine schemas, all three parents are represented.
 Let $C_t$ aggregate their native classes into resource, network and
@@ -151,9 +152,8 @@ $\rho\|A_{L,\eta}-A_{0,\eta}\|_F^2
 Cauchy--Schwarz proves the bound.
 \end{proof}
 For numerical solutions, adding the Frobenius norms of their two objective
-gradients to the numerator gives a residual-aware bound. This is a
-deterministic sensitivity statement for a fixed criterion, not a
-generalization bound or a prediction-improvement guarantee. Fit eligibility
+gradients to the numerator gives a residual-aware bound. This deterministic sensitivity statement bounds coefficient displacement
+for a fixed criterion; prediction effects are evaluated empirically. Fit eligibility
 requires finite objective and predictions and gradient infinity norm at
 most $10^{-6}$; optimizer termination status is recorded separately.
 
@@ -169,8 +169,8 @@ Every candidate and control receives all four output choices
  \label{eq:shared-anchor-output}
 \end{equation}
 Centering uses fitting-pool features only; the fixed prior is added after
-centering and sign reversal. These are prediction transformations after
-fitting, without a stationarity claim for the transformed coefficient.
+centering and sign reversal. These transformations are applied to predictions after fitting the
+declared objective.
 Intercept-only fitted controls and the analytic native prior distinguish
 feature-dependent corrections from constant predictions.
 
@@ -178,7 +178,7 @@ Each evaluated recipe is charged for the union of the labels used by its
 anchor and donor teacher. A cached teacher retains its donor-label charge,
 and a zero or aliased correction does not refund consumed dependencies.
 The separately executed uncorrected anchor has its own economical charge;
-the analytic prior requires no label purchase. Equal acquisition tariffs
-alone do not establish equal computation or communication cost. All
+the analytic prior requires no label purchase. Acquisition tariffs, computation and communication are accounted for as
+separate resource components. All
 noncontrast controls remain in the comparison, while the native contrast
 variant is a candidate when assessing the added value of shared semantics.

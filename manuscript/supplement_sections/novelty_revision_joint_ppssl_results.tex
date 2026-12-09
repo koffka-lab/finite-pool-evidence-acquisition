@@ -2,7 +2,7 @@
 \label{sec:revision-joint-ppssl}
 The additional study jointly selects the complete declared PP-SSL recipe on the original eight development worlds. Its 18 acquisition tuples contain all four sources with pilots 8 or 16 and sampling ratios 1 or 4, plus source 0 or 1 with pilot 4 and ratio 2. Crossing every tuple with five pilot-mixture multipliers and eleven checkpoints gives 1,152 acquired banks, 5,760 trajectories and 63,360 development scores. Selection minimizes mean development cross-entropy only after this complete grid. The original candidate and efficient-gold recipes remain unchanged. Joint selection changes seven of eight reference recipes.
 The selected references, implementation and analysis were then frozen before generating 80 new worlds, numbered 8801--8880. Every one of the eight original conditions is retained. The primary comparison contains 1,920 policy executions. Its 16 cross-entropy contrasts and 16 assigned-cost contrasts share 20,000 whole-world bootstrap resamples and one approximate simultaneous 95\% family. The assigned resource conversion remains $J=c+10u+10^{-6}b$; raw tariff, computation and payload are retained separately.
-Mean cross-entropy improves in 16 of the 16 comparisons and mean $J$ in 16; 16 comparisons have favorable simultaneous bounds for both endpoints. Table~\ref{tab:revision-joint-ppssl-all} retains every comparison, including any adverse or inconclusive result. These intervals are approximate and concern the complete frozen policies.
+Mean cross-entropy improves in 16 of the 16 comparisons and mean $J$ in 16; 16 comparisons have favorable simultaneous bounds for both endpoints. Table~\ref{tab:revision-joint-ppssl-all} reports the complete comparison family. These approximate intervals concern the complete frozen policies.
 \begin{table}[t]
 \centering\scriptsize
 \caption{All new primary comparisons. Conditions are feature SD/task/reference cap, with C and F denoting coarse and fine tasks. Differences are candidate minus reference; negative values favor the candidate. All 32 intervals belong to the same approximate simultaneous 95\% family.}
@@ -31,8 +31,8 @@ Condition & Reference & $\Delta$ CE & CE interval & $\Delta J$ & $J$ interval \\
 \bottomrule
 \end{tabular}
 \end{table}
-A separate component comparison removes the extra uniform-pilot mixture while retaining the same acquired bank, paid-label contributions, original checkpoint and prescribed Gram-step rule. It adds 640 continuations and no acquisitions. The numerical safe step follows the resulting operator. The zero-mixture recipes are not separately retuned; this experiment measures the local mixture contribution, not the best attainable unmodified-bank learner or the entire calibration mechanism.
-The mixture has lower mean loss in 8 conditions, with favorable bounds in 8 under the separate eight-coordinate simultaneous family (Table~\ref{tab:revision-pilot-mixture}). The original 80-world study remains a distinct immutable evaluation, rather than being pooled with this new comparison.
+A separate component comparison removes the extra uniform-pilot mixture while retaining the same acquired bank, paid-label contributions, original checkpoint and prescribed Gram-step rule. It adds 640 continuations and no acquisitions. The numerical safe step follows the resulting operator. The zero-mixture recipes retain the selected settings, so this matched experiment measures the local mixture contribution at those settings.
+The mixture has lower mean loss in 8 conditions, with favorable bounds in 8 under the separate eight-coordinate simultaneous family (Table~\ref{tab:revision-pilot-mixture}). The original 80-world study is reported separately from this additional independent evaluation.
 \begin{table}[t]
 \centering\small
 \caption{Additional uniform-pilot mixture versus zero mixture on the same bank and checkpoint. Negative differences favor the selected nonzero mixture; intervals form a separate approximate simultaneous 95\% family.}
@@ -53,6 +53,6 @@ Condition & Multiplier & CE difference & CE interval \\
 \end{tabular}
 \end{table}
 
-The complete joint development work uses 2,009.758 method CPU seconds: 13.815 for unique acquisitions and 1,995.944 for completed continuations. Confirmation and the same-bank ablation use 620.162 method CPU seconds. These research workloads are separate from the per-policy resource costs in $J$. Resumed driver segments do not measure complete end-to-end study latency, and unrecorded interrupted work is not reconstructed. The legacy post-training clock includes both evaluation and model serialization; neither enters the primary method clock.
+The complete joint development work uses 2,009.758 method CPU seconds: 13.815 for unique acquisitions and 1,995.944 for completed continuations. Confirmation and the same-bank ablation use 620.162 method CPU seconds. These research workloads are separate from the per-policy resource costs in $J$. The workload totals cover recorded completed executions; resumed-driver segment times describe their respective execution windows. The legacy post-training clock combines evaluation and model serialization and is reported separately from the primary method clock.
 
 \input{supplement_sections/novelty_prediction_resource_detail}

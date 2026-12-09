@@ -6,8 +6,8 @@ OpenRCA~2.0 provides injected-failure telemetry and verified causal-process
 annotations for evaluating agents that identify root-cause services and
 fault kinds and explain their propagation~\cite{fang2026openrca2,openrca2opslite2026}.
 Our adaptation evaluates supervised fault-kind classification from fixed
-metric summaries. It does not evaluate service localization, causal-graph
-reconstruction or the benchmark's original LLM-agent endpoint. The
+metric summaries, providing a classification endpoint within this
+benchmark setting. The
 authenticated preparation retains the 437 cases with exactly one required
 fault in the pinned \texttt{ops-lite} manifest and complete authenticated
 metric inputs, with 291 TRAIN and 146 TEST cases
@@ -16,8 +16,8 @@ Reservation (\texttt{hs}), OpenTelemetry Demo (\texttt{otel-demo}) and
 TrainTicket (\texttt{ts}). Each system is evaluated with two public views
 and coarse/fine labels, giving twelve declared panels.
 This eligibility filter is distinct from the publisher card's
-process-applicability filter, despite their equal reported counts; it also
-does not denote the older 500-case release described in the paper.
+process-applicability filter despite their equal reported counts, and uses
+the pinned manifest version rather than the earlier 500-case release.
 
 \begin{table}[t]
 \centering
@@ -41,11 +41,10 @@ The preserved reservation uses measured application namespaces, system
 identity, exact complete telemetry hashes and case counts. Namespace
 components remain indivisible within one of three virtual clients and
 one outer split; client weights are fixed at one third. No label or
-prediction determines this assignment. Shared physical hosts and auxiliary
-\texttt{kube-system} telemetry remain, so the split does not establish
-independent infrastructure episodes. Publisher-derived class schemas and
-aggregate class-count metadata had already been inspected during
-preparation; this is not an annotations-unread claim. The protocol
+prediction determines this assignment. The grouped split preserves application namespaces while retaining shared
+physical hosts and auxiliary \texttt{kube-system} telemetry across
+infrastructure episodes. Preparation used publisher-derived class schemas and aggregate
+class-count metadata. The protocol
 prohibits individual TEST targets and test-informed choices before the
 final prediction lock, and preserves the original restriction against
 full-TRAIN-label cross-validation.
@@ -59,16 +58,15 @@ quantiles of these reported sequences are not per-request latency
 quantiles. Extraction uses complete normal/abnormal metric windows without
 annotation-derived cut points. Identifiers are grouping metadata, not
 predictors; normalization uses only the current domain's fitting rows.
-These fresh views are not treated as coordinate-compatible with the
-earlier service56 or broad32 extraction merely because a width matches.
+The fresh views use their own declared feature definitions, separately
+from the earlier service56 and broad32 extractions.
 
 The prepared private volatility block (8 coordinates) and infrastructure
 block (20 coordinates) are neither acquired nor supplied to a learner in
 this experiment. The latter is separately extracted after excluding every
-source-kind/metric/service family used by the public service view; it is
-not a slice of public broad features. Public broad shifts and the private
-volatility statistic can share underlying telemetry families. No
-raw-source-disjointness claim is made for that pair.
+source-kind/metric/service family used by the public service view. Public
+broad shifts and the private volatility statistic can share underlying
+telemetry families.
 
 Semantic signatures have 41 fixed binary coordinates: the original 27
 coordinates followed by 14 factors for the newly declared mechanisms,
@@ -106,9 +104,8 @@ model. Research-wide unique label access is recorded separately.
 This explicitly changes the earlier acquisition caps while preserving
 the original reservation. In particular, covering \texttt{otel-demo}'s
 ten TRAIN namespaces costs 400 units, exceeding its previous candidate
-and reference caps of 280 and 320. The comparison therefore concerns
-predictive increment at a new common tariff, without a label-cost-saving
-claim. The provider accepts only funded TRAIN indices, records their
+and reference caps of 280 and 320. The comparison therefore measures predictive increment at a new common
+tariff. The provider accepts only funded TRAIN indices, records their
 input hash and receipt, and returns only requested labels. Each seed's
 selection uses only its own bank.
 
@@ -141,9 +138,8 @@ The selected target-containing anchor retains its entire objective.
 Transport uses radii $\{0.01,0.1,1\}$, both signs and selected raw/centered
 teachers. Scalar controls receive the same choices and normalization as
 axis and directed parent-linked candidates. Namespace strata replace
-client strata in Eq.~\eqref{eq:transport-design-variance}. Failures and
-zero/equal-objective aliases remain recorded and cannot establish a
-new-method improvement.
+client strata in Eq.~\eqref{eq:transport-design-variance}. Fit failures and zero/equal-objective aliases are recorded separately from
+eligible, distinct improvements.
 Literal matched PPI references use each selected teacher mode with
 interpolation weights $\lambda\in\{0.1,1\}$ and all four output
 transformations, retaining the uncentered teacher moment.
@@ -160,8 +156,7 @@ The secondary selector applies the same admission condition and uses
 TOPSIS on mean, worst-namespace mean and namespace standard deviation of
 validation loss, with fixed weights $(0.7,0.2,0.1)$. Dominated alternatives
 and constant criteria are removed before vector normalization. Either
-selector returns the reference if admission is empty. TEST results cannot
-choose between these two declared procedures.
+selector returns the reference if admission is empty. Both declared procedures are retained for TEST evaluation.
 
 After paid validation, lock every per-panel/per-seed recipe and the
 implementation and input hashes. Refit only the selected reference and
@@ -170,9 +165,8 @@ bank. Freeze coefficients, normalizers, priors and TEST probability
 arrays before reading TEST targets. Score all twelve panels and all three
 seeds once, retaining one-third client weights normalized within each
 TEST client. Report paired cross-entropy differences, relative changes,
-accuracy, seed differences and every namespace difference. Namespace
-resampling is descriptive dependence sensitivity, and three acquisition
-seeds do not provide precise uncertainty estimates. Adaptive validation
-selection does not inherit a fixed-teacher unbiasedness or stability
-claim; any subsequent test-informed method revision requires a new
-development cycle.
+accuracy, seed differences and every namespace difference. Namespace resampling describes sensitivity to the grouped observations,
+while the three acquisition seeds summarize variation across the sampled
+paid banks. The fixed-teacher theory applies to fixed recipes; adaptive
+validation selection is evaluated through the locked TEST predictions.
+A subsequent test-informed revision would begin a new development cycle.

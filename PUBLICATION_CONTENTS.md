@@ -1,8 +1,8 @@
 # Research-package contents and reproduction map
 
-This inventory accompanies **Finite-pool evidence acquisition: attainable costs and paid semantic calibration**, by **Koffka Khan**. It describes the completed revision dated 8 December 2026 and the designated repository version `kais-2026-12-08` at <https://github.com/koffka-lab/finite-pool-evidence-acquisition>. Journal publication status is not asserted by this deposit.
+This inventory accompanies **Certified Evidence Acquisition with Cost-Aware Semantic Calibration**, by **Koffka Khan**. It describes the completed revision dated 9 December 2026 and the designated repository version `kais-2026-12-09` at <https://github.com/koffka-lab/finite-pool-evidence-acquisition>.
 
-Use the [README](README.md) for installation and the short replay workflow. The [versioned release page](https://github.com/koffka-lab/finite-pool-evidence-acquisition/releases/tag/kais-2026-12-08) is the designated download location for the complete research package and larger original refit inputs; availability is determined by its uploaded assets.
+Use the [README](README.md) for installation and the short replay workflow. The [versioned release page](https://github.com/koffka-lab/finite-pool-evidence-acquisition/releases/tag/kais-2026-12-09) is the designated download location for the complete research package and larger original refit inputs; availability is determined by its uploaded assets.
 
 ## 1. Article and complete technical supplement
 
@@ -16,10 +16,12 @@ Use the [README](README.md) for installation and the short replay workflow. The 
 | Document-build entry point | [novelty/build_documents.py](novelty/build_documents.py) |
 | Completed revision explanation | [REVISION_REPORT.md](REVISION_REPORT.md) and [minor_revision/RESPONSE_TO_MINOR_REVIEW.md](minor_revision/RESPONSE_TO_MINOR_REVIEW.md) |
 | Package citation metadata | [CITATION.cff](CITATION.cff) |
+| Current submission guide and cover letter | [submission/](submission/) |
+| Editorial update and current document checks | [publication/](publication/) |
 
-The supplement contains the full proofs, certificate and sampling details, implemented-method specifications, prospective configurations, complete declared outcomes, uncertainty methods and resource accounting. It also retains the earlier prediction extension and the complete recorded-direction, native-control, MCDM and minimum-worst analyses, with their exploratory status and adverse outcomes. It is part of the research contribution, not a shortened appendix.
+The supplement contains the full proofs, certificate and sampling details, implemented-method specifications, prospective configurations, complete declared outcomes, uncertainty methods and resource accounting. It also retains the earlier prediction extension and the complete recorded-direction, native-control, MCDM and minimum-worst analyses, with their evaluation protocols and complete outcomes.
 
-The active document roots are the two `.tex` files above. Historical manuscript fragments, reports and draft hashes elsewhere document the development history; they are not alternative current document entry points. Running `python novelty/build_documents.py` from the repository root rebuilds both PDFs with Tectonic, or with latexmk/pdfLaTeX if Tectonic is unavailable. Use a working copy when rebuilding so the delivered files and their manifest remain intact.
+The active document roots are the two `.tex` files above. Historical manuscript fragments, reports and draft hashes elsewhere document the development history; they are not alternative current document entry points. Running `python novelty/build_documents.py` from the repository root rebuilds both PDFs with latexmk/pdfLaTeX, or with Tectonic as a fallback. Use a working copy when rebuilding so the delivered files and their manifest remain intact.
 
 ## 2. Exact finite-channel result
 
@@ -59,7 +61,7 @@ For a replay that preserves the delivered theory outputs, use the root command `
 | Separate-copy acquisition regeneration | [reproduce_confirmation.py](novelty/calibration_stopping/reproduce_confirmation.py) |
 | Paid-record audit | [verify_saved.py](novelty/calibration_stopping/verify_saved.py) |
 
-The development sample contains 12 worlds and 648 executions. Confirmation contains 64 new worlds and 768 executions: two policies, two task resolutions and three radii, first epoch only. Every declared condition, failure and unfavorable comparison remains in the package. The report distinguishes actual tariff from the development failure penalty, and conditional jointly successful cost contrasts from all-world paid cost. CPU, elapsed time and logical payload are separate quantities.
+The development sample contains 12 worlds and 648 executions. Confirmation contains 64 new worlds and 768 executions: two policies, two task resolutions and three radii, first epoch only. Every declared condition and request outcome is included. The report distinguishes actual tariff from the development failure penalty, and conditional jointly successful cost contrasts from all-world paid cost. CPU, elapsed time and logical payload are separate quantities.
 
 From the repository root, the combined saved replay is:
 
@@ -102,10 +104,10 @@ The recorded-direction, native-control, MCDM and selector analyses were develope
 
 ## 5. Larger original refit inputs
 
-Ordinary saved-result replay is self-contained. Full recorded-data refitting additionally needs these original preserved archives, designated as assets of the [versioned release](https://github.com/koffka-lab/finite-pool-evidence-acquisition/releases/tag/kais-2026-12-08):
+Ordinary saved-result replay is self-contained. Full recorded-data refitting additionally needs these original preserved archives, designated as assets of the [versioned release](https://github.com/koffka-lab/finite-pool-evidence-acquisition/releases/tag/kais-2026-12-09):
 
-- [OpenRCA2_Frozen_Evaluation_Reproducibility_20261208.zip](https://github.com/koffka-lab/finite-pool-evidence-acquisition/releases/download/kais-2026-12-08/OpenRCA2_Frozen_Evaluation_Reproducibility_20261208.zip): full paid-bank, fold-level CV, teacher/anchor and original finalist records beyond the compact table inputs.
-- [OpenRCA2_Authenticated_Features_and_Reservation_20261208.zip](https://github.com/koffka-lab/finite-pool-evidence-acquisition/releases/download/kais-2026-12-08/OpenRCA2_Authenticated_Features_and_Reservation_20261208.zip): prepared public-feature arrays and authenticated original reservation.
+- [OpenRCA2_Frozen_Evaluation_Reproducibility_20261208.zip](https://github.com/koffka-lab/finite-pool-evidence-acquisition/releases/download/kais-2026-12-09/OpenRCA2_Frozen_Evaluation_Reproducibility_20261208.zip): full paid-bank, fold-level CV, teacher/anchor and original finalist records beyond the compact table inputs.
+- [OpenRCA2_Authenticated_Features_and_Reservation_20261208.zip](https://github.com/koffka-lab/finite-pool-evidence-acquisition/releases/download/kais-2026-12-09/OpenRCA2_Authenticated_Features_and_Reservation_20261208.zip): prepared public-feature arrays and authenticated original reservation.
 
 [ORIGINAL_REFIT_INPUTS.md](ORIGINAL_REFIT_INPUTS.md) records their exact byte sizes and SHA-256 identities. The restored direction-control README supplies explicit-path preparation and refitting commands. Preserve the completed locks and prepare a separate copy for a refit. The original evaluation incidents do not become independent confirmation data when rerun.
 

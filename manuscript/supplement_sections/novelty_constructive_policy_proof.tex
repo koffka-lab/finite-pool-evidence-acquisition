@@ -175,11 +175,10 @@ are channel states, not additional target labels that must be recovered.
 The source caps and uniform cost prior are material. Repeated weak calls,
 nonuniform priors, different targets or extra queries can change the
 posterior-risk categories and invalidate the three-protocol reduction.
-The theorem is not an optimality statement for the manuscript's general
-restricted controller. Noisy parity decision trees themselves are
-established \cite{fcqFeige1994}; the posterior-risk argument and the
-convexification of legal protocols are standard tools used here to obtain
-the exact finite tariff frontier and the specified relaxation separation.
+Within this finite class, the theorem establishes the exact tariff
+frontier and the specified relaxation separation. The derivation builds on
+noisy parity decision trees \cite{fcqFeige1994}, posterior-risk arguments
+and convexification of legal protocols.
 The separate worldwise errors average over policy randomization and fresh
 responses, as in the finite-policy objective. A mixture component need not
 satisfy the same error allowance conditional on that component being
@@ -198,10 +197,8 @@ world and the constructive mixture's worldwise feasibility. Independently,
 it constructs ordered history-flow linear programs retaining every weak
 query order, response-dependent stopping decision and perfect-query choice,
 with a separate error row for every world. The protocol fixes the cases,
-cost regimes, error allowances and tolerances before execution. Numerical
-solutions serve as implementation checks; the posterior proof establishes
-the theorem for all stated parameters, and passing the checks is not a
-claim of historical novelty.
+cost regimes, error allowances and tolerances before execution. Numerical solutions verify the implementation; the posterior proof
+establishes the theorem for all stated parameters.
 All 78 frozen LP instances agree with the frontier: 60 cases covering
 both cost regimes and their boundary, 12 fixed-confidence separation
 cases, and six illustrative tariff values. The largest LP has 633 ordered

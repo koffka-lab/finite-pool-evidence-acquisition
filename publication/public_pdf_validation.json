@@ -1,101 +1,143 @@
 {
   "passed": true,
-  "scope": "Publication-only link and availability edits. Local document verification does not establish remote release availability; public links must be checked after upload.",
-  "authorized_source_changes": [
-    "manuscript/manuscript.tex",
-    "manuscript/preamble.tex",
-    "manuscript/revision_declarations.tex",
+  "scope": "Title, professional prose and KAIS submission packaging; scientific code and saved outcomes preserved.",
+  "changed_manuscript_sources": [
+    "manuscript/revision_abstract.tex",
+    "manuscript/novelty_constructive_policy.tex",
+    "manuscript/finite_pool_query_complexity.tex",
+    "manuscript/revision_certified_method.tex",
     "manuscript/revision_reproducibility.tex",
-    "manuscript/supplement.tex"
+    "manuscript/revision_experimental_contract.tex",
+    "manuscript/revision_discussion.tex",
+    "manuscript/manuscript.tex",
+    "manuscript/novelty_calibration_stopping_results.tex",
+    "manuscript/supplement.tex",
+    "manuscript/minor_count_relaxation.tex",
+    "manuscript/revision_certified_results.tex",
+    "manuscript/preamble.tex",
+    "manuscript/revision_fixed_target.tex",
+    "manuscript/revision_prediction_extension.tex",
+    "manuscript/novelty_calibration_stopping_methods.tex",
+    "manuscript/revision_conclusion.tex",
+    "manuscript/revision_declarations.tex",
+    "manuscript/revision_related.tex",
+    "manuscript/revision_introduction.tex",
+    "manuscript/novelty_frontier_figure.tex",
+    "manuscript/tables/certified_epoch_2.tex",
+    "manuscript/tables/certified_epoch_1.tex",
+    "manuscript/tables/novelty_calibration_results.tex",
+    "manuscript/tables/revision_procedure_scope.tex",
+    "manuscript/supplement_sections/retained_certificate_diagnostics.tex",
+    "manuscript/supplement_sections/federated_execution.tex",
+    "manuscript/supplement_sections/revision_certified_proof.tex",
+    "manuscript/supplement_sections/theory_appendix.tex",
+    "manuscript/supplement_sections/novelty_constructive_policy_proof.tex",
+    "manuscript/supplement_sections/openrca_contrast_results.tex",
+    "manuscript/supplement_sections/supplement_terminal_design.tex",
+    "manuscript/supplement_sections/openrca2_paid_method.tex",
+    "manuscript/supplement_sections/structural_results.tex",
+    "manuscript/supplement_sections/novelty_revision_joint_ppssl_results.tex",
+    "manuscript/supplement_sections/novelty_revision_worst_selector_results.tex",
+    "manuscript/supplement_sections/finite_pool_query_complexity_proofs.tex",
+    "manuscript/supplement_sections/novelty_calibration_details.tex",
+    "manuscript/supplement_sections/stress_results.tex",
+    "manuscript/supplement_sections/experiment_design.tex",
+    "manuscript/supplement_sections/recorded_sensitivity.tex",
+    "manuscript/supplement_sections/contrast_transport_method.tex",
+    "manuscript/supplement_sections/recorded_transfer_methods.tex",
+    "manuscript/supplement_sections/drift_results.tex",
+    "manuscript/supplement_sections/safe_step_baseline.tex",
+    "manuscript/supplement_sections/operational_method.tex",
+    "manuscript/supplement_sections/shared_semantic_anchor_method.tex",
+    "manuscript/supplement_sections/noisy_results.tex",
+    "manuscript/supplement_sections/openrca2_paid_secondary.tex",
+    "manuscript/supplement_sections/novelty_revision_prediction_extension.tex",
+    "manuscript/supplement_sections/residual_design.tex",
+    "manuscript/supplement_sections/quotient_information.tex",
+    "manuscript/supplement_sections/novelty_prediction_resource_detail.tex",
+    "manuscript/supplement_sections/confirmation_secondary_new.tex",
+    "manuscript/supplement_sections/confirmation_design_new.tex",
+    "manuscript/supplement_sections/recorded_transfer_results_current.tex",
+    "manuscript/supplement_sections/novelty_revision_displacement_results.tex",
+    "manuscript/supplement_sections/all_paid_current_power.tex",
+    "manuscript/supplement_sections/paired_crossfit_theory.tex",
+    "manuscript/supplement_sections/crossfit_theory.tex",
+    "manuscript/supplement_sections/novelty_revision_recorded_extension.tex",
+    "manuscript/supplement_sections/novelty_revision_direction_results.tex",
+    "manuscript/supplement_sections/calibration_label_reuse.tex",
+    "manuscript/supplement_sections/novelty_revision_saved_diagnostics.tex",
+    "manuscript/supplement_sections/tables/recorded_transfer_settings.tex",
+    "manuscript/supplement_sections/tables/recorded_re1_budget_sensitivity.tex",
+    "manuscript/supplement_sections/tables/retained_certificate_informativeness.tex",
+    "manuscript/supplement_sections/tables/recorded_transfer_primary_table.tex",
+    "manuscript/supplement_sections/tables/openrca_contrast_primary.tex",
+    "manuscript/supplement_sections/tables/finite_pool_lp_diagnostics.tex",
+    "manuscript/supplement_sections/tables/synthetic_secondary_endpoints.tex",
+    "manuscript/supplement_sections/tables/stress_table.tex",
+    "manuscript/supplement_sections/tables/synthetic_price_sensitivity.tex",
+    "manuscript/supplement_sections/novelty_tables/revision_direction_primary.tex",
+    "manuscript/supplement_sections/novelty_tables/synthetic_results_table.tex"
   ],
-  "protected_scientific_files": 401,
-  "protected_files_unchanged": true,
+  "protected_scientific_files": 399,
+  "protected_scientific_files_unchanged": true,
+  "proof_sources_with_editorial_changes": [
+    "manuscript/novelty_constructive_policy.tex",
+    "manuscript/supplement_sections/novelty_constructive_policy_proof.tex"
+  ],
+  "proof_mathematical_expressions_preserved": true,
   "calibration_frozen_source_files": 10,
   "calibration_source_hashes_match": true,
-  "computational_assistance_declaration_unchanged": true,
+  "table_blocks_preserved": 41,
+  "table_editorial_exception": "One procedural output label changed from explicit failure to abstention; numerical tables are unchanged.",
   "new_experiments": 0,
   "build": {
-    "engine": "tectonic",
+    "engine": "latexmk",
     "runs": [
       {
         "document": "manuscript",
         "returncode": 0,
-        "elapsed_seconds": 103.48014271299996,
+        "elapsed_seconds": 3.98793002299999,
         "log": "novelty/build_logs/1_manuscript.log"
       },
       {
         "document": "supplement",
         "returncode": 0,
-        "elapsed_seconds": 11.761721776999934,
+        "elapsed_seconds": 3.8360146499999246,
         "log": "novelty/build_logs/2_supplement.log"
       },
       {
         "document": "manuscript",
         "returncode": 0,
-        "elapsed_seconds": 1.8944641589999947,
+        "elapsed_seconds": 0.08427690100006657,
         "log": "novelty/build_logs/3_manuscript.log"
       },
       {
         "document": "supplement",
         "returncode": 0,
-        "elapsed_seconds": 2.5634222380000438,
+        "elapsed_seconds": 0.09016256699987935,
         "log": "novelty/build_logs/4_supplement.log"
       }
     ]
   },
   "final_log_issues": {
-    "3_manuscript.log": [],
-    "4_supplement.log": []
+    "manuscript": [],
+    "supplement": []
   },
   "documents": {
     "manuscript": {
-      "pages": 35,
-      "sha256": "c1783779634bc0397940e652f18bbfb739b06d91941a6823b642fa94cfd30fb2",
-      "external_annotations": 91,
-      "cross_document_links": 15,
-      "unresolved_markers": false,
+      "pages": 34,
+      "sha256": "d53303221d28c5a233ec5af8e145514a1e78d8b8d723c4ef5d87dfb177150487",
+      "pdf_title": "Certified Evidence Acquisition with Cost-Aware Semantic Calibration",
       "all_pages_extractable": true
     },
     "supplement": {
-      "pages": 79,
-      "sha256": "49ac7cde70cfd0da581a615451caf5c571888819a4a87af04ac79676d06bb61e",
-      "external_annotations": 66,
-      "cross_document_links": 29,
-      "unresolved_markers": false,
+      "pages": 77,
+      "sha256": "b8658abd3d479db72e7230eaaabedf376fc893394ebbc22e4b050ecb03ac5ebf",
+      "pdf_title": "Certified Evidence Acquisition with Cost-Aware Semantic Calibration Technical Supplement",
       "all_pages_extractable": true
     }
   },
   "cross_document_fragments_resolve": true,
-  "visual_pages_inspected": [
-    {
-      "document": "manuscript",
-      "page": 1
-    },
-    {
-      "document": "manuscript",
-      "page": 2
-    },
-    {
-      "document": "manuscript",
-      "page": 30
-    },
-    {
-      "document": "manuscript",
-      "page": 31
-    },
-    {
-      "document": "manuscript",
-      "page": 32
-    },
-    {
-      "document": "supplement",
-      "page": 1
-    },
-    {
-      "document": "supplement",
-      "page": 2
-    }
-  ],
-  "visual_inspection_passed": true,
-  "visual_findings": "Added public links, availability statements and reproduction pointers are legible. No clipping, overlap or malformed text was observed on the inspected pages. Existing template underfull-box warnings are nonblocking."
+  "cover_letter_pages": 1,
+  "visual_inspection": "recorded separately in publication/visual_review.json"
 }

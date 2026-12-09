@@ -18,8 +18,8 @@ complete trusted-label census. Candidate caps are fixed at $4.9\%$ and
 $9.9\%$, respectively. Within a world, the two feature regimes share labels,
 centers, Gaussian innovations, channel hypotheses and prices; only $\sigma$
 in Eq.~\eqref{eq:synthetic-feature-generator} changes. Prediction-time features and client
-weights are identical across methods within a task. The two regimes are
-paired conditions, not independent replications.
+weights are identical across methods within a task. The two regimes are paired conditions within each independently generated
+world.
 
 Selection uses eight development worlds, numbered 7101--7108. The candidate
 library includes an adaptive policy and a committed calibrated source for
@@ -38,15 +38,15 @@ The final development comparison contains 256 independently acquired banks,
 1,024 trajectories and 11,264 saved checkpoints. Selection minimizes mean
 development cross-entropy, with complete computation, update count and the
 recipe identifier as tie-breaks. All alternatives finish before selection.
-The procedure selects a complete policy for each declared condition; it does
-not fit a gate using held-out outcomes.
+The procedure selects a complete policy for each declared condition using
+development outcomes alone.
 
 Table~\ref{tab:synthetic-frozen-settings} gives the resulting lookup. All
 selected candidates use the shared reliability dictionary. The coarse
 policies select a production source adaptively; the fine policies use the
-listed committed source. Their benefits are attributed to the complete
-selected policy. In particular, a committed policy's result does not isolate
-an effect of adaptive source choice. The selected PP-SSL recipe uses the
+listed committed source. Their benefits are attributed to the complete selected policy, with
+adaptive source selection evaluated in the coarse conditions and committed
+source use evaluated in the fine conditions. The selected PP-SSL recipe uses the
 family source, four pilot labels per client and an unlabelled-to-labelled
 ratio of two in every condition; its online power and pilot-mixture
 derivatives retain their corresponding scaling.
@@ -70,6 +70,5 @@ is the 95th percentile of the maximum absolute centered bootstrap mean
 divided by its original between-world standard error. A constant coordinate
 is flagged separately. These are approximate simultaneous intervals. The
 claim of lower loss and primary cost across all eight conditions requires
-every relevant upper bound to be below zero. Sensitivity scenarios and
-secondary prediction metrics are retained as descriptive results and do not
-replace the prespecified primary comparison.
+every relevant upper bound to be below zero. Sensitivity scenarios and secondary prediction metrics are reported as
+descriptive results alongside the prespecified primary comparison.

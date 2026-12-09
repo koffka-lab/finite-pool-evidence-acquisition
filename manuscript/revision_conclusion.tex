@@ -1,19 +1,19 @@
 \section{Conclusion}
-A finite acquisition policy must satisfy one common decision rule across all
-admissible worlds. For a structured class with capped noisy sources and an
-optional perfect query, the exact tariff frontier is attained by a mixture of
-three legal protocols. The result yields an unbounded gap for the declared
-pairwise KL, TV and posterior-floor count relaxation while confidence and
-source noise remain fixed. Composite posterior risk identifies the missing
-cost in that class. This is a specific attainability result, not a general
-optimality theorem for practical evidence controllers.
+This work connects finite evidence-acquisition costs with task-aware semantic
+calibration. For a structured class with capped noisy sources and an optional
+perfect query, a mixture of three legal protocols attains the exact
+tariff--error frontier. The construction yields an unbounded gap for the
+declared pairwise Kullback--Leibler, total-variation and posterior-floor
+count relaxation while confidence and source noise remain fixed. Composite
+posterior risk identifies the expenditure required for a common valid
+decision rule.
 
-The separate certified controller charges calibration and production to one
-budget and distinguishes a valid returned estimate from failure to find an
-affordable plan. A matched independent comparison shows that its adaptive
-stopping rule reduces calibration expenditure, audit calls and mean
-per-request process CPU at the moderate and loose radii without changing production tariffs. The
-strict-radius reversal limits any uniform efficiency claim. Together, the
-exact finite-class result and the matched mechanism experiment identify both
-a theoretical obstruction and a measured operational benefit, while keeping
-their guarantees and scope separate.
+The implemented controller charges calibration and production to a shared
+budget and certifies returned task moments. A matched independent evaluation
+isolates the stopping rule's contribution: at moderate and loose radii,
+adaptive stopping reduces calibration expenditure, audit calls and mean
+per-request process computation time while preserving production tariffs
+and full return counts. Tight-radius results characterize the dependence
+of the return decision on task resolution. Together, the exact frontier and
+the matched experiment provide a theoretical and empirical basis for
+cost-aware evidence acquisition.

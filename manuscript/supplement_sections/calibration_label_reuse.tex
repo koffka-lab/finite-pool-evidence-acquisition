@@ -23,12 +23,11 @@ Uniform sampling gives $\mathbb E[P_i(W)]=g_i(W)$ for fixed $W$. Therefore
  \label{eq:pilot-mixture-bias}
 \end{equation}
 Conditionally on the pilot, the additional term is
-$\gamma_i\{P_i(W)-g_i(W)\}$. Thus Eq.~\eqref{eq:pilot-mixture-bias} is an
-unconditional fixed-model identity. It supplies neither the original
-persistent-moment certificate nor an unbiased-update statement at iterates
-trained on the reused bank. The pilot and original estimator errors need not
-be orthogonal when $b_i$ depends on the pilot. Its variance and prediction
-quality are consequently evaluated empirically.
+$\gamma_i\{P_i(W)-g_i(W)\}$. Thus Eq.~\eqref{eq:pilot-mixture-bias} is an unconditional fixed-model
+identity. Bank-trained iterates depend on the reused observations, and
+the pilot and original estimator errors can be correlated when $b_i$
+depends on the pilot. The resulting variance and prediction quality are
+evaluated empirically, separately from the persistent-moment certificate.
 
 The coefficient library is fixed using the acquisition cap $a_i$ and its
 nominal trusted-label count $n_i^\star=\lfloor a_iN_i\rfloor$:

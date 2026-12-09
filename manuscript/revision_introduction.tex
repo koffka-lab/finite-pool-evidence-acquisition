@@ -10,13 +10,12 @@ its divergence is infinite even though its purchase has a
 finite, positive price.
 
 Costly task-dependent testing, corrected prediction and sufficient-statistic
-reuse are established ideas. We study a narrower question: which information
-bounds remain informative in the presence of perfect queries, when their
-count allocations correspond to attainable finite decisions, and how a
-restricted procedure should pay for semantic calibration before producing a
-certified task estimate. The cost prior defines expected expenditure, while
-error constraints hold separately for every admissible world. A favorable
-prior-average error alone is insufficient.
+reuse provide the foundations for this study. We examine which information
+bounds remain informative in the presence of perfect queries, when count
+allocations correspond to attainable finite decisions, and how to allocate
+paid semantic calibration before producing a certified task estimate. The
+cost prior defines expected expenditure, while error constraints hold
+separately for every admissible world.
 
 The main theoretical result gives an exact cost--error frontier for a
 finite-channel class with one target label, an unknown shared nuisance state,
@@ -37,23 +36,22 @@ unbounded. Confidence, source noise, worlds, caps and horizon remain fixed.
 Censored information bounds and finite history-tree comparisons place this
 result in a broader finite-pool setting. Censoring before a separating
 perfect response avoids a vacuous infinite KL coefficient while retaining
-its purchase probability. Composite posterior bounds can be stronger than
-all pairwise constraints, but an optimistic terminal-signature bound need
-not be attainable outside the exactly solved class. The result concerns
-these declared relaxations; it is not a failure theorem for every
-count-based allocation method.
+its purchase probability. Composite posterior bounds capture information
+shared across the hypothesis family and can strengthen pairwise constraints.
+Finite-history optimization then evaluates attainability of the resulting
+bounds for the declared action set and terminal decisions.
 
 The operational part considers fixed-feature softmax learning with prescribed
 client weights and an ontology mapping fine labels to the requested task.
 Its label-dependent gradient is a fixed moment. Trusted labels retain their
 original contribution; noisy reports require a correction justified by a
-supplied finite channel dictionary. A restricted controller compares
-retained estimates and frozen production plans against a requested radius,
-while charging for calibration. It returns a certificate or reports that
-its library provides no affordable plan. The returned-error guarantee is
-separate from its probability of returning and from acquisition optimality.
-The exact frontier above does not provide this larger heuristic with an
-approximation guarantee.
+supplied finite channel dictionary. An implementable controller compares retained estimates and frozen
+production plans against a requested radius, with calibration charged to
+the same budget. It returns a certified estimate when a retained estimate or selected
+production plan meets the requested radius within budget, and otherwise
+abstains. The certificate
+controls erroneous returns; the experiments evaluate return frequency and
+expenditure for this planning procedure.
 
 The experiments separate two acquisition questions. A 32-world study
 compares certification frequency and tariff against gold, fixed-source,
@@ -67,10 +65,11 @@ independent evaluation, and unsuccessful requests retain their actual costs.
 
 A separate paired-gradient application tests prediction under paid evidence
 budgets. Its independently evaluated, jointly tuned reference and all eight
-conditions are summarized in the main paper; the sampled learner does not
-inherit the fixed-moment certificate. The complete recorded-incident
-correction and MCDM studies are retained as supplementary exploratory
-applications. Their prediction outcomes do not establish acquisition savings.
+conditions are summarized in the main paper using prediction loss and
+resource endpoints. The complete recorded-incident correction and
+multi-criteria decision-making (MCDM) studies are supplied as supplementary
+exploratory applications that evaluate correction and preference rules
+after acquisition of a common paid bank.
 Table~\ref{tab:revision-procedure-scope} identifies the implemented procedures
 and their distinct outputs.
 

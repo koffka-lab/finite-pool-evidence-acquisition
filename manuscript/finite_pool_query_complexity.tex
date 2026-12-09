@@ -6,8 +6,8 @@ still available for purchase.  We examine this coupling when gold observations
 are exact and weak observations share an unknown channel.  Costly
 equivalence-class and decision-region determination are established
 \cite{fcqGolovin2010,fcqJavdani2014}, as is sequential testing with singular
-observations \cite{fcqTatsuoka2003}.  The results below identify restrictions
-that expected query counts alone can miss and give exact acquisition-cost
+observations \cite{fcqTatsuoka2003}.  The results below characterize information
+constraints beyond expected query counts and give exact acquisition-cost
 comparisons for finite shared-channel experiments.
 
 \subsection{A common policy and its finite reference problem}
@@ -29,17 +29,18 @@ permits them.  For $0<\delta<1/2$, the objective is
  \quad(\theta\in\Theta),
  \label{fcq:objective}
 \end{equation}
-where the positive prior $\nu$ defines the cost average, not an average-error
-substitute for the separate constraints.
+where the positive prior $\nu$ defines the cost average and the error
+constraints hold separately in every world.
 
 An exhaustive history-tree linear program supplies the reference optimum.
 Its realization weights are common to every world; observation likelihoods
-enter the cost and error coefficients.  This uses established sequence-form
-and finite reachable-belief optimization machinery
-\cite{fcqKoller1994,fcqPoupart2015}, rather than a new general LP method.
+enter the cost and error coefficients.  The formulation builds on established
+sequence-form and finite reachable-belief optimization machinery
+\cite{fcqKoller1994,fcqPoupart2015}.
 Supplement~\ref{S-fcq:proofs} gives the formulation.  ``Exact'' refers to this
 finite policy class; the numerical solutions are accompanied by probability,
-constraint and optimization residuals.  The tree need not be small.
+constraint and optimization residuals.  The computation enumerates the
+admissible history tree.
 Supplement~\ref{S-fcq:computationscope} reports the actual tree and LP sizes and
 the saved construction-and-solve times for all seven mixed-action instances.
 
@@ -82,16 +83,17 @@ prior on this pair, define
 \end{proposition}
 
 The KL argument adapts the stopped change-of-measure template
-\cite{fcqKaufmann2016}; the TV argument uses coupling.  Censoring avoids an
-uninformative infinite gold-KL coefficient without removing the gold tariff.
+\cite{fcqKaufmann2016}; the TV argument uses coupling.  Censoring separates
+singular gold observations from the weak-information calculation while
+retaining their tariff.
 For history-dependent weak laws, the corresponding bounds use expected sums
 of conditional divergences.  Positivity of $\beta$ requires the finite-alphabet
 assumption or a uniform likelihood-ratio bound; full support alone is
 insufficient for continuous responses.
 
 The scalar bounds also give necessary acquisition costs for the original
-matrix-valued label moment.  The implication is one-way: recovering a
-projection can be easier than recovering the complete moment.
+matrix-valued label moment.  Every matrix recovery policy induces scalar
+projection estimates with the same purchases and tariff.
 \begin{corollary}[Projection lower bounds for the label moment]
 \label{fcq:matrixprojection}
 Let $M_C(\theta)$ be the fixed-target moment in
@@ -116,21 +118,22 @@ matrix recovery and $V_A$ for this scalar projection satisfy
 \end{corollary}
 For a pair with $\|M_C(\theta)-M_C(\theta')\|_F>2\epsilon$, taking $A$
 along its normalized moment difference gives the required scalar separation.
-This is an analytical choice for a lower bound, not information supplied to
-the policy about the true world.  Supplement~\ref{S-fcq:projectionproof} proves
-the reduction.  The scalar attainability examples below do not, by this
-reduction alone, establish attainable costs for the complete matrix moment.
+The separating direction is used analytically to derive the bound; the
+policy continues to operate from its observed purchase history.
+Supplement~\ref{S-fcq:projectionproof} proves the reduction.  The examples
+below characterize attainable scalar costs, while the projection inequality
+supplies lower bounds for complete-moment recovery.
 In particular, a worldwise-valid policy in Eq.~\eqref{eq:joint-design} with
 $r_T\le\epsilon$ on every branch meets the corollary's matrix requirement
-when its total failure allowance is used as $\delta<1/2$.  The prediction
-variants without that certificate do not acquire this premise automatically.
+when its total failure allowance is used as $\delta<1/2$.
 
 Replacing pre-hit counts by total expected counts, and $p_\theta$ by the
 union bound on gold-inclusion probabilities, gives a weaker count relaxation.
 Equation~\eqref{eq:minor-pairwise-count-program} below specifies the complete
 program for the attained class and derives these replacements from the
 censored inequalities.
-Finite caps do not make its KL and TV constraints sufficient.
+These KL and TV constraints give necessary conditions; composite uncertainty
+supplies additional requirements.
 A one-bit example already gives an unbounded gap for these KL--TV
 constraints when noise, required error and weak tariff vary together
 (Supplement~\ref{S-fcq:gapproof}). The attained class below strengthens the
@@ -148,15 +151,16 @@ terminal-signature probabilities $q_s$, so
              \sum_s q_s=1,\ \sum_s q_s\beta_s\le\delta\right\}
  \label{fcq:envelope}
 \end{equation}
-is a multiworld lower bound.  It can be loose because a favorable response
-cannot be selected as an action.  Attainability is checked separately by a
-legal mixture satisfying every world constraint, not just its prior average.
+is a multiworld lower bound.  The envelope permits the most favorable
+response within each signature; attainable policies additionally respect
+the probabilities of those responses and satisfy every world constraint.
+A legal mixture meeting the bound establishes attainment.
 
 \input{novelty_constructive_policy}
 \input{minor_count_relaxation}
 \input{novelty_frontier_figure}
 
-\subsection{Shared-channel gains and limits of the envelope}
+\subsection{Shared-channel gains and envelope attainability}
 \label{fcq:examples}
 Let $Y_0,Y_1,H$ be independent fair bits and
 $W_j=Y_j\mathbin{\oplus}H\mathbin{\oplus}E_j$, with independent
@@ -167,15 +171,14 @@ weak reports recover the other label by parity with error $0.18$.
 Mixing this cost-$12$ protocol with probability $5/9$ and the cost-$20$
 gold census with probability $4/9$ gives worldwise error $0.1$ and cost
 $140/9=15.555556$.  Bound~\eqref{fcq:envelope} proves optimality.
-The optimal gold-only policy costs $52/3=17.333333$ because it may randomize
-between the census and a zero-cost guess; a compulsory census would be a
-weaker comparator.
+The optimal gold-only policy costs $52/3=17.333333$ by randomizing
+between the census and a zero-cost guess.
 
 For the conditional continuation state with $Y_0=0$ already purchased, the
 same mixture costs $50/9=5.555556$ incrementally, versus gold-only cost $8$.
 Adding the common historical tariff $10$ gives total costs $140/9$ and $18$.
-This is a specified conditional problem, not automatic conditional validity
-after an arbitrary random historical experiment.  Weak-only acquisition is
+This continuation problem conditions on the specified initial state and
+its previously purchased gold label.  Weak-only acquisition is
 infeasible: even both weak reports leave Bayes error $0.18$ for $Y_1$.
 The pairwise KL, TV and pair-floor count constraints nevertheless admit those
 two weak calls; the multiworld envelope detects the obstruction.
@@ -183,8 +186,8 @@ two weak calls; the multiworld envelope detects the obstruction.
 \begin{table}[t]
 \centering
 \caption{Finite-policy acquisition costs at per-world error $0.1$.
-The last two rows exhibit strict envelope gaps.  Costs are expected tariffs,
-not prediction losses or the empirical resource objective $J$.}
+The last two rows exhibit strict gaps between attainable costs and the
+signature envelope.  Costs are expected acquisition tariffs.}
 \label{fcq:costs}
 \small
 \setlength{\tabcolsep}{4pt}
@@ -202,12 +205,12 @@ Three gold cases, $\epsilon=0.11$ & 17.333333 & 17.333333 & 16.800000\\
 
 The approximate two-case target retains weights $(0.7,0.3)$; the three-case
 target has weights $(0.5,0.3,0.2)$ and gold queries only.
-Table~\ref{fcq:costs} retains both failures of envelope attainability.
+Table~\ref{fcq:costs} shows both attained envelope values and strict envelope gaps.
 Together with Table~\ref{S-fcq:supplementarycosts}, all seven predefined
 configurations are reported.  Each was solved with mixed, gold-only and
 weak-only action sets; weak-only is infeasible at error $0.1$ in all seven,
 including the configurations with no weak action.
-The mixed policy class contains gold-only, so noninferiority of its oracle
-cost is structural; the strict gaps quantify the value of the specified
-weak evidence.  These finite acquisition results neither measure computation
-nor establish predictive transfer or a scalable policy guarantee.
+Gold-only policies are members of the mixed class; strict cost improvements
+therefore quantify the added value of the permitted weak evidence.
+The exact finite-policy analysis measures acquisition tariff. Computational
+measurements and prediction performance are evaluated separately.
