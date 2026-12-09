@@ -1,0 +1,194 @@
+{
+  "paper": "Certified Evidence Acquisition with Cost-Aware Semantic Calibration",
+  "repository": "https://github.com/koffka-lab/finite-pool-evidence-acquisition",
+  "archive_purpose": "Exact preservation of saved manuscript revisions, sources, review inputs, research packages, cover letter, and a shared experiment input archive before removing ChatGPT copies.",
+  "date": "2026-12-09",
+  "count": 23,
+  "original_bytes": 267449946,
+  "files": [
+    {
+      "name": "KAIS_Cover_Letter_Novelty_and_Contributions.pdf",
+      "bytes": 92569,
+      "sha256": "d4303b5fac6a6b550ea4f426d87d790308683506e92a956c22f1b6abcf4d17f0",
+      "member": "originals/KAIS_Cover_Letter_Novelty_and_Contributions.pdf",
+      "created_at": "2026-12-09T07:19:42.703359+00:00",
+      "saved_version": "0"
+    },
+    {
+      "name": "Finite_Pool_Minor_Revision_File_Index_20261208.json",
+      "bytes": 1448,
+      "sha256": "a539ce8dc2d1838cbbfacf6fe336141f66e8870f356324743e7ca54f8a78dd3b",
+      "member": "originals/Finite_Pool_Minor_Revision_File_Index_20261208.json",
+      "created_at": "2026-12-09T00:52:48.609055+00:00",
+      "saved_version": "0"
+    },
+    {
+      "name": "KAIS_Minor_Revision_Research_Package_20261208.zip",
+      "bytes": 82615025,
+      "sha256": "777366643b55d936f6e33c13099935685eaba97474b6c5c941cf4d7321482e5a",
+      "member": "originals/KAIS_Minor_Revision_Research_Package_20261208.zip",
+      "created_at": "2026-12-09T00:52:48.165272+00:00",
+      "saved_version": "0"
+    },
+    {
+      "name": "Khan_Finite_Pool_Evidence_Minor_Revision_Source_20261208.zip",
+      "bytes": 271729,
+      "sha256": "673fea00622085e41ad6c352cc333ebaf3698e138910657dfe8dbe445f276074",
+      "member": "originals/Khan_Finite_Pool_Evidence_Minor_Revision_Source_20261208.zip",
+      "created_at": "2026-12-09T00:52:46.806686+00:00",
+      "saved_version": "0"
+    },
+    {
+      "name": "Response_to_Minor_Review_20261208.md",
+      "bytes": 5913,
+      "sha256": "921044cc6ef946287aa10e3268d28850e1e5da48c0504ecdf9188c51b2877eb6",
+      "member": "originals/Response_to_Minor_Review_20261208.md",
+      "created_at": "2026-12-09T00:52:36.307065+00:00",
+      "saved_version": "0"
+    },
+    {
+      "name": "Khan_Finite_Pool_Evidence_Minor_Revision_Supplement_20261208.pdf",
+      "bytes": 647310,
+      "sha256": "04291e77f5b4bcd8d357b2658b7fe02cfec1d75b8b61f9b2ff31fb121e9ede44",
+      "member": "originals/Khan_Finite_Pool_Evidence_Minor_Revision_Supplement_20261208.pdf",
+      "created_at": "2026-12-09T00:52:35.852808+00:00",
+      "saved_version": "0"
+    },
+    {
+      "name": "Khan_Finite_Pool_Evidence_Minor_Revision_20261208.pdf",
+      "bytes": 365847,
+      "sha256": "47b8c26885852a1604be21e116e0419fb54b538d9824fc1dd510fc81a1568263",
+      "member": "originals/Khan_Finite_Pool_Evidence_Minor_Revision_20261208.pdf",
+      "created_at": "2026-12-09T00:52:35.278493+00:00",
+      "saved_version": "0"
+    },
+    {
+      "name": "Pasted markdown(20261209-004037).md",
+      "bytes": 12017,
+      "sha256": "4f74859b0a12e7486c42da7314fed4a8bc64fa4eec6d6c42e925a821171af6c8",
+      "member": "originals/Pasted markdown(20261209-004037).md",
+      "created_at": "2026-12-09T00:40:37.578359+00:00",
+      "saved_version": "0"
+    },
+    {
+      "name": "Novelty_Revision_File_Index_20261208.json",
+      "bytes": 1423,
+      "sha256": "306edb6f970ec499b5489c7a910ab7aee3ce556129c4f578d46bff99eab173a4",
+      "member": "originals/Novelty_Revision_File_Index_20261208.json",
+      "created_at": "2026-12-09T00:20:06.458160+00:00",
+      "saved_version": "0"
+    },
+    {
+      "name": "KAIS_Novelty_Revision_Research_Package_20261208.zip",
+      "bytes": 81654721,
+      "sha256": "42a7ea991c652077999ea9affb4e3cf09f166aedc51c49407b2276d25224e819",
+      "member": "originals/KAIS_Novelty_Revision_Research_Package_20261208.zip",
+      "created_at": "2026-12-09T00:20:05.984913+00:00",
+      "saved_version": "0"
+    },
+    {
+      "name": "Khan_Finite_Pool_Evidence_Source_20261208.zip",
+      "bytes": 262605,
+      "sha256": "27509c527b97fbea8f3180f311e1baefb49cde33fc0d5942319255b9bd6f8f02",
+      "member": "originals/Khan_Finite_Pool_Evidence_Source_20261208.zip",
+      "created_at": "2026-12-09T00:20:05.528378+00:00",
+      "saved_version": "0"
+    },
+    {
+      "name": "Response_to_Novelty_Review_20261208.md",
+      "bytes": 7772,
+      "sha256": "aca05797e397f9164fd17737fae8ca9335d5994b5cb0def1dbcb9ada553d0ea7",
+      "member": "originals/Response_to_Novelty_Review_20261208.md",
+      "created_at": "2026-12-09T00:19:45.751458+00:00",
+      "saved_version": "0"
+    },
+    {
+      "name": "Khan_Finite_Pool_Evidence_Supplement_20261208.pdf",
+      "bytes": 640117,
+      "sha256": "ab75a216e4648e807ba460f44a9d0b0f3dbe2bd9458252c3682776925c8d09c2",
+      "member": "originals/Khan_Finite_Pool_Evidence_Supplement_20261208.pdf",
+      "created_at": "2026-12-09T00:19:45.244280+00:00",
+      "saved_version": "0"
+    },
+    {
+      "name": "Khan_Finite_Pool_Evidence_Manuscript_20261208.pdf",
+      "bytes": 342293,
+      "sha256": "060b2f314a79f4c7995b36c17a851f1e3a1188c3bdbccd0e0660717fdf51e3f6",
+      "member": "originals/Khan_Finite_Pool_Evidence_Manuscript_20261208.pdf",
+      "created_at": "2026-12-09T00:19:44.667303+00:00",
+      "saved_version": "0"
+    },
+    {
+      "name": "Pasted markdown(20261208-235219).md",
+      "bytes": 18333,
+      "sha256": "b9bf21a98d07209ca986572761a0e66fb1953e15da4c0728bd58362c7e8a4038",
+      "member": "originals/Pasted markdown(20261208-235219).md",
+      "created_at": "2026-12-08T23:52:19.090070+00:00",
+      "saved_version": "0"
+    },
+    {
+      "name": "Major_Revision_File_Index_20261208.json",
+      "bytes": 4436,
+      "sha256": "0310fd81f13d85a670c0b5597184d60bf229855bf45ee989312b80f3de3b31a3",
+      "member": "originals/Major_Revision_File_Index_20261208.json",
+      "created_at": "2026-12-08T22:24:22.805834+00:00",
+      "saved_version": "0"
+    },
+    {
+      "name": "KAIS_Major_Revision_Research_Package_20261208.zip",
+      "bytes": 48825438,
+      "sha256": "2f4c9d5b5d423701f988fa6cbae85e92eae5969b2bc58c04af4729b7d848d04a",
+      "member": "originals/KAIS_Major_Revision_Research_Package_20261208.zip",
+      "created_at": "2026-12-08T22:22:14.377631+00:00",
+      "saved_version": "1"
+    },
+    {
+      "name": "Response_to_Major_Review_20261208.md",
+      "bytes": 17792,
+      "sha256": "f80e23d85648a49cd6118ca0c61116091b498c3f54b2ca78ae1a23171acbd826",
+      "member": "originals/Response_to_Major_Review_20261208.md",
+      "created_at": "2026-12-08T22:15:19.678138+00:00",
+      "saved_version": "0"
+    },
+    {
+      "name": "Khan_Certified_Evidence_Major_Revision_Source_20261208.zip",
+      "bytes": 230330,
+      "sha256": "a734621eb2ae798f6eb9eab6c3deaafa8bdc0486b23b8472966148fcd6af0aeb",
+      "member": "originals/Khan_Certified_Evidence_Major_Revision_Source_20261208.zip",
+      "created_at": "2026-12-08T22:15:19.103615+00:00",
+      "saved_version": "0"
+    },
+    {
+      "name": "Khan_Certified_Evidence_Technical_Supplement_20261208.pdf",
+      "bytes": 550292,
+      "sha256": "58d9e11cdf68ca9d3c7c10e0cea38ed63a0e37d5856b5f098b9a21d97ed3acf3",
+      "member": "originals/Khan_Certified_Evidence_Technical_Supplement_20261208.pdf",
+      "created_at": "2026-12-08T22:15:18.593465+00:00",
+      "saved_version": "0"
+    },
+    {
+      "name": "Khan_Certified_Evidence_Major_Revision_20261208.pdf",
+      "bytes": 342583,
+      "sha256": "9558c3e435f0039f9f565773ad0012a4ab07e4a199a0d0edcc97e739dabc1489",
+      "member": "originals/Khan_Certified_Evidence_Major_Revision_20261208.pdf",
+      "created_at": "2026-12-08T22:15:18.081904+00:00",
+      "saved_version": "0"
+    },
+    {
+      "name": "Pasted markdown(20261208-204751).md",
+      "bytes": 14244,
+      "sha256": "c8e1cb2c7a9f7a2148fef567242943da9915f3f7a70fe4dc9acc88708b2374b4",
+      "member": "originals/Pasted markdown(20261208-204751).md",
+      "created_at": "2026-12-08T20:47:51.774323+00:00",
+      "saved_version": "0"
+    },
+    {
+      "name": "OpenRCA2_Authenticated_Features_and_Reservation_20261208.zip",
+      "bytes": 50525709,
+      "sha256": "d443759b05d8cf4e469bd2ca5181e8ed22b2a85e28e7e96d1f345666ebfce155",
+      "member": "originals/OpenRCA2_Authenticated_Features_and_Reservation_20261208.zip",
+      "created_at": "2026-12-08T07:30:11.635252+00:00",
+      "saved_version": "0"
+    }
+  ]
+}

@@ -10,6 +10,12 @@ Repository: <https://github.com/koffka-lab/finite-pool-evidence-acquisition>. Th
 
 The manuscript develops an exact finite-channel tariff–error frontier attained by a mixture of legal protocols, and a specified pairwise count relaxation whose gap is unbounded with confidence and source noise fixed. A separate matched experiment evaluates adaptive calibration stopping against development-selected fixed budgets while holding the semantic model, audit ranking, production library and certificate fixed. The finite-class theorem characterizes attainable cost, while the matched controller comparison measures calibration savings.
 
+## Working from GitHub
+
+This repository and its releases are the working source for the paper. Retrieve files here, use a temporary checkout for analysis or experiments, and commit completed source changes or publish larger result archives with checksums. The owner requested this workflow on 9 December 2026 to avoid duplicate production files in ChatGPT storage; `AGENTS.md` records the instructions for subsequent work.
+
+The [current cover letter](submission/Cover_Letter.pdf) presents the paper's novelty, contributions and relevance to KAIS. Its [editable source](submission/cover_letter_source/) is included. Historical saved versions are preserved in the [saved-file archive](https://github.com/koffka-lab/finite-pool-evidence-acquisition/releases/tag/saved-files-2026-12-09), indexed by the [preservation manifest](preservation/KAIS_Saved_File_Archive_20261209_Manifest.json).
+
 ## Journal submission files
 
 The [submission guide](submission/SUBMISSION_GUIDE.md) identifies the flat manuscript upload ZIP, separate cover letter and portal metadata. The [9 December editorial update](publication/EDITORIAL_UPDATE_20261209.md) records the title, professional wording revision and document checks.
