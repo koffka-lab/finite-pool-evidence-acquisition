@@ -1,0 +1,148 @@
+{
+  "audit_cap_per_client_epoch": 64,
+  "audit_share": 0.2,
+  "blas_threads": 1,
+  "channel_delta": 0.01,
+  "coarse_classes": 4,
+  "comparison_scope": "Fixed-target cost to a requested moment radius; no test prediction outcome",
+  "confirmation_seeds": [
+    920260901,
+    920260902,
+    920260903,
+    920260904,
+    920260905,
+    920260906,
+    920260907,
+    920260908,
+    920260909,
+    920260910,
+    920260911,
+    920260912,
+    920260913,
+    920260914,
+    920260915,
+    920260916,
+    920260917,
+    920260918,
+    920260919,
+    920260920,
+    920260921,
+    920260922,
+    920260923,
+    920260924,
+    920260925,
+    920260926,
+    920260927,
+    920260928,
+    920260929,
+    920260930,
+    920260931,
+    920260932
+  ],
+  "covariance_iterations": 5,
+  "covariance_pilot_per_client": 16,
+  "covariance_power_clip": [
+    -2.0,
+    2.0
+  ],
+  "covariance_shrinkage": 0.1,
+  "cumulative_cap_fractions": [
+    0.25,
+    0.5
+  ],
+  "development_seeds": [
+    7101,
+    7102,
+    7103,
+    7104
+  ],
+  "dimension": 32,
+  "drift": "Scheduled switch of profile and within-family permutation; features, labels, pools, ontology and p unchanged",
+  "environment": {
+    "blas_threads": 1,
+    "libraries": {
+      "numpy": "2.3.5",
+      "scipy": "1.17.0",
+      "threadpoolctl": "3.6.0"
+    },
+    "max_workers": 2,
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.12.16"
+  },
+  "epochs": 2,
+  "family_rates": [
+    0.1,
+    0.55
+  ],
+  "feature_sigma": 0.12,
+  "fine_classes": 12,
+  "fine_profiles": [
+    [
+      0.1,
+      0.08,
+      0.03
+    ],
+    [
+      0.55,
+      0.2,
+      0.08
+    ]
+  ],
+  "frozen": true,
+  "frozen_utc": "2026-12-08T21:35:00.763625+00:00",
+  "gold_delta_per_epoch": 0.025,
+  "infeasibility": "No production is bought if its frozen plan exceeds the remaining cumulative cap; audit costs remain charged",
+  "max_workers": 2,
+  "moment_delta_per_epoch": 0.02,
+  "n_clients": 8,
+  "n_train_per_client": 1024,
+  "policies": [
+    "gold",
+    "fixed_family",
+    "fixed_cheap",
+    "fixed_medium",
+    "fixed_deep",
+    "shared",
+    "no_transfer",
+    "no_weak_retention",
+    "covariance_rectifier"
+  ],
+  "production_looks_per_epoch_max": 1,
+  "radii": [
+    0.05,
+    0.1,
+    0.2
+  ],
+  "radius_origin": "Existing manuscript retained-certificate diagnostic grid; chosen before this study outcomes",
+  "retention_disabled_scope": "Discard old weak moment/certificate only; preserve all paid gold and any gold-only certificate",
+  "selection": "No confirmation tuning, interim selection, favorable-world filtering or radius-grid change",
+  "source_sha256": {
+    "certified_core.py": "d3caebc0dd09c24f09043ba3e37a13edf60acf9febc04d53264b10d98c18d29d",
+    "compact_certified_records.py": "4ac2fb6080b42337800cdc1cb37c9b795d18703141c387a7e6795df76d514228",
+    "finite_policy_comparison.py": "5ba9d0747138b06f7c2ce85d2f055aca483152ec50aebbd9ecfe0dda43d43390",
+    "render_certified_report.py": "23d8e01e2c4049074831ff99079b994090d86f2d10885fc4be76e6130421985d",
+    "run_certified_study.py": "d8ef8a4f91740273a770772c01d0ae7cea28b1735dcd24bcd89f147936ef8386",
+    "vendor/family_unknown_evidence.py": "565f4e2637f6457cca7342df1432fe4b6669fcff6be7db112a21075477719b2e",
+    "vendor/incident_world.py": "c4475d5037618c230490cb71c811338e0045c08df12c2f880b46e9fb4afac788",
+    "vendor/stochastic_calibration.py": "084558406e9e037b8763377d61da195464eaebe245c2833f43b84baeecaffec4",
+    "vendor/stochastic_evidence.py": "7e341b5d225ca0ebe56ee445ab7b383ef094a600ad2a6e8792b7f65d745276d8",
+    "vendor/stochastic_moments.py": "ce51c1f21dcdf7f6f4bf56ee1abe5994f91e7619e919bb3e73d15fbedfdae7fb",
+    "vendor/taskmoment_query_complexity_prototype_20261208.py": "a18ac55d80e7dc06045fde8474879aef6f5884b123af18538619e0c4b15784e3",
+    "verify_certificates.py": "96fe0b4dd6f2881f7e0574261a1e0e5bcdb53143884b48b8858e66dec675d670"
+  },
+  "study": "prospective_certified_cost_to_radius_20261208",
+  "supporting_sha256": {
+    "FINAL_CHECKS.json": "5234cff246de216d7d5a9ee670ef3c55d9bda61638f7fccb133a61f771b9cf73",
+    "PROTOCOL_AND_CERTIFICATES.md": "62d871ffec7c4765f7f7fbd45478a6673045cfcfc288286a08bb60dd1e38d5f8",
+    "finite_policy_comparison.json": "e2e0380092a7af0900312a8764c8d7c5291eba3532f8f25447e3660b57d78e04"
+  },
+  "target": "sum_i p_i/N_i sum_j C e_yij x_ij^T, p_i=1/8",
+  "tasks": [
+    "coarse",
+    "fine"
+  ],
+  "terminal_restriction": "Channel and covariance heuristics use equal variance allowance across clients; minimum-cost single-source decoder plan or fixed-power multi-proxy rectifier allocation. Pure gold uses rounded continuous global cost allocation with heterogeneous finite caps, not exact integer optimization.",
+  "total_target_cases": 8192,
+  "uncertainty": "Whole-world paired bootstrap, 4000 draws, pointwise descriptive 95% intervals; no independent-panel or exact finite-sample bootstrap guarantee",
+  "whole_run_delta": 0.05
+}

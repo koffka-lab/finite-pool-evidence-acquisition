@@ -1,0 +1,19 @@
+{
+  "complete": true,
+  "protocol_sha256": "a4d17300260f63955b84e265b0e253db91152b6382747d3e3f843f8a9bb4b151",
+  "all_frozen_source_and_supporting_hashes_unchanged": true,
+  "no_unrecorded_python_files": true,
+  "saved_rendered_tables_byte_identical": {
+    "certified_complete_cells.csv": true,
+    "certified_resources.csv": true,
+    "certified_paired_comparisons.csv": true,
+    "certified_whole_run_coverage.csv": true,
+    "certified_epoch_1.tex": true,
+    "certified_epoch_2.tex": true
+  },
+  "zero_miss_32_worlds_one_sided_95_binomial_upper": 0.0893681989862648,
+  "scientific_archive_sha256": "97909117a0526389c2b64e8a3b6e559f3c7d9bff70d6d20505763c13f828e1a7",
+  "scientific_archive_bytes": 17695184,
+  "manuscript_results": "integration/revision_certified_results.tex",
+  "interpretation": "Post-confirmation prose enriches the frozen renderer output; no scientific method or output cell was changed."
+}

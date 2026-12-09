@@ -1,0 +1,14 @@
+{
+  "summary.json": {
+    "equal": true,
+    "sha256": "a114b1836eb2c9a589edb7da7f0ee51157c3745d0cc5636bbcb40205360953af"
+  },
+  "all_rows.json": {
+    "equal": true,
+    "sha256": "0947c875a4f514e074835ca5062d87ea3e5c11bcb24f8510de70b6f614bb2d0f"
+  },
+  "world_compute_records.json": {
+    "equal": true,
+    "sha256": "9cf7b7ae5e7d4ec6012d880b462bba15b5fac3aae0e2cd8333c71e52ef394aed"
+  }
+}

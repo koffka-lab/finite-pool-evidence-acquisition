@@ -1,0 +1,22 @@
+\abstract{Finite evidence acquisition requires distinguishing inexpensive
+observation counts from attainable decisions. We study fixed task moments
+with noisy sources, paid semantic calibration and perfect-label queries.
+For a structured finite-channel class, we derive an exact tariff--error
+frontier over all common adaptive policies and give an attaining mixture
+of three legal protocols. In a fixed-confidence subfamily, every
+target-separated pair satisfies the
+stated KL, total-variation and posterior-floor count constraints without
+a perfect query, although any valid policy requires positive perfect-query
+expenditure. Scaling only weak tariffs yields an unbounded relaxation gap
+with confidence and source noise fixed. Censored information bounds and
+finite history optimization support the analysis. A separate restricted
+controller acquires fixed-feature learning moments with a returned-error
+certificate under a supplied channel dictionary. On 64 independent worlds,
+a matched comparison against development-selected calibration budgets
+isolates its stopping decision. At radius 0.10 both policies certify every
+world; adaptive stopping reduces tariff by 0.92\% coarse and 1.45\% fine,
+audits by 60.8\% and 50.0\%, and computation by 36.6\% and 27.4\%.
+Production tariffs are identical. A stricter radius exposes a fine-task
+return disadvantage. The results establish an exact finite-class
+attainability result and a bounded empirical calibration benefit, without
+claiming globally optimal acquisition.}

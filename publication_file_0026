@@ -1,0 +1,35 @@
+{
+  "all_prespecified_worlds_retained": true,
+  "complete": true,
+  "config_sha256": "203f99380b9ff3e62105b51010cb0a1143ddea4f8991a91596c12c5726748899",
+  "driver_wall_seconds": 522.853717068996,
+  "environment": {
+    "blas_threads": 1,
+    "libraries": {
+      "numpy": "2.3.5",
+      "scipy": "1.17.0",
+      "threadpoolctl": "3.6.0"
+    },
+    "max_workers": 2,
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.12.16"
+  },
+  "mode": "confirmation",
+  "rows": 3456,
+  "source_sha256": {
+    "certified_core.py": "d3caebc0dd09c24f09043ba3e37a13edf60acf9febc04d53264b10d98c18d29d",
+    "compact_certified_records.py": "4ac2fb6080b42337800cdc1cb37c9b795d18703141c387a7e6795df76d514228",
+    "finite_policy_comparison.py": "5ba9d0747138b06f7c2ce85d2f055aca483152ec50aebbd9ecfe0dda43d43390",
+    "render_certified_report.py": "23d8e01e2c4049074831ff99079b994090d86f2d10885fc4be76e6130421985d",
+    "run_certified_study.py": "d8ef8a4f91740273a770772c01d0ae7cea28b1735dcd24bcd89f147936ef8386",
+    "vendor/family_unknown_evidence.py": "565f4e2637f6457cca7342df1432fe4b6669fcff6be7db112a21075477719b2e",
+    "vendor/incident_world.py": "c4475d5037618c230490cb71c811338e0045c08df12c2f880b46e9fb4afac788",
+    "vendor/stochastic_calibration.py": "084558406e9e037b8763377d61da195464eaebe245c2833f43b84baeecaffec4",
+    "vendor/stochastic_evidence.py": "7e341b5d225ca0ebe56ee445ab7b383ef094a600ad2a6e8792b7f65d745276d8",
+    "vendor/stochastic_moments.py": "ce51c1f21dcdf7f6f4bf56ee1abe5994f91e7619e919bb3e73d15fbedfdae7fb",
+    "vendor/taskmoment_query_complexity_prototype_20261208.py": "a18ac55d80e7dc06045fde8474879aef6f5884b123af18538619e0c4b15784e3",
+    "verify_certificates.py": "96fe0b4dd6f2881f7e0574261a1e0e5bcdb53143884b48b8858e66dec675d670"
+  },
+  "sum_world_cpu_seconds": 1037.8693994359999,
+  "worlds": 32
+}

@@ -1,0 +1,20 @@
+\begin{table}[t]
+\centering\scriptsize
+\caption{Requested-radius outcomes at epoch 1. Each cell is successful certifications/worlds; mean actual cumulative tariff as a percentage of trusted census, over all worlds. Failure spending is retained and is not interpreted as a saving. Caps are 25\%.}
+\label{tab:certified-epoch-1}
+\begin{tabular}{lrrrrrr}
+\toprule
+Policy & C .05 & C .10 & C .20 & F .05 & F .10 & F .20 \\
+\midrule
+Certified gold & 0/32; 0.00 & 0/32; 0.00 & 32/32; 10.62 & 0/32; 0.00 & 0/32; 0.00 & 32/32; 10.62 \\
+Fixed family & 7/32; 4.16 & 29/32; 14.62 & 32/32; 1.05 & 0/32; 0.00 & 0/32; 0.00 & 32/32; 10.62 \\
+Fixed cheap & 5/32; 3.54 & 29/32; 16.42 & 32/32; 3.38 & 6/32; 4.63 & 27/32; 15.95 & 32/32; 4.37 \\
+Fixed medium & 0/32; 0.16 & 32/32; 14.59 & 32/32; 5.23 & 0/32; 0.17 & 32/32; 16.38 & 32/32; 5.99 \\
+Fixed deep & 0/32; 0.00 & 23/32; 17.79 & 32/32; 8.82 & 0/32; 0.00 & 0/32; 0.49 & 32/32; 9.42 \\
+Shared controller & 21/32; 12.38 & 32/32; 7.87 & 32/32; 1.05 & 7/32; 5.30 & 32/32; 11.75 & 32/32; 4.34 \\
+No transfer & 0/32; 1.19 & 0/32; 1.20 & 32/32; 14.43 & 0/32; 1.91 & 0/32; 2.23 & 32/32; 15.39 \\
+No weak retention & 21/32; 12.38 & 32/32; 7.87 & 32/32; 1.05 & 7/32; 5.30 & 32/32; 11.75 & 32/32; 4.34 \\
+Covariance rectifier & 0/32; 3.16 & 6/32; 6.96 & 32/32; 11.55 & 0/32; 3.16 & 0/32; 3.16 & 32/32; 13.20 \\
+\bottomrule
+\end{tabular}
+\end{table}

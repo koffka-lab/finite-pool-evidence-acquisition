@@ -1,0 +1,48 @@
+{
+  "kind": "exhaustive independent finite calculation",
+  "joint_states": 3456,
+  "source_noise_independent_within_case": true,
+  "separate_index_samples_independent": true,
+  "counts": [
+    2,
+    2,
+    1
+  ],
+  "signed_powers": [
+    0.8,
+    -0.35
+  ],
+  "target": [
+    [
+      0.19599999999999998,
+      0.13999999999999999
+    ],
+    [
+      0.09799999999999999,
+      -0.06999999999999999
+    ]
+  ],
+  "enumerated_mean": [
+    [
+      0.19600000000000012,
+      0.13999999999999993
+    ],
+    [
+      0.09799999999999988,
+      -0.06999999999999987
+    ]
+  ],
+  "enumerated_variance": 0.07154712577599984,
+  "analytic_exact_variance": 0.07154712577600002,
+  "certified_upper_variance": 0.10810260165600002,
+  "assertions": {
+    "joint_probability_one": true,
+    "unbiased_matrix_moment": true,
+    "each_stream_probability_one": true,
+    "independent_stream_variances_add": true,
+    "finite_population_plus_fresh_noise_identity": true,
+    "robust_trace_variance_bound": true,
+    "each_stream_identity": true
+  },
+  "all_pass": true
+}

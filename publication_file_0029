@@ -1,0 +1,5019 @@
+{
+  "rows": [
+    {
+      "name": "one_binary_gold",
+      "configuration": {
+        "name": "one_binary_gold",
+        "synthetic_only": true,
+        "n_cases": 1,
+        "target": "scalar fixed weighted label moment",
+        "weights": [
+          1.0
+        ],
+        "epsilon": 0.0,
+        "delta": 0.1,
+        "worlds": [
+          {
+            "id": "y0_h0",
+            "labels": [
+              0
+            ],
+            "channel_flip": 0,
+            "target": 0.0
+          },
+          {
+            "id": "y1_h0",
+            "labels": [
+              1
+            ],
+            "channel_flip": 0,
+            "target": 1.0
+          }
+        ],
+        "prior": [
+          0.5,
+          0.5
+        ],
+        "actions": [
+          {
+            "id": "gold_0",
+            "kind": "gold",
+            "case": 0,
+            "cost": 10,
+            "cap": 1,
+            "requires_gold": []
+          }
+        ],
+        "budget": 10,
+        "horizon": 1,
+        "cached_gold": {},
+        "cached_cost_already_paid": 0,
+        "prerequisite_scope": "Only the explicit synthetic audit interface may require a purchased gold reference; ordinary weak queries remain legal before gold.",
+        "initial_state_scope": "Conditional continuation problem from deterministic cached gold facts; no claim that a random confidence event automatically gives conditional validity."
+      },
+      "restricted_certificate_analogue": {
+        "expected_incremental_cost": 10.0,
+        "expected_total_including_fixed_cache": 10.0,
+        "world_costs": [
+          10.0,
+          10.0
+        ],
+        "world_errors": [
+          0.0,
+          0.0
+        ],
+        "terminal_radius": 0.0,
+        "gold_cases": [
+          0
+        ],
+        "gold_count_candidates": [
+          {
+            "source": "gold",
+            "n": 1,
+            "variance_bound": 0.0,
+            "radius": 0.0,
+            "admissible": true
+          }
+        ],
+        "perfect_channel_weak_candidates": [],
+        "audits": 0,
+        "policy": "Known exact gold contribution plus essential gold census",
+        "reason": "No weak terminal plan meets the requested Markov radius even with the channel supplied; the current-pool perfect-channel audit score cannot improve the admissible census.",
+        "guarantee_class": "The particular zero-defect decoder / SRS / second-moment-Markov admissibility rule; excludes biased interval centers and risk-budgeted randomized census. General worldwise-valid estimators can themselves supply radius epsilon."
+      },
+      "exact_common_policy": {
+        "control": "mixed",
+        "status": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "status_code": 0,
+        "success": true,
+        "nodes": 3,
+        "variables": 5,
+        "branch_budget": 10,
+        "branch_horizon": 1,
+        "decision_centres": [
+          {
+            "id": "decision_0",
+            "centre": 0.0,
+            "correct": [
+              true,
+              false
+            ]
+          },
+          {
+            "id": "decision_1",
+            "centre": 1.0,
+            "correct": [
+              false,
+              true
+            ]
+          }
+        ],
+        "elapsed_seconds": 0.002451606997055933,
+        "expected_incremental_cost": 8.0,
+        "expected_total_including_fixed_cache": 8.0,
+        "world_costs": [
+          8.0,
+          8.0
+        ],
+        "world_errors": [
+          0.1,
+          0.1
+        ],
+        "world_terminal_probabilities": [
+          1.0,
+          1.0
+        ],
+        "world_expected_action_counts": [
+          [
+            0.8
+          ],
+          [
+            0.8
+          ]
+        ],
+        "common_flow_max_residual": 0.0,
+        "dual_expected_cost": 8.0,
+        "dual_reduced_cost_min": 0.0,
+        "dual_risk_multipliers": [
+          -10.0,
+          -10.0
+        ],
+        "active_policy": [
+          {
+            "variable": 0,
+            "node": 0,
+            "history": [],
+            "spent_before": 0,
+            "realization_weight": 0.1,
+            "kind": "stop",
+            "conditional_policy_probability": 0.1,
+            "centre": 0.0
+          },
+          {
+            "variable": 1,
+            "node": 0,
+            "history": [],
+            "spent_before": 0,
+            "realization_weight": 0.1,
+            "kind": "stop",
+            "conditional_policy_probability": 0.1,
+            "centre": 1.0
+          },
+          {
+            "variable": 2,
+            "node": 0,
+            "history": [],
+            "spent_before": 0,
+            "realization_weight": 0.8,
+            "kind": "query",
+            "conditional_policy_probability": 0.8,
+            "action": "gold_0"
+          },
+          {
+            "variable": 3,
+            "node": 1,
+            "history": [
+              [
+                "gold_0",
+                0
+              ]
+            ],
+            "spent_before": 10,
+            "realization_weight": 0.8,
+            "kind": "stop",
+            "conditional_policy_probability": 1.0,
+            "centre": 0.0
+          },
+          {
+            "variable": 4,
+            "node": 2,
+            "history": [
+              [
+                "gold_0",
+                1
+              ]
+            ],
+            "spent_before": 10,
+            "realization_weight": 0.8,
+            "kind": "stop",
+            "conditional_policy_probability": 1.0,
+            "centre": 1.0
+          }
+        ],
+        "optimality_scope": "Numerically solved exact finite-tree LP over all randomized common policies in this finite action model and all real scalar decisions (maximal interval regions)."
+      },
+      "exact_gold_only_policy": {
+        "control": "gold_only",
+        "status": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "status_code": 0,
+        "success": true,
+        "nodes": 3,
+        "variables": 5,
+        "branch_budget": 10,
+        "branch_horizon": 1,
+        "decision_centres": [
+          {
+            "id": "decision_0",
+            "centre": 0.0,
+            "correct": [
+              true,
+              false
+            ]
+          },
+          {
+            "id": "decision_1",
+            "centre": 1.0,
+            "correct": [
+              false,
+              true
+            ]
+          }
+        ],
+        "elapsed_seconds": 0.0010556230045040138,
+        "expected_incremental_cost": 8.0,
+        "expected_total_including_fixed_cache": 8.0,
+        "world_costs": [
+          8.0,
+          8.0
+        ],
+        "world_errors": [
+          0.1,
+          0.1
+        ],
+        "world_terminal_probabilities": [
+          1.0,
+          1.0
+        ],
+        "world_expected_action_counts": [
+          [
+            0.8
+          ],
+          [
+            0.8
+          ]
+        ],
+        "common_flow_max_residual": 0.0,
+        "dual_expected_cost": 8.0,
+        "dual_reduced_cost_min": 0.0,
+        "dual_risk_multipliers": [
+          -10.0,
+          -10.0
+        ],
+        "active_policy": [
+          {
+            "variable": 0,
+            "node": 0,
+            "history": [],
+            "spent_before": 0,
+            "realization_weight": 0.1,
+            "kind": "stop",
+            "conditional_policy_probability": 0.1,
+            "centre": 0.0
+          },
+          {
+            "variable": 1,
+            "node": 0,
+            "history": [],
+            "spent_before": 0,
+            "realization_weight": 0.1,
+            "kind": "stop",
+            "conditional_policy_probability": 0.1,
+            "centre": 1.0
+          },
+          {
+            "variable": 2,
+            "node": 0,
+            "history": [],
+            "spent_before": 0,
+            "realization_weight": 0.8,
+            "kind": "query",
+            "conditional_policy_probability": 0.8,
+            "action": "gold_0"
+          },
+          {
+            "variable": 3,
+            "node": 1,
+            "history": [
+              [
+                "gold_0",
+                0
+              ]
+            ],
+            "spent_before": 10,
+            "realization_weight": 0.8,
+            "kind": "stop",
+            "conditional_policy_probability": 1.0,
+            "centre": 0.0
+          },
+          {
+            "variable": 4,
+            "node": 2,
+            "history": [
+              [
+                "gold_0",
+                1
+              ]
+            ],
+            "spent_before": 10,
+            "realization_weight": 0.8,
+            "kind": "stop",
+            "conditional_policy_probability": 1.0,
+            "centre": 1.0
+          }
+        ],
+        "optimality_scope": "Numerically solved exact finite-tree LP over all randomized common policies in this finite action model and all real scalar decisions (maximal interval regions)."
+      },
+      "cost_gap": 2.0,
+      "cost_ratio": 1.25
+    },
+    {
+      "name": "one_binary_known_weak",
+      "configuration": {
+        "name": "one_binary_known_weak",
+        "synthetic_only": true,
+        "n_cases": 1,
+        "target": "scalar fixed weighted label moment",
+        "weights": [
+          1.0
+        ],
+        "epsilon": 0.0,
+        "delta": 0.1,
+        "worlds": [
+          {
+            "id": "y0_h0",
+            "labels": [
+              0
+            ],
+            "channel_flip": 0,
+            "target": 0.0
+          },
+          {
+            "id": "y1_h0",
+            "labels": [
+              1
+            ],
+            "channel_flip": 0,
+            "target": 1.0
+          }
+        ],
+        "prior": [
+          0.5,
+          0.5
+        ],
+        "actions": [
+          {
+            "id": "gold_0",
+            "kind": "gold",
+            "case": 0,
+            "cost": 10,
+            "cap": 1,
+            "requires_gold": []
+          },
+          {
+            "id": "weak_0",
+            "kind": "weak",
+            "case": 0,
+            "cost": 1,
+            "cap": 1,
+            "requires_gold": [],
+            "error": 0.2,
+            "calibration": false
+          }
+        ],
+        "budget": 11,
+        "horizon": 2,
+        "cached_gold": {},
+        "cached_cost_already_paid": 0,
+        "prerequisite_scope": "Only the explicit synthetic audit interface may require a purchased gold reference; ordinary weak queries remain legal before gold.",
+        "initial_state_scope": "Conditional continuation problem from deterministic cached gold facts; no claim that a random confidence event automatically gives conditional validity."
+      },
+      "restricted_certificate_analogue": {
+        "expected_incremental_cost": 10.0,
+        "expected_total_including_fixed_cache": 10.0,
+        "world_costs": [
+          10.0,
+          10.0
+        ],
+        "world_errors": [
+          0.0,
+          0.0
+        ],
+        "terminal_radius": 0.0,
+        "gold_cases": [
+          0
+        ],
+        "gold_count_candidates": [
+          {
+            "source": "gold",
+            "n": 1,
+            "variance_bound": 0.0,
+            "radius": 0.0,
+            "admissible": true
+          }
+        ],
+        "perfect_channel_weak_candidates": [
+          {
+            "n": 1,
+            "variance_bound": 0.44444444444444453,
+            "radius": 2.1081851067789197,
+            "admissible": false
+          }
+        ],
+        "audits": 0,
+        "policy": "Known exact gold contribution plus essential gold census",
+        "reason": "No weak terminal plan meets the requested Markov radius even with the channel supplied; the current-pool perfect-channel audit score cannot improve the admissible census.",
+        "guarantee_class": "The particular zero-defect decoder / SRS / second-moment-Markov admissibility rule; excludes biased interval centers and risk-budgeted randomized census. General worldwise-valid estimators can themselves supply radius epsilon."
+      },
+      "exact_common_policy": {
+        "control": "mixed",
+        "status": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "status_code": 0,
+        "success": true,
+        "nodes": 9,
+        "variables": 16,
+        "branch_budget": 11,
+        "branch_horizon": 2,
+        "decision_centres": [
+          {
+            "id": "decision_0",
+            "centre": 0.0,
+            "correct": [
+              true,
+              false
+            ]
+          },
+          {
+            "id": "decision_1",
+            "centre": 1.0,
+            "correct": [
+              false,
+              true
+            ]
+          }
+        ],
+        "elapsed_seconds": 0.0013481720015988685,
+        "expected_incremental_cost": 5.5,
+        "expected_total_including_fixed_cache": 5.5,
+        "world_costs": [
+          5.5,
+          5.5
+        ],
+        "world_errors": [
+          0.1,
+          0.1
+        ],
+        "world_terminal_probabilities": [
+          1.0,
+          1.0
+        ],
+        "world_expected_action_counts": [
+          [
+            0.5,
+            0.5
+          ],
+          [
+            0.5,
+            0.5
+          ]
+        ],
+        "common_flow_max_residual": 0.0,
+        "dual_expected_cost": 5.5,
+        "dual_reduced_cost_min": 0.0,
+        "dual_risk_multipliers": [
+          -25.0,
+          -20.0
+        ],
+        "active_policy": [
+          {
+            "variable": 2,
+            "node": 0,
+            "history": [],
+            "spent_before": 0,
+            "realization_weight": 0.5,
+            "kind": "query",
+            "conditional_policy_probability": 0.5,
+            "action": "gold_0"
+          },
+          {
+            "variable": 3,
+            "node": 1,
+            "history": [
+              [
+                "gold_0",
+                0
+              ]
+            ],
+            "spent_before": 10,
+            "realization_weight": 0.5,
+            "kind": "stop",
+            "conditional_policy_probability": 1.0,
+            "centre": 0.0
+          },
+          {
+            "variable": 4,
+            "node": 2,
+            "history": [
+              [
+                "gold_0",
+                1
+              ]
+            ],
+            "spent_before": 10,
+            "realization_weight": 0.5,
+            "kind": "stop",
+            "conditional_policy_probability": 1.0,
+            "centre": 1.0
+          },
+          {
+            "variable": 5,
+            "node": 0,
+            "history": [],
+            "spent_before": 0,
+            "realization_weight": 0.5,
+            "kind": "query",
+            "conditional_policy_probability": 0.5,
+            "action": "weak_0"
+          },
+          {
+            "variable": 6,
+            "node": 3,
+            "history": [
+              [
+                "weak_0",
+                0
+              ]
+            ],
+            "spent_before": 1,
+            "realization_weight": 0.5,
+            "kind": "stop",
+            "conditional_policy_probability": 1.0,
+            "centre": 0.0
+          },
+          {
+            "variable": 12,
+            "node": 6,
+            "history": [
+              [
+                "weak_0",
+                1
+              ]
+            ],
+            "spent_before": 1,
+            "realization_weight": 0.5,
+            "kind": "stop",
+            "conditional_policy_probability": 1.0,
+            "centre": 1.0
+          }
+        ],
+        "optimality_scope": "Numerically solved exact finite-tree LP over all randomized common policies in this finite action model and all real scalar decisions (maximal interval regions)."
+      },
+      "exact_gold_only_policy": {
+        "control": "gold_only",
+        "status": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "status_code": 0,
+        "success": true,
+        "nodes": 3,
+        "variables": 5,
+        "branch_budget": 11,
+        "branch_horizon": 2,
+        "decision_centres": [
+          {
+            "id": "decision_0",
+            "centre": 0.0,
+            "correct": [
+              true,
+              false
+            ]
+          },
+          {
+            "id": "decision_1",
+            "centre": 1.0,
+            "correct": [
+              false,
+              true
+            ]
+          }
+        ],
+        "elapsed_seconds": 0.0010815230052685365,
+        "expected_incremental_cost": 8.0,
+        "expected_total_including_fixed_cache": 8.0,
+        "world_costs": [
+          8.0,
+          8.0
+        ],
+        "world_errors": [
+          0.1,
+          0.1
+        ],
+        "world_terminal_probabilities": [
+          1.0,
+          1.0
+        ],
+        "world_expected_action_counts": [
+          [
+            0.8,
+            0.0
+          ],
+          [
+            0.8,
+            0.0
+          ]
+        ],
+        "common_flow_max_residual": 0.0,
+        "dual_expected_cost": 8.0,
+        "dual_reduced_cost_min": 0.0,
+        "dual_risk_multipliers": [
+          -10.0,
+          -10.0
+        ],
+        "active_policy": [
+          {
+            "variable": 0,
+            "node": 0,
+            "history": [],
+            "spent_before": 0,
+            "realization_weight": 0.1,
+            "kind": "stop",
+            "conditional_policy_probability": 0.1,
+            "centre": 0.0
+          },
+          {
+            "variable": 1,
+            "node": 0,
+            "history": [],
+            "spent_before": 0,
+            "realization_weight": 0.1,
+            "kind": "stop",
+            "conditional_policy_probability": 0.1,
+            "centre": 1.0
+          },
+          {
+            "variable": 2,
+            "node": 0,
+            "history": [],
+            "spent_before": 0,
+            "realization_weight": 0.8,
+            "kind": "query",
+            "conditional_policy_probability": 0.8,
+            "action": "gold_0"
+          },
+          {
+            "variable": 3,
+            "node": 1,
+            "history": [
+              [
+                "gold_0",
+                0
+              ]
+            ],
+            "spent_before": 10,
+            "realization_weight": 0.8,
+            "kind": "stop",
+            "conditional_policy_probability": 1.0,
+            "centre": 0.0
+          },
+          {
+            "variable": 4,
+            "node": 2,
+            "history": [
+              [
+                "gold_0",
+                1
+              ]
+            ],
+            "spent_before": 10,
+            "realization_weight": 0.8,
+            "kind": "stop",
+            "conditional_policy_probability": 1.0,
+            "centre": 1.0
+          }
+        ],
+        "optimality_scope": "Numerically solved exact finite-tree LP over all randomized common policies in this finite action model and all real scalar decisions (maximal interval regions)."
+      },
+      "cost_gap": 4.5,
+      "cost_ratio": 1.8181818181818181
+    },
+    {
+      "name": "two_case_unknown_channel_exact",
+      "configuration": {
+        "name": "two_case_unknown_channel_exact",
+        "synthetic_only": true,
+        "n_cases": 2,
+        "target": "scalar fixed weighted label moment",
+        "weights": [
+          0.7,
+          0.3
+        ],
+        "epsilon": 0.0,
+        "delta": 0.1,
+        "worlds": [
+          {
+            "id": "y00_h0",
+            "labels": [
+              0,
+              0
+            ],
+            "channel_flip": 0,
+            "target": 0.0
+          },
+          {
+            "id": "y00_h1",
+            "labels": [
+              0,
+              0
+            ],
+            "channel_flip": 1,
+            "target": 0.0
+          },
+          {
+            "id": "y01_h0",
+            "labels": [
+              0,
+              1
+            ],
+            "channel_flip": 0,
+            "target": 0.3
+          },
+          {
+            "id": "y01_h1",
+            "labels": [
+              0,
+              1
+            ],
+            "channel_flip": 1,
+            "target": 0.3
+          },
+          {
+            "id": "y10_h0",
+            "labels": [
+              1,
+              0
+            ],
+            "channel_flip": 0,
+            "target": 0.7
+          },
+          {
+            "id": "y10_h1",
+            "labels": [
+              1,
+              0
+            ],
+            "channel_flip": 1,
+            "target": 0.7
+          },
+          {
+            "id": "y11_h0",
+            "labels": [
+              1,
+              1
+            ],
+            "channel_flip": 0,
+            "target": 1.0
+          },
+          {
+            "id": "y11_h1",
+            "labels": [
+              1,
+              1
+            ],
+            "channel_flip": 1,
+            "target": 1.0
+          }
+        ],
+        "prior": [
+          0.125,
+          0.125,
+          0.125,
+          0.125,
+          0.125,
+          0.125,
+          0.125,
+          0.125
+        ],
+        "actions": [
+          {
+            "id": "gold_0",
+            "kind": "gold",
+            "case": 0,
+            "cost": 10,
+            "cap": 1,
+            "requires_gold": []
+          },
+          {
+            "id": "gold_1",
+            "kind": "gold",
+            "case": 1,
+            "cost": 10,
+            "cap": 1,
+            "requires_gold": []
+          },
+          {
+            "id": "weak_0",
+            "kind": "weak",
+            "case": 0,
+            "cost": 1,
+            "cap": 1,
+            "requires_gold": [],
+            "error": 0.1,
+            "calibration": false
+          },
+          {
+            "id": "weak_1",
+            "kind": "weak",
+            "case": 1,
+            "cost": 1,
+            "cap": 1,
+            "requires_gold": [],
+            "error": 0.1,
+            "calibration": false
+          }
+        ],
+        "budget": 22,
+        "horizon": 4,
+        "cached_gold": {},
+        "cached_cost_already_paid": 0,
+        "prerequisite_scope": "Only the explicit synthetic audit interface may require a purchased gold reference; ordinary weak queries remain legal before gold.",
+        "initial_state_scope": "Conditional continuation problem from deterministic cached gold facts; no claim that a random confidence event automatically gives conditional validity."
+      },
+      "restricted_certificate_analogue": {
+        "expected_incremental_cost": 20.0,
+        "expected_total_including_fixed_cache": 20.0,
+        "world_costs": [
+          20.0,
+          20.0,
+          20.0,
+          20.0,
+          20.0,
+          20.0,
+          20.0,
+          20.0
+        ],
+        "world_errors": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "terminal_radius": 0.0,
+        "gold_cases": [
+          0,
+          1
+        ],
+        "gold_count_candidates": [
+          {
+            "source": "gold",
+            "n": 1,
+            "variance_bound": 1.16,
+            "radius": 3.40587727318528,
+            "admissible": false
+          },
+          {
+            "source": "gold",
+            "n": 2,
+            "variance_bound": 0.0,
+            "radius": 0.0,
+            "admissible": true
+          }
+        ],
+        "perfect_channel_weak_candidates": [
+          {
+            "n": 1,
+            "variance_bound": 1.3231249999999999,
+            "radius": 3.6374785222733617,
+            "admissible": false
+          },
+          {
+            "n": 2,
+            "variance_bound": 0.0815625,
+            "radius": 0.9031195934094222,
+            "admissible": false
+          }
+        ],
+        "audits": 0,
+        "policy": "Known exact gold contribution plus essential gold census",
+        "reason": "No weak terminal plan meets the requested Markov radius even with the channel supplied; the current-pool perfect-channel audit score cannot improve the admissible census.",
+        "guarantee_class": "The particular zero-defect decoder / SRS / second-moment-Markov admissibility rule; excludes biased interval centers and risk-budgeted randomized census. General worldwise-valid estimators can themselves supply radius epsilon."
+      },
+      "exact_common_policy": {
+        "control": "mixed",
+        "status": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "status_code": 0,
+        "success": true,
+        "nodes": 409,
+        "variables": 1048,
+        "branch_budget": 22,
+        "branch_horizon": 4,
+        "decision_centres": [
+          {
+            "id": "decision_0",
+            "centre": 0.0,
+            "correct": [
+              true,
+              true,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false
+            ]
+          },
+          {
+            "id": "decision_1",
+            "centre": 0.3,
+            "correct": [
+              false,
+              false,
+              true,
+              true,
+              false,
+              false,
+              false,
+              false
+            ]
+          },
+          {
+            "id": "decision_2",
+            "centre": 0.7,
+            "correct": [
+              false,
+              false,
+              false,
+              false,
+              true,
+              true,
+              false,
+              false
+            ]
+          },
+          {
+            "id": "decision_3",
+            "centre": 1.0,
+            "correct": [
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              true,
+              true
+            ]
+          }
+        ],
+        "elapsed_seconds": 0.010798436000186484,
+        "expected_incremental_cost": 15.555555555555557,
+        "expected_total_including_fixed_cache": 15.555555555555557,
+        "world_costs": [
+          15.555555555555557,
+          15.555555555555557,
+          15.555555555555557,
+          15.555555555555557,
+          15.555555555555555,
+          15.555555555555555,
+          15.555555555555555,
+          15.555555555555555
+        ],
+        "world_errors": [
+          0.09999999999999999,
+          0.09999999999999999,
+          0.09999999999999999,
+          0.09999999999999999,
+          0.09999999999999999,
+          0.09999999999999999,
+          0.1,
+          0.1
+        ],
+        "world_terminal_probabilities": [
+          1.0000000000000002,
+          1.0,
+          1.0,
+          1.0,
+          1.0000000000000002,
+          1.0,
+          1.0,
+          1.0000000000000002
+        ],
+        "world_expected_action_counts": [
+          [
+            0.9444444444444444,
+            0.5000000000000001,
+            0.5555555555555555,
+            0.5555555555555555
+          ],
+          [
+            0.5000000000000001,
+            0.9444444444444444,
+            0.5555555555555555,
+            0.5555555555555555
+          ],
+          [
+            0.5000000000000001,
+            0.9444444444444444,
+            0.5555555555555555,
+            0.5555555555555555
+          ],
+          [
+            0.9444444444444444,
+            0.5000000000000001,
+            0.5555555555555555,
+            0.5555555555555555
+          ],
+          [
+            0.9444444444444444,
+            0.5000000000000001,
+            0.5555555555555555,
+            0.5555555555555555
+          ],
+          [
+            0.5000000000000001,
+            0.9444444444444444,
+            0.5555555555555555,
+            0.5555555555555555
+          ],
+          [
+            0.5000000000000001,
+            0.9444444444444444,
+            0.5555555555555555,
+            0.5555555555555555
+          ],
+          [
+            0.9444444444444444,
+            0.5000000000000001,
+            0.5555555555555555,
+            0.5555555555555555
+          ]
+        ],
+        "common_flow_max_residual": 1.1102230246251565e-16,
+        "dual_expected_cost": 15.555555555555555,
+        "dual_reduced_cost_min": -1.7763568394002505e-15,
+        "dual_risk_multipliers": [
+          -10.937500000000002,
+          -2.9513888888888875,
+          -3.020833333333334,
+          -5.3125,
+          -3.020833333333333,
+          -5.312499999999997,
+          -2.9513888888888857,
+          -10.937500000000004
+        ],
+        "active_policy": [
+          {
+            "variable": 4,
+            "node": 0,
+            "history": [],
+            "spent_before": 0,
+            "realization_weight": 0.44444444444444453,
+            "kind": "query",
+            "conditional_policy_probability": 0.44444444444444453,
+            "action": "gold_0"
+          },
+          {
+            "variable": 9,
+            "node": 1,
+            "history": [
+              [
+                "gold_0",
+                0
+              ]
+            ],
+            "spent_before": 10,
+            "realization_weight": 0.44444444444444453,
+            "kind": "query",
+            "conditional_policy_probability": 1.0,
+            "action": "gold_1"
+          },
+          {
+            "variable": 10,
+            "node": 2,
+            "history": [
+              [
+                "gold_0",
+                0
+              ],
+              [
+                "gold_1",
+                0
+              ]
+            ],
+            "spent_before": 20,
+            "realization_weight": 0.44444444444444453,
+            "kind": "stop",
+            "conditional_policy_probability": 1.0,
+            "centre": 0.0
+          },
+          {
+            "variable": 11,
+            "node": 3,
+            "history": [
+              [
+                "gold_0",
+                0
+              ],
+              [
+                "gold_1",
+                1
+              ]
+            ],
+            "spent_before": 20,
+            "realization_weight": 0.44444444444444453,
+            "kind": "stop",
+            "conditional_policy_probability": 1.0,
+            "centre": 0.3
+          },
+          {
+            "variable": 106,
+            "node": 40,
+            "history": [
+              [
+                "gold_0",
+                1
+              ]
+            ],
+            "spent_before": 10,
+            "realization_weight": 0.44444444444444453,
+            "kind": "query",
+            "conditional_policy_probability": 1.0,
+            "action": "gold_1"
+          },
+          {
+            "variable": 107,
+            "node": 41,
+            "history": [
+              [
+                "gold_0",
+                1
+              ],
+              [
+                "gold_1",
+                0
+              ]
+            ],
+            "spent_before": 20,
+            "realization_weight": 0.44444444444444453,
+            "kind": "stop",
+            "conditional_policy_probability": 1.0,
+            "centre": 0.7
+          },
+          {
+            "variable": 108,
+            "node": 42,
+            "history": [
+              [
+                "gold_0",
+                1
+              ],
+              [
+                "gold_1",
+                1
+              ]
+            ],
+            "spent_before": 20,
+            "realization_weight": 0.44444444444444453,
+            "kind": "stop",
+            "conditional_policy_probability": 1.0,
+            "centre": 1.0
+          },
+          {
+            "variable": 721,
+            "node": 0,
+            "history": [],
+            "spent_before": 0,
+            "realization_weight": 0.5555555555555555,
+            "kind": "query",
+            "conditional_policy_probability": 0.5555555555555555,
+            "action": "weak_1"
+          },
+          {
+            "variable": 726,
+            "node": 283,
+            "history": [
+              [
+                "weak_1",
+                0
+              ]
+            ],
+            "spent_before": 1,
+            "realization_weight": 0.5555555555555555,
+            "kind": "query",
+            "conditional_policy_probability": 1.0,
+            "action": "gold_0"
+          },
+          {
+            "variable": 734,
+            "node": 284,
+            "history": [
+              [
+                "weak_1",
+                0
+              ],
+              [
+                "gold_0",
+                0
+              ]
+            ],
+            "spent_before": 11,
+            "realization_weight": 0.5555555555555555,
+            "kind": "query",
+            "conditional_policy_probability": 1.0,
+            "action": "weak_0"
+          },
+          {
+            "variable": 735,
+            "node": 287,
+            "history": [
+              [
+                "weak_1",
+                0
+              ],
+              [
+                "gold_0",
+                0
+              ],
+              [
+                "weak_0",
+                0
+              ]
+            ],
+            "spent_before": 12,
+            "realization_weight": 0.5555555555555555,
+            "kind": "stop",
+            "conditional_policy_probability": 1.0,
+            "centre": 0.0
+          },
+          {
+            "variable": 743,
+            "node": 290,
+            "history": [
+              [
+                "weak_1",
+                0
+              ],
+              [
+                "gold_0",
+                0
+              ],
+              [
+                "weak_0",
+                1
+              ]
+            ],
+            "spent_before": 12,
+            "realization_weight": 0.5555555555555555,
+            "kind": "stop",
+            "conditional_policy_probability": 1.0,
+            "centre": 0.3
+          },
+          {
+            "variable": 756,
+            "node": 293,
+            "history": [
+              [
+                "weak_1",
+                0
+              ],
+              [
+                "gold_0",
+                1
+              ]
+            ],
+            "spent_before": 11,
+            "realization_weight": 0.5555555555555555,
+            "kind": "query",
+            "conditional_policy_probability": 1.0,
+            "action": "weak_0"
+          },
+          {
+            "variable": 760,
+            "node": 296,
+            "history": [
+              [
+                "weak_1",
+                0
+              ],
+              [
+                "gold_0",
+                1
+              ],
+              [
+                "weak_0",
+                0
+              ]
+            ],
+            "spent_before": 12,
+            "realization_weight": 0.5555555555555555,
+            "kind": "stop",
+            "conditional_policy_probability": 1.0,
+            "centre": 1.0
+          },
+          {
+            "variable": 766,
+            "node": 299,
+            "history": [
+              [
+                "weak_1",
+                0
+              ],
+              [
+                "gold_0",
+                1
+              ],
+              [
+                "weak_0",
+                1
+              ]
+            ],
+            "spent_before": 12,
+            "realization_weight": 0.5555555555555556,
+            "kind": "stop",
+            "conditional_policy_probability": 1.0,
+            "centre": 0.7
+          },
+          {
+            "variable": 934,
+            "node": 346,
+            "history": [
+              [
+                "weak_1",
+                1
+              ]
+            ],
+            "spent_before": 1,
+            "realization_weight": 0.5555555555555555,
+            "kind": "query",
+            "conditional_policy_probability": 1.0,
+            "action": "gold_1"
+          },
+          {
+            "variable": 942,
+            "node": 365,
+            "history": [
+              [
+                "weak_1",
+                1
+              ],
+              [
+                "gold_1",
+                0
+              ]
+            ],
+            "spent_before": 11,
+            "realization_weight": 0.5555555555555555,
+            "kind": "query",
+            "conditional_policy_probability": 1.0,
+            "action": "weak_0"
+          },
+          {
+            "variable": 945,
+            "node": 368,
+            "history": [
+              [
+                "weak_1",
+                1
+              ],
+              [
+                "gold_1",
+                0
+              ],
+              [
+                "weak_0",
+                0
+              ]
+            ],
+            "spent_before": 12,
+            "realization_weight": 0.5555555555555555,
+            "kind": "stop",
+            "conditional_policy_probability": 1.0,
+            "centre": 0.7
+          },
+          {
+            "variable": 950,
+            "node": 371,
+            "history": [
+              [
+                "weak_1",
+                1
+              ],
+              [
+                "gold_1",
+                0
+              ],
+              [
+                "weak_0",
+                1
+              ]
+            ],
+            "spent_before": 12,
+            "realization_weight": 0.5555555555555555,
+            "kind": "stop",
+            "conditional_policy_probability": 1.0,
+            "centre": 0.0
+          },
+          {
+            "variable": 964,
+            "node": 374,
+            "history": [
+              [
+                "weak_1",
+                1
+              ],
+              [
+                "gold_1",
+                1
+              ]
+            ],
+            "spent_before": 11,
+            "realization_weight": 0.5555555555555555,
+            "kind": "query",
+            "conditional_policy_probability": 1.0,
+            "action": "weak_0"
+          },
+          {
+            "variable": 966,
+            "node": 377,
+            "history": [
+              [
+                "weak_1",
+                1
+              ],
+              [
+                "gold_1",
+                1
+              ],
+              [
+                "weak_0",
+                0
+              ]
+            ],
+            "spent_before": 12,
+            "realization_weight": 0.5555555555555555,
+            "kind": "stop",
+            "conditional_policy_probability": 1.0,
+            "centre": 0.3
+          },
+          {
+            "variable": 975,
+            "node": 380,
+            "history": [
+              [
+                "weak_1",
+                1
+              ],
+              [
+                "gold_1",
+                1
+              ],
+              [
+                "weak_0",
+                1
+              ]
+            ],
+            "spent_before": 12,
+            "realization_weight": 0.5555555555555555,
+            "kind": "stop",
+            "conditional_policy_probability": 1.0,
+            "centre": 1.0
+          }
+        ],
+        "optimality_scope": "Numerically solved exact finite-tree LP over all randomized common policies in this finite action model and all real scalar decisions (maximal interval regions)."
+      },
+      "exact_gold_only_policy": {
+        "control": "gold_only",
+        "status": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "status_code": 0,
+        "success": true,
+        "nodes": 13,
+        "variables": 34,
+        "branch_budget": 22,
+        "branch_horizon": 4,
+        "decision_centres": [
+          {
+            "id": "decision_0",
+            "centre": 0.0,
+            "correct": [
+              true,
+              true,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false
+            ]
+          },
+          {
+            "id": "decision_1",
+            "centre": 0.3,
+            "correct": [
+              false,
+              false,
+              true,
+              true,
+              false,
+              false,
+              false,
+              false
+            ]
+          },
+          {
+            "id": "decision_2",
+            "centre": 0.7,
+            "correct": [
+              false,
+              false,
+              false,
+              false,
+              true,
+              true,
+              false,
+              false
+            ]
+          },
+          {
+            "id": "decision_3",
+            "centre": 1.0,
+            "correct": [
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              true,
+              true
+            ]
+          }
+        ],
+        "elapsed_seconds": 0.0014694140045321546,
+        "expected_incremental_cost": 17.333333333333336,
+        "expected_total_including_fixed_cache": 17.333333333333336,
+        "world_costs": [
+          17.333333333333336,
+          17.333333333333336,
+          17.333333333333336,
+          17.333333333333336,
+          17.333333333333336,
+          17.333333333333336,
+          17.333333333333336,
+          17.333333333333336
+        ],
+        "world_errors": [
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1
+        ],
+        "world_terminal_probabilities": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "world_expected_action_counts": [
+          [
+            0.8666666666666667,
+            0.8666666666666667,
+            0.0,
+            0.0
+          ],
+          [
+            0.8666666666666667,
+            0.8666666666666667,
+            0.0,
+            0.0
+          ],
+          [
+            0.8666666666666667,
+            0.8666666666666667,
+            0.0,
+            0.0
+          ],
+          [
+            0.8666666666666667,
+            0.8666666666666667,
+            0.0,
+            0.0
+          ],
+          [
+            0.8666666666666667,
+            0.8666666666666667,
+            0.0,
+            0.0
+          ],
+          [
+            0.8666666666666667,
+            0.8666666666666667,
+            0.0,
+            0.0
+          ],
+          [
+            0.8666666666666667,
+            0.8666666666666667,
+            0.0,
+            0.0
+          ],
+          [
+            0.8666666666666667,
+            0.8666666666666667,
+            0.0,
+            0.0
+          ]
+        ],
+        "common_flow_max_residual": 0.0,
+        "dual_expected_cost": 17.333333333333332,
+        "dual_reduced_cost_min": 0.0,
+        "dual_risk_multipliers": [
+          -6.666666666666667,
+          -0.0,
+          -6.666666666666666,
+          -0.0,
+          -6.666666666666667,
+          -0.0,
+          -6.666666666666667,
+          -0.0
+        ],
+        "active_policy": [
+          {
+            "variable": 0,
+            "node": 0,
+            "history": [],
+            "spent_before": 0,
+            "realization_weight": 0.03333333333333333,
+            "kind": "stop",
+            "conditional_policy_probability": 0.03333333333333333,
+            "centre": 0.0
+          },
+          {
+            "variable": 1,
+            "node": 0,
+            "history": [],
+            "spent_before": 0,
+            "realization_weight": 0.03333333333333333,
+            "kind": "stop",
+            "conditional_policy_probability": 0.03333333333333333,
+            "centre": 0.3
+          },
+          {
+            "variable": 2,
+            "node": 0,
+            "history": [],
+            "spent_before": 0,
+            "realization_weight": 0.03333333333333333,
+            "kind": "stop",
+            "conditional_policy_probability": 0.03333333333333333,
+            "centre": 0.7
+          },
+          {
+            "variable": 3,
+            "node": 0,
+            "history": [],
+            "spent_before": 0,
+            "realization_weight": 0.03333333333333335,
+            "kind": "stop",
+            "conditional_policy_probability": 0.03333333333333335,
+            "centre": 1.0
+          },
+          {
+            "variable": 4,
+            "node": 0,
+            "history": [],
+            "spent_before": 0,
+            "realization_weight": 0.8666666666666667,
+            "kind": "query",
+            "conditional_policy_probability": 0.8666666666666667,
+            "action": "gold_0"
+          },
+          {
+            "variable": 9,
+            "node": 1,
+            "history": [
+              [
+                "gold_0",
+                0
+              ]
+            ],
+            "spent_before": 10,
+            "realization_weight": 0.8666666666666667,
+            "kind": "query",
+            "conditional_policy_probability": 1.0,
+            "action": "gold_1"
+          },
+          {
+            "variable": 10,
+            "node": 2,
+            "history": [
+              [
+                "gold_0",
+                0
+              ],
+              [
+                "gold_1",
+                0
+              ]
+            ],
+            "spent_before": 20,
+            "realization_weight": 0.8666666666666667,
+            "kind": "stop",
+            "conditional_policy_probability": 1.0,
+            "centre": 0.0
+          },
+          {
+            "variable": 11,
+            "node": 3,
+            "history": [
+              [
+                "gold_0",
+                0
+              ],
+              [
+                "gold_1",
+                1
+              ]
+            ],
+            "spent_before": 20,
+            "realization_weight": 0.8666666666666667,
+            "kind": "stop",
+            "conditional_policy_probability": 1.0,
+            "centre": 0.3
+          },
+          {
+            "variable": 16,
+            "node": 4,
+            "history": [
+              [
+                "gold_0",
+                1
+              ]
+            ],
+            "spent_before": 10,
+            "realization_weight": 0.8666666666666667,
+            "kind": "query",
+            "conditional_policy_probability": 1.0,
+            "action": "gold_1"
+          },
+          {
+            "variable": 17,
+            "node": 5,
+            "history": [
+              [
+                "gold_0",
+                1
+              ],
+              [
+                "gold_1",
+                0
+              ]
+            ],
+            "spent_before": 20,
+            "realization_weight": 0.8666666666666667,
+            "kind": "stop",
+            "conditional_policy_probability": 1.0,
+            "centre": 0.7
+          },
+          {
+            "variable": 18,
+            "node": 6,
+            "history": [
+              [
+                "gold_0",
+                1
+              ],
+              [
+                "gold_1",
+                1
+              ]
+            ],
+            "spent_before": 20,
+            "realization_weight": 0.8666666666666667,
+            "kind": "stop",
+            "conditional_policy_probability": 1.0,
+            "centre": 1.0
+          }
+        ],
+        "optimality_scope": "Numerically solved exact finite-tree LP over all randomized common policies in this finite action model and all real scalar decisions (maximal interval regions)."
+      },
+      "cost_gap": 4.444444444444443,
+      "cost_ratio": 1.2857142857142856
+    },
+    {
+      "name": "two_case_unknown_channel_approximate",
+      "configuration": {
+        "name": "two_case_unknown_channel_approximate",
+        "synthetic_only": true,
+        "n_cases": 2,
+        "target": "scalar fixed weighted label moment",
+        "weights": [
+          0.7,
+          0.3
+        ],
+        "epsilon": 0.2,
+        "delta": 0.1,
+        "worlds": [
+          {
+            "id": "y00_h0",
+            "labels": [
+              0,
+              0
+            ],
+            "channel_flip": 0,
+            "target": 0.0
+          },
+          {
+            "id": "y00_h1",
+            "labels": [
+              0,
+              0
+            ],
+            "channel_flip": 1,
+            "target": 0.0
+          },
+          {
+            "id": "y01_h0",
+            "labels": [
+              0,
+              1
+            ],
+            "channel_flip": 0,
+            "target": 0.3
+          },
+          {
+            "id": "y01_h1",
+            "labels": [
+              0,
+              1
+            ],
+            "channel_flip": 1,
+            "target": 0.3
+          },
+          {
+            "id": "y10_h0",
+            "labels": [
+              1,
+              0
+            ],
+            "channel_flip": 0,
+            "target": 0.7
+          },
+          {
+            "id": "y10_h1",
+            "labels": [
+              1,
+              0
+            ],
+            "channel_flip": 1,
+            "target": 0.7
+          },
+          {
+            "id": "y11_h0",
+            "labels": [
+              1,
+              1
+            ],
+            "channel_flip": 0,
+            "target": 1.0
+          },
+          {
+            "id": "y11_h1",
+            "labels": [
+              1,
+              1
+            ],
+            "channel_flip": 1,
+            "target": 1.0
+          }
+        ],
+        "prior": [
+          0.125,
+          0.125,
+          0.125,
+          0.125,
+          0.125,
+          0.125,
+          0.125,
+          0.125
+        ],
+        "actions": [
+          {
+            "id": "gold_0",
+            "kind": "gold",
+            "case": 0,
+            "cost": 10,
+            "cap": 1,
+            "requires_gold": []
+          },
+          {
+            "id": "gold_1",
+            "kind": "gold",
+            "case": 1,
+            "cost": 10,
+            "cap": 1,
+            "requires_gold": []
+          },
+          {
+            "id": "weak_0",
+            "kind": "weak",
+            "case": 0,
+            "cost": 1,
+            "cap": 1,
+            "requires_gold": [],
+            "error": 0.1,
+            "calibration": false
+          },
+          {
+            "id": "weak_1",
+            "kind": "weak",
+            "case": 1,
+            "cost": 1,
+            "cap": 1,
+            "requires_gold": [],
+            "error": 0.1,
+            "calibration": false
+          }
+        ],
+        "budget": 22,
+        "horizon": 4,
+        "cached_gold": {},
+        "cached_cost_already_paid": 0,
+        "prerequisite_scope": "Only the explicit synthetic audit interface may require a purchased gold reference; ordinary weak queries remain legal before gold.",
+        "initial_state_scope": "Conditional continuation problem from deterministic cached gold facts; no claim that a random confidence event automatically gives conditional validity."
+      },
+      "restricted_certificate_analogue": {
+        "expected_incremental_cost": 20.0,
+        "expected_total_including_fixed_cache": 20.0,
+        "world_costs": [
+          20.0,
+          20.0,
+          20.0,
+          20.0,
+          20.0,
+          20.0,
+          20.0,
+          20.0
+        ],
+        "world_errors": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "terminal_radius": 0.0,
+        "gold_cases": [
+          0,
+          1
+        ],
+        "gold_count_candidates": [
+          {
+            "source": "gold",
+            "n": 1,
+            "variance_bound": 1.16,
+            "radius": 3.40587727318528,
+            "admissible": false
+          },
+          {
+            "source": "gold",
+            "n": 2,
+            "variance_bound": 0.0,
+            "radius": 0.0,
+            "admissible": true
+          }
+        ],
+        "perfect_channel_weak_candidates": [
+          {
+            "n": 1,
+            "variance_bound": 1.3231249999999999,
+            "radius": 3.6374785222733617,
+            "admissible": false
+          },
+          {
+            "n": 2,
+            "variance_bound": 0.0815625,
+            "radius": 0.9031195934094222,
+            "admissible": false
+          }
+        ],
+        "audits": 0,
+        "policy": "Known exact gold contribution plus essential gold census",
+        "reason": "No weak terminal plan meets the requested Markov radius even with the channel supplied; the current-pool perfect-channel audit score cannot improve the admissible census.",
+        "guarantee_class": "The particular zero-defect decoder / SRS / second-moment-Markov admissibility rule; excludes biased interval centers and risk-budgeted randomized census. General worldwise-valid estimators can themselves supply radius epsilon."
+      },
+      "exact_common_policy": {
+        "control": "mixed",
+        "status": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "status_code": 0,
+        "success": true,
+        "nodes": 237,
+        "variables": 513,
+        "branch_budget": 22,
+        "branch_horizon": 4,
+        "decision_centres": [
+          {
+            "id": "decision_0",
+            "centre": 0.2,
+            "correct": [
+              true,
+              true,
+              true,
+              true,
+              false,
+              false,
+              false,
+              false
+            ]
+          },
+          {
+            "id": "decision_1",
+            "centre": 0.5,
+            "correct": [
+              false,
+              false,
+              true,
+              true,
+              true,
+              true,
+              false,
+              false
+            ]
+          },
+          {
+            "id": "decision_2",
+            "centre": 0.8999999999999999,
+            "correct": [
+              false,
+              false,
+              false,
+              false,
+              true,
+              true,
+              true,
+              true
+            ]
+          }
+        ],
+        "elapsed_seconds": 0.0054166650006663986,
+        "expected_incremental_cost": 7.967479674796749,
+        "expected_total_including_fixed_cache": 7.967479674796749,
+        "world_costs": [
+          10.13550135501355,
+          10.13550135501355,
+          5.799457994579947,
+          5.799457994579947,
+          5.799457994579947,
+          5.799457994579947,
+          10.13550135501355,
+          10.13550135501355
+        ],
+        "world_errors": [
+          0.1,
+          0.1,
+          0.10000000000000002,
+          0.1,
+          0.09999999999999999,
+          0.10000000000000007,
+          0.1,
+          0.1
+        ],
+        "world_terminal_probabilities": [
+          1.0000000000000002,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0000000000000002
+        ],
+        "world_expected_action_counts": [
+          [
+            0.8780487804878049,
+            0.0,
+            0.6775067750677507,
+            0.6775067750677506
+          ],
+          [
+            0.8780487804878049,
+            0.0,
+            0.6775067750677507,
+            0.6775067750677506
+          ],
+          [
+            0.44444444444444453,
+            0.0,
+            0.6775067750677507,
+            0.6775067750677506
+          ],
+          [
+            0.44444444444444453,
+            0.0,
+            0.6775067750677507,
+            0.6775067750677506
+          ],
+          [
+            0.44444444444444453,
+            0.0,
+            0.6775067750677507,
+            0.6775067750677506
+          ],
+          [
+            0.44444444444444453,
+            0.0,
+            0.6775067750677507,
+            0.6775067750677506
+          ],
+          [
+            0.8780487804878049,
+            0.0,
+            0.6775067750677507,
+            0.6775067750677506
+          ],
+          [
+            0.8780487804878049,
+            0.0,
+            0.6775067750677507,
+            0.6775067750677506
+          ]
+        ],
+        "common_flow_max_residual": 5.551115123125783e-17,
+        "dual_expected_cost": 7.967479674796747,
+        "dual_reduced_cost_min": 0.0,
+        "dual_risk_multipliers": [
+          -5.099085365853661,
+          -3.442581300813009,
+          -0.8917682926829262,
+          -0.8917682926829261,
+          -0.9375000000000036,
+          -0.9374999999999999,
+          -3.4375,
+          -4.6874999999999964
+        ],
+        "active_policy": [
+          {
+            "variable": 3,
+            "node": 0,
+            "history": [],
+            "spent_before": 0,
+            "realization_weight": 0.3224932249322494,
+            "kind": "query",
+            "conditional_policy_probability": 0.3224932249322494,
+            "action": "gold_0"
+          },
+          {
+            "variable": 4,
+            "node": 1,
+            "history": [
+              [
+                "gold_0",
+                0
+              ]
+            ],
+            "spent_before": 10,
+            "realization_weight": 0.3224932249322494,
+            "kind": "stop",
+            "conditional_policy_probability": 1.0,
+            "centre": 0.2
+          },
+          {
+            "variable": 5,
+            "node": 2,
+            "history": [
+              [
+                "gold_0",
+                1
+              ]
+            ],
+            "spent_before": 10,
+            "realization_weight": 0.3224932249322494,
+            "kind": "stop",
+            "conditional_policy_probability": 1.0,
+            "centre": 0.8999999999999999
+          },
+          {
+            "variable": 344,
+            "node": 0,
+            "history": [],
+            "spent_before": 0,
+            "realization_weight": 0.6775067750677506,
+            "kind": "query",
+            "conditional_policy_probability": 0.6775067750677506,
+            "action": "weak_1"
+          },
+          {
+            "variable": 390,
+            "node": 159,
+            "history": [
+              [
+                "weak_1",
+                0
+              ]
+            ],
+            "spent_before": 1,
+            "realization_weight": 0.6775067750677506,
+            "kind": "query",
+            "conditional_policy_probability": 1.0,
+            "action": "weak_0"
+          },
+          {
+            "variable": 394,
+            "node": 180,
+            "history": [
+              [
+                "weak_1",
+                0
+              ],
+              [
+                "weak_0",
+                0
+              ]
+            ],
+            "spent_before": 2,
+            "realization_weight": 0.6775067750677506,
+            "kind": "query",
+            "conditional_policy_probability": 1.0,
+            "action": "gold_0"
+          },
+          {
+            "variable": 395,
+            "node": 181,
+            "history": [
+              [
+                "weak_1",
+                0
+              ],
+              [
+                "weak_0",
+                0
+              ],
+              [
+                "gold_0",
+                0
+              ]
+            ],
+            "spent_before": 12,
+            "realization_weight": 0.6775067750677506,
+            "kind": "stop",
+            "conditional_policy_probability": 1.0,
+            "centre": 0.2
+          },
+          {
+            "variable": 396,
+            "node": 182,
+            "history": [
+              [
+                "weak_1",
+                0
+              ],
+              [
+                "weak_0",
+                0
+              ],
+              [
+                "gold_0",
+                1
+              ]
+            ],
+            "spent_before": 12,
+            "realization_weight": 0.6775067750677506,
+            "kind": "stop",
+            "conditional_policy_probability": 1.0,
+            "centre": 0.8999999999999999
+          },
+          {
+            "variable": 410,
+            "node": 189,
+            "history": [
+              [
+                "weak_1",
+                0
+              ],
+              [
+                "weak_0",
+                1
+              ]
+            ],
+            "spent_before": 2,
+            "realization_weight": 0.1219512195121951,
+            "kind": "stop",
+            "conditional_policy_probability": 0.18,
+            "centre": 0.2
+          },
+          {
+            "variable": 411,
+            "node": 189,
+            "history": [
+              [
+                "weak_1",
+                0
+              ],
+              [
+                "weak_0",
+                1
+              ]
+            ],
+            "spent_before": 2,
+            "realization_weight": 0.4336043360433604,
+            "kind": "stop",
+            "conditional_policy_probability": 0.64,
+            "centre": 0.5
+          },
+          {
+            "variable": 412,
+            "node": 189,
+            "history": [
+              [
+                "weak_1",
+                0
+              ],
+              [
+                "weak_0",
+                1
+              ]
+            ],
+            "spent_before": 2,
+            "realization_weight": 0.12195121951219512,
+            "kind": "stop",
+            "conditional_policy_probability": 0.18000000000000002,
+            "centre": 0.8999999999999999
+          },
+          {
+            "variable": 474,
+            "node": 198,
+            "history": [
+              [
+                "weak_1",
+                1
+              ]
+            ],
+            "spent_before": 1,
+            "realization_weight": 0.6775067750677506,
+            "kind": "query",
+            "conditional_policy_probability": 1.0,
+            "action": "weak_0"
+          },
+          {
+            "variable": 475,
+            "node": 219,
+            "history": [
+              [
+                "weak_1",
+                1
+              ],
+              [
+                "weak_0",
+                0
+              ]
+            ],
+            "spent_before": 2,
+            "realization_weight": 0.1219512195121952,
+            "kind": "stop",
+            "conditional_policy_probability": 0.18000000000000013,
+            "centre": 0.2
+          },
+          {
+            "variable": 476,
+            "node": 219,
+            "history": [
+              [
+                "weak_1",
+                1
+              ],
+              [
+                "weak_0",
+                0
+              ]
+            ],
+            "spent_before": 2,
+            "realization_weight": 0.43360433604336024,
+            "kind": "stop",
+            "conditional_policy_probability": 0.6399999999999998,
+            "centre": 0.5
+          },
+          {
+            "variable": 477,
+            "node": 219,
+            "history": [
+              [
+                "weak_1",
+                1
+              ],
+              [
+                "weak_0",
+                0
+              ]
+            ],
+            "spent_before": 2,
+            "realization_weight": 0.12195121951219513,
+            "kind": "stop",
+            "conditional_policy_probability": 0.18000000000000005,
+            "centre": 0.8999999999999999
+          },
+          {
+            "variable": 497,
+            "node": 228,
+            "history": [
+              [
+                "weak_1",
+                1
+              ],
+              [
+                "weak_0",
+                1
+              ]
+            ],
+            "spent_before": 2,
+            "realization_weight": 0.6775067750677506,
+            "kind": "query",
+            "conditional_policy_probability": 1.0,
+            "action": "gold_0"
+          },
+          {
+            "variable": 498,
+            "node": 229,
+            "history": [
+              [
+                "weak_1",
+                1
+              ],
+              [
+                "weak_0",
+                1
+              ],
+              [
+                "gold_0",
+                0
+              ]
+            ],
+            "spent_before": 12,
+            "realization_weight": 0.6775067750677506,
+            "kind": "stop",
+            "conditional_policy_probability": 1.0,
+            "centre": 0.2
+          },
+          {
+            "variable": 499,
+            "node": 230,
+            "history": [
+              [
+                "weak_1",
+                1
+              ],
+              [
+                "weak_0",
+                1
+              ],
+              [
+                "gold_0",
+                1
+              ]
+            ],
+            "spent_before": 12,
+            "realization_weight": 0.6775067750677506,
+            "kind": "stop",
+            "conditional_policy_probability": 1.0,
+            "centre": 0.8999999999999999
+          }
+        ],
+        "optimality_scope": "Numerically solved exact finite-tree LP over all randomized common policies in this finite action model and all real scalar decisions (maximal interval regions)."
+      },
+      "exact_gold_only_policy": {
+        "control": "gold_only",
+        "status": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "status_code": 0,
+        "success": true,
+        "nodes": 9,
+        "variables": 19,
+        "branch_budget": 22,
+        "branch_horizon": 4,
+        "decision_centres": [
+          {
+            "id": "decision_0",
+            "centre": 0.2,
+            "correct": [
+              true,
+              true,
+              true,
+              true,
+              false,
+              false,
+              false,
+              false
+            ]
+          },
+          {
+            "id": "decision_1",
+            "centre": 0.5,
+            "correct": [
+              false,
+              false,
+              true,
+              true,
+              true,
+              true,
+              false,
+              false
+            ]
+          },
+          {
+            "id": "decision_2",
+            "centre": 0.8999999999999999,
+            "correct": [
+              false,
+              false,
+              false,
+              false,
+              true,
+              true,
+              true,
+              true
+            ]
+          }
+        ],
+        "elapsed_seconds": 0.0012039759967592545,
+        "expected_incremental_cost": 8.0,
+        "expected_total_including_fixed_cache": 8.0,
+        "world_costs": [
+          8.0,
+          8.0,
+          8.0,
+          8.0,
+          8.0,
+          8.0,
+          8.0,
+          8.0
+        ],
+        "world_errors": [
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1
+        ],
+        "world_terminal_probabilities": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "world_expected_action_counts": [
+          [
+            0.8,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.8,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.8,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.8,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.8,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.8,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.8,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.8,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "common_flow_max_residual": 0.0,
+        "dual_expected_cost": 8.0,
+        "dual_reduced_cost_min": 0.0,
+        "dual_risk_multipliers": [
+          -10.0,
+          -0.0,
+          -0.0,
+          -0.0,
+          -10.0,
+          -0.0,
+          -0.0,
+          -0.0
+        ],
+        "active_policy": [
+          {
+            "variable": 0,
+            "node": 0,
+            "history": [],
+            "spent_before": 0,
+            "realization_weight": 0.1,
+            "kind": "stop",
+            "conditional_policy_probability": 0.1,
+            "centre": 0.2
+          },
+          {
+            "variable": 2,
+            "node": 0,
+            "history": [],
+            "spent_before": 0,
+            "realization_weight": 0.1,
+            "kind": "stop",
+            "conditional_policy_probability": 0.1,
+            "centre": 0.8999999999999999
+          },
+          {
+            "variable": 3,
+            "node": 0,
+            "history": [],
+            "spent_before": 0,
+            "realization_weight": 0.8,
+            "kind": "query",
+            "conditional_policy_probability": 0.8,
+            "action": "gold_0"
+          },
+          {
+            "variable": 4,
+            "node": 1,
+            "history": [
+              [
+                "gold_0",
+                0
+              ]
+            ],
+            "spent_before": 10,
+            "realization_weight": 0.8,
+            "kind": "stop",
+            "conditional_policy_probability": 1.0,
+            "centre": 0.2
+          },
+          {
+            "variable": 5,
+            "node": 2,
+            "history": [
+              [
+                "gold_0",
+                1
+              ]
+            ],
+            "spent_before": 10,
+            "realization_weight": 0.8,
+            "kind": "stop",
+            "conditional_policy_probability": 1.0,
+            "centre": 0.8999999999999999
+          }
+        ],
+        "optimality_scope": "Numerically solved exact finite-tree LP over all randomized common policies in this finite action model and all real scalar decisions (maximal interval regions)."
+      },
+      "cost_gap": 12.03252032520325,
+      "cost_ratio": 2.5102040816326525
+    },
+    {
+      "name": "two_case_cached_gold_continuation",
+      "configuration": {
+        "name": "two_case_cached_gold_continuation",
+        "synthetic_only": true,
+        "n_cases": 2,
+        "target": "scalar fixed weighted label moment",
+        "weights": [
+          0.7,
+          0.3
+        ],
+        "epsilon": 0.0,
+        "delta": 0.1,
+        "worlds": [
+          {
+            "id": "y00_h0",
+            "labels": [
+              0,
+              0
+            ],
+            "channel_flip": 0,
+            "target": 0.0
+          },
+          {
+            "id": "y00_h1",
+            "labels": [
+              0,
+              0
+            ],
+            "channel_flip": 1,
+            "target": 0.0
+          },
+          {
+            "id": "y01_h0",
+            "labels": [
+              0,
+              1
+            ],
+            "channel_flip": 0,
+            "target": 0.3
+          },
+          {
+            "id": "y01_h1",
+            "labels": [
+              0,
+              1
+            ],
+            "channel_flip": 1,
+            "target": 0.3
+          }
+        ],
+        "prior": [
+          0.25,
+          0.25,
+          0.25,
+          0.25
+        ],
+        "actions": [
+          {
+            "id": "gold_0",
+            "kind": "gold",
+            "case": 0,
+            "cost": 10,
+            "cap": 1,
+            "requires_gold": []
+          },
+          {
+            "id": "gold_1",
+            "kind": "gold",
+            "case": 1,
+            "cost": 10,
+            "cap": 1,
+            "requires_gold": []
+          },
+          {
+            "id": "weak_0",
+            "kind": "weak",
+            "case": 0,
+            "cost": 1,
+            "cap": 1,
+            "requires_gold": [],
+            "error": 0.1,
+            "calibration": false
+          },
+          {
+            "id": "weak_1",
+            "kind": "weak",
+            "case": 1,
+            "cost": 1,
+            "cap": 1,
+            "requires_gold": [],
+            "error": 0.1,
+            "calibration": false
+          }
+        ],
+        "budget": 22,
+        "horizon": 4,
+        "cached_gold": {
+          "0": 0
+        },
+        "cached_cost_already_paid": 10,
+        "prerequisite_scope": "Only the explicit synthetic audit interface may require a purchased gold reference; ordinary weak queries remain legal before gold.",
+        "initial_state_scope": "Conditional continuation problem from deterministic cached gold facts; no claim that a random confidence event automatically gives conditional validity."
+      },
+      "restricted_certificate_analogue": {
+        "expected_incremental_cost": 10.0,
+        "expected_total_including_fixed_cache": 20.0,
+        "world_costs": [
+          10.0,
+          10.0,
+          10.0,
+          10.0
+        ],
+        "world_errors": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "terminal_radius": 0.0,
+        "gold_cases": [
+          1
+        ],
+        "gold_count_candidates": [
+          {
+            "source": "gold",
+            "n": 1,
+            "variance_bound": 0.0,
+            "radius": 0.0,
+            "admissible": true
+          }
+        ],
+        "perfect_channel_weak_candidates": [
+          {
+            "n": 1,
+            "variance_bound": 0.012656249999999999,
+            "radius": 0.3557562367689427,
+            "admissible": false
+          }
+        ],
+        "audits": 0,
+        "policy": "Known exact gold contribution plus essential gold census",
+        "reason": "No weak terminal plan meets the requested Markov radius even with the channel supplied; the current-pool perfect-channel audit score cannot improve the admissible census.",
+        "guarantee_class": "The particular zero-defect decoder / SRS / second-moment-Markov admissibility rule; excludes biased interval centers and risk-budgeted randomized census. General worldwise-valid estimators can themselves supply radius epsilon."
+      },
+      "exact_common_policy": {
+        "control": "mixed",
+        "status": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "status_code": 0,
+        "success": true,
+        "nodes": 39,
+        "variables": 71,
+        "branch_budget": 22,
+        "branch_horizon": 4,
+        "decision_centres": [
+          {
+            "id": "decision_0",
+            "centre": 0.0,
+            "correct": [
+              true,
+              true,
+              false,
+              false
+            ]
+          },
+          {
+            "id": "decision_1",
+            "centre": 0.3,
+            "correct": [
+              false,
+              false,
+              true,
+              true
+            ]
+          }
+        ],
+        "elapsed_seconds": 0.0016680920016369782,
+        "expected_incremental_cost": 5.555555555555556,
+        "expected_total_including_fixed_cache": 15.555555555555557,
+        "world_costs": [
+          5.555555555555556,
+          5.555555555555556,
+          5.555555555555556,
+          5.555555555555556
+        ],
+        "world_errors": [
+          0.1,
+          0.1,
+          0.1,
+          0.1
+        ],
+        "world_terminal_probabilities": [
+          1.0000000000000002,
+          1.0,
+          1.0,
+          1.0000000000000002
+        ],
+        "world_expected_action_counts": [
+          [
+            0.0,
+            0.44444444444444453,
+            0.5555555555555556,
+            0.5555555555555555
+          ],
+          [
+            0.0,
+            0.44444444444444453,
+            0.5555555555555555,
+            0.5555555555555555
+          ],
+          [
+            0.0,
+            0.44444444444444453,
+            0.5555555555555555,
+            0.5555555555555555
+          ],
+          [
+            0.0,
+            0.44444444444444453,
+            0.5555555555555556,
+            0.5555555555555555
+          ]
+        ],
+        "common_flow_max_residual": 1.1102230246251565e-16,
+        "dual_expected_cost": 5.555555555555557,
+        "dual_reduced_cost_min": -1.1102230246251565e-15,
+        "dual_risk_multipliers": [
+          -25.625,
+          -2.152777777777777,
+          -13.124999999999986,
+          -3.5416666666666714
+        ],
+        "active_policy": [
+          {
+            "variable": 2,
+            "node": 0,
+            "history": [],
+            "spent_before": 0,
+            "realization_weight": 0.44444444444444453,
+            "kind": "query",
+            "conditional_policy_probability": 0.44444444444444453,
+            "action": "gold_1"
+          },
+          {
+            "variable": 3,
+            "node": 1,
+            "history": [
+              [
+                "gold_1",
+                0
+              ]
+            ],
+            "spent_before": 10,
+            "realization_weight": 0.44444444444444453,
+            "kind": "stop",
+            "conditional_policy_probability": 1.0,
+            "centre": 0.0
+          },
+          {
+            "variable": 4,
+            "node": 2,
+            "history": [
+              [
+                "gold_1",
+                1
+              ]
+            ],
+            "spent_before": 10,
+            "realization_weight": 0.44444444444444453,
+            "kind": "stop",
+            "conditional_policy_probability": 1.0,
+            "centre": 0.3
+          },
+          {
+            "variable": 38,
+            "node": 0,
+            "history": [],
+            "spent_before": 0,
+            "realization_weight": 0.5555555555555555,
+            "kind": "query",
+            "conditional_policy_probability": 0.5555555555555555,
+            "action": "weak_1"
+          },
+          {
+            "variable": 44,
+            "node": 21,
+            "history": [
+              [
+                "weak_1",
+                0
+              ]
+            ],
+            "spent_before": 1,
+            "realization_weight": 0.5555555555555556,
+            "kind": "query",
+            "conditional_policy_probability": 1.0,
+            "action": "weak_0"
+          },
+          {
+            "variable": 45,
+            "node": 24,
+            "history": [
+              [
+                "weak_1",
+                0
+              ],
+              [
+                "weak_0",
+                0
+              ]
+            ],
+            "spent_before": 2,
+            "realization_weight": 0.5555555555555556,
+            "kind": "stop",
+            "conditional_policy_probability": 1.0,
+            "centre": 0.0
+          },
+          {
+            "variable": 51,
+            "node": 27,
+            "history": [
+              [
+                "weak_1",
+                0
+              ],
+              [
+                "weak_0",
+                1
+              ]
+            ],
+            "spent_before": 2,
+            "realization_weight": 0.5555555555555556,
+            "kind": "stop",
+            "conditional_policy_probability": 1.0,
+            "centre": 0.3
+          },
+          {
+            "variable": 60,
+            "node": 30,
+            "history": [
+              [
+                "weak_1",
+                1
+              ]
+            ],
+            "spent_before": 1,
+            "realization_weight": 0.5555555555555555,
+            "kind": "query",
+            "conditional_policy_probability": 1.0,
+            "action": "weak_0"
+          },
+          {
+            "variable": 62,
+            "node": 33,
+            "history": [
+              [
+                "weak_1",
+                1
+              ],
+              [
+                "weak_0",
+                0
+              ]
+            ],
+            "spent_before": 2,
+            "realization_weight": 0.5555555555555555,
+            "kind": "stop",
+            "conditional_policy_probability": 1.0,
+            "centre": 0.3
+          },
+          {
+            "variable": 66,
+            "node": 36,
+            "history": [
+              [
+                "weak_1",
+                1
+              ],
+              [
+                "weak_0",
+                1
+              ]
+            ],
+            "spent_before": 2,
+            "realization_weight": 0.5555555555555555,
+            "kind": "stop",
+            "conditional_policy_probability": 1.0,
+            "centre": 0.0
+          }
+        ],
+        "optimality_scope": "Numerically solved exact finite-tree LP over all randomized common policies in this finite action model and all real scalar decisions (maximal interval regions)."
+      },
+      "exact_gold_only_policy": {
+        "control": "gold_only",
+        "status": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "status_code": 0,
+        "success": true,
+        "nodes": 3,
+        "variables": 5,
+        "branch_budget": 22,
+        "branch_horizon": 4,
+        "decision_centres": [
+          {
+            "id": "decision_0",
+            "centre": 0.0,
+            "correct": [
+              true,
+              true,
+              false,
+              false
+            ]
+          },
+          {
+            "id": "decision_1",
+            "centre": 0.3,
+            "correct": [
+              false,
+              false,
+              true,
+              true
+            ]
+          }
+        ],
+        "elapsed_seconds": 0.0009972059997380711,
+        "expected_incremental_cost": 8.0,
+        "expected_total_including_fixed_cache": 18.0,
+        "world_costs": [
+          8.0,
+          8.0,
+          8.0,
+          8.0
+        ],
+        "world_errors": [
+          0.1,
+          0.1,
+          0.1,
+          0.1
+        ],
+        "world_terminal_probabilities": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "world_expected_action_counts": [
+          [
+            0.0,
+            0.8,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.8,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.8,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.8,
+            0.0,
+            0.0
+          ]
+        ],
+        "common_flow_max_residual": 0.0,
+        "dual_expected_cost": 8.0,
+        "dual_reduced_cost_min": 0.0,
+        "dual_risk_multipliers": [
+          -10.0,
+          -0.0,
+          -10.0,
+          -0.0
+        ],
+        "active_policy": [
+          {
+            "variable": 0,
+            "node": 0,
+            "history": [],
+            "spent_before": 0,
+            "realization_weight": 0.1,
+            "kind": "stop",
+            "conditional_policy_probability": 0.1,
+            "centre": 0.0
+          },
+          {
+            "variable": 1,
+            "node": 0,
+            "history": [],
+            "spent_before": 0,
+            "realization_weight": 0.1,
+            "kind": "stop",
+            "conditional_policy_probability": 0.1,
+            "centre": 0.3
+          },
+          {
+            "variable": 2,
+            "node": 0,
+            "history": [],
+            "spent_before": 0,
+            "realization_weight": 0.8,
+            "kind": "query",
+            "conditional_policy_probability": 0.8,
+            "action": "gold_1"
+          },
+          {
+            "variable": 3,
+            "node": 1,
+            "history": [
+              [
+                "gold_1",
+                0
+              ]
+            ],
+            "spent_before": 10,
+            "realization_weight": 0.8,
+            "kind": "stop",
+            "conditional_policy_probability": 1.0,
+            "centre": 0.0
+          },
+          {
+            "variable": 4,
+            "node": 2,
+            "history": [
+              [
+                "gold_1",
+                1
+              ]
+            ],
+            "spent_before": 10,
+            "realization_weight": 0.8,
+            "kind": "stop",
+            "conditional_policy_probability": 1.0,
+            "centre": 0.3
+          }
+        ],
+        "optimality_scope": "Numerically solved exact finite-tree LP over all randomized common policies in this finite action model and all real scalar decisions (maximal interval regions)."
+      },
+      "cost_gap": 4.444444444444444,
+      "cost_ratio": 1.7999999999999998
+    },
+    {
+      "name": "paid_reference_audit_interface",
+      "configuration": {
+        "name": "paid_reference_audit_interface",
+        "synthetic_only": true,
+        "n_cases": 2,
+        "target": "scalar fixed weighted label moment",
+        "weights": [
+          0.0,
+          1.0
+        ],
+        "epsilon": 0.0,
+        "delta": 0.1,
+        "worlds": [
+          {
+            "id": "y00_h0",
+            "labels": [
+              0,
+              0
+            ],
+            "channel_flip": 0,
+            "target": 0.0
+          },
+          {
+            "id": "y00_h1",
+            "labels": [
+              0,
+              0
+            ],
+            "channel_flip": 1,
+            "target": 0.0
+          },
+          {
+            "id": "y01_h0",
+            "labels": [
+              0,
+              1
+            ],
+            "channel_flip": 0,
+            "target": 1.0
+          },
+          {
+            "id": "y01_h1",
+            "labels": [
+              0,
+              1
+            ],
+            "channel_flip": 1,
+            "target": 1.0
+          },
+          {
+            "id": "y10_h0",
+            "labels": [
+              1,
+              0
+            ],
+            "channel_flip": 0,
+            "target": 0.0
+          },
+          {
+            "id": "y10_h1",
+            "labels": [
+              1,
+              0
+            ],
+            "channel_flip": 1,
+            "target": 0.0
+          },
+          {
+            "id": "y11_h0",
+            "labels": [
+              1,
+              1
+            ],
+            "channel_flip": 0,
+            "target": 1.0
+          },
+          {
+            "id": "y11_h1",
+            "labels": [
+              1,
+              1
+            ],
+            "channel_flip": 1,
+            "target": 1.0
+          }
+        ],
+        "prior": [
+          0.125,
+          0.125,
+          0.125,
+          0.125,
+          0.125,
+          0.125,
+          0.125,
+          0.125
+        ],
+        "actions": [
+          {
+            "id": "gold_0",
+            "kind": "gold",
+            "case": 0,
+            "cost": 2,
+            "cap": 1,
+            "requires_gold": []
+          },
+          {
+            "id": "gold_1",
+            "kind": "gold",
+            "case": 1,
+            "cost": 10,
+            "cap": 1,
+            "requires_gold": []
+          },
+          {
+            "id": "audit_0",
+            "kind": "weak",
+            "case": 0,
+            "cost": 1,
+            "cap": 1,
+            "requires_gold": [
+              0
+            ],
+            "error": 0.1,
+            "calibration": true
+          },
+          {
+            "id": "weak_1",
+            "kind": "weak",
+            "case": 1,
+            "cost": 1,
+            "cap": 1,
+            "requires_gold": [],
+            "error": 0.1,
+            "calibration": false
+          }
+        ],
+        "budget": 14,
+        "horizon": 4,
+        "cached_gold": {},
+        "cached_cost_already_paid": 0,
+        "prerequisite_scope": "Only the explicit synthetic audit interface may require a purchased gold reference; ordinary weak queries remain legal before gold.",
+        "initial_state_scope": "Conditional continuation problem from deterministic cached gold facts; no claim that a random confidence event automatically gives conditional validity."
+      },
+      "restricted_certificate_analogue": {
+        "expected_incremental_cost": 10.0,
+        "expected_total_including_fixed_cache": 10.0,
+        "world_costs": [
+          10.0,
+          10.0,
+          10.0,
+          10.0,
+          10.0,
+          10.0,
+          10.0,
+          10.0
+        ],
+        "world_errors": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "terminal_radius": 0.0,
+        "gold_cases": [
+          1
+        ],
+        "gold_count_candidates": [
+          {
+            "source": "gold",
+            "n": 1,
+            "variance_bound": 0.0,
+            "radius": 0.0,
+            "admissible": true
+          }
+        ],
+        "perfect_channel_weak_candidates": [
+          {
+            "n": 1,
+            "variance_bound": 0.140625,
+            "radius": 1.1858541225631423,
+            "admissible": false
+          }
+        ],
+        "audits": 0,
+        "policy": "Known exact gold contribution plus essential gold census",
+        "reason": "No weak terminal plan meets the requested Markov radius even with the channel supplied; the current-pool perfect-channel audit score cannot improve the admissible census.",
+        "guarantee_class": "The particular zero-defect decoder / SRS / second-moment-Markov admissibility rule; excludes biased interval centers and risk-budgeted randomized census. General worldwise-valid estimators can themselves supply radius epsilon."
+      },
+      "exact_common_policy": {
+        "control": "mixed",
+        "status": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "status_code": 0,
+        "success": true,
+        "nodes": 123,
+        "variables": 225,
+        "branch_budget": 14,
+        "branch_horizon": 4,
+        "decision_centres": [
+          {
+            "id": "decision_0",
+            "centre": 0.0,
+            "correct": [
+              true,
+              true,
+              false,
+              false,
+              true,
+              true,
+              false,
+              false
+            ]
+          },
+          {
+            "id": "decision_1",
+            "centre": 1.0,
+            "correct": [
+              false,
+              false,
+              true,
+              true,
+              false,
+              false,
+              true,
+              true
+            ]
+          }
+        ],
+        "elapsed_seconds": 0.0031140099963522516,
+        "expected_incremental_cost": 6.666666666666669,
+        "expected_total_including_fixed_cache": 6.666666666666669,
+        "world_costs": [
+          6.666666666666668,
+          6.666666666666668,
+          6.666666666666668,
+          6.666666666666668,
+          6.666666666666668,
+          6.666666666666668,
+          6.666666666666668,
+          6.666666666666668
+        ],
+        "world_errors": [
+          0.09999999999999999,
+          0.09999999999999999,
+          0.09999999999999999,
+          0.09999999999999999,
+          0.09999999999999999,
+          0.09999999999999999,
+          0.09999999999999999,
+          0.09999999999999999
+        ],
+        "world_terminal_probabilities": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "world_expected_action_counts": [
+          [
+            0.5555555555555555,
+            0.44444444444444453,
+            0.5555555555555555,
+            0.5555555555555555
+          ],
+          [
+            0.5555555555555555,
+            0.44444444444444453,
+            0.5555555555555555,
+            0.5555555555555555
+          ],
+          [
+            0.5555555555555555,
+            0.44444444444444453,
+            0.5555555555555555,
+            0.5555555555555555
+          ],
+          [
+            0.5555555555555555,
+            0.44444444444444453,
+            0.5555555555555555,
+            0.5555555555555555
+          ],
+          [
+            0.5555555555555555,
+            0.44444444444444453,
+            0.5555555555555555,
+            0.5555555555555555
+          ],
+          [
+            0.5555555555555555,
+            0.44444444444444453,
+            0.5555555555555555,
+            0.5555555555555555
+          ],
+          [
+            0.5555555555555555,
+            0.44444444444444453,
+            0.5555555555555555,
+            0.5555555555555555
+          ],
+          [
+            0.5555555555555555,
+            0.44444444444444453,
+            0.5555555555555555,
+            0.5555555555555555
+          ]
+        ],
+        "common_flow_max_residual": 0.0,
+        "dual_expected_cost": 6.666666666666667,
+        "dual_reduced_cost_min": -1.1102230246251565e-15,
+        "dual_risk_multipliers": [
+          -4.298780487804883,
+          -1.7987804878048783,
+          -13.064024390243901,
+          -0.8248644986449882,
+          -1.3262195121951206,
+          -2.5762195121951197,
+          -7.560975609756092,
+          -1.8834688346883461
+        ],
+        "active_policy": [
+          {
+            "variable": 2,
+            "node": 0,
+            "history": [],
+            "spent_before": 0,
+            "realization_weight": 0.5555555555555555,
+            "kind": "query",
+            "conditional_policy_probability": 0.5555555555555555,
+            "action": "gold_0"
+          },
+          {
+            "variable": 8,
+            "node": 1,
+            "history": [
+              [
+                "gold_0",
+                0
+              ]
+            ],
+            "spent_before": 2,
+            "realization_weight": 0.5555555555555555,
+            "kind": "query",
+            "conditional_policy_probability": 1.0,
+            "action": "audit_0"
+          },
+          {
+            "variable": 14,
+            "node": 4,
+            "history": [
+              [
+                "gold_0",
+                0
+              ],
+              [
+                "audit_0",
+                0
+              ]
+            ],
+            "spent_before": 3,
+            "realization_weight": 0.5555555555555555,
+            "kind": "query",
+            "conditional_policy_probability": 1.0,
+            "action": "weak_1"
+          },
+          {
+            "variable": 15,
+            "node": 7,
+            "history": [
+              [
+                "gold_0",
+                0
+              ],
+              [
+                "audit_0",
+                0
+              ],
+              [
+                "weak_1",
+                0
+              ]
+            ],
+            "spent_before": 4,
+            "realization_weight": 0.5555555555555555,
+            "kind": "stop",
+            "conditional_policy_probability": 1.0,
+            "centre": 0.0
+          },
+          {
+            "variable": 21,
+            "node": 10,
+            "history": [
+              [
+                "gold_0",
+                0
+              ],
+              [
+                "audit_0",
+                0
+              ],
+              [
+                "weak_1",
+                1
+              ]
+            ],
+            "spent_before": 4,
+            "realization_weight": 0.5555555555555555,
+            "kind": "stop",
+            "conditional_policy_probability": 1.0,
+            "centre": 1.0
+          },
+          {
+            "variable": 30,
+            "node": 13,
+            "history": [
+              [
+                "gold_0",
+                0
+              ],
+              [
+                "audit_0",
+                1
+              ]
+            ],
+            "spent_before": 3,
+            "realization_weight": 0.5555555555555555,
+            "kind": "query",
+            "conditional_policy_probability": 1.0,
+            "action": "weak_1"
+          },
+          {
+            "variable": 32,
+            "node": 16,
+            "history": [
+              [
+                "gold_0",
+                0
+              ],
+              [
+                "audit_0",
+                1
+              ],
+              [
+                "weak_1",
+                0
+              ]
+            ],
+            "spent_before": 4,
+            "realization_weight": 0.5555555555555555,
+            "kind": "stop",
+            "conditional_policy_probability": 1.0,
+            "centre": 1.0
+          },
+          {
+            "variable": 36,
+            "node": 19,
+            "history": [
+              [
+                "gold_0",
+                0
+              ],
+              [
+                "audit_0",
+                1
+              ],
+              [
+                "weak_1",
+                1
+              ]
+            ],
+            "spent_before": 4,
+            "realization_weight": 0.5555555555555555,
+            "kind": "stop",
+            "conditional_policy_probability": 1.0,
+            "centre": 0.0
+          },
+          {
+            "variable": 112,
+            "node": 40,
+            "history": [
+              [
+                "gold_0",
+                1
+              ]
+            ],
+            "spent_before": 2,
+            "realization_weight": 0.5555555555555555,
+            "kind": "query",
+            "conditional_policy_probability": 1.0,
+            "action": "weak_1"
+          },
+          {
+            "variable": 118,
+            "node": 61,
+            "history": [
+              [
+                "gold_0",
+                1
+              ],
+              [
+                "weak_1",
+                0
+              ]
+            ],
+            "spent_before": 3,
+            "realization_weight": 0.5555555555555555,
+            "kind": "query",
+            "conditional_policy_probability": 1.0,
+            "action": "audit_0"
+          },
+          {
+            "variable": 119,
+            "node": 64,
+            "history": [
+              [
+                "gold_0",
+                1
+              ],
+              [
+                "weak_1",
+                0
+              ],
+              [
+                "audit_0",
+                0
+              ]
+            ],
+            "spent_before": 4,
+            "realization_weight": 0.5555555555555555,
+            "kind": "stop",
+            "conditional_policy_probability": 1.0,
+            "centre": 0.0
+          },
+          {
+            "variable": 125,
+            "node": 67,
+            "history": [
+              [
+                "gold_0",
+                1
+              ],
+              [
+                "weak_1",
+                0
+              ],
+              [
+                "audit_0",
+                1
+              ]
+            ],
+            "spent_before": 4,
+            "realization_weight": 0.5555555555555555,
+            "kind": "stop",
+            "conditional_policy_probability": 1.0,
+            "centre": 1.0
+          },
+          {
+            "variable": 134,
+            "node": 70,
+            "history": [
+              [
+                "gold_0",
+                1
+              ],
+              [
+                "weak_1",
+                1
+              ]
+            ],
+            "spent_before": 3,
+            "realization_weight": 0.5555555555555555,
+            "kind": "query",
+            "conditional_policy_probability": 1.0,
+            "action": "audit_0"
+          },
+          {
+            "variable": 136,
+            "node": 73,
+            "history": [
+              [
+                "gold_0",
+                1
+              ],
+              [
+                "weak_1",
+                1
+              ],
+              [
+                "audit_0",
+                0
+              ]
+            ],
+            "spent_before": 4,
+            "realization_weight": 0.5555555555555555,
+            "kind": "stop",
+            "conditional_policy_probability": 1.0,
+            "centre": 1.0
+          },
+          {
+            "variable": 140,
+            "node": 76,
+            "history": [
+              [
+                "gold_0",
+                1
+              ],
+              [
+                "weak_1",
+                1
+              ],
+              [
+                "audit_0",
+                1
+              ]
+            ],
+            "spent_before": 4,
+            "realization_weight": 0.5555555555555555,
+            "kind": "stop",
+            "conditional_policy_probability": 1.0,
+            "centre": 0.0
+          },
+          {
+            "variable": 145,
+            "node": 0,
+            "history": [],
+            "spent_before": 0,
+            "realization_weight": 0.44444444444444453,
+            "kind": "query",
+            "conditional_policy_probability": 0.44444444444444453,
+            "action": "gold_1"
+          },
+          {
+            "variable": 146,
+            "node": 79,
+            "history": [
+              [
+                "gold_1",
+                0
+              ]
+            ],
+            "spent_before": 10,
+            "realization_weight": 0.44444444444444453,
+            "kind": "stop",
+            "conditional_policy_probability": 1.0,
+            "centre": 0.0
+          },
+          {
+            "variable": 147,
+            "node": 80,
+            "history": [
+              [
+                "gold_1",
+                1
+              ]
+            ],
+            "spent_before": 10,
+            "realization_weight": 0.44444444444444453,
+            "kind": "stop",
+            "conditional_policy_probability": 1.0,
+            "centre": 1.0
+          }
+        ],
+        "optimality_scope": "Numerically solved exact finite-tree LP over all randomized common policies in this finite action model and all real scalar decisions (maximal interval regions)."
+      },
+      "exact_gold_only_policy": {
+        "control": "gold_only",
+        "status": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "status_code": 0,
+        "success": true,
+        "nodes": 9,
+        "variables": 16,
+        "branch_budget": 14,
+        "branch_horizon": 4,
+        "decision_centres": [
+          {
+            "id": "decision_0",
+            "centre": 0.0,
+            "correct": [
+              true,
+              true,
+              false,
+              false,
+              true,
+              true,
+              false,
+              false
+            ]
+          },
+          {
+            "id": "decision_1",
+            "centre": 1.0,
+            "correct": [
+              false,
+              false,
+              true,
+              true,
+              false,
+              false,
+              true,
+              true
+            ]
+          }
+        ],
+        "elapsed_seconds": 0.0011753430007956922,
+        "expected_incremental_cost": 8.0,
+        "expected_total_including_fixed_cache": 8.0,
+        "world_costs": [
+          8.0,
+          8.0,
+          8.0,
+          8.0,
+          8.0,
+          8.0,
+          8.0,
+          8.0
+        ],
+        "world_errors": [
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1
+        ],
+        "world_terminal_probabilities": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "world_expected_action_counts": [
+          [
+            0.0,
+            0.8,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.8,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.8,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.8,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.8,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.8,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.8,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.8,
+            0.0,
+            0.0
+          ]
+        ],
+        "common_flow_max_residual": 0.0,
+        "dual_expected_cost": 8.0,
+        "dual_reduced_cost_min": 0.0,
+        "dual_risk_multipliers": [
+          -7.0,
+          -0.0,
+          -5.0,
+          -0.0,
+          -3.0,
+          -0.0,
+          -5.0,
+          -0.0
+        ],
+        "active_policy": [
+          {
+            "variable": 0,
+            "node": 0,
+            "history": [],
+            "spent_before": 0,
+            "realization_weight": 0.1,
+            "kind": "stop",
+            "conditional_policy_probability": 0.1,
+            "centre": 0.0
+          },
+          {
+            "variable": 1,
+            "node": 0,
+            "history": [],
+            "spent_before": 0,
+            "realization_weight": 0.1,
+            "kind": "stop",
+            "conditional_policy_probability": 0.1,
+            "centre": 1.0
+          },
+          {
+            "variable": 13,
+            "node": 0,
+            "history": [],
+            "spent_before": 0,
+            "realization_weight": 0.8,
+            "kind": "query",
+            "conditional_policy_probability": 0.8,
+            "action": "gold_1"
+          },
+          {
+            "variable": 14,
+            "node": 7,
+            "history": [
+              [
+                "gold_1",
+                0
+              ]
+            ],
+            "spent_before": 10,
+            "realization_weight": 0.8,
+            "kind": "stop",
+            "conditional_policy_probability": 1.0,
+            "centre": 0.0
+          },
+          {
+            "variable": 15,
+            "node": 8,
+            "history": [
+              [
+                "gold_1",
+                1
+              ]
+            ],
+            "spent_before": 10,
+            "realization_weight": 0.8,
+            "kind": "stop",
+            "conditional_policy_probability": 1.0,
+            "centre": 1.0
+          }
+        ],
+        "optimality_scope": "Numerically solved exact finite-tree LP over all randomized common policies in this finite action model and all real scalar decisions (maximal interval regions)."
+      },
+      "cost_gap": 3.3333333333333313,
+      "cost_ratio": 1.4999999999999996
+    },
+    {
+      "name": "three_case_gold_approximate",
+      "configuration": {
+        "name": "three_case_gold_approximate",
+        "synthetic_only": true,
+        "n_cases": 3,
+        "target": "scalar fixed weighted label moment",
+        "weights": [
+          0.5,
+          0.3,
+          0.2
+        ],
+        "epsilon": 0.11,
+        "delta": 0.1,
+        "worlds": [
+          {
+            "id": "y000_h0",
+            "labels": [
+              0,
+              0,
+              0
+            ],
+            "channel_flip": 0,
+            "target": 0.0
+          },
+          {
+            "id": "y001_h0",
+            "labels": [
+              0,
+              0,
+              1
+            ],
+            "channel_flip": 0,
+            "target": 0.2
+          },
+          {
+            "id": "y010_h0",
+            "labels": [
+              0,
+              1,
+              0
+            ],
+            "channel_flip": 0,
+            "target": 0.3
+          },
+          {
+            "id": "y011_h0",
+            "labels": [
+              0,
+              1,
+              1
+            ],
+            "channel_flip": 0,
+            "target": 0.5
+          },
+          {
+            "id": "y100_h0",
+            "labels": [
+              1,
+              0,
+              0
+            ],
+            "channel_flip": 0,
+            "target": 0.5
+          },
+          {
+            "id": "y101_h0",
+            "labels": [
+              1,
+              0,
+              1
+            ],
+            "channel_flip": 0,
+            "target": 0.7
+          },
+          {
+            "id": "y110_h0",
+            "labels": [
+              1,
+              1,
+              0
+            ],
+            "channel_flip": 0,
+            "target": 0.8
+          },
+          {
+            "id": "y111_h0",
+            "labels": [
+              1,
+              1,
+              1
+            ],
+            "channel_flip": 0,
+            "target": 1.0
+          }
+        ],
+        "prior": [
+          0.125,
+          0.125,
+          0.125,
+          0.125,
+          0.125,
+          0.125,
+          0.125,
+          0.125
+        ],
+        "actions": [
+          {
+            "id": "gold_0",
+            "kind": "gold",
+            "case": 0,
+            "cost": 10,
+            "cap": 1,
+            "requires_gold": []
+          },
+          {
+            "id": "gold_1",
+            "kind": "gold",
+            "case": 1,
+            "cost": 10,
+            "cap": 1,
+            "requires_gold": []
+          },
+          {
+            "id": "gold_2",
+            "kind": "gold",
+            "case": 2,
+            "cost": 10,
+            "cap": 1,
+            "requires_gold": []
+          }
+        ],
+        "budget": 30,
+        "horizon": 3,
+        "cached_gold": {},
+        "cached_cost_already_paid": 0,
+        "prerequisite_scope": "Only the explicit synthetic audit interface may require a purchased gold reference; ordinary weak queries remain legal before gold.",
+        "initial_state_scope": "Conditional continuation problem from deterministic cached gold facts; no claim that a random confidence event automatically gives conditional validity."
+      },
+      "restricted_certificate_analogue": {
+        "expected_incremental_cost": 30.0,
+        "expected_total_including_fixed_cache": 30.0,
+        "world_costs": [
+          30.0,
+          30.0,
+          30.0,
+          30.0,
+          30.0,
+          30.0,
+          30.0,
+          30.0
+        ],
+        "world_errors": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "terminal_radius": 0.0,
+        "gold_cases": [
+          0,
+          1,
+          2
+        ],
+        "gold_count_candidates": [
+          {
+            "source": "gold",
+            "n": 1,
+            "variance_bound": 1.14,
+            "radius": 3.376388603226826,
+            "admissible": false
+          },
+          {
+            "source": "gold",
+            "n": 2,
+            "variance_bound": 0.285,
+            "radius": 1.688194301613413,
+            "admissible": false
+          },
+          {
+            "source": "gold",
+            "n": 3,
+            "variance_bound": 0.0,
+            "radius": 0.0,
+            "admissible": true
+          }
+        ],
+        "perfect_channel_weak_candidates": [],
+        "audits": 0,
+        "policy": "Known exact gold contribution plus essential gold census",
+        "reason": "No weak terminal plan meets the requested Markov radius even with the channel supplied; the current-pool perfect-channel audit score cannot improve the admissible census.",
+        "guarantee_class": "The particular zero-defect decoder / SRS / second-moment-Markov admissibility rule; excludes biased interval centers and risk-budgeted randomized census. General worldwise-valid estimators can themselves supply radius epsilon."
+      },
+      "exact_common_policy": {
+        "control": "mixed",
+        "status": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "status_code": 0,
+        "success": true,
+        "nodes": 63,
+        "variables": 209,
+        "branch_budget": 30,
+        "branch_horizon": 3,
+        "decision_centres": [
+          {
+            "id": "decision_0",
+            "centre": 0.11,
+            "correct": [
+              true,
+              true,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false
+            ]
+          },
+          {
+            "id": "decision_1",
+            "centre": 0.31,
+            "correct": [
+              false,
+              true,
+              true,
+              false,
+              false,
+              false,
+              false,
+              false
+            ]
+          },
+          {
+            "id": "decision_2",
+            "centre": 0.41,
+            "correct": [
+              false,
+              false,
+              true,
+              true,
+              true,
+              false,
+              false,
+              false
+            ]
+          },
+          {
+            "id": "decision_3",
+            "centre": 0.61,
+            "correct": [
+              false,
+              false,
+              false,
+              true,
+              true,
+              true,
+              false,
+              false
+            ]
+          },
+          {
+            "id": "decision_4",
+            "centre": 0.8099999999999999,
+            "correct": [
+              false,
+              false,
+              false,
+              false,
+              false,
+              true,
+              true,
+              false
+            ]
+          },
+          {
+            "id": "decision_5",
+            "centre": 0.91,
+            "correct": [
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              true,
+              true
+            ]
+          }
+        ],
+        "elapsed_seconds": 0.0027694240052369423,
+        "expected_incremental_cost": 17.333333333333336,
+        "expected_total_including_fixed_cache": 17.333333333333336,
+        "world_costs": [
+          17.333333333333336,
+          17.333333333333336,
+          17.333333333333336,
+          17.333333333333336,
+          17.333333333333336,
+          17.333333333333336,
+          17.333333333333336,
+          17.333333333333336
+        ],
+        "world_errors": [
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.06666666666666668,
+          0.10000000000000002
+        ],
+        "world_terminal_probabilities": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "world_expected_action_counts": [
+          [
+            0.8666666666666667,
+            0.8666666666666667,
+            0.0
+          ],
+          [
+            0.8666666666666667,
+            0.8666666666666667,
+            0.0
+          ],
+          [
+            0.8666666666666667,
+            0.8666666666666667,
+            0.0
+          ],
+          [
+            0.8666666666666667,
+            0.8666666666666667,
+            0.0
+          ],
+          [
+            0.8666666666666667,
+            0.8666666666666667,
+            0.0
+          ],
+          [
+            0.8666666666666667,
+            0.8666666666666667,
+            0.0
+          ],
+          [
+            0.8666666666666667,
+            0.8666666666666667,
+            0.0
+          ],
+          [
+            0.8666666666666667,
+            0.8666666666666667,
+            0.0
+          ]
+        ],
+        "common_flow_max_residual": 0.0,
+        "dual_expected_cost": 17.333333333333332,
+        "dual_reduced_cost_min": 0.0,
+        "dual_risk_multipliers": [
+          -6.666666666666666,
+          -0.0,
+          -6.666666666666666,
+          -0.0,
+          -0.0,
+          -6.666666666666666,
+          -0.0,
+          -6.666666666666667
+        ],
+        "active_policy": [
+          {
+            "variable": 0,
+            "node": 0,
+            "history": [],
+            "spent_before": 0,
+            "realization_weight": 0.03333333333333334,
+            "kind": "stop",
+            "conditional_policy_probability": 0.03333333333333334,
+            "centre": 0.11
+          },
+          {
+            "variable": 2,
+            "node": 0,
+            "history": [],
+            "spent_before": 0,
+            "realization_weight": 0.03333333333333334,
+            "kind": "stop",
+            "conditional_policy_probability": 0.03333333333333334,
+            "centre": 0.41
+          },
+          {
+            "variable": 4,
+            "node": 0,
+            "history": [],
+            "spent_before": 0,
+            "realization_weight": 0.03333333333333334,
+            "kind": "stop",
+            "conditional_policy_probability": 0.03333333333333334,
+            "centre": 0.8099999999999999
+          },
+          {
+            "variable": 5,
+            "node": 0,
+            "history": [],
+            "spent_before": 0,
+            "realization_weight": 0.03333333333333333,
+            "kind": "stop",
+            "conditional_policy_probability": 0.03333333333333333,
+            "centre": 0.91
+          },
+          {
+            "variable": 6,
+            "node": 0,
+            "history": [],
+            "spent_before": 0,
+            "realization_weight": 0.8666666666666667,
+            "kind": "query",
+            "conditional_policy_probability": 0.8666666666666667,
+            "action": "gold_0"
+          },
+          {
+            "variable": 13,
+            "node": 1,
+            "history": [
+              [
+                "gold_0",
+                0
+              ]
+            ],
+            "spent_before": 10,
+            "realization_weight": 0.8666666666666667,
+            "kind": "query",
+            "conditional_policy_probability": 1.0,
+            "action": "gold_1"
+          },
+          {
+            "variable": 14,
+            "node": 2,
+            "history": [
+              [
+                "gold_0",
+                0
+              ],
+              [
+                "gold_1",
+                0
+              ]
+            ],
+            "spent_before": 20,
+            "realization_weight": 0.8666666666666667,
+            "kind": "stop",
+            "conditional_policy_probability": 1.0,
+            "centre": 0.11
+          },
+          {
+            "variable": 15,
+            "node": 3,
+            "history": [
+              [
+                "gold_0",
+                0
+              ],
+              [
+                "gold_1",
+                1
+              ]
+            ],
+            "spent_before": 20,
+            "realization_weight": 0.8666666666666667,
+            "kind": "stop",
+            "conditional_policy_probability": 1.0,
+            "centre": 0.41
+          },
+          {
+            "variable": 41,
+            "node": 10,
+            "history": [
+              [
+                "gold_0",
+                1
+              ]
+            ],
+            "spent_before": 10,
+            "realization_weight": 0.8666666666666667,
+            "kind": "query",
+            "conditional_policy_probability": 1.0,
+            "action": "gold_1"
+          },
+          {
+            "variable": 42,
+            "node": 11,
+            "history": [
+              [
+                "gold_0",
+                1
+              ],
+              [
+                "gold_1",
+                0
+              ]
+            ],
+            "spent_before": 20,
+            "realization_weight": 0.8666666666666667,
+            "kind": "stop",
+            "conditional_policy_probability": 1.0,
+            "centre": 0.61
+          },
+          {
+            "variable": 43,
+            "node": 12,
+            "history": [
+              [
+                "gold_0",
+                1
+              ],
+              [
+                "gold_1",
+                1
+              ]
+            ],
+            "spent_before": 20,
+            "realization_weight": 0.8666666666666667,
+            "kind": "stop",
+            "conditional_policy_probability": 1.0,
+            "centre": 0.91
+          }
+        ],
+        "optimality_scope": "Numerically solved exact finite-tree LP over all randomized common policies in this finite action model and all real scalar decisions (maximal interval regions)."
+      },
+      "exact_gold_only_policy": {
+        "control": "gold_only",
+        "status": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "status_code": 0,
+        "success": true,
+        "nodes": 63,
+        "variables": 209,
+        "branch_budget": 30,
+        "branch_horizon": 3,
+        "decision_centres": [
+          {
+            "id": "decision_0",
+            "centre": 0.11,
+            "correct": [
+              true,
+              true,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false
+            ]
+          },
+          {
+            "id": "decision_1",
+            "centre": 0.31,
+            "correct": [
+              false,
+              true,
+              true,
+              false,
+              false,
+              false,
+              false,
+              false
+            ]
+          },
+          {
+            "id": "decision_2",
+            "centre": 0.41,
+            "correct": [
+              false,
+              false,
+              true,
+              true,
+              true,
+              false,
+              false,
+              false
+            ]
+          },
+          {
+            "id": "decision_3",
+            "centre": 0.61,
+            "correct": [
+              false,
+              false,
+              false,
+              true,
+              true,
+              true,
+              false,
+              false
+            ]
+          },
+          {
+            "id": "decision_4",
+            "centre": 0.8099999999999999,
+            "correct": [
+              false,
+              false,
+              false,
+              false,
+              false,
+              true,
+              true,
+              false
+            ]
+          },
+          {
+            "id": "decision_5",
+            "centre": 0.91,
+            "correct": [
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              true,
+              true
+            ]
+          }
+        ],
+        "elapsed_seconds": 0.0027657089958665892,
+        "expected_incremental_cost": 17.333333333333336,
+        "expected_total_including_fixed_cache": 17.333333333333336,
+        "world_costs": [
+          17.333333333333336,
+          17.333333333333336,
+          17.333333333333336,
+          17.333333333333336,
+          17.333333333333336,
+          17.333333333333336,
+          17.333333333333336,
+          17.333333333333336
+        ],
+        "world_errors": [
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.06666666666666668,
+          0.10000000000000002
+        ],
+        "world_terminal_probabilities": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "world_expected_action_counts": [
+          [
+            0.8666666666666667,
+            0.8666666666666667,
+            0.0
+          ],
+          [
+            0.8666666666666667,
+            0.8666666666666667,
+            0.0
+          ],
+          [
+            0.8666666666666667,
+            0.8666666666666667,
+            0.0
+          ],
+          [
+            0.8666666666666667,
+            0.8666666666666667,
+            0.0
+          ],
+          [
+            0.8666666666666667,
+            0.8666666666666667,
+            0.0
+          ],
+          [
+            0.8666666666666667,
+            0.8666666666666667,
+            0.0
+          ],
+          [
+            0.8666666666666667,
+            0.8666666666666667,
+            0.0
+          ],
+          [
+            0.8666666666666667,
+            0.8666666666666667,
+            0.0
+          ]
+        ],
+        "common_flow_max_residual": 0.0,
+        "dual_expected_cost": 17.333333333333332,
+        "dual_reduced_cost_min": 0.0,
+        "dual_risk_multipliers": [
+          -6.666666666666666,
+          -0.0,
+          -6.666666666666666,
+          -0.0,
+          -0.0,
+          -6.666666666666666,
+          -0.0,
+          -6.666666666666667
+        ],
+        "active_policy": [
+          {
+            "variable": 0,
+            "node": 0,
+            "history": [],
+            "spent_before": 0,
+            "realization_weight": 0.03333333333333334,
+            "kind": "stop",
+            "conditional_policy_probability": 0.03333333333333334,
+            "centre": 0.11
+          },
+          {
+            "variable": 2,
+            "node": 0,
+            "history": [],
+            "spent_before": 0,
+            "realization_weight": 0.03333333333333334,
+            "kind": "stop",
+            "conditional_policy_probability": 0.03333333333333334,
+            "centre": 0.41
+          },
+          {
+            "variable": 4,
+            "node": 0,
+            "history": [],
+            "spent_before": 0,
+            "realization_weight": 0.03333333333333334,
+            "kind": "stop",
+            "conditional_policy_probability": 0.03333333333333334,
+            "centre": 0.8099999999999999
+          },
+          {
+            "variable": 5,
+            "node": 0,
+            "history": [],
+            "spent_before": 0,
+            "realization_weight": 0.03333333333333333,
+            "kind": "stop",
+            "conditional_policy_probability": 0.03333333333333333,
+            "centre": 0.91
+          },
+          {
+            "variable": 6,
+            "node": 0,
+            "history": [],
+            "spent_before": 0,
+            "realization_weight": 0.8666666666666667,
+            "kind": "query",
+            "conditional_policy_probability": 0.8666666666666667,
+            "action": "gold_0"
+          },
+          {
+            "variable": 13,
+            "node": 1,
+            "history": [
+              [
+                "gold_0",
+                0
+              ]
+            ],
+            "spent_before": 10,
+            "realization_weight": 0.8666666666666667,
+            "kind": "query",
+            "conditional_policy_probability": 1.0,
+            "action": "gold_1"
+          },
+          {
+            "variable": 14,
+            "node": 2,
+            "history": [
+              [
+                "gold_0",
+                0
+              ],
+              [
+                "gold_1",
+                0
+              ]
+            ],
+            "spent_before": 20,
+            "realization_weight": 0.8666666666666667,
+            "kind": "stop",
+            "conditional_policy_probability": 1.0,
+            "centre": 0.11
+          },
+          {
+            "variable": 15,
+            "node": 3,
+            "history": [
+              [
+                "gold_0",
+                0
+              ],
+              [
+                "gold_1",
+                1
+              ]
+            ],
+            "spent_before": 20,
+            "realization_weight": 0.8666666666666667,
+            "kind": "stop",
+            "conditional_policy_probability": 1.0,
+            "centre": 0.41
+          },
+          {
+            "variable": 41,
+            "node": 10,
+            "history": [
+              [
+                "gold_0",
+                1
+              ]
+            ],
+            "spent_before": 10,
+            "realization_weight": 0.8666666666666667,
+            "kind": "query",
+            "conditional_policy_probability": 1.0,
+            "action": "gold_1"
+          },
+          {
+            "variable": 42,
+            "node": 11,
+            "history": [
+              [
+                "gold_0",
+                1
+              ],
+              [
+                "gold_1",
+                0
+              ]
+            ],
+            "spent_before": 20,
+            "realization_weight": 0.8666666666666667,
+            "kind": "stop",
+            "conditional_policy_probability": 1.0,
+            "centre": 0.61
+          },
+          {
+            "variable": 43,
+            "node": 12,
+            "history": [
+              [
+                "gold_0",
+                1
+              ],
+              [
+                "gold_1",
+                1
+              ]
+            ],
+            "spent_before": 20,
+            "realization_weight": 0.8666666666666667,
+            "kind": "stop",
+            "conditional_policy_probability": 1.0,
+            "centre": 0.91
+          }
+        ],
+        "optimality_scope": "Numerically solved exact finite-tree LP over all randomized common policies in this finite action model and all real scalar decisions (maximal interval regions)."
+      },
+      "cost_gap": 12.666666666666664,
+      "cost_ratio": 1.7307692307692306
+    }
+  ],
+  "elapsed_seconds": 0.03950552499736659,
+  "all_seven_prespecified_instances_retained": true,
+  "comparison_scope": "Exact evaluation of an explicit finite analogue: the restricted zero-defect/SRS/second-moment-Markov rule versus unrestricted worldwise risk. This is not the original large-feature implementation and not a separation between certification in general and worldwise risk.",
+  "finding": "The particular zero-defect, single-source, second-moment-Markov certificate analogue selects essential gold censuses and is costlier in all seven instances. These gaps concern its library and planning restrictions, not a fundamental distinction between certification in general and worldwise risk. Exact risk evaluation can certify the LP policies themselves."
+}

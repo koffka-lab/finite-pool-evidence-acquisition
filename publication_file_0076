@@ -1,0 +1,73 @@
+\section{Discussion and limitations}
+The theoretical contribution concerns attainable cost under a common finite
+policy. In the exactly solved subfamily with $\eta_j\le\delta<r$, every
+target-separated pair passes the declared information constraints with all weak queries and no perfect query,
+yet the composite target error remains too large. The exact frontier identifies
+the required perfect-query probability and an attaining legal mixture. This
+makes the relaxation separation constructive while holding confidence, noise,
+worlds and query caps fixed. The composite posterior envelope succeeds in this
+class; the result does not say that count information is always inadequate or
+that all allocation methods suffer the same gap.
+
+The class's constant posterior risks are essential to the short reduction.
+Its first sources identify nuisance coordinates and its final source mixes
+those coordinates with the target label. Every source is charged, and no
+trusted anchor is provided free. However, this is a structured finite-channel
+experiment, not a characterization of arbitrary semantic dictionaries.
+Repeated source calls, additional observation types, nonuniform priors or a
+different target can change the frontier. The optimal class-specific policy
+randomizes at the outset; its theorem does not establish a benefit from
+adaptive stopping or give the larger controller an approximation guarantee.
+
+The matched experiment supplies a separate test of that operational decision.
+At radii 0.10 and 0.20, both policies return in every new world and choose the
+same production sources and tariffs. The observed savings therefore come
+entirely from stopping calibration earlier. They are smaller than the earlier
+differences against gold or committed sources, which combine several changes.
+At radius 0.10 the tariff reduction is 0.92\% coarse and 1.45\% fine, with
+larger reductions in audit calls and computation. At radius 0.20 the relative
+tariff reductions are 8.09\% and 3.76\%. These improvements quantify the
+component's value under the declared model and prices.
+
+The strict radius exposes a decision-quality limitation: adaptive stopping
+returns more coarse certificates but fewer fine certificates than the selected
+fixed budget. Its optimistic local planning tests and restricted production
+library do not optimize global return probability. Neither method is the best
+possible calibration policy; the fixed control is the selected member of a
+specified development grid. The comparison holds source access, task-aware
+audit ranking and certification fixed, and thereby isolates this particular
+stopping-rule intervention. It does not establish superiority over every
+sequential testing or prediction-powered allocation procedure.
+
+Certification and return frequency remain distinct. The stated error allowance
+bounds an erroneous return over the declared sequence of requests. It does not
+promise that a requested radius is attainable within the cap, and reporting
+failure means that the restricted library did not supply an affordable plan.
+No conditional coverage assertion follows merely by selecting successful
+requests. The pure-gold and covariance comparisons likewise concern their
+specified bounds, stream families and allocation rules. A poor result for the
+funded rectifier does not establish a lower bound on unrestricted MultiPPI.
+
+Retention has a structural role: the estimated moment stays valid when its
+target is unchanged, even if a prospective source changes. This follows from
+the fixed statistic and its certificate; it is not a new principle of
+continual learning. Changed labels, features, client weights or ontology can
+change the target and invalidate reuse. The scheduled source epochs do not
+solve detection of an unannounced change.
+
+The main experiments assume that the true source tuple belongs to the supplied
+finite dictionary and that fresh outcomes obey the stated conditional sampling
+model. Their shared calibration benefits depend on those encoded relations.
+The preserved misspecification and unsignaled-drift studies delimit the
+assumptions. An operational application would require defensible channel models,
+trusted labels and control of target changes. Simulated tariffs do not measure
+annotation difficulty, organizational overhead or network deployment.
+
+The paired prediction application has its own independent evaluation and
+jointly selected reference. Its favorable loss and assigned-cost results do
+not inherit the fixed-moment certificate; its computation and payload can be
+higher despite lower label-and-tool tariff. The complete recorded-direction
+and MCDM branches remain supplementary exploratory applications. They retain
+their fixed paid banks, dependent panels and post-evaluation mechanism status.
+Their outcomes neither establish the finite-policy theorem nor supply another
+independent confirmation of the calibration stopping decision.

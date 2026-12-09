@@ -1,0 +1,16 @@
+{
+  "created_utc": "2026-12-08T21:34:22.159303+00:00",
+  "confirmation_generated": false,
+  "development_configuration_sha256": "e0d63f019b96df1331e94d693a4d40b5fb98d84175ca71f946efd16252a9951d",
+  "source_sha256": {
+    "analyze_joint_ppssl.py": "c26eec89b4c3fbd50ec542c0a2a324f53a28a946633673ec55644dea7a2f8695",
+    "render_joint_ppssl.py": "613a826c347e56f3ad17c161c7348adb7931f9e4a137d481065d9eb411e1fb96",
+    "package_and_audit.py": "7ae6c612e054eccf1c5f8c2ee01749fe6c56f39989716606555f0618b5f9b53e"
+  },
+  "analysis_preflight_sha256": "a2c820d08273ec5c2783c306eb2201f5710c8aa0d8627626dc0ed1057dec03c7",
+  "primary_family_coordinates": 32,
+  "mixture_family_coordinates": 8,
+  "bootstrap_replicates": 20000,
+  "bootstrap_seed": 202612088801,
+  "output_scope": "Every declared condition; all adverse and weak comparisons retained; no analysis after outcome-based choice."
+}

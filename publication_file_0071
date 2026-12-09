@@ -1,0 +1,11 @@
+@article{fcqFeige1994,
+  author = {Feige, Uriel and Raghavan, Prabhakar and Peleg, David and Upfal, Eli},
+  title = {Computing with Noisy Information},
+  journal = {SIAM Journal on Computing},
+  volume = {23},
+  number = {5},
+  pages = {1001--1018},
+  year = {1994},
+  doi = {10.1137/S0097539791195877},
+  url = {https://cadmo.ethz.ch/education/lectures/HS18/SAADS/papers/computing_noisy_information.pdf}
+}

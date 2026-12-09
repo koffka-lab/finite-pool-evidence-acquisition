@@ -1,0 +1,24 @@
+{
+  "mode": "Saved records only; no world generation, evidence calls, selection or fitting",
+  "input": "confirmation_metrics",
+  "rows": 3456,
+  "checks": {
+    "config.json": {
+      "identical": true,
+      "sha256": "203f99380b9ff3e62105b51010cb0a1143ddea4f8991a91596c12c5726748899"
+    },
+    "all_rows.json": {
+      "identical": true,
+      "sha256": "ec6414b35b177961521201de90cbba4a62eaa79a8dd396f1118bf6228512ff52"
+    },
+    "summary.json": {
+      "identical": true,
+      "sha256": "2d517c69122f4249234e8b48363c5cd185e53c7c1eb6827f4352f979f6d7976f"
+    },
+    "world_compute_records.json": {
+      "identical": true,
+      "sha256": "7139ea206a39a93636299ebb86c408e3dda00b217eec37cfe5c4ccca42671692"
+    }
+  },
+  "all_passed": true
+}

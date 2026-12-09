@@ -1,0 +1,6 @@
+{
+  "pass": true,
+  "constant_coordinate_excluded_from_inference": true,
+  "paired_linear_scale_equivariance": true,
+  "analyzer_sha256": "c26eec89b4c3fbd50ec542c0a2a324f53a28a946633673ec55644dea7a2f8695"
+}
