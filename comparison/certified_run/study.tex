@@ -1,0 +1,64 @@
+\subsection{Stopping at the first affordable certificate}
+\label{cmp:certified}
+Once a controller can afford a certified estimate, does it pay to continue
+calibration? We tested the adaptive rule (A), the previously selected
+fixed budgets (F) and a first-affordable rule (S) on 64 new simulated
+worlds. The three rules share the source dictionary, audit ranking,
+decoder library, variance allocation and certificate. Rule S checks the
+complete plan before buying any audit and after each audit. It commits
+as soon as the radius is met and the cost of past audits plus planned
+production fits the global cap. Local affordability determines when to
+advance to another client. The supplement specifies the audit path.
+
+Each of the 1,152 requests starts with an empty bank and the original
+first-epoch cap of 25\% of trusted census cost. The fixed rule allows
+48 audits per client at radius 0.05 and 64 at 0.10 and 0.20.
+We retained 0.10 as the primary radius. We resampled whole worlds in
+20,000 paired draws, using the maximum absolute standardized deviation
+across estimable contrasts for the two comparisons with A and six
+conditions. Conditional and all-request costs form separate interval
+families. A conditional interval requires a joint return in every
+resample and positive bootstrap variation.
+
+\begin{table}[t]
+\centering\scriptsize\setlength{\tabcolsep}{2pt}
+\caption{Stopping on 64 fresh paired worlds per cell. A, F and S denote
+adaptive, fixed and first-affordable rules. Costs include abstentions and
+are percentages of trusted census tariff. The final columns give the
+number of joint A and S returns and their mean paired cost difference
+in census percentage points. Brackets give approximate simultaneous
+95\% intervals where estimable.}
+\label{tab:cmp-certified}
+\begin{tabular}{@{}lrrrrl@{}}
+\toprule
+Task & $\varepsilon$ & Returns A/F/S & Cost A/F/S (\%) & Joint & S minus A [95\%] \\
+\midrule
+Coarse & 0.05 & 23/17/23 & 6.44/4.58/7.85 & 23 & 3.827 [0.858, 6.796] \\
+Coarse & 0.10 & 64/64/64 & 9.45/9.54/22.81 & 64 & 13.366 [12.114, 14.617] \\
+Coarse & 0.20 & 64/64/64 & 1.06/1.15/13.28 & 64 & 12.226 [12.124, 12.327] \\
+Fine & 0.05 & 8/8/16 & 2.85/3.05/6.01 & 8 & 1.882 \\
+Fine & 0.10 & 64/64/64 & 12.28/12.47/22.60 & 64 & 10.318 [9.278, 11.359] \\
+Fine & 0.20 & 64/64/64 & 4.54/4.72/13.28 & 64 & 8.745 [8.403, 9.087] \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:cmp-certified} shows a trade-off between calibration and
+production. At 0.10 all three rules certified every world. Relative to
+S, A lowered mean total tariff by 58.59\% on coarse tasks and 45.65\%
+on fine tasks. A bought more audits than S (190 versus 105 on average
+for coarse tasks and 256 versus 157 for fine tasks), but used far
+fewer trusted labels overall (32 versus 1,433 and 98 versus 1,309).
+The extra planning and calibration took more process CPU time.
+Compared with F, A saved 0.97\% and 1.53\% in tariff. At 0.20, S
+immediately accepted a trusted-only plan in every world.
+
+At 0.05, S returned in all eight fine-task worlds reached by A and
+in eight additional worlds. Each rule cost less in four of their
+eight joint returns. Some resamples had no such returns, so the
+reported conditional difference is descriptive. The lower overall
+spending of A in this cell reflects, in part, its lower return rate.
+Across all three rules, 863 of 1,152 requests returned estimates and
+all 863 realized errors were within their recorded bounds.
+The three exclusions of a true channel occurred in the same
+coarse-task world at 0.05, where all three rules abstained.

@@ -1,0 +1,29 @@
+{
+  "arms": 768,
+  "distinct_world_client_case_source": 1027989,
+  "input_manifests": {
+    "pilot_records": "f7ef0b34afd32019c37d2ea0efb0f64ab2ead9b57e3b8fcc6459b707a0f2bfc1",
+    "records": "6bcad733821bf466d86b8caa931bdd6e32b3d89927e049f3ea22cd71289385ac",
+    "solver_records": "5e43e3bafd31ee0bf790dba7506a65961620ef6697b7c7b7efb5f214f047bf23"
+  },
+  "limited_replay_seeds": [
+    731220001,
+    731220022,
+    731220043,
+    731220064
+  ],
+  "max_abs_replay_deviation": 0.0,
+  "paid_responses": {
+    "amppi": 1265786,
+    "gold_srs": 183296,
+    "multippi": 734966,
+    "ppat": 1270784,
+    "ppat_minimal": 1205248,
+    "validated": 734524
+  },
+  "sealed_client_estimates": 384,
+  "sealed_runs": 48,
+  "status": "All response codes, prices and target values checked. The selected sealed replays used only purchased rows and public inputs.",
+  "total_paid_responses": 5394604,
+  "worlds": 64
+}

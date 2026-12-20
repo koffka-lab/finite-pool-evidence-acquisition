@@ -1,0 +1,19 @@
+{
+  "requests": 6336,
+  "main": 5184,
+  "followup_requests": 19008,
+  "unique_draws": 16,
+  "missed": 13,
+  "returns": 7571,
+  "max_cost": 4380,
+  "initial_solver_status": {
+    "0": 573,
+    "8": 2,
+    "9": 1
+  },
+  "max_dual_gap": 6.51966738374199e-08,
+  "dual_valid": 576,
+  "changed_estimates": 15,
+  "prior_bank": 4600,
+  "conditional_on_existing_predictions": true
+}

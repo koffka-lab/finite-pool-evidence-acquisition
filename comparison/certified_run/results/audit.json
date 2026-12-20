@@ -1,0 +1,17 @@
+{
+  "certificate_misses": 0,
+  "code": {
+    "analyse.py": "f3c21e85fcc25aefab0481f38a0f8f234107cdf8e8cc850335917f1b683cc991",
+    "archive.py": "168b9c11bfbc243aa9f050c97cfc31bf2d36ec25df08feb86dd8d0f747785ac0"
+  },
+  "driver_wall_seconds": 1804.888111875,
+  "first_rule_paths_checked": 384,
+  "policy_cpu_seconds": 5781.889888978996,
+  "protocol_sha256": "42f551b94323943b4022f9d229d4858254f56c3834930c5af9e17b5cc42f469f",
+  "requests": 1152,
+  "returns": 863,
+  "science_sha256": "af3954c1b3baed31060145c724a521cdcd96ecc3b5acbfe242a865b3c1c71179",
+  "world_archive_sha256": "0da0f0ab6c5ce403422e1d4b8b3b637d3508a870d878153dc832803375b6be2f",
+  "world_cpu_seconds": 5850.832203917999,
+  "worlds": 64
+}

@@ -1,0 +1,85 @@
+\subsection{What changes when only one moment coordinate is required?}
+\label{cmp:projection}
+
+A user interested in a single quantity can direct all purchases toward
+that quantity. On the same 64 worlds we examined $M_{0,0}$, using
+zero-based indices. This is the mean of the first normalized feature
+times the indicator for membership in the first coarse family. Since
+normalization follows insertion of the intercept, the first feature varies
+across cases. We extracted this coordinate from the complete adaptive
+estimate at radius 0.10 and charged its full cost.
+
+For each client we gave the scalar estimators either 10\% or 25\% of its
+census cost. The higher cap matches the total allowance for the certified
+controller. The lower cap approximates its average expenditure in the
+earlier matched study. The methods used the same priced observations,
+applying the public family map to fine responses. Simple random sampling
+spent its allowance on trusted labels. The other estimators bought all
+five sources on a common random pilot of 32 cases per client. MultiPPI~\cite{cowenbreen2026multipppi}
+optimized over 31 nonempty observation patterns, AM-PPI~\cite{brawand2026ampppi} routed cases
+among 15 proxy subsets and PPAT~\cite{cmpAshouritaklimi2026} used the least expensive proxy to direct
+sequential label purchases. A separate PPAT sensitivity bought only the
+trusted label and that proxy in the pilot, freeing the price of 32 more
+labels per client. Each estimate averages the eight client estimates
+with equal weights.
+
+Table~\ref{tab:cmp-projection} compares point errors. The adaptive
+procedure also uses the supplied dictionary and targets a certificate for
+all 128 entries. The scalar estimators have no such obligation. We used
+20,000 paired whole-world bootstrap draws and the maximum absolute
+standardized mean difference across the eight primary contrasts for
+approximate simultaneous limits. The pilot and numerical sensitivities are descriptive.
+
+\begin{table}[tb]
+\centering\footnotesize\setlength{\tabcolsep}{3pt}
+\caption{Single-coordinate accuracy on 64 synthetic worlds. Caps and
+actual spending are percentages of full trusted-label cost. Mean absolute
+error (MAE), root mean squared error (RMSE) and paired differences use
+units of $10^{-3}$. The final column gives simultaneous 95\% limits for
+each primary comparator's MAE minus projected adaptive MAE. The last four rows are sensitivities.}
+\label{tab:cmp-projection}
+\begin{tabular}{lrrrrrr}
+\toprule
+Method & Cap & Spent & MAE & RMSE & Difference & 95\% limits \\
+\midrule
+Adaptive & 25 & 9.45 & 2.76 & 3.53 & --- & --- \\
+\midrule
+Uniform gold & 10 & 9.96 & 7.53 & 9.95 & $4.77$ & $2.56, 6.97$ \\
+MultiPPI & 10 & 9.99 & 7.88 & 9.70 & $5.12$ & $3.13, 7.11$ \\
+AM-PPI & 10 & 9.92 & 10.99 & 14.05 & $8.23$ & $5.24, 11.22$ \\
+PPAT & 10 & 9.92 & 11.99 & 16.32 & $9.23$ & $5.27, 13.19$ \\
+\midrule
+Uniform gold & 25 & 25.00 & 4.47 & 5.41 & $1.71$ & $0.38, 3.03$ \\
+MultiPPI & 25 & 24.97 & 4.13 & 5.28 & $1.37$ & $-0.01, 2.74$ \\
+AM-PPI & 25 & 24.96 & 6.27 & 19.16 & $3.51$ & $-2.96, 9.98$ \\
+PPAT & 25 & 24.96 & 3.09 & 3.62 & $0.33$ & $-0.67, 1.33$ \\
+\midrule
+MultiPPI (dual) & 10 & 9.99 & 7.91 & 9.64 & --- & --- \\
+MultiPPI (dual) & 25 & 24.98 & 4.17 & 5.35 & --- & --- \\
+PPAT (one proxy) & 10 & 9.92 & 6.63 & 8.07 & --- & --- \\
+PPAT (one proxy) & 25 & 24.96 & 2.81 & 3.33 & --- & --- \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The adaptive controller returned all 64 matrices, spending 9.45\% of
+census on average. Its projected MAE was 0.00276. For scalar comparators capped at 10\%,
+all four primary intervals favored the projection. At 25\%, only the
+uniform gold contrast excluded zero. The projected controller used
+4.64 mean process CPU seconds per request, compared with 0.01--2.95
+for the primary scalar procedures.
+
+In 168 of 1,024 client allocations the primary MultiPPI optimizer
+reported a failed line search (108) or an iteration limit (60). All
+executed allocations met the tariff and coefficient constraints. We
+retained them and repeated every MultiPPI fit through a dual
+formulation, checking the gap between feasible bounds on continuous
+precision before rounding.
+All 1,024 relative gaps were below $6.05\times 10^{-8}$, and 45 integer
+allocations changed. The resulting MAE changed by less than
+$5\times10^{-5}$ at each cap. Restricting PPAT's pilot
+to the proxy it uses reduced its MAE from 0.01199 to 0.00663
+at the 10\% cap and from 0.00309 to 0.00281 at 25\%, with unchanged
+spending. Thus a common pilot can disadvantage a method that relies
+on fewer sources. At 25\% this PPAT variant came close to the projected
+MAE and had a lower RMSE (0.00333 versus 0.00353).

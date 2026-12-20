@@ -1,0 +1,10 @@
+test_normalized_intercept (__main__.Tests.test_normalized_intercept) ... ok
+test_paired_contrast (__main__.Tests.test_paired_contrast) ... ok
+test_ppat_pure_kernel_cache (__main__.Tests.test_ppat_pure_kernel_cache) ... ok
+test_provider_map (__main__.Tests.test_provider_map) ... ok
+test_transaction (__main__.Tests.test_transaction) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.159s
+
+OK

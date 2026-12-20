@@ -1,0 +1,656 @@
+{
+  "archive_sha256": "0da0f0ab6c5ce403422e1d4b8b3b637d3508a870d878153dc832803375b6be2f",
+  "totals": {
+    "charged_gold": 368492,
+    "events": 660919,
+    "max_moment_discrepancy": 6.938893903907228e-18,
+    "misses": 0,
+    "requests": 1152,
+    "returns": 863,
+    "true_channel_exclusions": 3,
+    "weak_calls": 2842440
+  },
+  "verifier_sha256": "20a6fae86f6bd40a84fef22711aefc2d9d41ddf9b42499989b4db7f9cf4c6ad2",
+  "worlds": {
+    "731220001": {
+      "charged_gold": 9526,
+      "events": 10216,
+      "max_moment_discrepancy": 0.0,
+      "misses": 0,
+      "requests": 18,
+      "returns": 18,
+      "true_channel_exclusions": 0,
+      "weak_calls": 66661
+    },
+    "731220002": {
+      "charged_gold": 6282,
+      "events": 10252,
+      "max_moment_discrepancy": 0.0,
+      "misses": 0,
+      "requests": 18,
+      "returns": 16,
+      "true_channel_exclusions": 0,
+      "weak_calls": 57847
+    },
+    "731220003": {
+      "charged_gold": 5951,
+      "events": 10156,
+      "max_moment_discrepancy": 0.0,
+      "misses": 0,
+      "requests": 18,
+      "returns": 14,
+      "true_channel_exclusions": 0,
+      "weak_calls": 45837
+    },
+    "731220004": {
+      "charged_gold": 4837,
+      "events": 10370,
+      "max_moment_discrepancy": 1.939479807224432e-18,
+      "misses": 0,
+      "requests": 18,
+      "returns": 12,
+      "true_channel_exclusions": 0,
+      "weak_calls": 35406
+    },
+    "731220005": {
+      "charged_gold": 5529,
+      "events": 9896,
+      "max_moment_discrepancy": 0.0,
+      "misses": 0,
+      "requests": 18,
+      "returns": 16,
+      "true_channel_exclusions": 0,
+      "weak_calls": 58609
+    },
+    "731220006": {
+      "charged_gold": 6936,
+      "events": 10222,
+      "max_moment_discrepancy": 1.734723475976807e-18,
+      "misses": 0,
+      "requests": 18,
+      "returns": 18,
+      "true_channel_exclusions": 0,
+      "weak_calls": 69979
+    },
+    "731220007": {
+      "charged_gold": 4335,
+      "events": 10678,
+      "max_moment_discrepancy": 0.0,
+      "misses": 0,
+      "requests": 18,
+      "returns": 12,
+      "true_channel_exclusions": 0,
+      "weak_calls": 37657
+    },
+    "731220008": {
+      "charged_gold": 6241,
+      "events": 9996,
+      "max_moment_discrepancy": 0.0,
+      "misses": 0,
+      "requests": 18,
+      "returns": 16,
+      "true_channel_exclusions": 0,
+      "weak_calls": 57842
+    },
+    "731220009": {
+      "charged_gold": 4772,
+      "events": 10220,
+      "max_moment_discrepancy": 3.469446951953614e-18,
+      "misses": 0,
+      "requests": 18,
+      "returns": 12,
+      "true_channel_exclusions": 0,
+      "weak_calls": 35359
+    },
+    "731220010": {
+      "charged_gold": 5088,
+      "events": 10486,
+      "max_moment_discrepancy": 0.0,
+      "misses": 0,
+      "requests": 18,
+      "returns": 12,
+      "true_channel_exclusions": 0,
+      "weak_calls": 34425
+    },
+    "731220011": {
+      "charged_gold": 7695,
+      "events": 10319,
+      "max_moment_discrepancy": 1.0842021724855044e-19,
+      "misses": 0,
+      "requests": 18,
+      "returns": 17,
+      "true_channel_exclusions": 0,
+      "weak_calls": 63243
+    },
+    "731220012": {
+      "charged_gold": 5613,
+      "events": 10120,
+      "max_moment_discrepancy": 0.0,
+      "misses": 0,
+      "requests": 18,
+      "returns": 12,
+      "true_channel_exclusions": 0,
+      "weak_calls": 35392
+    },
+    "731220013": {
+      "charged_gold": 5938,
+      "events": 10318,
+      "max_moment_discrepancy": 5.421010862427522e-20,
+      "misses": 0,
+      "requests": 18,
+      "returns": 12,
+      "true_channel_exclusions": 0,
+      "weak_calls": 33916
+    },
+    "731220014": {
+      "charged_gold": 6300,
+      "events": 10240,
+      "max_moment_discrepancy": 0.0,
+      "misses": 0,
+      "requests": 18,
+      "returns": 12,
+      "true_channel_exclusions": 0,
+      "weak_calls": 33065
+    },
+    "731220015": {
+      "charged_gold": 4772,
+      "events": 10468,
+      "max_moment_discrepancy": 0.0,
+      "misses": 0,
+      "requests": 18,
+      "returns": 12,
+      "true_channel_exclusions": 0,
+      "weak_calls": 36730
+    },
+    "731220016": {
+      "charged_gold": 4751,
+      "events": 10208,
+      "max_moment_discrepancy": 6.938893903907228e-18,
+      "misses": 0,
+      "requests": 18,
+      "returns": 12,
+      "true_channel_exclusions": 0,
+      "weak_calls": 36831
+    },
+    "731220017": {
+      "charged_gold": 4758,
+      "events": 10488,
+      "max_moment_discrepancy": 0.0,
+      "misses": 0,
+      "requests": 18,
+      "returns": 12,
+      "true_channel_exclusions": 0,
+      "weak_calls": 36757
+    },
+    "731220018": {
+      "charged_gold": 5550,
+      "events": 10557,
+      "max_moment_discrepancy": 0.0,
+      "misses": 0,
+      "requests": 18,
+      "returns": 15,
+      "true_channel_exclusions": 0,
+      "weak_calls": 55713
+    },
+    "731220019": {
+      "charged_gold": 3960,
+      "events": 10634,
+      "max_moment_discrepancy": 0.0,
+      "misses": 0,
+      "requests": 18,
+      "returns": 12,
+      "true_channel_exclusions": 0,
+      "weak_calls": 39229
+    },
+    "731220020": {
+      "charged_gold": 12586,
+      "events": 10174,
+      "max_moment_discrepancy": 3.469446951953614e-18,
+      "misses": 0,
+      "requests": 18,
+      "returns": 18,
+      "true_channel_exclusions": 0,
+      "weak_calls": 64372
+    },
+    "731220021": {
+      "charged_gold": 5833,
+      "events": 10480,
+      "max_moment_discrepancy": 0.0,
+      "misses": 0,
+      "requests": 18,
+      "returns": 12,
+      "true_channel_exclusions": 0,
+      "weak_calls": 35035
+    },
+    "731220022": {
+      "charged_gold": 6236,
+      "events": 9984,
+      "max_moment_discrepancy": 0.0,
+      "misses": 0,
+      "requests": 18,
+      "returns": 14,
+      "true_channel_exclusions": 0,
+      "weak_calls": 45662
+    },
+    "731220023": {
+      "charged_gold": 5140,
+      "events": 10508,
+      "max_moment_discrepancy": 0.0,
+      "misses": 0,
+      "requests": 18,
+      "returns": 12,
+      "true_channel_exclusions": 0,
+      "weak_calls": 36207
+    },
+    "731220024": {
+      "charged_gold": 5412,
+      "events": 10274,
+      "max_moment_discrepancy": 0.0,
+      "misses": 0,
+      "requests": 18,
+      "returns": 12,
+      "true_channel_exclusions": 3,
+      "weak_calls": 35688
+    },
+    "731220025": {
+      "charged_gold": 4805,
+      "events": 10099,
+      "max_moment_discrepancy": 8.673617379884035e-19,
+      "misses": 0,
+      "requests": 18,
+      "returns": 17,
+      "true_channel_exclusions": 0,
+      "weak_calls": 68084
+    },
+    "731220026": {
+      "charged_gold": 6752,
+      "events": 10872,
+      "max_moment_discrepancy": 0.0,
+      "misses": 0,
+      "requests": 18,
+      "returns": 16,
+      "true_channel_exclusions": 0,
+      "weak_calls": 58944
+    },
+    "731220027": {
+      "charged_gold": 7363,
+      "events": 10343,
+      "max_moment_discrepancy": 0.0,
+      "misses": 0,
+      "requests": 18,
+      "returns": 17,
+      "true_channel_exclusions": 0,
+      "weak_calls": 63517
+    },
+    "731220028": {
+      "charged_gold": 4739,
+      "events": 10498,
+      "max_moment_discrepancy": 2.168404344971009e-19,
+      "misses": 0,
+      "requests": 18,
+      "returns": 12,
+      "true_channel_exclusions": 0,
+      "weak_calls": 38229
+    },
+    "731220029": {
+      "charged_gold": 5134,
+      "events": 10468,
+      "max_moment_discrepancy": 0.0,
+      "misses": 0,
+      "requests": 18,
+      "returns": 12,
+      "true_channel_exclusions": 0,
+      "weak_calls": 37947
+    },
+    "731220030": {
+      "charged_gold": 5140,
+      "events": 10554,
+      "max_moment_discrepancy": 0.0,
+      "misses": 0,
+      "requests": 18,
+      "returns": 14,
+      "true_channel_exclusions": 0,
+      "weak_calls": 47099
+    },
+    "731220031": {
+      "charged_gold": 5536,
+      "events": 10282,
+      "max_moment_discrepancy": 0.0,
+      "misses": 0,
+      "requests": 18,
+      "returns": 12,
+      "true_channel_exclusions": 0,
+      "weak_calls": 34029
+    },
+    "731220032": {
+      "charged_gold": 4749,
+      "events": 10406,
+      "max_moment_discrepancy": 3.469446951953614e-18,
+      "misses": 0,
+      "requests": 18,
+      "returns": 12,
+      "true_channel_exclusions": 0,
+      "weak_calls": 36926
+    },
+    "731220033": {
+      "charged_gold": 5548,
+      "events": 10626,
+      "max_moment_discrepancy": 0.0,
+      "misses": 0,
+      "requests": 18,
+      "returns": 16,
+      "true_channel_exclusions": 0,
+      "weak_calls": 60098
+    },
+    "731220034": {
+      "charged_gold": 8082,
+      "events": 9942,
+      "max_moment_discrepancy": 0.0,
+      "misses": 0,
+      "requests": 18,
+      "returns": 16,
+      "true_channel_exclusions": 0,
+      "weak_calls": 56810
+    },
+    "731220035": {
+      "charged_gold": 5519,
+      "events": 10474,
+      "max_moment_discrepancy": 0.0,
+      "misses": 0,
+      "requests": 18,
+      "returns": 14,
+      "true_channel_exclusions": 0,
+      "weak_calls": 47561
+    },
+    "731220036": {
+      "charged_gold": 5224,
+      "events": 10246,
+      "max_moment_discrepancy": 0.0,
+      "misses": 0,
+      "requests": 18,
+      "returns": 12,
+      "true_channel_exclusions": 0,
+      "weak_calls": 34697
+    },
+    "731220037": {
+      "charged_gold": 4755,
+      "events": 10338,
+      "max_moment_discrepancy": 0.0,
+      "misses": 0,
+      "requests": 18,
+      "returns": 14,
+      "true_channel_exclusions": 0,
+      "weak_calls": 48622
+    },
+    "731220038": {
+      "charged_gold": 8178,
+      "events": 10232,
+      "max_moment_discrepancy": 0.0,
+      "misses": 0,
+      "requests": 18,
+      "returns": 18,
+      "true_channel_exclusions": 0,
+      "weak_calls": 69733
+    },
+    "731220039": {
+      "charged_gold": 3976,
+      "events": 10646,
+      "max_moment_discrepancy": 0.0,
+      "misses": 0,
+      "requests": 18,
+      "returns": 12,
+      "true_channel_exclusions": 0,
+      "weak_calls": 40697
+    },
+    "731220040": {
+      "charged_gold": 5401,
+      "events": 10126,
+      "max_moment_discrepancy": 0.0,
+      "misses": 0,
+      "requests": 18,
+      "returns": 12,
+      "true_channel_exclusions": 0,
+      "weak_calls": 34452
+    },
+    "731220041": {
+      "charged_gold": 4733,
+      "events": 10260,
+      "max_moment_discrepancy": 0.0,
+      "misses": 0,
+      "requests": 18,
+      "returns": 12,
+      "true_channel_exclusions": 0,
+      "weak_calls": 35601
+    },
+    "731220042": {
+      "charged_gold": 8433,
+      "events": 10201,
+      "max_moment_discrepancy": 0.0,
+      "misses": 0,
+      "requests": 18,
+      "returns": 17,
+      "true_channel_exclusions": 0,
+      "weak_calls": 62109
+    },
+    "731220043": {
+      "charged_gold": 4745,
+      "events": 10315,
+      "max_moment_discrepancy": 0.0,
+      "misses": 0,
+      "requests": 18,
+      "returns": 15,
+      "true_channel_exclusions": 0,
+      "weak_calls": 55750
+    },
+    "731220044": {
+      "charged_gold": 7389,
+      "events": 10305,
+      "max_moment_discrepancy": 0.0,
+      "misses": 0,
+      "requests": 18,
+      "returns": 15,
+      "true_channel_exclusions": 0,
+      "weak_calls": 51215
+    },
+    "731220045": {
+      "charged_gold": 5813,
+      "events": 10208,
+      "max_moment_discrepancy": 0.0,
+      "misses": 0,
+      "requests": 18,
+      "returns": 12,
+      "true_channel_exclusions": 0,
+      "weak_calls": 35157
+    },
+    "731220046": {
+      "charged_gold": 6295,
+      "events": 9943,
+      "max_moment_discrepancy": 0.0,
+      "misses": 0,
+      "requests": 18,
+      "returns": 15,
+      "true_channel_exclusions": 0,
+      "weak_calls": 53387
+    },
+    "731220047": {
+      "charged_gold": 5176,
+      "events": 10370,
+      "max_moment_discrepancy": 0.0,
+      "misses": 0,
+      "requests": 18,
+      "returns": 12,
+      "true_channel_exclusions": 0,
+      "weak_calls": 35994
+    },
+    "731220048": {
+      "charged_gold": 5525,
+      "events": 10356,
+      "max_moment_discrepancy": 0.0,
+      "misses": 0,
+      "requests": 18,
+      "returns": 12,
+      "true_channel_exclusions": 0,
+      "weak_calls": 37014
+    },
+    "731220049": {
+      "charged_gold": 5508,
+      "events": 10544,
+      "max_moment_discrepancy": 0.0,
+      "misses": 0,
+      "requests": 18,
+      "returns": 12,
+      "true_channel_exclusions": 0,
+      "weak_calls": 35643
+    },
+    "731220050": {
+      "charged_gold": 6585,
+      "events": 10184,
+      "max_moment_discrepancy": 3.469446951953614e-18,
+      "misses": 0,
+      "requests": 18,
+      "returns": 12,
+      "true_channel_exclusions": 0,
+      "weak_calls": 34199
+    },
+    "731220051": {
+      "charged_gold": 5491,
+      "events": 10284,
+      "max_moment_discrepancy": 0.0,
+      "misses": 0,
+      "requests": 18,
+      "returns": 12,
+      "true_channel_exclusions": 0,
+      "weak_calls": 34264
+    },
+    "731220052": {
+      "charged_gold": 5226,
+      "events": 10018,
+      "max_moment_discrepancy": 0.0,
+      "misses": 0,
+      "requests": 18,
+      "returns": 12,
+      "true_channel_exclusions": 0,
+      "weak_calls": 34560
+    },
+    "731220053": {
+      "charged_gold": 4765,
+      "events": 10230,
+      "max_moment_discrepancy": 0.0,
+      "misses": 0,
+      "requests": 18,
+      "returns": 12,
+      "true_channel_exclusions": 0,
+      "weak_calls": 37898
+    },
+    "731220054": {
+      "charged_gold": 4345,
+      "events": 10196,
+      "max_moment_discrepancy": 0.0,
+      "misses": 0,
+      "requests": 18,
+      "returns": 12,
+      "true_channel_exclusions": 0,
+      "weak_calls": 38552
+    },
+    "731220055": {
+      "charged_gold": 5611,
+      "events": 10498,
+      "max_moment_discrepancy": 0.0,
+      "misses": 0,
+      "requests": 18,
+      "returns": 12,
+      "true_channel_exclusions": 0,
+      "weak_calls": 35744
+    },
+    "731220056": {
+      "charged_gold": 5515,
+      "events": 10336,
+      "max_moment_discrepancy": 0.0,
+      "misses": 0,
+      "requests": 18,
+      "returns": 12,
+      "true_channel_exclusions": 0,
+      "weak_calls": 36795
+    },
+    "731220057": {
+      "charged_gold": 5163,
+      "events": 10012,
+      "max_moment_discrepancy": 0.0,
+      "misses": 0,
+      "requests": 18,
+      "returns": 12,
+      "true_channel_exclusions": 0,
+      "weak_calls": 34777
+    },
+    "731220058": {
+      "charged_gold": 5906,
+      "events": 10334,
+      "max_moment_discrepancy": 0.0,
+      "misses": 0,
+      "requests": 18,
+      "returns": 12,
+      "true_channel_exclusions": 0,
+      "weak_calls": 33719
+    },
+    "731220059": {
+      "charged_gold": 5543,
+      "events": 10847,
+      "max_moment_discrepancy": 0.0,
+      "misses": 0,
+      "requests": 18,
+      "returns": 15,
+      "true_channel_exclusions": 0,
+      "weak_calls": 54507
+    },
+    "731220060": {
+      "charged_gold": 5506,
+      "events": 10530,
+      "max_moment_discrepancy": 0.0,
+      "misses": 0,
+      "requests": 18,
+      "returns": 12,
+      "true_channel_exclusions": 0,
+      "weak_calls": 38692
+    },
+    "731220061": {
+      "charged_gold": 5145,
+      "events": 10248,
+      "max_moment_discrepancy": 1.0842021724855044e-19,
+      "misses": 0,
+      "requests": 18,
+      "returns": 12,
+      "true_channel_exclusions": 0,
+      "weak_calls": 37345
+    },
+    "731220062": {
+      "charged_gold": 5559,
+      "events": 10158,
+      "max_moment_discrepancy": 1.0842021724855044e-19,
+      "misses": 0,
+      "requests": 18,
+      "returns": 12,
+      "true_channel_exclusions": 0,
+      "weak_calls": 36889
+    },
+    "731220063": {
+      "charged_gold": 3610,
+      "events": 10750,
+      "max_moment_discrepancy": 0.0,
+      "misses": 0,
+      "requests": 18,
+      "returns": 12,
+      "true_channel_exclusions": 0,
+      "weak_calls": 40169
+    },
+    "731220064": {
+      "charged_gold": 5963,
+      "events": 10376,
+      "max_moment_discrepancy": 5.421010862427522e-20,
+      "misses": 0,
+      "requests": 18,
+      "returns": 14,
+      "true_channel_exclusions": 0,
+      "weak_calls": 47553
+    }
+  }
+}
