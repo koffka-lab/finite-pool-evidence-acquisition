@@ -1,0 +1,8 @@
+test_exact_independent_case (__main__.TestDual.test_exact_independent_case) ... ok
+test_exact_two_source_case (__main__.TestDual.test_exact_two_source_case) ... ok
+test_realized_constraints_and_integer_reconstruction (__main__.TestDual.test_realized_constraints_and_integer_reconstruction) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 3.354s
+
+OK

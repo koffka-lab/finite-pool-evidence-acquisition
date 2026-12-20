@@ -1,0 +1,9 @@
+test_absent_truth (test_audit.TestAudit.test_absent_truth) ... ok
+test_archive (test_audit.TestAudit.test_archive) ... ok
+test_exact_coverage (test_audit.TestAudit.test_exact_coverage) ... ok
+test_ledgers (test_audit.TestAudit.test_ledgers) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 1.048s
+
+OK
