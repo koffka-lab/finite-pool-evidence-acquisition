@@ -1,0 +1,22 @@
+\paragraph{Dual-view probability fusion.}
+Following the two-view construction of Zhang et al.~\cite{cmpZhang2025dual},
+we fit separate logistic models on public attributes and on complete
+columns of purchased proxy scores, then average their error probabilities.
+Both models use the same paid verification labels. The archive supplies
+model responses in place of crowd labels, so this adaptation tests fusion
+and omits worker screening and sparse-label augmentation. Each of 576 runs
+pays for all four sources on the 15 pilot cases, buys the longest affordable
+prefix of proxy columns in price order on the remaining cases, and spends
+the residual budget on random verification. At the 25\%, 40\% and 60\% caps,
+it verifies 24, 32 and 62 cases for incremental tariffs of 1,458, 2,302 and
+3,502. Fusion leaves 18.05\%, 16.39\% and 11.89\% of all decisions wrong.
+At identical purchases, the public view alone leaves 21.31\%, 19.50\% and
+14.34\% wrong, while the proxy view alone leaves 16.91\%, 15.46\% and
+11.40\% wrong. Thus retaining the proxy scores helps relative to the public
+view, but averaging the two fits increases error over the proxy view by
+1.14, 0.93 and 0.49 percentage points. Approximate simultaneous 95\%
+intervals for these increases are $[0.64,1.63]$, $[0.49,1.37]$ and
+$[0.02,0.96]$. The 20,000 paired bootstrap samples resample 16 complete
+draws over all panels, with maximum-standardized adjustment over 18
+contrasts including four other labeling policies. The intervals concern
+acquisition variation on the fixed incidents.

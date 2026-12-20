@@ -1,0 +1,9 @@
+test_gradient (test_chase.Checks.test_gradient) ... ok
+test_history (test_chase.Checks.test_history) ... ok
+test_saved_evidence (test_chase.Checks.test_saved_evidence) ... ok
+test_unpurchased_invariance (test_chase.Checks.test_unpurchased_invariance) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 1.616s
+
+OK

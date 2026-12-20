@@ -1,0 +1,19 @@
+\paragraph{Prediction changes and incident verification.}
+A three-client adaptation of CHASe~\cite{cmpZhang2025chase} ranked
+incidents by local prediction changes over ten epochs. It used the
+published cosine alignment loss and temporarily excluded stable cases.
+Each system formed one client. Five acquisition rounds and a final
+training round used a binary linear classifier and paid-count-weighted
+model averaging. A matched control ranked by the smallest final local
+logit gap. On the same twelve OpenRCA2 panels and sixteen paired draws,
+all arms spent 1,440, 2,320 and 3,480 additional units at the three
+increasing caps. The percentages of all decisions still incorrect were
+18.76, 14.20 and 9.82 for CHASe, 17.38, 11.64 and 6.87 for the matched
+control, and 15.82, 10.38 and 4.74 for pilot-adjusted uncertainty
+sampling. Relative to the matched control, prediction-change ranking
+increased residual error by 1.39, 2.55 and 2.94 percentage points, with
+respective intervals $[0.77,2.01]$, $[1.92,3.19]$ and $[2.44,3.45]$.
+These approximate 95\% intervals use 20,000 paired draw resamples and
+a separate maximum-statistic adjustment over both controls and all
+three caps. They describe variation conditional on these incidents
+and this choice of learner and acquisition schedule.

@@ -1,0 +1,8 @@
+test_complete_bills_and_unknown_response_invariance (__main__.TestFusion.test_complete_bills_and_unknown_response_invariance) ... ok
+test_constant_or_missing (__main__.TestFusion.test_constant_or_missing) ... ok
+test_fusion_calculation (__main__.TestFusion.test_fusion_calculation) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.503s
+
+OK
