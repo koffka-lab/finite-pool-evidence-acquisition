@@ -4,7 +4,7 @@
 
 ## Current comparison revision · 20 December 2026
 
-[Manuscript](comparison/paper/manuscript.pdf) · [Technical supplement](comparison/paper/supplement.pdf) · [Editable article and supplement](comparison/paper/KAIS_sources.zip) · [Results by baseline](comparison/extension/RESULTS.md) · [Reproduce the CPU studies](comparison/extension/README.md)
+[Manuscript](comparison/paper/manuscript.pdf) · [Technical supplement](comparison/paper/supplement.pdf) · [Editable article and supplement](comparison/paper/KAIS_sources.zip) · [Results by baseline](comparison/extension/RESULTS.md) · [Reproduce the CPU studies](comparison/extension/README.md) · [Verification report](publication/COMPARISON_VERIFICATION_20261220.md)
 
 Adaptive stopping reduced the mean cost of full-matrix certification versus fixed counts by 8.58% on coarse and 4.84% on fine tasks at radius 0.10 and a quarter-census cap. The alternative adaptive ranking tied on coarse tasks and the fine mean difference was inconclusive. The dictionary pilot led on single-coordinate accuracy. On the recorded incidents, finite-population Cross-PPI had the lowest mean error for the rate, while uncertainty sampling left the fewest incorrect decisions.
 
