@@ -1,5 +1,7 @@
 # CHASe and uncertainty sampling on recorded incidents
 
+**Reproduction.** The [comparison guide](../../README.md#reproduction) describes the public per-request results and how to regenerate full event ledgers. Commands below that read all paid observations assume complete ledgers. See [the inventory](../../LEDGERS.csv) for the archived subset.
+
 This supplementary experiment adapts [Zhang et al., IEEE TKDE 37 (2025), 3088–3102](https://doi.org/10.1109/TKDE.2025.3547423).
 The implementation follows [sections III-A to III-C of the author manuscript](https://arxiv.org/html/2504.17448v1).
 It tests binary classification of whether the frozen reference made a mistake on each incident. It is an additional analysis of the same exposed 146 OpenRCA2 incidents. The twelve panels reuse incidents, and the existing predictors and their historical training costs are common to all arms.

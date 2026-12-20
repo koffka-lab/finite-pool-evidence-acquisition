@@ -1,5 +1,7 @@
 # TKDD comparison on paid incident verification
 
+**Reproduction.** The [comparison guide](../../README.md#reproduction) describes the public per-request results and how to regenerate full event ledgers. Commands below that read all paid observations assume complete ledgers. See [the inventory](../../LEDGERS.csv) for the archived subset.
+
 [Zhang, Jiang, Zhang and Webb (2025), Dual-View Learning from Crowds, ACM TKDD 19(3), Article 61](https://doi.org/10.1145/3712605) motivate keeping the individual worker response vector as a separate view alongside ordinary features and combining supervised predictions. The [authors’ institutional record](https://research.monash.edu/en/publications/dual-view-learning-from-crowds/) describes worker selection, augmentation and class-probability fusion. Our study tests the two-view probability fusion component. It uses model scores, complete purchased columns and trusted training outcomes. Human worker screening, missing crowd responses and integrated crowd labels are outside this experiment.
 
 ## Design

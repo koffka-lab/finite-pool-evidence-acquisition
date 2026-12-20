@@ -1,0 +1,69 @@
+# Certified Evidence Acquisition with Cost-Aware Semantic Calibration
+
+**[Manuscript](paper/manuscript.pdf) · [Technical supplement](paper/supplement.pdf) · [Source and method notes](literature/SOURCES.md) · [Reproduction guide](#reproduction)**
+
+The current article is in this directory. The original [9 December research release](https://github.com/koffka-lab/finite-pool-evidence-acquisition/releases/tag/kais-2026-12-09) supplies the earlier studies. The prior submission and its reproduction instructions are preserved at the repository root.
+
+## How much does the stopping decision cost?
+
+At the primary error radius of 0.10, all three rules returned certificates in all 64 new paired worlds for both tasks. Costs below include all purchases as percentages of the price of verifying every label. The final two columns are reductions relative to each comparator's own mean bill, calculated before rounding.
+
+| Resolution | Adaptive | Selected fixed budget | First affordable | Saving vs fixed | Saving vs first |
+|---|---:|---:|---:|---:|---:|
+| Coarse | 9.45% | 9.54% | 22.81% | 0.97% | 58.59% |
+| Fine | 12.28% | 12.47% | 22.60% | 1.53% | 45.65% |
+
+The fixed and adaptive rules had identical mean production expenditures at this radius. The adaptive rule bought fewer calibration audits. Against immediate commitment the trade-off changes. Adaptive stopping used more calibration and planning time, then needed fewer trusted production labels. At radius 0.05 on fine tasks the first affordable plan returned 16 times, compared with eight for each alternative. A request that ends in abstention retains its costs. See [all cells](certified_run/results/cells.csv) and [paired differences with simultaneous intervals](certified_run/results/contrasts.csv).
+
+## Which comparisons address each claim?
+
+| Question | Design | Evidence |
+|---|---|---|
+| When is a pairwise lower bound attainable? | Exact solution of the relaxation and comparison with the optimal common policy. 158 numerical checks and 16,870 ordered KL checks | [Proof](refinement/proposition.tex) and [verification](refinement/README.md) |
+| When should the controller stop calibrating? | Adaptive, development-selected fixed and first-affordable rules, two resolutions and three radii. 1,152 requests, 863 returns, no returned bound exceeded | [Protocol and interpretation](certified_run/README.md) and [event audit](certified_run/verification.json) |
+| Is the matrix estimate competitive on one coordinate? | Uniform gold, MultiPPI, AM-PPI and prediction-powered active testing (PPAT) on the same 64 worlds, plus pilot and allocation sensitivities. 512 primary scalar runs and 256 sensitivities | [Methods](estimation/README.md), [design](projection/README.md) and [contrasts](projection/analysis/summary.csv) |
+| Which incidents should be checked? | A fixed population of 146 previously evaluated OpenRCA2 decisions per panel, 12 panels, 16 acquisition draws and three budgets. 5,184 primary requests and 1,152 sensitivities | [Protocol](recorded/README.md), [all outcomes](recorded/results/requests.csv) and [aggregate results](recorded/results/primary.csv) |
+| What does verification add? | 19,008 dependent checks of locked estimates. The full 75% cap includes the initial purchases. 7,571 certificates were returned and 13 missed the radius | [Exact procedure](recorded/verification.py), [coverage and costs](recorded/results/certificate.csv) and [paired costs](recorded/results/joint_cost.csv) |
+
+The matrix controller uses a supplied channel dictionary. At a cost of 9.45% of census its mean absolute error on the chosen coordinate was 0.002760. All four primary contrasts favored the projection at the 10% scalar cap. At 25%, only the uniform-gold contrast excluded zero. With a one-proxy pilot at 25%, PPAT had lower root mean squared error than the projection. The [independent solver](estimation/VALIDATED_MULTI.md) checked all 1,024 synthetic and 576 recorded MultiPPI continuous designs. Integer rounding is separate.
+
+Uniform sampling gave the lowest observed mean absolute error for the incident error rate at 25% and 40%. The pilot-calibrated score led numerically at 60%, with an inconclusive difference from MultiPPI. Uncertainty sampling left the fewest incorrect individual decisions at each cap. These outcomes concern a fixed, previously examined pool and simulated prices. No additional telemetry was collected. Each historical training bank costs 4,600 units and the per-request table reports both new expenditure and expenditure including that bank.
+
+## Published methods and their adaptations
+
+[Source records](literature/SOURCES.md) identify two studies in each of the five venues. The article distinguishes adapting a mechanism to a fixed paid pool from replicating an entire original benchmark.
+
+| Venue | Method tested | What the comparison measures |
+|---|---|---|
+| KDD | [CALM-TS](labeling/METHODS.md) | A calibrated gate on acquired model scores in place of live prompt probes |
+| KAIS | [SALIENT](labeling/METHODS.md) | Balanced active selection with a charged pilot ensemble and a reduced model |
+| TKDE | [CHASe](venues/tkde/README.md) | Prediction changes in three clients versus local margins under the same learner |
+| TKDD | [Dual-view fusion](venues/tkdd/README.md) | Combining public attributes and purchased response scores versus either view at identical purchases |
+| ICDM | [Cross-PPI corpus estimator](venues/icdm/README.md) | Cross-fitting versus uniform verification and pilot correction on identical label purchases |
+
+The last three comparisons were exploratory additions after inspection of the primary results. Each contributed 576 focal evaluations. The [decision totals](venues/outcomes.csv) include the component controls and a replayed uncertainty reference. The ICDM [request table](venues/icdm/results/requests.csv) and [verification results](venues/icdm/results/audit_summary.csv) are separate. The same panel versions and randomizations recur across methods. Repetition measures acquisition variability conditional on the corpus.
+
+## Reproduction
+
+Use a full checkout of this branch with original line endings. Run from the repository root. The first command requires only Python. The second also uses the numerical packages and verifies the rendered table sources. Neither command needs case-level ledgers or a GPU.
+
+```sh
+python -B comparison/check.py
+python -B comparison/reproduce.py
+```
+
+The [file manifest](MANIFEST.sha256) covers this revision except itself. The [test record](TEST_RESULTS.txt) contains 39 tests run in the execution workspace. The published checkout includes all comparison code, protocols, aggregate outcomes for each request and statistical summaries. It contains a subset of the original compressed event logs. [Ledger inventory](LEDGERS.csv) identifies each file and whether it is included. Local study checks that require every paid observation should be run on a regenerated copy.
+
+For full acquisition replay use CPython 3.12.16 with the [pinned packages](requirements.txt). The following command writes to a new directory on a CPU host and checks the scientific results against the published tables. It rebuilds the logs with fresh clocks. Durations and checksums containing clocks will vary. To run only one part, append `--only incidents` or `--only matrix`.
+
+```sh
+python -m pip install -r comparison/requirements.txt
+python -B comparison/reproduce.py --fresh ../acquisition-rerun
+python -B comparison/refinement/verify.py --output ../frontier-rerun
+```
+
+The article sources in [paper](paper/) override files with matching names in [the original manuscript directory](../manuscript/). The build uses a temporary directory and alternates pdfLaTeX passes on both documents with BibTeX after the first pass. Use a complete TeX installation with the dependencies in the supplied preamble and choose a new output directory. The [build report](paper/build_report.json) records the published PDF hashes and reference checks.
+
+```sh
+python -B comparison/paper/build.py ../article-build
+```
