@@ -1,0 +1,14 @@
+{
+  "manuscript": {
+    "pages": 44,
+    "references": 43,
+    "issues": [],
+    "sha256": "b40d633991dd65a6a79ae97d0a773cc00d86dd183c73c32be0ee38090188b6df"
+  },
+  "supplement": {
+    "pages": 84,
+    "references": 19,
+    "issues": [],
+    "sha256": "1e2c4853b9588699f27130d48df450c28a1e70bfdb10af263aefeb44cc13c398"
+  }
+}
