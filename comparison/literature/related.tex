@@ -1,0 +1,136 @@
+\section{Related work}
+\label{sec:related}
+
+A paid label can settle a case, reveal how a source encodes a class, or
+reduce uncertainty in an aggregate. These uses lead to different acquisition
+rules. For example, if two fine classes belong to the same task category,
+an audit that resolves a swap of those classes can be valuable for
+fine classification while leaving the coarse task moment unchanged. This
+distinction motivates our choice of both comparison methods and endpoints.
+
+\paragraph{Costly tests and attainable decisions.}
+Equivalence Class Edge Cutting selects tests to identify a decision class
+under unequal costs and correlated noise \cite{fcqGolovin2010}.
+Hyperedge Cutting permits overlapping decision regions
+\cite{fcqJavdani2014}. Controlled sensing and robust optimization also
+let the decision maker choose what to observe
+\cite{nitinawarat2013controlled,vayanos2026information}.
+In active correlation clustering, Aronsson and Haghir Chehreghani
+\cite{cmpAronsson2025} rank costly pairwise comparisons by entropy or
+expected information gain about a partition. Our audit score instead
+measures information per unit cost about distinctions between channels
+that matter for the requested task. A separate heuristic compares
+the audit price with the potential production saving under an optimistic
+channel assignment.
+
+Singular observations in sequential classification and parity in noisy
+decision trees have a long history \cite{fcqTatsuoka2003,fcqFeige1994}.
+We adapt stopped change of measure \cite{fcqKaufmann2016} by counting
+observations before a separating perfect query, with a separate term for
+the probability of buying it. Sequence-form and reachable-belief methods
+\cite{fcqKoller1994,fcqPoupart2015} provide finite reference solutions.
+Classical composite testing explains why the most difficult pair of
+hypotheses can understate the difficulty of testing whole families
+\cite[Section~2]{noveltyDonohoLiu1991}. Here the price of this distinction
+can be calculated exactly. With one call per weak source and a priced
+perfect fallback, Theorem~\ref{ncp:frontier} minimizes expected tariff under
+a separate error constraint in every world. Corollary~\ref{ncp:fixedgap}
+establishes an unbounded gap for the specified pairwise count relaxation
+at fixed noise and confidence, even with the pairwise posterior floors.
+The optimality statement concerns this structured class. The operational
+controller uses a restricted library of production plans.
+
+\paragraph{Learning from imperfect reports.}
+Dual-view learning from crowds combines predictions from features and from
+vectors of noisy worker labels \cite{cmpZhang2025dual}. Partial multi-label
+learning can infer a distribution over candidate labels jointly with a
+predictor, using label correlations to resolve ambiguity
+\cite{cmpLi2026partial}. In truth discovery, Zhang et al.\ \cite{cmpZhang2026truth} model changing dependence among sources with hidden
+Markov models. These studies highlight two separate questions. Which
+available reports support a prediction, and which source relationships
+justify transferring an audit? In our model a hypothesis specifies a joint
+tuple of channels. An observation restricts that tuple, which can eliminate
+possibilities for a different source. The certificate requires the true
+tuple to belong to the supplied dictionary and the observation process to
+satisfy the stated conditional sampling assumptions. Agreement among
+sources by itself cannot establish either condition.
+
+Noisy-label correction and loss factorization
+\cite{natarajan2013noisy,patrini2016factorization} give the statistical
+basis for estimating the label-dependent term of the softmax gradient.
+The identifiability of noise transitions depends on the information
+available about the latent labels \cite{liu2023identifiability}. Our target
+requires only the class distinctions preserved by the ontology.
+CALM-TS \cite{cmpXiao2026} uses disagreement across probes of a language
+model to decide which time-series labels to accept. Its selective risk
+concerns accepted labels. The task moment also includes cases that a gate
+rejects, so its error depends on how the procedure represents those cases.
+
+\paragraph{Prediction-assisted estimation and allocation.}
+Prediction-powered inference (PPI) includes finite-population estimation
+and nonasymptotic confidence sets based on bounded corrections
+\cite{angelopoulos2023ppi}. Oosterhuis et al.\ \cite{cmpOosterhuis2024}
+combine generated relevance judgments with trusted annotations to obtain
+intervals for retrieval metrics. Wang et al.\ \cite{cmpWang2026} estimate
+corpus rates by correcting machine labels with expert judgments and
+examine representativeness and leakage in calibration. A common lesson
+is that a source can predict accurately on average yet introduce a
+systematic error in a particular aggregate. In our setting the acquisition
+policy also pays to establish which corrections are admissible.
+
+Active statistical inference uses predicted uncertainty to guide label
+collection \cite{cmpZrnic2024}. Prediction-Powered Active Testing (PPAT)
+\cite{cmpAshouritaklimi2026} uses a proxy as a control variate and selects
+test cases to reduce the variance of the corrected risk estimate.
+MultiPPI \cite{cowenbreen2026multipppi} optimizes observation patterns and
+estimator weights across differently priced proxies, a problem related to
+multilevel best linear unbiased estimation \cite{croci2023mlblue}. Its
+practical procedure in Section~4.2.1 starts from a supplied fully labeled
+sample. Active MultiPPI (AM-PPI) \cite{brawand2026ampppi} routes each
+case to a predictor subset and allocates trusted labels according to
+residual uncertainty. Its second preprint version treats independent
+calibration labels as a separate resource outside the deployment budget.
+
+Our comparisons charge the pilot, trusted labels and proxy responses to
+the acquisition policy. The earlier covariance rectifier restricts both
+the observation patterns and coefficients. The added allocation and
+active testing comparisons examine point estimation under paid sampling.
+A small observed estimation error and an asymptotic interval answer
+different questions from a finite-sample bound on the probability of
+returning an inaccurate estimate.
+
+\paragraph{When to stop buying labels.}
+Confidence sequences permit optional stopping, including under sampling
+without replacement \cite{howard2021confidence,waudbysmith2020wor}.
+Recent approaches extend prediction assistance to sequential inference
+through e-values \cite{csillag2025evalues} and asymptotic confidence
+sequences \cite{cmpKilian2025}. In pool-based active learning,
+Pullar-Strecker et al.\ \cite{cmpPullar2024} assess stopping rules by
+trading label cost against predictive accuracy. For a requested error
+radius, the analogous decision arises once an affordable certifying plan
+exists. A further audit costs money but may unlock a cheaper production
+source. We introduce a first-affordable control that commits at the first
+feasible global plan along its audit path. Together with the selected
+fixed budget, this control tests the value of anticipating production
+savings under the same certificate requirements.
+
+\paragraph{Prediction after acquisition.}
+SALIENT \cite{cmpBadine2026} combines self-supervised representations,
+model adaptation and class-balanced pool selection. In federated active
+learning, CHASe \cite{cmpZhang2025chase} uses changes in predictions across
+epochs to select cases under client heterogeneity. The value of adding
+imperfect observations is task dependent. For example, in software-project
+data, larger training sets containing imperfect records often improved
+prediction of user satisfaction \cite{cmpRadlinski2026}. These findings
+motivate measuring predictive loss separately from moment certification.
+
+Our simulated clients have fixed objective weights
+\cite{mcmahan2017federated}. Fed-PPI \cite{luo2024fedppi} already combines
+client imputations and corrections for finite-population objectives.
+The paired learner draws on online power tuning, fold-excluded reuse and
+design-based correction \cite{shoham2025ppssl,zrnic2024cross,chernozhukov2026designbased}.
+When every method receives the same paid bank, the comparison measures
+the use of acquired evidence. Allowing each method to purchase different
+labels also tests the choice of evidence. The supplementary preference
+analysis uses TOPSIS \cite{opricovic2004compromise} to combine reported
+criteria and remains separate from both acquisition decisions.

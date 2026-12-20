@@ -1,0 +1,24 @@
+{
+  "additional_unequal_rows": 80,
+  "archived_grid_rows": 78,
+  "checks_sha256": "de3ca04c80126a893a9606e8527a29631e73d03f4ad47d2e52874edeaac35b5a",
+  "direction": "lower LP without KL, upper witness with every original constraint",
+  "files_sha256": {
+    "frozen_verification_protocol.json": "f590601aece76496c9cf5aef84299a8f34e31dd6932b625b9e727352750fd2e6",
+    "results/fixed_confidence_separation.csv": "79e40ae8cb5e26619e6fddd947f3051cae763e9eac0fff18e9866835e7c62fd5",
+    "results/frontier_lp_checks.csv": "19ea4b2e0b0c01d8270790078d64cb0485b081d1069afca482f96272c4dce78d",
+    "results/illustrative_frontier.csv": "b81e91405dd6afbebc860d6f24ca1548cff62c3889044d3ac5d05cd26d87e256"
+  },
+  "interior": 134,
+  "max_abs_gap": 2.220446049250313e-15,
+  "max_kl_violation": 0.0,
+  "max_lp_violation": 8.881784197001252e-16,
+  "numpy": "2.3.5",
+  "ordered_kl_checks": 16870,
+  "python": "3.12.16",
+  "scipy": "1.17.0",
+  "strict": 75,
+  "tolerance": 1e-08,
+  "total": 158,
+  "verification_code_sha256": "921d2eab7107f221f121033aefadf7daed64d66e0d4f018ead24331927a0bca0"
+}

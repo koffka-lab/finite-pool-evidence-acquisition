@@ -1,0 +1,100 @@
+\begin{proposition}[Exact value of the pairwise count relaxation]
+\label{cmp:relax}
+Under Theorem~\ref{ncp:frontier}, take $0<\delta<1/2$ and
+$B\ge G+\sum_jc_j$. Put
+\[
+ d=1-2\delta,\quad v_j=1-2\eta_j,\quad
+ \eta_* = \max_j\eta_j,\quad
+ L=(1-\delta/\eta_*)_+,\quad A=\sum_j c_j/v_j .
+\]
+Here $x_+=\max\{x,0\}$. The optimum of
+Eq.~\eqref{eq:minor-pairwise-count-program} is
+\begin{equation}
+ R=GL+(d-L)\min\{G,A\}.
+ \label{cmp:relax-value}
+\end{equation}
+The same optimum holds if all KL constraints are omitted.
+\end{proposition}
+
+\begin{proof}
+Fix a transformed coordinate $j$. Flipping just $Z_j$ pairs every
+world with a unique opposite-target neighbour. Under the equal prior
+on such a pair, the posterior error is $1/2$ until query $j$ and
+$\eta_j$ thereafter, up to the exact query. All other weak responses
+have identical laws on this pair. Thus the pair floor, averaged over
+the matching, gives $\bar z\ge(1-\delta/\eta_j)_+$ for the uniform
+world average $\bar z$ of the gold inclusion probabilities. Consequently
+$\bar z\ge L$. Conversely, every separated pair differs in some
+coordinate $j$, so the one-query history at $j$ gives
+$\beta_{\theta\theta'}\le\eta_j\le\eta_*$.
+
+The ordered TV constraints against each one-coordinate neighbour
+give $n_{\theta j}\ge(d-z_\theta)_+/v_j$. Convexity of the positive
+part bounds the average tariff below by
+$G\bar z+A(d-\bar z)_+$. Since $0\le L<d$, the minimum for
+$\bar z\in[L,1]$ occurs at $L$ or $d$ and equals
+Eq.~\eqref{cmp:relax-value}.
+
+Choose the minimizing endpoint $z$ in every world and set
+$n_{\theta j}=n_j=(d-z)/v_j$. The inequalities
+$z\ge L\ge 2(\eta_j-\delta)$ and $z\ge1-\delta/\eta_j$
+imply respectively $0\le n_j\le1$ and $n_j\eta_j\le\delta$.
+The horizon $m+1$ and the assumed budget then hold by the individual
+caps. The floor holds by the bound on $\beta_{\theta\theta'}$, and
+any differing coordinate supplies the entire TV requirement.
+
+For that coordinate set $a=1-\delta-z$, $b=\delta$. Then
+$a-b=n_jv_j\ge0$ and
+\[
+ (a,b)=n_j(1-\eta_j,\eta_j)+(1-n_j)(q,q),
+ \qquad q=\frac{\delta-n_j\eta_j}{1-n_j}
+ \quad (n_j<1).
+\]
+Indeed $0\le2(\delta-n_j\eta_j)=1-z-n_j\le1-n_j$,
+so $q\in[0,1/2]$. For $n_j=1$ the common residual is zero.
+Joint convexity of binary relative entropy yields
+$f_\delta(z)=\operatorname{kl}(a,b)\le
+n_j\operatorname{kl}(1-\eta_j,\eta_j)$.
+This proves both KL orders for every separated pair, as any remaining
+divergences are nonnegative. The constructed counts attain the lower bound.
+\end{proof}
+
+\begin{corollary}[When the gap is strict or unbounded]
+\label{cmp:strict}
+In Proposition~\ref{cmp:relax}, $R=V$ for $m=1$.
+For $m\ge2$, one has $R<V$ exactly when $A<G$.
+With $c_j=sa_j$ for fixed $a_j>0$ and all other parameters fixed,
+$V/R\to\infty$ as $s\downarrow0$ exactly when
+$\eta_*\le\delta<r$.
+\end{corollary}
+
+\begin{proof}
+Write $L_r=(1-\delta/r)_+$ and $A_r=C/(1-2r)$.
+Theorem~\ref{ncp:frontier} gives
+$V=GL_r+(d-L_r)\min\{G,A_r\}$. For one source $r=\eta_*$
+and $A_r=A$. For at least two sources,
+$1-2r=\prod_j v_j<v_k$ for every $k$, giving $A_r>A$ and
+$L_r\ge L$. Both values equal $Gd$ when $A\ge G$.
+Otherwise the increase from $A$ to $\min\{G,A_r\}$ is strict,
+with $d-L_r>0$, and increasing $L$ to $L_r$ cannot lower the value.
+Under tariff scaling, the two limiting values are $GL_r$ and $GL$.
+If both vanish, both optima are positive multiples of $s$ for all
+sufficiently small $s$. Thus divergence occurs precisely for $L=0<L_r$.
+\end{proof}
+For the two-source example in Fig.~\ref{fig:novelty-exact-frontier},
+$R=\min\{C,8\}$. At $C=0.01$ the exact ratio is $445$.
+
+\paragraph{Numerical check.}
+We solved a lower-bounding linear program with all world-indexed variables,
+source caps, horizon, budget, ordered TV constraints and posterior floors,
+omitting only KL. Posterior floors were computed by enumerating partial
+response patterns. Separately, we checked the constructed counts against
+every constraint, including the nonlinear KL rows. The 78 archived
+parameter rows and 80 additional rows with unequal source errors and prices
+gave maximum absolute discrepancy below $2.3\times10^{-15}$ between the
+linear optimum and Eq.~\eqref{cmp:relax-value}. All 16,870 ordered KL
+checks passed at tolerance $10^{-8}$. Of the 158 rows, 134 are interior
+and 24 check the limiting endpoints $\delta=0$ and $1/2$, where
+the floors force gold or a fair guess suffices, respectively. These
+calculations check the relaxation separately from the full policy
+optimizations in Supplement~\ref{S-ncp:verification}.
