@@ -11,6 +11,9 @@ distinction motivates our choice of both comparison methods and endpoints.
 \paragraph{Costly tests and attainable decisions.}
 Equivalence Class Edge Cutting selects tests to identify a decision class
 under unequal costs and correlated noise \cite{fcqGolovin2010}.
+We implement the posterior score of their EffECXtive approximation
+on the same channel classes as the information rule. This gives a direct
+test of the choice of audit with the terminal certificate held fixed.
 Hyperedge Cutting permits overlapping decision regions
 \cite{fcqJavdani2014}. Controlled sensing and robust optimization also
 let the decision maker choose what to observe
@@ -52,7 +55,8 @@ justify transferring an audit? In our model a hypothesis specifies a joint
 tuple of channels. An observation restricts that tuple, which can eliminate
 possibilities for a different source. The certificate requires the true
 tuple to belong to the supplied dictionary and the observation process to
-satisfy the stated conditional sampling assumptions. Agreement among
+satisfy the stated conditional sampling assumptions. Our held-out study varies dependence while holding the
+one-report law fixed to isolate this assumption. Agreement among
 sources by itself cannot establish either condition.
 
 Noisy-label correction and loss factorization
@@ -116,7 +120,8 @@ savings under the same certificate requirements.
 
 \paragraph{Prediction after acquisition.}
 SALIENT \cite{cmpBadine2026} combines self-supervised representations,
-model adaptation and class-balanced pool selection. In federated active
+model adaptation and class-balanced centroid initialization, followed by
+selection using uncertainty, distance and deferred cases. In federated active
 learning, CHASe \cite{cmpZhang2025chase} uses changes in predictions across
 epochs to select cases under client heterogeneity. The value of adding
 imperfect observations is task dependent. For example, in software-project

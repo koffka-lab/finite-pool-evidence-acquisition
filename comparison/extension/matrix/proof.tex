@@ -1,0 +1,185 @@
+\subsection{A centered certificate for a single production block}
+\label{sec:centered-proof}
+
+The public feature total supplies a known component of the target.
+Let $C$ map each fine label to one of $k$ task classes, with one unit
+entry in each column, and set $u=\mathbf 1_k/k$. Fix the population,
+including its labels, and the true channel of each client. Condition
+on the history at commitment, after all calibration purchases. Client
+$i$ has $N_i$ cases, weight $p_i$, verified set $A_i$, remaining set
+$U_i$ of size $m_i$ and residual weight $w_i=p_i m_i/N_i$. The design
+chooses one source, a centered decoder with columns $d_{io}$ and a
+count $1\le n_i\le m_i$ for each nonempty remainder. For gold,
+$d_{iy}=C_{\cdot y}-u$. For a weak source, subtract $u$ from every
+column of the chosen correction matrix.
+
+Draw independent simple random samples $S_i$ without replacement
+from $U_i$. For a weak source assume fresh independent responses
+$O_{ij}$ given the labels and true channels, independent of sample
+selection. For gold set $O_{ij}=y_{ij}$. Write the estimate as
+\begin{equation}
+\label{eq:centered-estimate}
+\widehat M =
+\sum_i \frac{p_i}{N_i}
+\left(\sum_{j\in A_i}C_{\cdot y_{ij}}x_{ij}^{\top}
+ +u\sum_{j\in U_i}x_{ij}^{\top}\right)
++\sum_{i:m_i>0}\frac{w_i}{n_i}
+ \sum_{j\in S_i}d_{iO_{ij}}x_{ij}^{\top}.
+\end{equation}
+Thus every verified case contributes once. Exact aggregation applies
+even when the audits selected atypical cases or revisited an anchor.
+
+\paragraph{Quantities available before production.}
+In what follows omit empty remainders. Use public bounds
+$\|x_{ij}\|\le L_i$ and $x_{ij}^{\top}x_{i\ell}\ge b_i$ throughout
+the original client. The code uses the maximum norm and the minimum
+Gram entry, allowing zero as a lower bound for nonnegative features.
+For a surviving channel $h$ and label $y$, let
+$\mu_{ihy}=\E_h[d_{iO}\mid y]$. Take maxima over all surviving
+channels and labels to form
+\[
+\begin{aligned}
+a_i &= \max_{h,y}\|\mu_{ihy}\|^2, \qquad
+q_i = \max_{h,y}\E_h[\|d_{iO}-\mu_{ihy}\|^2\mid y],\\
+e_i &= \max_{h,y}\|\mu_{ihy}-(C_{\cdot y}-u)\|.
+\end{aligned}
+\]
+An empty confidence set precludes weak production. Gold uses
+$a_i=1-1/k$ and $q_i=e_i=0$ regardless of the set.
+Let $D_i$ bound the diameter of the possible matrices
+$d_{io}x_{ij}^{\top}$ and let $H_i$ bound their diameter for a
+fixed case as its response varies. With $d,d'$ ranging over the
+centered decoder columns, valid choices for a weak source are
+\[
+\begin{aligned}
+D_i^2 &= \max_{d,d'} \big\{
+ L_i^2(\|d\|^2+\|d'\|^2)
+ -2\min(b_i d^\top d',L_i^2 d^\top d')\big\},\\
+H_i^2 &= L_i^2\max_{d,d'}\|d-d'\|^2 .
+\end{aligned}
+\]
+These follow by expanding the squared Frobenius distance. For gold,
+$H_i=0$ since each case has a fixed label. Equal task classes have
+decoder inner product $1-1/k$ and distinct classes have $-1/k$,
+so one may take
+\[
+ D_i^2=\max\{2L_i^2,\ 2(1-1/k)(L_i^2-b_i)\}.
+\]
+
+\begin{proposition}[Conditional production bound]\label{prop:centered}
+For a history on which each selected weak source's true channel is
+in its confidence set, take $0<\delta<1$ and put
+\[
+\begin{aligned}
+f(m,n)&=\frac{m-n}{n(m-1)}, &
+s(m,n)&=\sum_{j=1}^n\left(\frac{m-n}{n(m-j)}\right)^2
+\qquad (n<m).
+\end{aligned}
+\]
+Set both functions to zero at a census, including $m=n=1$. Define
+\[
+\begin{aligned}
+ B &= \sum_i w_i L_i e_i,\\
+ V_i &= w_i^2 L_i^2\{a_i f(m_i,n_i)+q_i/n_i\},\\
+ T_i &= \tfrac12\log(1/\delta)\,w_i^2
+     \{D_i^2 s(m_i,n_i)+H_i^2/m_i\}.
+\end{aligned}
+\]
+With conditional probability at least $1-\delta$, the error relative
+to the original population moment $M$ satisfies
+\begin{equation}
+\label{eq:centered}
+ \|\widehat M-M\|_F
+ \le B+\sqrt{\textstyle\sum_i V_i}+\sqrt{\textstyle\sum_i T_i}.
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+All expectations in this proof condition on the commitment history.
+The uniform inclusion probabilities in \eqref{eq:centered-estimate}
+bound the norm of the bias by $B$. For the centered fluctuation set
+$F=\|\widehat M-\E\widehat M\|_F$. Within one client suppress $i$
+and write $z_j=\mu_{hy_j}x_j^\top$. The mean squared deviation of
+the sample average of $z_j$ from its population average $\bar z$ is
+\[
+ f(m,n)\,\frac1m\sum_{j\in U}\|z_j-\bar z\|_F^2
+ \le f(m,n)\,L^2 a .
+\]
+Indeed, expanding the square gives inclusion probabilities $n/m$
+and $n(n-1)/(m(m-1))$ for singletons and pairs when $m>1$.
+Conditional on the sample, the independent response deviations
+have mean zero and contribute at most $L^2q/n$. Independence across
+clients and Jensen's inequality give $\E F\le\sqrt{\sum_i V_i}$.
+
+Apply the conditional bounded differences argument
+\cite{McDiarmid1998} to the Doob martingale of the scalar $F$.
+For the proof only, generate one independent potential response per
+residual weak case before drawing any indices. This gives the same law
+on purchased responses. Reveal these potentials one at a time, leaving
+the samples unobserved. Compare two possible responses to one case by
+using identical future potentials and samples. The norm changes only
+when the case is selected, then by at most $wH/n$. Its inclusion
+probability is $n/m$, hence the range of the next conditional
+expectation has length at most $wH/m$. Squaring and summing over
+$m$ cases gives $w^2H^2/m$.
+
+Now all potential matrices are fixed. Reveal a random ordering of each
+sample one index at a time. For two alternatives at draw $j$, couple
+the remaining permutations by transposing those two indices. If the
+other index occurs among the next $n-j$ draws, the final sample sets
+coincide. Otherwise they differ by one replacement, which changes $F$
+by at most $wD/n$. For $n<m$ the latter event has probability
+$(m-n)/(m-j)$ conditional on the common prefix. The squared ranges
+therefore sum to at most $w^2D^2s(m,n)$. A census has no index
+contribution, although a weak census still has response noise.
+
+Let $R$ be the sum of the squared range bounds from both stages over
+all clients. The conditional exponential moment bound for each centered
+increment of range length $c$ is $\exp(\lambda^2c^2/8)$. Iteration
+and minimization in $\lambda>0$ give
+$\Pr(F-\E F>t)\le\exp(-2t^2/R)$ for $R>0$ and $t>0$.
+For $R=0$ the fluctuation is constant. Substitution of
+$t=\sqrt{R\log(1/\delta)/2}$ and the bias bound completes the proof.
+\end{proof}
+
+\paragraph{Planning and risk.}
+The local planner uses $\eta=0.30$ and the Cauchy--Schwarz bound
+\[
+ \sqrt{\textstyle\sum_i V_i}+\sqrt{\textstyle\sum_i T_i}
+ \le \sqrt{\textstyle\sum_i\{V_i/\eta+T_i/(1-\eta)\}} .
+\]
+With $I$ clients it limits each summand inside the last square root to
+$(\epsilon-10^{-9})^2/I$. It enumerates trusted labels and the
+admissible single-source corrections, retaining only weak corrections
+with worst-case defect at most $10^{-10}$. For each it takes the first
+feasible integer count, then minimizes tariff with ties settled by
+source and nominal channel indices. Singleton supports used in optimistic
+scores cannot replace the full support in the terminal decision.
+The implementation pads numerical bounds and checks the total radius
+including $B$ before any production purchase.
+
+The competing gold design uses \eqref{eq:centered} directly. It starts
+at one case per nonempty client and orders further increments to count
+$r=2,\ldots,m_i$ by increasing $r\sqrt{g_i}/(w_i L_i)$, with trusted
+unit price $g_i$ and ties in client order. It takes the first prefix
+meeting the guarded target and rechecks the integer counts. The
+historical gold sensitivity uses its separately specified count schedules
+with the same bound. These are feasible allocation rules with no claim
+of global integer optimality.
+
+Among plans passing the radius test, select the lowest production tariff,
+breaking ties by radius. Pay for production only if the tariff plus
+already charged audits fits the cap. This selection is measurable at
+commitment, so the conditional bound applies to the selected plan
+without a multiplicity charge over candidates. Integrating over
+commitment histories bounds the probability of returning an erroneous
+certificate by the probability of losing a true channel plus $\delta$.
+This is a bound on the joint event of return and error, without
+conditioning on return. With the two-epoch schedule, time-uniform
+channel sets spend $0.01$ in total and one block per epoch spends
+$0.02$ each, giving $0.05$ by a union bound. Gold alone requires
+no channel coverage and may use $0.025$ per epoch, or $0.05$ for one
+draw over the entire request. Reuse with the target unchanged adds no
+new error event. The validity statement for weak production requires
+the stated channel and independence assumptions and does not extend
+to stress experiments that deliberately violate them.

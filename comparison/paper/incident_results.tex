@@ -1,0 +1,132 @@
+\subsection{Finding errors and estimating their frequency}
+We evaluated 146 previously examined OpenRCA2 incidents. Buying
+a trusted label reveals whether a frozen prediction was wrong.
+Two task resolutions, two views and three training banks give
+12 versions of these same cases. A trusted check costs 40 units
+and other model reports cost 1, 2 or 4. The caps are 1,460, 2,336
+and 3,504 units, or 25\%, 40\% and 60\% of a trusted census.
+Each fitted bank previously cost 4,600. We applied 64 new paired
+acquisition orders to every version and cap. Estimates average
+over the versions within a seed. The 64 acquisition blocks are
+the resampling units. We keep the earlier 16 orders separate.
+
+\paragraph{Estimating the proportion of errors.}
+We compared nine estimates on 20,736 requests. The cross-fitted
+rule adapted from Wang et al.~\cite{cmpWang2026} uses an average
+prediction for unchecked cases plus a correction from verified cases.
+Call this estimate $T$. If $n$ cases have been checked uniformly,
+with mean $\bar Y_S$, we know their exact contribution. Our
+finite-population variant is
+\[
+ T_{\rm pop}=(n/146)\bar Y_S+(1-n/146)T.
+\]
+At the largest cap, 87 cases have already been purchased. Applying
+the correction only to the remaining 59 changes the resulting error
+substantially. The two versions use identical labels and fits.
+The endpoint is mean absolute error (MAE) in percentage points.
+Supplementary Table~\ref{S-ext:incident-est-mae} gives all nine means
+for each cap. All intervals below are approximate simultaneous 95\%
+intervals within the 108 paired contrasts for this endpoint.
+
+The finite-population version led at 25\%, 40\% and 60\%, with
+MAE of 4.914, 3.259 and 2.122. The original adaptation obtained
+5.130, 3.568 and 3.090. At the smallest cap the difference of
+$-0.217$ points had interval $[-0.451,0.018]$. At the larger caps
+both intervals excluded zero. Against uniform verification the
+advantages were 0.392, 0.495 and 0.290 points, again with a clear
+difference only at the larger caps. At 60\% the difference from
+pilot correction was $-0.095$ points $[-0.272,0.083]$.
+
+An additional check extended just the uniform and pilot methods
+to 4,096 orders. At 40\%, uniform verification had led by 0.173
+points on the original 16 orders. It now trailed by 0.097 points
+$[0.060,0.134]$ in a separate three-cap family. Even for these
+simple rules the original ranking depended on the draws used.
+
+\paragraph{Certifying a number after locking it.}
+After a method fixes its estimate, an independent uniform order
+of the remaining cases permits exact hypergeometric inversion.
+We either spend the 0.05 error allowance at the last affordable
+sample size or divide it across up to five planned looks. Both
+schedules include earlier trusted purchases and use the same
+4,380-unit total cap excluding the historical bank. A failed
+check leaves the estimate unchanged and the bill payable.
+At radius 0.10 on the 20,736 rate estimates the single look returned
+11,222 times with eight erroneous returns. Five looks gave 8,074
+returns with four errors. The single look cost an additional 82.23
+units per request on average. At radius 0.20 the gap in returns
+fell to 275, while the extra cost rose to 909.92 units. Choosing
+a schedule requires deciding how much an additional return is
+worth before observing the follow-up. Table~\ref{S-ext:incident-audits}
+reports all radii, including the low return rates at radius 0.05.
+
+\paragraph{Correcting individual decisions.}
+Each of nine policies also had to decide which of the 146 predictions
+were wrong. Verified decisions count as correct. For every other case
+we score the policy's completed decision, including any fallback after
+an automatic acceptance rule abstains. Uncertainty sampling
+buys the labels of cases with probabilities closest to one half
+after shifting the public score by a smoothed pilot residual. This rule can concentrate spending
+on difficult cases. Each policy pays for its own observations,
+and the common cap permits differences in actual expenditure. This distinction matters for
+the adaptations of CALM-TS~\cite{cmpXiao2026} and
+SALIENT~\cite{cmpBadine2026}, which can defer decisions. Their original
+guarantees do not transfer to these completions.
+
+\begin{table}[tbp]
+\centering\small
+\caption{OpenRCA2 performance under three spending caps. The upper
+panel gives absolute error in the estimated error rate in percentage
+points. The lower panel gives the percentage of individual decisions
+left incorrect. Each mean covers 64 draws of 12 versions of one corpus.
+Bold type marks the smallest observed means within each panel.}
+\label{tab:incident-main}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Method & 25\% & 40\% & 60\%\\
+\midrule
+\multicolumn{4}{@{}l}{\emph{Estimating the error rate}}\\
+Finite-population Cross-PPI & \textbf{4.914} & \textbf{3.259} & \textbf{2.122}\\
+Cross-PPI & 5.130 & 3.568 & 3.090\\
+Uniform verification & 5.306 & 3.754 & 2.412\\
+Pilot correction & 6.308 & 3.805 & 2.216\\
+MultiPPI & 6.366 & 3.646 & 2.257\\
+MultiPPI, dual solver & 6.368 & 3.625 & 2.256\\
+AM-PPI & 6.745 & 3.800 & 2.431\\
+PPAT & 6.851 & 3.852 & 2.448\\
+PPAT, one proxy & 6.279 & 3.792 & 2.385\\
+\midrule
+\multicolumn{4}{@{}l}{\emph{Correcting individual decisions}}\\
+Uncertainty & \textbf{15.714} & \textbf{10.313} & \textbf{4.747}\\
+Local margin & 17.608 & 11.673 & 6.940\\
+CHASe & 18.987 & 14.200 & 9.469\\
+Uniform + logistic & 18.925 & 14.542 & 9.576\\
+CALM-TS & 18.499 & 16.429 & 10.715\\
+SALIENT & 20.712 & 17.775 & 16.510\\
+Dual-view fusion & 18.195 & 16.531 & 11.351\\
+Public view & 21.559 & 19.769 & 13.745\\
+Proxy view & 16.957 & 15.570 & 10.970\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Uncertainty sampling left the fewest mistakes at every cap
+(Table~\ref{tab:incident-main}). All 24 comparisons against it
+excluded zero in the family of 108 simultaneous intervals for this
+endpoint. At 25\%, the closest policy, the proxy view, left 1.24
+percentage points more mistakes $[0.65,1.84]$. At 40\% and 60\%
+the closest policy was local margin, behind by 1.36
+$[0.92,1.80]$ and 2.19 $[1.81,2.57]$ points.
+Within the same federated learner, local margins beat the prediction
+changes used by CHASe~\cite{cmpZhang2025chase} at each cap.
+At identical purchases, dual-view fusion~\cite{cmpZhang2025dual}
+improved on the public view but lost to the proxy view at all three caps.
+
+At 40\%, uncertainty and local margin each bought 58 labels.
+Local margin estimated the error rate more accurately, with an
+MAE of 5.48 points versus 9.21 for uncertainty. With five
+looks at radius 0.10, local margin returned 313 certificates out
+of 768 and uncertainty returned 102
+(Supplementary Table~\ref{S-ext:label-table}). Correcting more
+individual decisions can leave a larger imbalance between false
+positives and false negatives.

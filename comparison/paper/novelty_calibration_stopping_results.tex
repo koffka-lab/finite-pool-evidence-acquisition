@@ -1,0 +1,39 @@
+\paragraph{Calibration efficiency and return rates.}
+At the prespecified radius 0.10, both policies certify all 64 confirmation
+worlds on both tasks. Adaptive stopping costs 9.8656\% versus 9.9570\%
+of census tariff on coarse tasks and 12.3897\% versus 12.5725\% on fine
+tasks. The paired savings are 0.0915 census percentage points
+[0.0886, 0.0944] and 0.1828 points [0.1698, 0.1958], respectively,
+with approximate simultaneous intervals from the declared cost family.
+These correspond to relative tariff reductions of 0.92\% and 1.45\%.
+At radius 0.20 both policies again certify every world; relative tariff
+reductions are 8.09\% coarse and 3.76\% fine, corresponding to 0.0926
+and 0.1860 census percentage points.
+
+A descriptive decomposition of the saved ledgers isolates the mechanism:
+at both radii 0.10 and 0.20, the production source choices and production
+tariffs are identical in every paired world. All tariff savings therefore
+come from calibration expenditure. At radius 0.10, adaptive stopping
+reduces mean audit counts by 60.8\% coarse and 50.0\% fine, and mean per-request process
+CPU by 36.6\% and 27.4\%. At radius 0.20 the corresponding reductions
+are 60.9\% and 48.9\% for audits, and 35.8\% and 26.3\% for mean per-request process CPU.
+Resource reductions are reported as descriptive summaries. Process CPU
+measures method execution per request; development, tuning and the complete
+research workload are reported separately
+in Section~\ref{sec:novelty-calibration-details}.
+The matched design attributes these calibration savings to the
+stopping decision.
+
+Return rates at the strict radius depend on task resolution. At 0.05, adaptive stopping
+certifies 24 coarse worlds versus 16 for the fixed budget, with eight
+adaptive-only returns. Fine tasks produce three adaptive returns and nine fixed-budget
+returns, with six fixed-only returns. Among the three jointly successful fine worlds, the fixed arm
+costs 1.756 census percentage points less on average. That sparse cell
+remains descriptive because bootstrap resamples can contain no joint
+success; it receives no cost interval. Actual expenditures are recorded for every request. These results
+characterize the relationship between calibration expenditure and
+return frequency across task resolutions and requested radii.
+
+Across all 768 requests there are 564 returned certificates and no
+observed certificate violations. The return counts are accompanied by pointwise exact binomial uncertainty;
+for example, a 64/64 count has a 95\% interval of [0.9440, 1.0000].

@@ -136,8 +136,11 @@ The uniform reference uses gold alone. Neither procedure assumes that
 the original supplied dictionary is correct for real incidents.
 
 \paragraph{CALM-TS and SALIENT.}
-The CALM-TS adaptation uses precomputed classifier views in place of
-language-model probes. It buys as many full views as possible while
+For CALM-TS~\cite{cmpXiao2026} we substitute precomputed classifier
+views for language-model probes. The published description uses
+eight features and a Brier objective. We use six vote and probability
+summaries and quadratic logistic regression with an $\ell_2$ penalty
+and log loss. The policy buys as many full views as possible while
 reserving a verification slot. It extends calibration with half the
 remaining label capacity, uses five-fold fitted correctness scores on
 disagreement features and sets the gate at the 95th percentile among
@@ -146,11 +149,15 @@ with fewer than ten calibration errors. It verifies low-scoring rejections
 as far as the budget permits. For the separate complete-pool outcome,
 unresolved cases use the mean view probability with threshold $0.5$.
 Those cases remain abstentions for selective reporting.
+The gate ranks scores among calibration mistakes. The fraction of
+mistakes accepted and the fraction of accepted decisions that are
+wrong have different denominators. We infer no 5\% selective-risk
+guarantee from this empirical threshold.
 
-SALIENT uses an autoencoder, a centroid transformation, a frozen
+Our SALIENT adaptation~\cite{cmpBadine2026} uses an autoencoder, a centroid transformation, a frozen
 three-model ensemble trained on purchased pilot labels, a residual
-adapter, centroid-nearest bootstrap queries and iterative class-balanced
-active selection. The compact neural architecture, histogram gradient
+adapter and class-balanced centroid initialization. Subsequent rounds
+use uncertainty, distance and deferred cases with SMOTE. The compact neural architecture, histogram gradient
 boosting implementation and batch sizes are adapted to these 146 cases.
 Both models must fund every additional trusted label. The comparison
 includes a logistic classifier fitted to a uniform gold sample and

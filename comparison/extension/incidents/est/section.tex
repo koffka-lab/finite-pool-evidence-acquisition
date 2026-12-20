@@ -1,0 +1,133 @@
+\subsection{Additional acquisition draws for incident error rates}
+\label{ext:incident-est}
+We kept the 146 decisions, twelve panel versions, 15-case pilot and
+prices of Section~\ref{cmp:oracle}. We used 64 new acquisition seeds
+(881220001 through 881220064) across every panel, method and cap.
+The nine rules produced 20,736 estimates. Each cell averages 768
+requests, with 64 independent acquisition blocks. The experiment is
+exploratory because the same cases informed the earlier comparisons.
+
+\paragraph{Accounting for the verified subtotal.}
+Let $S$ be the full set of $n$ uniformly verified cases, including the
+pilot. Let $u$ be the average of the five fitted predictions over
+the unverified cases and $v$ the mean out-of-fold prediction on $S$.
+The Cross-PPI adaptation of Wang et al.\ \cite{cmpWang2026} gives
+$T=u+\bar Y_S-v$. To estimate the full-pool mean, we also used
+\[
+  T_{\mathrm{pop}}
+   = \frac{\sum_{i\in S} Y_i+(146-n)T}{146}
+   = \bar Y_S + \frac{146-n}{146}(u-v).
+\]
+Both estimates use identical purchases and fitted folds. This adjustment
+weights the estimated shift by the unresolved share. Its effect grows
+with the sampling fraction for a fixed shift. The two versions and the
+uniform and pilot references all bought 36, 58 and 87 labels at the
+three caps, costing 1,440, 2,320 and 3,480 units. We retained all
+point estimates, including one AM-PPI estimate outside $[0,1]$.
+
+\paragraph{Paired inference.}
+We averaged within each acquisition seed across all twelve panel
+versions. For each family we resampled entire seed blocks 20,000 times
+and took the 95th percentile of the maximum absolute centered contrast
+divided by its bootstrap standard deviation. We used this multiplier
+for approximate simultaneous 95\% intervals and omitted intervals for
+constant contrasts. One family contains all 108 paired differences in
+mean absolute error across nine methods and three caps. These intervals
+measure variation in sampling the fixed corpus.
+
+\begin{table}[!htbp]
+\centering\small
+\caption{Mean absolute error in percentage points on the 64 new
+acquisition draws. The last two rows use identical five-fold fits.}
+\label{ext:incident-est-mae}
+\begin{tabular}{lrrr}
+\toprule
+Method & 25\% & 40\% & 60\%\\
+\midrule
+Uniform verification & 5.306 & 3.754 & 2.412\\
+Pilot correction & 6.308 & 3.805 & 2.216\\
+MultiPPI & 6.366 & 3.646 & 2.257\\
+MultiPPI, dual solver & 6.368 & 3.625 & 2.256\\
+AM-PPI & 6.745 & 3.800 & 2.431\\
+PPAT & 6.851 & 3.852 & 2.448\\
+PPAT, one-proxy pilot & 6.279 & 3.792 & 2.385\\
+Cross-PPI, $T$ & 5.130 & 3.568 & 3.090\\
+Cross-PPI, $T_{\mathrm{pop}}$ & 4.914 & 3.259 & 2.122\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The finite-population estimate had the smallest numerical mean
+absolute error at each cap (Table~\ref{ext:incident-est-mae}). Its
+differences from $T$ in ascending budget order were
+$-0.217$ $[-0.451,0.018]$, $-0.309$ $[-0.555,-0.062]$ and
+$-0.968$ $[-1.292,-0.644]$ points. Against uniform verification
+the differences were $-0.392$ $[-1.043,0.259]$,
+$-0.495$ $[-0.862,-0.128]$ and $-0.290$ $[-0.576,-0.005]$.
+At 60\%, the advantage over pilot correction was uncertain
+($-0.095$ $[-0.272,0.083]$). Thus the rankings depend on accounting
+for the verified fraction and on the competing estimator.
+
+\paragraph{Numerical checks.}
+Of 11,520 fold fits per cross-fitted version, 13 used the separation
+penalty, one had constant responses and 86 satisfied the gradient
+tolerance without a solver success flag. Five original MultiPPI
+allocations had nonzero solver status. The dual implementation met the
+continuous tolerance in all 2,304 cases (largest relative gap
+$9.63\times 10^{-8}$). After rounding, 44 estimates differed by more
+than $10^{-10}$.
+
+\paragraph{Sensitivity to acquisition seeds.}
+For the two simple references we extended the 64 draws to 4,096
+consecutive draws. Vectorized calculations matched all 1,152 original
+and 4,608 new paired-arm losses within $10^{-8}$ points. With a
+separate three-cap interval family, uniform minus pilot-corrected mean
+absolute error was $-0.561$ $[-0.632,-0.491]$, $0.097$
+$[0.060,0.134]$ and $0.206$ $[0.185,0.228]$ points. At 40\%, the
+earlier 16-draw estimate favored uniform by 0.173 points. The larger
+experiment reverses this small difference. The Monte Carlo standard
+errors fell from 0.168 to 0.016 points for that contrast. All draws
+still refer to the same incidents.
+
+\paragraph{Verification after locking.}
+We compared the five-look rule of Section~\ref{cmp:hg} with a
+single look at the final affordable sample size, using the same
+permutation of the unverified cases. Both first check deterministic
+feasibility. The single look retains both hypergeometric tails
+strictly above $0.025$. Conditional on initial purchases, each
+schedule separately bounds the probability of an erroneous return by
+0.05 for a given lock. Choosing a schedule using follow-up outcomes
+would require further justification. We charged each radius its own
+prefix, including exhausted requests, within the same 4,380-unit
+total cap. Separate paired interval families compare the two schedules
+across 81 cells for return rates and 81 for unconditional expenditure.
+
+\begin{table}[!htbp]
+\centering\small
+\caption{Follow-up across the nine scalar rules. Each row covers
+the same 20,736 estimates. A miss is a return outside the requested
+radius. Mean costs include the initial acquisitions and failures.}
+\label{ext:incident-audits}
+\begin{tabular}{rr rrr}
+\toprule
+Radius & Looks & Returns & Misses & Mean cost\\
+\midrule
+0.05 & 5 & 2 & 0 & 4,358.60\\
+     & 1 & 231 & 5 & 4,358.60\\
+0.10 & 5 & 8,074 & 4 & 4,276.37\\
+     & 1 & 11,222 & 8 & 4,358.60\\
+0.20 & 5 & 19,929 & 0 & 3,448.68\\
+     & 1 & 20,204 & 0 & 4,358.60\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+At radius 0.10, 3,237 requests returned only under the single
+look and 89 only with five looks (Table~\ref{ext:incident-audits}).
+For $T_{\mathrm{pop}}$ at the 40\% cap the single look increased
+returns from 433 to 533 of 768, a gain of 13.02 percentage points
+$[8.08,17.96]$, and increased mean expenditure by 139.58 units
+$[114.32,164.85]$. At radius 0.20 in that same cell, the gain
+was 0.26 points $[-0.67,1.19]$ at an extra 1,142.19 units
+$[1{,}086.14,1{,}198.24]$. The five-look rule can economize
+substantially when the requested radius allows an early return.

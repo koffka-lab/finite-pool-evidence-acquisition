@@ -31,7 +31,7 @@ For known kernels, stack the available source matrices vertically into $Q$ and c
 \end{equation}
 characterizes an unrestricted additive linear task correction from the listed outcome kernels. Norm caps and allocation constraints specify the feasible subset of these corrections. The equivalence follows by expressing each row of $C$ in the row space of $Q$. Failure of row-space inclusion yields fine-label mixtures with identical listed source marginals and distinct task mixtures. Their indistinguishability persists under further sampling from that marginal observation experiment. Jointly processed repetitions, when permitted, are represented by their joint kernel as an additional protocol, so the criterion applies to the full declared observation interface. The deterministic blind-spot and semantic-twin experiments establish equality of complete permitted transcripts directly. Complementary protocols can enlarge the observable row space; ontology coarsening can reduce the required row space.
 
-Equation~\eqref{eq:task-identification} presumes known semantics. Unknown protocols can share a label-permutation ambiguity even when each is full rank. Consider the three-label deterministic example with labels indexed from zero in which every weak source reports $P^h e_y$, with $h\in\{0,1\}$ and $P$ exchanging labels $0$ and $1$. Changing $h$ to $1-h$ and every local label to $Py$ preserves all weak transcripts, including adaptive transcripts. The original fine-task moment minus its transformed value is
+Equation~\eqref{eq:task-identification} presumes known semantics. Unknown protocols can share a label-permutation ambiguity even when each is full rank. Consider the three-label deterministic example with labels indexed from zero in which every weak source reports $P^h e_y$, with $h\in\{0,1\}$ and $P$ exchanging labels $0$ and $1$. Changing $h$ to $1-h$ and every local label to $P(y)$, where $P e_y=e_{P(y)}$, preserves all weak transcripts, including adaptive transcripts. The original fine-task moment minus its transformed value is
 \begin{equation}
  \Delta M_i=\frac{p_i}{N_i}(e_0-e_1)
  \left(\sum_j s_jx_{ij}\right)^{\mathsf T},
@@ -79,13 +79,25 @@ Let a paid state $s$ contain the original task and feature pools, the retained t
 \end{equation}
 Here $\theta$ specifies the fixed labels and actual source tuple. The expectation uses an explicitly declared planning law; frequentist coverage applies separately to every admissible $\theta$. The failure allocation covers every freshly constructed moment that can enter the stopping decision. Feasibility requires a budget supporting an admissible always-returning policy. The executable policy below evaluates affordability within a specified plan library. Budgeted prediction experiments compare achievable quality under fixed acquisition caps; radius-constrained experiments evaluate the requested $\varepsilon$.
 
-For Eq.~\eqref{eq:joint-design}, a frozen terminal design is admissible only if it respects the remaining budget and supplies a valid moment radius at most $\varepsilon$ under its allocated failure allowance. For a fresh retained-moment estimate below, this requires $b+\sqrt{V/\delta_{M,m}}\le\varepsilon$, with $b,V$ from Eq.~\eqref{eq:moment-variance}. A historical estimate is admissible at zero additional tariff when its recorded radius suffices and the target is unchanged. Let $\tau_C(s)$ be the smallest additional tariff among these designs, or $+\infty$ if none is admissible. In a finite state space with a finite remaining audit horizon, the corresponding recourse equation is
+Consider a restricted class of policies for Eq.~\eqref{eq:joint-design}.
+We allocate confidence in advance and require a certificate at each commitment.
+Take a full-support planning law on the finite worlds, impose feasibility
+on every reachable branch and include the remaining horizon, allowances
+and planning posterior in the state. A frozen terminal design is
+admissible in this class only if it respects the remaining budget and supplies a valid moment radius at most $\varepsilon$ under its allocated failure allowance. For the original second-moment test the sufficient condition is $b+\sqrt{V/\delta_{M,m}}\le\varepsilon$, with $b,V$ from Eq.~\eqref{eq:moment-variance}. A historical estimate is admissible at zero additional tariff when its recorded radius suffices and the target is unchanged. Let $\tau_C(s)$ be the smallest additional tariff among these designs, or $+\infty$ if none is admissible. In a finite state space with a finite remaining audit horizon, the corresponding recourse equation is
 \begin{equation}
  V_C(s)=\min\left\{\tau_C(s),\;
        \min_{a\in\mathcal A(s)}\left[c(a,s)+
        \mathbb E\{V_C(S')\mid s,a\}\right]\right\}.
  \label{eq:paid-recourse}
 \end{equation}
+This recursion prices the restricted library. An unconditional chance
+constraint can permit a riskier action on a rare branch. For instance,
+one can guess a hidden bit uniformly with probability $2\delta$ and
+verify it otherwise. The error in either world is $\delta$, even
+though the conditional error on the guessing branch is $1/2$.
+The recursion therefore need not attain the unrestricted optimum.
+
 Every gold label exposed by $a$ changes both the exact known contribution and the remaining population; an informative audit can also improve several protocols through the shared tuple. The action utility is the reduction in attainable task-constrained future cost net of its tariff. Finite semantic examples evaluate their declared exact-recovery policies by exhaustive prior sums. The larger controller uses the bounded audit rule and terminal library in Section~\ref{sec:revision-certified-method}, together with the return guarantee below. Computation is measured separately; an explicitly specified computation time price can be added to $c(a,s)$.
 
 

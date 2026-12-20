@@ -1,21 +1,22 @@
-\abstract{A system that pays for evidence must decide when it has learned
-enough about a source to use it safely. We study this choice when
-calibration and trusted labels share a finite budget. For a class of
-capped noisy sources with a perfect fallback, we derive the minimum
-expected cost of a policy that meets an error tolerance in every
-admissible world. We also solve the pairwise information relaxation.
-As weak observations become cheaper, the ratio of attainable to relaxed
-cost diverges precisely when each source's error is within tolerance
-but the joint parity error exceeds it. For fixed-feature learning, we
-develop a controller that certifies label moments under a supplied
-channel dictionary. In 64 fresh simulated worlds at radius 0.10, three
-stopping rules certified every coarse and fine task. Adaptive stopping
-reduced mean acquisition cost by 0.97\% and 1.53\% relative to
-development-selected audit budgets, and by 58.59\% and 45.65\% relative
-to the first affordable plan. At radius 0.05, the first affordable plan
-certified twice as many fine tasks. In a separate audit of 146 archived
-OpenRCA2 incidents, targeting uncertain cases corrected the most
-individual decisions among the primary policies. Uniform sampling
-estimated the overall error rate most accurately at the two smaller
-budgets. These comparisons distinguish the cost of certification from
-the cost of finding mistakes.}
+\abstract{A paid label can resolve one case or reveal how to interpret
+many inexpensive reports. We ask when a decision maker should continue
+calibrating a source before buying a production sample. For a class of
+finite noisy channels with a perfect fallback we derive the minimum
+expected cost under an error constraint in every world. We also solve
+a pairwise information relaxation. The ratio of these costs diverges
+as weak tariffs fall precisely when every individual source error
+is within tolerance but the probability of an odd number of errors
+exceeds it. For fixed-feature learning we derive a conditional
+concentration bound for the entire label-dependent gradient term.
+In 64 simulated worlds at radius 0.10 and a quarter-census cap,
+adaptive stopping saved 8.58\% on coarse tasks and 4.84\% on fine
+tasks compared with fixed audit counts. Its advantage over an
+external audit ranking was unresolved. With a tighter cap and radius,
+immediate commitment served more fine requests. On 1,280 held-out
+digit images an adaptive rule using learned reports spent 4.24\% of
+the price of verifying every label. Charging for the historical labels
+raised this to 44.63\%, above trusted sampling at 18.83\%.
+In a separate stress test, shared batch errors caused seven misses in 64 draws. On 146 archived
+incidents a finite-population correction gave the lowest observed
+error for estimating mistake frequency at all three budgets.
+Uncertainty sampling minimized the observed number of incorrect individual decisions at each budget.}

@@ -1,0 +1,75 @@
+The original projection in Section~\ref{cmp:projection} had a larger
+allowance than the scalar methods in its 10\% comparison. We revisited
+the same 64 worlds and the same coordinate $M_{0,0}$. The first feature
+is an intercept divided by the pre-normalization row norm. Each case
+contributes this value if its label belongs to the first coarse family
+and zero otherwise. We average the 1,024 cases at each of the eight
+clients and give the clients equal weights. These post hoc comparisons
+reuse the earlier second-moment certificate at radius 0.10.
+
+\paragraph{Which requests fit?}
+We set the allowance to 10\% or 25\% of census before calibration.
+At either cap, each client can spend at most one fifth of its allowance
+on up to 64 audits. Each refresh pays the weak source again. We compare
+two gates for the original adaptive plan. The pooled gate accepts if
+the total bill fits. The local gate requires the complete plan to fit
+at every client. A rejection retains all audit charges and buys no
+production. A client with an expensive channel can exhaust its allowance
+even when other clients have money left.
+
+\paragraph{An estimate on every world.}
+For a separate point comparison, let $B_i$ be the allowance of client
+$i$, $a_i$ its paid audit cost and $c_i$ the unit price of the planned
+source. Hold that source and the decoder fixed. Replace the planned
+production count $n_i$ by
+$\min\{n_i,\lfloor(B_i-a_i)/c_i\rfloor\}$.
+All eight counts are fixed before drawing production cases, and all
+were positive. We retain the exact contribution of the audited labels
+and use the original sampling and decoding rule on the remainder.
+Reducing the sample removes the justification for the original radius.
+We call this estimate the capped projection.
+
+\paragraph{A control with channel information.}
+The four original scalar procedures and both sensitivities retain their
+own rules and price schedules. A further control has access to the
+dictionary and to fresh weak draws. It buys the same random pilot of
+32 gold and family-response pairs per client as one-proxy PPAT. With
+$h$ matches it selects the rate $r\in\{0.10,0.55\}$ maximizing
+$(1-3r/4)^h(r/4)^{32-h}$, choosing the smaller rate on a tie.
+It spends the remainder on family responses in independently shuffled
+passes over the other 992 cases, stopping within the last pass. For
+response $u$ on case $j$ it computes
+$x_{ij,0}(\mathbf{1}\{u=0\}-r/4)/(1-r)$.
+It adds 992 times the mean of these values to the exact pilot total,
+then divides by 1,024. An incorrect rate can bias this estimate.
+The rate fit and the resulting point estimate carry no matrix
+certificate.
+
+\paragraph{Paired uncertainty.}
+We resampled 64 whole worlds with replacement 20,000 times, using the
+same draws for the seven contrasts at both caps. Each bootstrap
+difference is centered and divided by its bootstrap standard deviation.
+The 95th percentile of the maximum absolute standardized difference
+over these 14 comparisons gives the common multiplier for approximate
+simultaneous limits. The archived return-conditional contrasts form a
+separate family across both certificate gates and both allowances,
+recomputing the return denominator on each draw. We omit a conditional
+interval if fewer than two worlds contribute, a resample has no returns
+or the bootstrap standard deviation is at most $10^{-14}$.
+
+\input{../comparison/extension/scalar/table}
+
+The pooled 10\% policy's mean absolute error was 0.00263 on the
+37 returns. This subset excludes 27 unaffordable worlds, and the
+pooled gate could spend as much as 38.14\% of a single client's
+census. The complete matched comparison in
+Table~\ref{tab:scalar-hard} instead applies the client limits to
+all methods. At 10\% the capped projection had lower MAE than the
+six original scalar procedures, including both sensitivities. At
+25\% only its advantage over uniform gold excluded zero. The
+dictionary pilot had lower MAE than the capped projection at both
+limits, with smaller absolute error in 45 and 48 worlds, respectively.
+It used the full allowance, whereas the capped projection spent 5.90\%
+and 9.33\% on average. These comparisons equalize spending limits.
+They leave differences in actual purchases, channel information and
+the purpose of the production plan.

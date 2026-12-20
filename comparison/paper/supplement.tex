@@ -1,6 +1,7 @@
 \input{preamble}
 \externaldocument[main-]{manuscript}[https://raw.githubusercontent.com/koffka-lab/finite-pool-evidence-acquisition/comparison-revision-20261220/comparison/paper/manuscript.pdf]
 \hypersetup{pdftitle={Certified Evidence Acquisition with Cost-Aware Semantic Calibration Technical Supplement},pdfauthor={Koffka Khan}}
+\ifdefined\pdftrailerid\pdftrailerid{}\fi
 \begin{document}
 \title[Technical supplement]{Certified Evidence Acquisition with Cost-Aware Semantic Calibration\\Technical Supplement}
 \author*[1]{\fnm{Koffka} \sur{Khan}}\email{koffka.khan@sta.uwi.edu}
@@ -38,9 +39,55 @@ maintenance records are kept in that package rather than reproduced here.
 \input{supplement_sections/theory_appendix}
 \input{supplement_sections/finite_pool_query_complexity_proofs}
 \input{novelty_constructive_policy_proof}
+\input{original_methods}
 \input{supplement_sections/revision_certified_proof}
+\section{Centered finite-population certificates}
+\label{sec:sharp}
+\input{../comparison/extension/matrix/proof}
+\section{Direct comparisons under the centered certificate}
+\label{sec:direct-comparison}
+\input{../comparison/extension/matrix/section}
+\input{history}
+\section{Recorded features and channel stress tests}
+\label{sec:digits}
+\input{../comparison/extension/real/section}
+\section{Enforcing both scalar caps}
+\label{sec:hard-caps}
+\input{../comparison/extension/scalar/section}
+\input{coordinate_details}
+\section{Expanded incident experiments}
+\label{sec:expanded}
+\input{../comparison/extension/incidents/est/section}
+\input{../comparison/extension/incidents/label/section}
+\clearpage
+\clearpage
+\section*{Original acquisition studies}
+The sections that follow preserve earlier protocols and comparisons.
+They use the original bounds and, where indicated, the original
+scalar spending rules. The preceding sections give the matched-cap
+and centered results.
+The following studies retain the original second-moment certificate and
+the corresponding price comparisons. The centered experiments above use
+the same task definitions. We keep the original studies separate because
+the choice of certificate changes the set of affordable plans.
+\input{revision_certified_results}
+\input{novelty_calibration_stopping}
 \input{supplement_sections/novelty_calibration_details}
+\section{Original comparisons and audit schedules}
+\label{sec:prior-comparisons}
+\input{../comparison/certified_run/study}
+\paragraph{Budget qualification for the original scalar study.}
+The original projection had a 25\% global allowance even where scalar
+baselines were limited to 10\%. Its purchases exceeded 10\% of census
+in 27 of 64 worlds. The low-cap contrasts below describe that earlier
+operating point. Section~\ref{sec:hard-caps} enforces the limit before
+production. The 16-draw incident panels in this section precede the
+64-draw extension in Section~\ref{sec:expanded}.
+\input{../comparison/projection/study}
+\input{recorded_study}
 \input{comparison_appendix}
+\clearpage
+\input{revision_prediction_extension}
 \input{supplement_sections/novelty_revision_prediction_extension}
 \input{supplement_sections/novelty_revision_recorded_extension}
 \input{supplement_sections/supplement_terminal_design}

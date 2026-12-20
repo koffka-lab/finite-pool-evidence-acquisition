@@ -1,0 +1,143 @@
+\subsection{An evaluation pool separate from the training and pilot records}
+
+The optical digits corpus supplied with scikit-learn contains 1,797
+handwritten-digit images from the test partition of the UCI
+collection~\cite{digits1998}. We applied a random permutation without
+consulting the labels (NumPy seed 19072026). We used 317 records for
+training and 200 for a pilot. The remaining 1,280 formed two equal
+evaluation pools, each with weight $1/2$. No evaluation label entered
+source fitting or dictionary construction. All 1,797 pixel vectors are distinct.
+The same writer could occur in both parts. The clients are artificial
+partitions. This is one new corpus with repeated acquisitions, so the
+results do not measure between-corpus or between-writer variation.
+
+For pixel counts $z_j\in\{0,\ldots,16\}^{64}$, let $x_j=z_j/128$,
+so $\|x_j\|_2\leq1$. We estimated the entire matrix
+$1280^{-1}\sum_j e_{y_j}x_j^\top$ with ten rows and 64 columns, and
+requested Frobenius radius $0.10$. Each run started with an empty
+evaluation bank. The controller saw the public features, prices and
+working dictionary. Only paid calls revealed source outputs or verified
+labels. The evaluator used the full target for scoring. We executed epoch
+zero with the original risk allocation. The channel allowance was
+$0.01/(2\cdot2)$ per client in this epoch. The moment allowance was
+$0.02$ for calibrated methods and $0.025$ for pure gold.
+
+\paragraph{Learned sources.}
+The provider stored three nested banks consisting of the first 64, 128
+and 317 training examples. A full report drew uniformly from the labels
+of the three nearest training images in Euclidean distance, breaking
+ties in training order. With probability $0.01$ a uniform symbol replaced
+the result. A family report used the middle bank and mapped digit $d$ to
+$\lfloor d/2\rfloor$, with replacement on the five-symbol alphabet.
+Each client independently used either the identity code or a code swapping
+the members of every adjacent pair, with equal probabilities. This code
+was common to all full reports of that client and hidden from the buyer.
+
+Before random replacement and coding, pilot mismatch rates averaged
+over the three neighbors were $7.83\%$ for family and $15.33\%$,
+$8.50\%$ and $4.00\%$ for full reports. The working dictionary
+approximated each rate by a uniform replacement model. Dividing by
+$1-1/K$ for alphabet size $K$, accounting for the extra $1\%$
+replacement and rounding to the nearest $0.05$ gives
+$(0.10,0.20,0.10,0.05)$. The two hypotheses differ only in the code.
+The learned sources have image-specific error laws. A pilot average
+cannot establish the required conditional law, even when the correct
+code survives. Their returned radii are nominal.
+
+\paragraph{Controls and stresses.}
+Matched reports used the recorded true digit in the private provider
+followed by independent draws from these exact channels. Only this
+simulated channel benchmark warrants the model-based guarantee for weak
+reports. Gold retains its guarantee in every condition. The shift
+experiments independently overwrote an otherwise matched output with
+zero before coding with probability $0.10$ or $0.35$. The dependence
+experiments retained each single-call marginal. In the case condition,
+sources and repeated calls on the same image shared both uniforms for
+replacement and symbol. In the batch condition, these uniforms were
+common to all clients, images and sources at a given within-image,
+within-source repeat index. A new index drew a new pair of uniforms.
+Each call was charged separately. The controller still used its
+independence assumption, intentionally exposing its failure modes.
+
+All prices are assigned. The four base tariffs were $(1,4,12,24)$
+against 40 for gold. Reversal raised 4 to 16. Surge multiplied every
+weak price by four. The usual cap was half the 51,200-unit verification
+census. We also imposed a quarter-census cap at base and surge prices.
+The fixed stopping rule inherited the 64-audit limit per client with
+the same information cutoff and calibration spending limit as adaptive.
+The 64 seeds 820231001--820231064 paired potential outcomes, codes and
+sampling randomness across methods. We specified this exploratory grid
+locally before running the evaluation requests.
+
+\begin{table}[tbp]
+\centering
+\caption{Centered controller on recorded digits. All three rules returned
+in every draw. A and F denote adaptive and fixed stopping. Bills include
+calibration and production as percentages of the evaluation census.
+Error is mean Frobenius error. Miss counts out of 64 coincide with
+exceedances of the returned bounds. Pure gold cost $18.83\%$, had mean
+error $0.02665$ and missed zero times throughout.}
+\label{tab:digit-centered}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrrrr}
+\toprule
+&\multicolumn{2}{c}{Bill (\%)}&\multicolumn{2}{c}{Error}&\multicolumn{2}{c}{Misses}\\
+Condition&A&F&A&F&A&F\\
+\midrule
+Learned             &4.24&4.65&.0371&.0365&0&0\\
+Matched             &3.70&3.84&.0225&.0225&0&0\\
+Reversal            &8.51&8.78&.0230&.0230&0&0\\
+Matched, 25\% cap   &3.70&3.84&.0225&.0225&0&0\\
+Surge, 25\% cap     &14.22&14.77&.0225&.0225&0&0\\
+Shift 10\%          &3.70&3.86&.0538&.0538&0&0\\
+Shift 35\%          &3.72&4.45&.1704&.1658&64&60\\
+Case dependence     &7.00&7.09&.0246&.0246&0&0\\
+Batch dependence    &3.70&3.96&.0719&.0706&7&7\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Results.}
+At base prices on the matched channels the adaptive rule spent
+$0.224\%$ of census on calibration versus $0.363\%$ for fixed stopping.
+Both spent $3.477\%$ on production. The price reversal moved production
+from the first to the second full source in every client. With learned
+outputs, the adaptive and fixed rules used a wrong code in at least one
+weak production block in five and four draws, respectively, despite zero
+radius misses. The mean paired bill difference (fixed minus adaptive)
+was $0.407$ percentage points, with Monte Carlo standard error $0.182$
+across paired draws. Two more client blocks used gold production under
+fixed stopping, so the difference includes changes in production.
+Charging the 517 historical labels once at 40 each adds
+$40.39$ percentage points to either learned-source bill. On this
+single-request basis adaptive costs $44.63\%$, more than the pure-gold
+$18.83\%$. This accounting assumes local computation on historical
+records, with no additional external calls.
+
+Batch dependence led to seven misses in 64 adaptive returns even though
+each marginal channel was correct. The two-sided pointwise 95\% exact
+binomial interval for that miss probability is approximately
+$[0.045,0.212]$. For zero misses in 64 draws the upper endpoint is
+$0.056$. These intervals concern acquisition randomness conditional on
+one fixed corpus. No simultaneous interpretation across scenarios is
+intended. The $35\%$ shift caused misses on every adaptive draw. Neither
+cheap returns nor correct recovery of the code can substitute for
+checking the channel assumptions.
+
+\paragraph{Original second-moment certificate.}
+We repeated all 1,728 requests with the original controller and its
+corresponding fixed and gold controls. At the half-census cap all
+methods returned throughout. On learned reports adaptive, fixed and
+gold respectively cost $8.72\%$, $9.51\%$ and $42.34\%$ of census,
+with mean errors $0.03260$, $0.03193$ and $0.01534$. Adding the
+historical bank raised adaptive cost to $49.11\%$. Matched adaptive
+and fixed bills were $7.41\%$ and $7.55\%$ at base prices and
+$17.60\%$ and $17.87\%$ after reversal. The shift and dependence
+conditions gave the same miss counts as Table~\ref{tab:digit-centered}.
+At the quarter-census cap with base prices both calibrated methods still
+returned in all draws, while pure gold always abstained. Under surge
+pricing at that cap all three abstained. Fixed audits cost $0.87\%$
+of census on average before abstention. Adaptive and gold stopped
+without purchases. These failed attempts provide no cost comparison
+among successful requests.

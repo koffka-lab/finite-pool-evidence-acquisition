@@ -1,0 +1,19 @@
+{
+  "acquisitions": 20736,
+  "audits": 124416,
+  "bootstrap_seed": 28122026,
+  "inputs": {
+    "requests_00.csv.gz": "f9409ed081472cfb03f568eedcc6e66020048883da346eb07341ab8c17fac26d",
+    "requests_16.csv.gz": "de69553dc2d611ebb9a2a6e81ef59b1d34e00c3e3638db5dbca69f4f0f840af6",
+    "requests_32.csv.gz": "5a55c545c6fbecb7bb3d09248b099b6cd5c5a8fee418c4d27376e8d01830d6e5",
+    "requests_48.csv.gz": "43fe694d25a74e2f12ab1fa237721986d1f940f18afc4f37a222ea84845a3fa9"
+  },
+  "max_tariff": 4378,
+  "resamples": 20000,
+  "source": {
+    "extension/incidents/est/audit.py": "2af5a93f9ce2ed2307e235928bdc5fa5700367b2bd5bf8ad6986a0b407eb9d17",
+    "extension/incidents/est/stats.py": "d92fcadb94b730bd6589682d24b185abff48edf4969e399b65fbbdc8b8d24c21",
+    "extension/incidents/label/analyse.py": "1ec04ad7cade6c1b21be41e32473915074a9777076105c1cf9a7a8f6006cb04a",
+    "recorded/verification.py": "f8bf86b9fb94ff3c8756d3b0ec777abd6853b7691d13065e55c092fed65d7cf6"
+  }
+}

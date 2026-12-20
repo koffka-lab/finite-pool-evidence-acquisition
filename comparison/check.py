@@ -2,7 +2,7 @@
 from pathlib import Path
 from statistics import mean
 from collections import defaultdict
-import json, csv, hashlib, math, gzip, lzma
+import json, csv, hashlib, math, gzip, lzma, subprocess, sys
 
 BASE = Path(__file__).resolve().parent
 ROOT = BASE.parent
@@ -31,7 +31,7 @@ def groups(rs,*fields):
     return by
 
 def ledgers(entries):
-    expected = {name for name in entries if name.endswith(('.jsonl.gz', '.jsonl.xz'))}
+    expected = {name for name in entries if not name.startswith('extension/') and name.endswith(('.jsonl.gz', '.jsonl.xz'))}
     seen = set()
     for row in rows('LEDGERS.csv'):
         name = row['original_path']
@@ -56,6 +56,14 @@ def hashes():
         entries[name]=h
         check(digest(BASE/name)==h,'File changed: '+name)
     ledgers(entries)
+    for name in entries:
+        if name.startswith('extension/') and name.endswith(('.gz', '.xz')):
+            with (gzip.open if name.endswith('.gz') else lzma.open)(BASE/name,'rb') as f:
+                check(f.read(1),name)
+                while f.read(1 << 20): pass
+    for path in (BASE/'extension').rglob('*'):
+        if path.is_file() and '__pycache__' not in path.parts:
+            check(str(path.relative_to(BASE)) in entries,'Unlisted extension file: '+str(path))
     for prefix,key,loc in [('projection','source_hashes',ROOT),('certified_run','source_sha256',ROOT),('recorded','sources',BASE)]:
         lock=read(prefix+'/protocol.json')
         for path,h in lock[key].items():
@@ -169,3 +177,8 @@ def main():
     print('Verified additional Cross-PPI, prediction-change and dual-view comparisons')
 if __name__=='__main__':
     main()
+    subprocess.run([sys.executable,'-B',BASE/'extension/verify.py'], check=True)
+
+    scorecard = subprocess.check_output([sys.executable, '-B', BASE/'extension/results.py'])
+    check(scorecard == (BASE/'extension/RESULTS.md').read_bytes(), 'Extension scorecard')
+    print('Verified the results summary and 54 incident means in the manuscript')

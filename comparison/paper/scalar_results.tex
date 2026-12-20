@@ -1,0 +1,72 @@
+\subsection{A hard cap for a single coordinate}
+The coordinate $M_{0,0}$ averages the first normalized feature times
+the indicator for the first coarse class. We enforce 10\% or 25\% of
+each client's trusted census before production. The original
+low-budget comparison allowed the matrix procedure to pool a larger
+budget. It exceeded 10\% in 27 of 64 worlds. With the original bound
+and a genuine 10\% global cap it certified 37 worlds, and with the
+same limit on each client it certified none. At 25\% those counts
+were 64 and 60. Failed requests retain their audit bills.
+
+For a complete point comparison we also reduce each original planned
+sample to the affordable count before observing its responses. A
+reduced sample loses its matrix guarantee. A dictionary-informed
+control spends 32 paired trusted and weak observations per client on
+estimating the replacement rate, then buys family reports with the
+remaining budget. We compare both to a trusted sample, MultiPPI,
+AM-PPI and prediction-powered active testing (PPAT). The latter
+estimators can optimize the single coordinate. The two dictionary
+policies receive structural information the proxy estimators do not
+use. All operate on the same public features and priced evidence.
+Supplementary Section~\ref{S-sec:hard-caps} gives the pilot, solver
+and budget checks.
+
+\begin{table}[tbp]
+\centering\small\setlength{\tabcolsep}{5pt}
+\caption{One coordinate under client spending limits. Mean actual
+expenditure is percent of census. Mean absolute errors are in units of
+$10^{-3}$. All rows contain 64 estimates per cap. Only the first
+row is accompanied throughout by a full-matrix radius of at most 0.10.}
+\label{tab:coordinate}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+ & \multicolumn{2}{c}{10\% cap} & \multicolumn{2}{c}{25\% cap}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Method & Spent & Error & Spent & Error\\
+\midrule
+Centered A & 0.99 & 8.308 & 0.99 & 8.308\\
+Capped projection & 5.90 & 3.754 & 9.33 & 2.823\\
+Dictionary pilot & 10.00 & 2.119 & 25.00 & 1.444\\
+Uniform gold & 9.96 & 7.526 & 25.00 & 4.468\\
+MultiPPI & 9.99 & 7.878 & 24.97 & 4.125\\
+MultiPPI, dual solver & 9.99 & 7.912 & 24.98 & 4.175\\
+AM-PPI & 9.92 & 10.988 & 24.96 & 6.273\\
+PPAT & 9.92 & 11.987 & 24.96 & 3.088\\
+PPAT, one-proxy pilot & 9.92 & 6.630 & 24.96 & 2.814\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{The price of the requested precision.}
+The centered plan for A at radius 0.10 fit every client in all
+128 requests. The most expensive client used 9.24\% of its own
+census. The two caps produced identical estimates. A stopped at
+the requested precision, averaging only 0.99\% of census, and
+its coordinate error was 0.00831 (Table~\ref{tab:coordinate}).
+The dictionary pilot, which used the full budget, minimized
+observed point error at both caps. Relative to A its differences
+were $-0.00619$ $[-0.00865,-0.00373]$ and $-0.00686$
+$[-0.00928,-0.00445]$. At 10\%, none of the six comparisons
+between A and the sampling or proxy estimators resolved the sign.
+At 25\%, five favored the alternative, with AM-PPI inconclusive.
+The lower expenditure of A bought a different accuracy profile.
+These cost caps allow each rule to stop early. They do not
+equalize realized expenditure.
+
+The capped projection of the original plan beat all six sampling
+and proxy estimators on point error at 10\%. At 25\% it had a clear
+advantage only over uniform gold in its own contrast family.
+This apparent improvement over centered A requires additional
+purchases, and reducing the original production counts can remove
+the guarantee. Neither point comparison establishes which method
+could deliver a specified tighter scalar radius at least cost.

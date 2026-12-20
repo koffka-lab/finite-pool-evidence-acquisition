@@ -1,0 +1,54 @@
+\subsection{A stronger trusted-only design on each historical panel}
+\label{sec:historical-gold}
+We generated the original populations again for all three experiments
+and used the paid-label provider for new simple random samples. Each
+of the 160 worlds retains its task map, weights, prices and seeds.
+Where available we checked the target hash against the original result.
+The pricing and sampling rules use public features and prices alone.
+The initial panel has two epochs. A successful estimate is retained
+into epoch two. If the first cap is insufficient, the policy defers
+the entire purchase until the second cap. The target is invariant.
+Each of the other panels has a single epoch.
+
+The four designs use Eq.~\eqref{eq:centered}. Two take the smallest
+common count at moment risk 0.02 and 0.025. The other two consider both
+the common count and $n_i=\min\{1024,\lceil t\sqrt{g_{\min}/g_i}\rceil\}$
+for positive integer $t$, taking the cheaper of the first qualifying
+designs. Those price-sensitive designs use 0.02 and 0.05. The last
+allowance is feasible because the policy draws once at most and uses
+no estimated channels. The 0.02 comparison matches the calibrated
+production allowance. For all four designs $L_i$ and $b_i$ are derived
+from each client's public features before sampling. This discrete grid
+differs from the finer increment ordering in the direct study.
+
+\begin{table}[tbp]
+\caption{Trusted-only sensitivity at radius 0.10 in epoch one. All
+methods returned on every request. Entries are mean percent of census.
+Original denotes the historical shared adaptive controller.
+E denotes equal counts and P permits price scaling. Subscripts give
+production risk in percent. The final pair gives mean Frobenius error
+for the original controller and P$_2$.}
+\label{tab:strong-history}
+\centering\small\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}llrrrrrl@{}}
+\toprule
+Panel & Task & Original & E$_2$ & E$_{2.5}$ & P$_2$ & P$_5$ & Errors\\
+\midrule
+Initial 32 & Coarse & 7.87 & 9.08 & 8.69 & 8.78 & 7.43 & .0120/.0264\\
+ & Fine & 11.75 & 9.58 & 9.28 & 9.30 & 7.93 & .0131/.0277\\
+Stopping 64 & Coarse & 9.87 & 9.08 & 8.69 & 8.78 & 7.44 & .0128/.0274\\
+ & Fine & 12.39 & 9.58 & 9.28 & 9.31 & 7.93 & .0129/.0289\\
+Comparison 64 & Coarse & 9.45 & 9.08 & 8.69 & 8.77 & 7.43 & .0126/.0258\\
+ & Fine & 12.28 & 9.57 & 9.28 & 9.29 & 7.92 & .0131/.0289\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+At the primary radius P$_2$ is cheaper on average in five of six
+cells, while the original controller has lower mean error in all six.
+P$_5$ serves all 64 coarse requests at 0.05 in the last panel and
+only seven fine requests. The archive retains 4,608 design decisions
+over all radii, including deferred and retained outcomes. We observed
+no errors exceeding the requested radius among returns. These four
+alternatives are separate policies. We do not select among their
+realized outcomes.

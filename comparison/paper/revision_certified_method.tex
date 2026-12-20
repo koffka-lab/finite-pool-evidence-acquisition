@@ -1,0 +1,129 @@
+\section{A controller for a requested error radius}
+\label{sec:revision-certified-method}
+
+We first specify the original second-moment controller. Section~\ref{sec:sharp-main}
+then changes the bound and the terminal choices while retaining the same
+paid audit interface. The executable method takes the fixed feature pools, original client weights,
+ontology, finite channel dictionary, paid evidence bank, remaining tariff
+budget and requested radius
+$\varepsilon$. It returns either an estimate with a recorded radius at most
+$\varepsilon$, or an explicit abstention when no affordable certifying plan
+is found in its declared library. Its returned-error guarantee is
+Eq.~\eqref{eq:returned-certificate-contract}; its return rate is measured
+separately. It freezes the complete production plan before observing any
+production outcome. The method approximates the sequential resource decision
+through a bounded audit rule and a declared terminal library.
+
+\paragraph{A terminal plan that meets the requested radius.}
+Each weak candidate uses an affine-repaired nominal decoder from the supplied
+dictionary. A decoder is eligible only when its task defect is zero over the
+relevant channel confidence set, up to the stated numerical tolerance. The
+final bias bound includes the computed numerical defect. A direct trusted-label
+candidate is always available. Known trusted labels enter as exact
+contributions with their original $p_i/N_i$ coefficients.
+
+For a remaining population of size $M_i$ and fraction $\alpha_i$, let
+$\overline B_i^2$ be its public mean squared feature norm. For a candidate,
+let $m_i^2$ bound the largest squared conditional corrected mean and $w_i^2$
+the largest conditional output variance over admissible channels and fine
+labels. An independent uniform sample of $n$ distinct remaining cases has
+the variance bound
+\begin{equation}
+ v_i(n)=(p_i\alpha_i)^2\overline B_i^2
+ \left\{\frac{M_i-n}{n(M_i-1)}m_i^2+\frac{w_i^2}{n}\right\}.
+ \label{eq:revision-terminal-variance}
+\end{equation}
+The between-case term is zero for a singleton or census. The within-case term
+remains for a noisy census. The final radius is
+$r=b+\sqrt{\sum_i v_i/\delta_M}$, with the computed numerical defect and
+actual maximum remaining feature norm included in $b$.
+
+The channel policies allocate one eighth of the total variance allowance to
+each of the eight clients. They calculate the smallest integer count meeting
+that allowance for every eligible source/decoder, then choose the least costly
+local candidate. The resulting global production plan is checked against the
+remaining cumulative tariff. Within this equal-variance, single-source
+library, the plan has minimum tariff. The pure gold reference uses
+continuous minimum-cost allocation across all clients under the total variance
+allowance, with heterogeneous prices and finite-population caps, followed by
+charged and checked upward rounding.
+
+\paragraph{Paid calibration competes with production.}
+The following rule applies to the calibrated channel policies; the pure-gold
+branches skip calibration. At the current paid state, let $\mathcal P_i$ be
+the allowed production sources and $\Theta_{ia}$ the current confidence
+set for source $a$. In the shared policy these sets describe the same joint
+channel tuple. For its nominal decoder indexed by $h$, let
+$t_{ia,h}(S)$ be the least integer-sample tariff satisfying the local
+variance allowance when eligibility and variance are checked over $S$;
+set it to $+\infty$ if no eligible count exists. The implementation uses
+allowance $\delta_M(\varepsilon-10^{-9})^2/I$, with $I=8$, and retains the
+computed numerical defect in the final radius. Let $t_i^{\rm gold}$ be
+the trusted-label fallback tariff under this same local allowance. Define
+\begin{align}
+ t_i&=\min\left\{t_i^{\rm gold},\;
+       \min_{\substack{a\in\mathcal P_i\\h\in\Theta_{ia}}}
+          t_{ia,h}(\Theta_{ia})\right\},\\
+ o_i&=\min\left\{t_i^{\rm gold},\;
+       \min_{\substack{a\in\mathcal P_i\\h\in\Theta_{ia}}}
+          t_{ia,h}(\{h\})\right\}.
+ \label{eq:minor-calibration-costs}
+\end{align}
+Thus $t_i$ is the current terminal tariff, while $o_i$ minimizes over
+singleton-hypothesis checks using the current remaining pool. The latter is
+an optimistic planning score evaluated under individual channel hypotheses.
+Future audits update the confidence state and, when they purchase gold,
+the known contribution and remaining pool; the score is then recomputed.
+
+For epoch $e$, write $\mathcal B_{ie}=\kappa_eN_i g_i$ for the local
+planning cap, where $g_i$ is the trusted-label price and
+$(\kappa_0,\kappa_1)=(0.25,0.50)$. Let $D_i^0$ be the cumulative tariff
+already paid on client $i$ when its calibration loop begins, and $D_i$ its
+current cumulative tariff. The calibration allowance is fixed at loop entry:
+\begin{equation}
+ \Gamma_i=0.20(\mathcal B_{ie}-D_i^0)_+,\qquad
+ \ell_i=\mathcal B_{ie}-D_i,\qquad
+ \rho_i=\min\{\ell_i,\Gamma_i-(D_i-D_i^0)\}.
+ \label{eq:minor-calibration-room}
+\end{equation}
+Clients are processed in their stored order, with at most 64 audits each.
+At every iteration, recompute $t_i$, $o_i$ and $\rho_i$, then propose the
+affordable audit with greatest task-quotient information per incremental
+tariff. Shared calibration permits audits from all four sources even when
+$\mathcal P_i$ restricts production to one source. A refresh pays only for
+a fresh report on a purchased anchor; a new
+anchor pays for both gold and the report. Refresh candidates use the
+lowest-index paid anchor for each observed fine label. For a new anchor,
+information is averaged over the smoothed paid-label frequencies
+$(1+n_{ik})/(K+\sum_k n_{ik})$, where $n_{ik}$ counts paid labels of class
+$k$, and its case is drawn uniformly from the
+remaining pool. The planning posterior supplies these information scores;
+the confidence sets still determine terminal eligibility.
+
+Let $c_i$ denote the proposed audit's complete incremental tariff and
+$\eta_{\rm c}=10^{-9}$ the tariff-comparison tolerance. A proposal must
+satisfy $c_i\le\rho_i+\eta_{\rm c}$. Stop this client's calibration if no
+such action exists or if the largest information-per-tariff score is at most
+$10^{-14}$. Otherwise, stop before purchasing the proposed audit if either
+\begin{equation}
+ \boxed{\quad t_i-o_i\le c_i+\eta_{\rm c}
+ \quad\text{or}\quad
+ o_i+c_i>\ell_i+\eta_{\rm c}.\quad}
+ \label{eq:minor-calibration-stopping}
+\end{equation}
+If neither condition holds, purchase that audit, retain any new trusted
+label, update the confidence state and cumulative tariff, and repeat until
+a stopping condition or the count limit is reached. The first inequality
+compares the optimistic current-pool improvement with the action's price;
+the second checks its prospective terminal tariff against the local
+remaining planning cap.
+
+After all calibration loops, recompute the current eligible plans for every
+client and freeze the complete production design before observing any
+production outcome. Production is purchased only if its complete tariff
+plus all incurred expenditure fits the cumulative global cap and the final
+radius meets the request; the numerical check uses tariff tolerance
+$10^{-8}$ and radius tolerance $10^{-10}$. Otherwise no production is bought
+and the paid audit tariff remains charged. The returned-error certificate
+follows from the frozen sampling plan and its validated radius for any audit
+and stopping choices satisfying this protocol.

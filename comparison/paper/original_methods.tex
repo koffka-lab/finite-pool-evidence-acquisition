@@ -1,0 +1,89 @@
+\section{Policies and design of the original 32-world study}
+\paragraph{Retention and matched alternatives.}
+An adequate retained estimate is returned at zero incremental tariff when the
+target is unchanged. The retention-disabled alternative discards old weak
+moments and their certificates, while retaining every purchased trusted label
+and any already adequate gold-only certificate. It returns the retained
+gold-only certificate whenever that certificate suffices.
+
+The fixed-source policies commit production to family, cheap, medium or deep
+evidence, retain the same shared-channel calibration opportunities and include
+trusted-label fallback. Family evidence identifies the coarse task; its
+fixed-source fine-task branch is therefore specified in advance as the pure gold endpoint.
+The no-transfer policy instead maintains source-specific likelihood-ratio
+confidence sets, with the same total confidence allowance divided across
+sources. Let $o_{ia}$ be the optimistic tariff above with production
+restricted to source $a$ and the gold fallback. This policy permits an audit
+source only when $o_{ia}+c_{ia}^{\rm tool}<t_i-10^{-9}$, where
+$c_{ia}^{\rm tool}$ is one fresh tool-call tariff, because calibration updates
+only the audited source. Any proposed new anchor still pays its complete
+gold-plus-tool tariff in Eq.~\eqref{main-eq:minor-calibration-stopping}.
+These alternatives have the same target, prices, cache interface and
+stationary fresh-outcome assumptions.
+
+\paragraph{A funded covariance-allocation comparator.}
+The covariance rectifier addresses the neighboring multiple-source allocation
+decision. It purchases 16 uniform remaining-pool trusted labels per client and
+one fresh observation from every weak source on each pilot row. All labels
+and calls are charged. The pilot supplies nominal decoders and a $5\times5$
+trace covariance for the gold moment and four decoded proxies, with fixed
+10\% diagonal shrinkage. The pilot supplies planning coefficients and
+allocations; certification uses the channel confidence set and the
+finite-population variance bound.
+
+For every nonempty proxy subset $S$, the estimator combines one paired
+gold-plus-proxy residual stream with independent singleton proxy streams:
+\begin{equation}
+ \overline{Y-\sum_{a\in S}\lambda_a P_a}^{\,(0)}
+       +\sum_{a\in S}\lambda_a\overline P_a^{\,(a)}.
+ \label{eq:revision-covariance-rectifier}
+\end{equation}
+The original-weight known contribution is added exactly. Proxy expectations
+cancel for any frozen decoder, so this conditional expectation identity is
+invariant to its semantic orientation. Powers lie in $[-2,2]$. Five
+fixed alternations update powers from the empirical covariance at the
+current counts, then allocate counts against a valid variance bound. All
+15 proxy subsets, eligible iterates and the paid-pilot gold endpoint compete
+by terminal tariff before production.
+
+The certificate uses the same paid channel confidence sets as the proposed
+controller. For each possible label and channel it bounds the residual mean
+and the sum of independent within-case proxy variances; independent stream
+sampling then gives the finite-population bound in the supplement. For fixed
+coefficients each stream contributes $a_g/n_g-b_g$. Continuous cost allocation
+uses counts proportional to $\sqrt{a_g/c_g}$, with finite caps, followed by
+charged upward rounding and a certificate check. The learned covariance thus
+proposes powers, while the supplied channel model certifies the chosen plan.
+
+This finite-pool multiple-proxy comparator is motivated by
+MultiPPI~\cite{cowenbreen2026multipppi}. Its specified design combines the
+paired residual/singleton pattern, one scalar power per matrix proxy,
+fixed alternating search and dictionary-based certificate. Its validity
+follows from the finite-population argument above.
+An exhaustive independent calculation over 3,456 joint outcomes verifies the
+signed multi-proxy expectation and variance decomposition used here.
+
+\paragraph{Original prospective evaluation contract.}
+Four previously exposed worlds were used for implementation checks. Before
+generating any confirmation world, the complete protocol and source closure
+were frozen. Evaluation uses 32 new worlds, eight clients, 1,024 original
+training cases per client, 32 features with generator noise SD $0.12$, and
+both four-class coarse and 12-class fine tasks. This is a separate moment
+acquisition regime from the noisier prediction experiments. The supplied
+dictionary crosses two reliability profiles with six within-family semantic
+permutations. The family replacement probabilities are $0.10$ and $0.55$;
+the three fine-source profiles are $(0.10,0.08,0.03)$ and
+$(0.55,0.20,0.08)$. The radii $0.05$, $0.10$ and $0.20$ come from the
+existing diagnostic grid. Two scheduled tool epochs preserve every target
+feature, label, client weight and pool. Cumulative caps are 25\% and 50\% of
+trusted census tariff.
+
+For each fixed policy/task/radius run across both epochs, the whole-run
+failure allowance is 0.05: 0.01 for channel confidence over
+clients and epochs, and 0.02 for each of at most two fresh moments. Pure gold
+needs no channel event and receives 0.025 per moment. Retention spends no new
+failure allowance. Results include every world, request outcome and policy
+comparison. Certification frequency and expenditure are reported together;
+comparisons among jointly successful worlds are identified as conditional. Computation and
+serialized logical payloads are separate from the acquisition tariff. The
+evaluation target is the fixed training-pool moment.

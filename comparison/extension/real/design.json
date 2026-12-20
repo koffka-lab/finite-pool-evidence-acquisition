@@ -1,0 +1,29 @@
+{
+  "dataset": "sklearn.datasets.load_digits, all 1797 rows in dataset order",
+  "split": "NumPy PCG64(19072026) permutation, positions 0:317 training, 317:517 pilot, 517:1157 and 1157:1797 two client pools",
+  "pilot": "Historical nearest-neighbor errors inspected for the working dictionary only. No evaluation-row statistics or acquisitions used for design.",
+  "X": "64 raw pixel counts / 128",
+  "target": "10 by 64 one-hot label-feature moment, uniform client weights",
+  "learned_sources": "1% random replacement, else uniform among nearest 3 from first 64,128,317 training rows. Family uses 128 and returns floor(digit/2). Stable ties in training order.",
+  "dictionary": "Shared-permutation menu with 5 groups of 2, independent fair bit per client permuting each adjacent pair. Uniform replacement rates .10,.20,.10,.05.",
+  "prices": {"base":[1,4,12,24], "reversal":[1,16,12,24], "surge":[4,16,48,96], "gold":40},
+  "scenarios": [
+     ["learned","base",0.5],
+     ["matched","base",0.5],
+     ["matched","reversal",0.5],
+     ["matched","base",0.25],
+     ["matched","surge",0.25],
+     ["shift10","base",0.5],
+     ["shift35","base",0.5],
+     ["case","base",0.5],
+     ["batch","base",0.5]
+  ],
+  "stress": "shift10 and shift35 force a nominal report to digit zero before permutation 10% or 35% of the time, independently. case shares replacement shock across sources and repeats at a row. batch shares it over clients, rows and sources at each repeat index. Both dependence treatments preserve univariate marginals.",
+  "seed_first": 820231001,
+  "seeds": 64,
+  "radius": 0.10,
+  "fixed_audits": 64,
+  "native": ["adaptive","fixed","gold"],
+  "additional": "Repeat with the centered terminal solver and its gold control when available. Compare within solvers.",
+  "analysis": "Report return, paid tariff including failures, calibration and production, wrong decoded bit, error on returns, returned bound violations and requested-radius misses, plus paired cost differences on joint returns. Marginal exact binomial 95% intervals on unconditional requested-radius miss events describe conditional Monte Carlo variation. Repeated seeds are not new corpora."
+}

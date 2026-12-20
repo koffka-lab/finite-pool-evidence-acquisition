@@ -1,0 +1,46 @@
+{
+  "clock_description": "Elapsed times on a shared, virtualized CPU. Task CPU is summed over worker jobs and includes any duplicate blocks. The three concurrent streams overlap. Only one copy of each seed contributes to scientific results.",
+  "forward": {
+    "elapsed": 1711.41,
+    "note": "Last complete progress reading. Stopped the redundant forward stream after all 64 unique draws were saved.",
+    "through_seed": 881220034,
+    "worker_task_cpu": 4033.58,
+    "workers": 3
+  },
+  "interior": {
+    "draws": [
+      881220044,
+      881220043,
+      881220045,
+      881220042,
+      881220041,
+      881220046,
+      881220040,
+      881220047,
+      881220039,
+      881220048,
+      881220038,
+      881220049,
+      881220037,
+      881220050,
+      881220035,
+      881220036,
+      881220051,
+      881220034,
+      881220052
+    ],
+    "elapsed": 822.3525305109997,
+    "worker_task_cpu": 433.07950468,
+    "workers": 1
+  },
+  "reverse": {
+    "elapsed": 1345.8801189309997,
+    "first": 881220052,
+    "last": 881220064,
+    "requests": 4212,
+    "worker_task_cpu": 1956.4587564510002,
+    "workers": 2
+  },
+  "seconds_from_design_to_64_distinct_draws": 1689.81,
+  "seconds_from_design_to_packaging_and_initial_analysis": 1721.63
+}

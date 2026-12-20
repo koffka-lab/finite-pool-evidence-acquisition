@@ -1,6 +1,7 @@
 \input{preamble}
 \externaldocument[S-]{supplement}[https://raw.githubusercontent.com/koffka-lab/finite-pool-evidence-acquisition/comparison-revision-20261220/comparison/paper/supplement.pdf]
 \hypersetup{pdftitle={Certified Evidence Acquisition with Cost-Aware Semantic Calibration},pdfauthor={Koffka Khan}}
+\ifdefined\pdftrailerid\pdftrailerid{}\fi
 \begin{document}
 \title[Certified Evidence Acquisition]{Certified Evidence Acquisition with Cost-Aware Semantic Calibration}
 \author*[1]{\fnm{Koffka} \sur{Khan}}\email{koffka.khan@sta.uwi.edu}
@@ -21,21 +22,16 @@ Numbered S-references in this article link to the corresponding supplement secti
 \input{revision_fixed_target}
 \input{finite_pool_query_complexity}
 \input{revision_certified_method}
+\input{centered_method}
 \input{revision_experimental_contract}
-\input{revision_certified_results}
-\input{novelty_calibration_stopping}
-\input{revision_prediction_extension}
-\section{Comparisons under a common acquisition budget}
+\section{When does calibration pay?}
 \label{sec:cmp}
-The following experiments separate three decisions. The first concerns
-when to stop calibrating a certified matrix estimate. The second concerns
-how to estimate one coordinate when that is the only requested output.
-The third concerns how to verify a collection of recorded predictions.
-Table~\ref{tab:cmp-scope} specifies what can be compared in each case.
 \input{comparison_scope}
-\input{../comparison/certified_run/study}
-\input{../comparison/projection/study}
-\input{recorded_study}
+\input{matrix_results}
+\input{holdout_results}
+\section{Point estimation and verification}
+\input{scalar_results}
+\input{incident_results}
 \input{revision_discussion}
 \input{revision_conclusion}
 \input{revision_declarations}

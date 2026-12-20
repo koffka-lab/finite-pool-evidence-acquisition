@@ -2,6 +2,16 @@
 
 **Koffka Khan** · The University of the West Indies, St. Augustine · [ORCID](https://orcid.org/0000-0001-7712-1124)
 
+## Current comparison revision · 20 December 2026
+
+[Manuscript](comparison/paper/manuscript.pdf) · [Technical supplement](comparison/paper/supplement.pdf) · [Editable article and supplement](comparison/paper/KAIS_sources.zip) · [Results by baseline](comparison/extension/RESULTS.md) · [Reproduce the CPU studies](comparison/extension/README.md)
+
+Adaptive stopping reduced the mean cost of full-matrix certification versus fixed counts by 8.58% on coarse and 4.84% on fine tasks at radius 0.10 and a quarter-census cap. The alternative adaptive ranking tied on coarse tasks and the fine mean difference was inconclusive. The dictionary pilot led on single-coordinate accuracy. On the recorded incidents, finite-population Cross-PPI had the lowest mean error for the rate, while uncertainty sampling left the fewest incorrect decisions.
+
+The [comparison directory](comparison/) contains the current edition. Earlier files below document the original submission and its inputs.
+
+## Archived 9 December 2026 release
+
 Research code, data, complete results and technical supplement accompanying the manuscript prepared for *Knowledge and Information Systems*. This package accompanies the manuscript version of **9 December 2026**.
 
 **Start here:** [Article PDF](manuscript/manuscript.pdf) · [Complete technical supplement PDF](manuscript/supplement.pdf) · [Detailed contents](PUBLICATION_CONTENTS.md) · [Citation](CITATION.cff) · [Submission update](publication/EDITORIAL_UPDATE_20261209.md) · [Earlier revision report](REVISION_REPORT.md)

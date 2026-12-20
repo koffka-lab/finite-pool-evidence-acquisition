@@ -1,0 +1,60 @@
+\subsection{Correcting individual decisions on the same draws}
+\label{ext:incident-label}
+We ran the four original labeling policies and five additional
+classifiers from Section~\ref{cmp:extra} on the 64 new acquisition
+draws of Section~\ref{ext:incident-est}. The resulting 20,736 completed
+classifications each cover 146 decisions. We counted purchased labels
+as correct and kept the original completion rules for unresolved cases.
+The fraction of all completed decisions marked as mistakes gives each
+classifier's locked estimate of prevalence. The follow-up tests this
+single number. It gives no guarantee about which cases the classifier
+identified.
+
+Each draw uses one set of pilot indices across all twelve panels, caps
+and policies. Each policy pays its own bill. The dual-view fits and
+their average share the same purchases by design. We reused identical
+SALIENT fits across caps only when both the inputs and the random
+generator state agreed. We applied the paired bootstrap in
+Section~\ref{ext:incident-est} to a separate family of all 108 contrasts
+in completed error. Two further families compare one final look with
+five looks, one for the return rate and one for mean spending over all
+requests. Each has 81 contrasts across policies, caps and radii.
+
+\input{../comparison/extension/incidents/label/table}
+
+\paragraph{Individual decisions and prevalence.}
+Uncertainty sampling left the fewest errors at every cap
+(Table~\ref{ext:label-table}). The nearest competitor at 25\% was the
+proxy view, with $1.24$ more percentage points of error, simultaneous
+95\% interval $[0.65,1.84]$. At 40\% and 60\% the closest rule was
+local margin, with excesses of $1.36$ $[0.92,1.80]$ and
+$2.19$ $[1.81,2.57]$ points. All 24 intervals comparing another
+classifier with uncertainty sampling excluded zero. Within the
+three-client learner, ranking by prediction changes left more errors
+than ranking by margin at each cap. Averaging the two views improved
+on the public view alone, but increased error over the proxy fit
+by $1.24$, $0.96$ and $0.38$ points at identical purchases.
+
+At 40\%, uncertainty sampling and local margins each spent 2,320
+units for 58 verified labels. Their completed decisions gave mean
+absolute errors of 9.21 and 5.48 points respectively for prevalence.
+Under five looks at radius 0.10, the margin rule returned 313
+certificates and uncertainty sampling returned 102. Thus the advantage
+in identifying individual mistakes did not extend to estimating their
+frequency. Automatic acceptance also differs from completion. At this
+cap CALM-TS closed its gate for insufficient calibration errors in
+687 of 768 requests. It accepted 670 decisions in total, of which 116
+were wrong. SALIENT accepted 30,263 and made 10,158 errors among them.
+Its mean expenditure was 1,825 of the available 2,336 units.
+
+\paragraph{Checking the completed classifications.}
+Across the three radii, each schedule made 62,208 dependent checks.
+Five looks yielded 19,259 returns with 19 misses and a mean tariff
+of 4,142.39 including failures. One final look yielded 22,599 returns
+with 41 misses at a mean of 4,356.59. For uncertainty sampling at
+the 60\% cap and radius 0.10, moving to one final look increased
+returns from 290 to 410 of 768. The gain was 15.63 percentage points
+$[10.41,20.84]$ at an additional 35.78 units $[25.87,45.69]$.
+These counts reuse the same incidents, acquisition seeds and verification
+orders. They measure a trade-off between stopping early and spending
+the full available amount on a single test.

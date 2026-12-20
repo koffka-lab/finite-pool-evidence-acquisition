@@ -1,0 +1,62 @@
+\subsection{What survives a change of population or source law?}
+\label{sec:holdout}
+We reserved 1,280 previously unused handwritten digits for a
+$10\times64$ moment, with 317 other images for training and 200 for
+calibration of a working source model \cite{digits1998}. The split
+is by image. A writer may occur in both parts. In one experiment
+sources report randomized nearest-neighbor predictions. In a matched
+control the private provider instead samples from the exact dictionary.
+Both use real images and evaluation labels. Only the matched control
+has the stipulated conditional channel law. We repeat purchases under
+64 seeds on this one fixed split. The cap is half a census unless
+marked otherwise. For this one epoch the calibrated rules allocate
+0.005 to channel exclusion and 0.02 to production. Gold allocates
+0.025 to production. Supplementary Section~\ref{S-sec:digits}
+gives the source construction, charged calls, paired contrasts and
+complete stress results.
+
+\begin{table}[tbp]
+\centering\small
+\caption{Held-out images at radius 0.10. Each centered rule returned
+in all 64 draws per row. A and F denote adaptive and fixed stopping.
+Costs are percent of the verification census. The last two columns
+refer to A. The trusted-only rule spent 18.83\%, averaged 0.02665
+error and missed zero times in every row.}
+\label{tab:digit-main}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Source condition & A cost & F cost & Mean error & Misses \\
+\midrule
+Learned reports & 4.24 & 4.65 & .0371 & 0\\
+Matched dictionary & 3.70 & 3.84 & .0225 & 0\\
+Price reversal & 8.51 & 8.78 & .0230 & 0\\
+Fourfold weak prices, 25\% cap & 14.22 & 14.77 & .0225 & 0\\
+10\% shift to zero & 3.70 & 3.86 & .0538 & 0\\
+35\% shift to zero & 3.72 & 4.45 & .1704 & 64\\
+Same-case dependence & 7.00 & 7.09 & .0246 & 0\\
+Batch dependence & 3.70 & 3.96 & .0719 & 7\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The answer depends on who pays for the original labels.
+Table~\ref{tab:digit-main} charges for new purchases.
+If a new operator must also buy the 517 training and pilot labels,
+the learned-source adaptive bill rises to 44.63\% of a census.
+Trusted sampling at 18.83\% then wins. With a reusable historical bank
+and unchanged prices and expected bills for each new pool, the
+illustrative break-even inequality is
+$40.39+4.24h<18.83h$, first satisfied at three comparable requests.
+This calculation assumes distinct pools needing new purchases. Reusing
+an existing certified estimate on the same target is a different operation.
+
+The learned channels depend on the image. Even with no misses, their
+working dictionary supplied an incorrect code in at least one selected
+block on five adaptive draws. With shared batch shocks, each report
+retained the correct marginal law, yet seven of 64 adaptive estimates
+missed the radius. Their mean error of 0.0719 conceals those failures.
+The stronger independent shift caused 64 misses. These observations
+identify a practical limit. If conditional source validity cannot be
+justified, trusted sampling remains a defensible way to certify the
+target. An empirically successful proxy estimate can still be reported
+as a point estimate.

@@ -4,7 +4,15 @@
 
 The current article is in this directory. The original [9 December research release](https://github.com/koffka-lab/finite-pool-evidence-acquisition/releases/tag/kais-2026-12-09) supplies the earlier studies. The prior submission and its reproduction instructions are preserved at the repository root.
 
-## How much does the stopping decision cost?
+## Current evidence and editable sources
+
+[All winners and uncertainty intervals](extension/RESULTS.md) · [CPU replay and new acquisition](extension/README.md) · [Editable ZIP](paper/KAIS_sources.zip)
+
+With the centered bound at radius 0.10 and the 25% cap, adaptive stopping used 0.989% and 3.755% of the coarse and fine census bills. Fixed stopping used 1.081% and 3.946%. Both served every request. The external EffECXtive ranking tied on coarse tasks. Its fine-task difference was unresolved. Immediate commitment served more fine requests at the stricter radius 0.05 and 10% cap. On held-out digits, paying for historical labels reversed the cost advantage over trusted verification.
+
+The new studies enforce both scalar caps, compare the stronger trusted rule across the original panels and use 64 new paired incident orders across all 18 methods. They expose the limits of the earlier results. In particular, the original scalar reference exceeded the 10% allowance in 27 worlds. Use the [hard-cap comparison](extension/scalar/README.md) and [centered contrasts](extension/coordinate.csv) for that question.
+
+## Earlier results with the original production bound
 
 At the primary error radius of 0.10, all three rules returned certificates in all 64 new paired worlds for both tasks. Costs below include all purchases as percentages of the price of verifying every label. The final two columns are reductions relative to each comparator's own mean bill, calculated before rounding.
 
@@ -15,7 +23,7 @@ At the primary error radius of 0.10, all three rules returned certificates in al
 
 The fixed and adaptive rules had identical mean production expenditures at this radius. The adaptive rule bought fewer calibration audits. Against immediate commitment the trade-off changes. Adaptive stopping used more calibration and planning time, then needed fewer trusted production labels. At radius 0.05 on fine tasks the first affordable plan returned 16 times, compared with eight for each alternative. A request that ends in abstention retains its costs. See [all cells](certified_run/results/cells.csv) and [paired differences with simultaneous intervals](certified_run/results/contrasts.csv).
 
-## Which comparisons address each claim?
+### Earlier study designs and the 16-order incident results
 
 | Question | Design | Evidence |
 |---|---|---|
@@ -41,11 +49,11 @@ Uniform sampling gave the lowest observed mean absolute error for the incident e
 | TKDD | [Dual-view fusion](venues/tkdd/README.md) | Combining public attributes and purchased response scores versus either view at identical purchases |
 | ICDM | [Cross-PPI corpus estimator](venues/icdm/README.md) | Cross-fitting versus uniform verification and pilot correction on identical label purchases |
 
-The last three comparisons were exploratory additions after inspection of the primary results. Each contributed 576 focal evaluations. The [decision totals](venues/outcomes.csv) include the component controls and a replayed uncertainty reference. The ICDM [request table](venues/icdm/results/requests.csv) and [verification results](venues/icdm/results/audit_summary.csv) are separate. The same panel versions and randomizations recur across methods. Repetition measures acquisition variability conditional on the corpus.
+In the earlier 16-order study the last three comparisons were exploratory additions after inspection of the primary results. Each contributed 576 focal evaluations. The [decision totals](venues/outcomes.csv) include the component controls and a replayed uncertainty reference. The ICDM [request table](venues/icdm/results/requests.csv) and [verification results](venues/icdm/results/audit_summary.csv) are separate. The same panel versions and randomizations recur across methods. Repetition measures acquisition variability conditional on the corpus.
 
 ## Reproduction
 
-Use a complete checkout of this branch with original line endings. Run these commands from the repository root on a CPU. The first uses only the Python standard library. It verifies the [file manifest](MANIFEST.sha256), checks all 110 compressed event files against their original [SHA-256 digests](LEDGERS.csv), reads every compressed stream to completion and reconstructs the reported totals. The manifest covers every file under this directory except itself.
+For the current extension follow the [CPU guide](extension/README.md). The replay and fresh acquisition commands below cover the earlier comparisons. Use a complete checkout of this branch with original line endings. Run these commands from the repository root on a CPU. The first uses only the Python standard library. It verifies the [file manifest](MANIFEST.sha256), checks all 110 compressed event files against their original [SHA-256 digests](LEDGERS.csv), reads every compressed stream to completion and reconstructs the reported totals. The manifest covers every file under this directory except itself.
 
 ```sh
 python -B comparison/check.py
@@ -66,7 +74,7 @@ python -B comparison/reproduce.py --fresh ../acquisition-rerun
 python -B comparison/refinement/verify.py --output ../frontier-rerun
 ```
 
-The article sources in [paper](paper/) override files with matching names in [the original manuscript directory](../manuscript/). The build uses a temporary directory and alternates pdfLaTeX passes on both documents with BibTeX after the first pass. Use a complete TeX installation with the dependencies in the supplied preamble and choose a new output directory. The [build report](paper/build_report.json) records the published PDF hashes and reference checks.
+The article sources in [paper](paper/) override files with matching names in [the original manuscript directory](../manuscript/). The build uses a temporary directory and alternates pdfLaTeX passes on both documents with BibTeX after the first pass. Use a complete TeX installation with the dependencies in the supplied preamble and choose a new output directory. It then builds each document independently from the editable ZIP. The [build report](paper/build_report.json) records the published PDF hashes and reference checks.
 
 ```sh
 python -B comparison/paper/build.py ../article-build

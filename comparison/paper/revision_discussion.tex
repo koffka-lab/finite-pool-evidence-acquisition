@@ -1,74 +1,56 @@
 \section{Discussion}
 
-\paragraph{When is an extra audit worth its price?}
-The comparison at radius 0.10 separates two reasons for changing the
-number of audits. Relative to a fixed allowance chosen on development
-worlds, adaptive stopping avoids audits that leave production expenditure
-unchanged. The absolute gains on the fresh worlds are small and precise.
-They amount to 0.093 percentage points of a trusted census for coarse
-tasks (simultaneous 95\% interval 0.089--0.096) and 0.191 for fine
-tasks (0.174--0.208). The earlier matched study gave relative savings
-of 0.92\% and 1.45\%, close to the new 0.97\% and 1.53\%.
-The comparison with the first affordable plan measures a different
-decision. Here the adaptive rule continues buying audits when a
-certificate is already affordable. The extra information permits cheaper
-production. The much larger savings against this rule come with more
-planning time and more calibration calls. In a setting that prices
-latency, a tariff-only comparison can therefore misstate the benefit.
+\paragraph{Which cost does the guarantee explain?}
+Two distinct calculations govern a purchase. A lower bound on necessary
+information can be loose because a collection of informative tests need
+not implement a single successful policy. An upper bound on the error
+of an available estimator can also be loose. In that case a policy may
+buy more observations than it needs. In the masked experiment we can
+calculate the first discrepancy exactly. In the matrix experiment we
+can observe the second by changing the certificate while keeping the
+population, prices and target fixed. The matrix experiments measure
+achievable expenditures within a plan library. They give no estimate
+of the gap to its unrestricted optimum.
 
-\paragraph{The cost of abstaining.}
-A lower mean bill can also reflect fewer completed requests. At radius
-0.05 the first-affordable rule serves eight additional fine tasks among
-64 worlds. On the eight joint successes each rule is cheaper four times.
-The value of the additional completions depends on the loss an operator
-assigns to an unresolved request. For example, let this loss be $h$
-percentage points of census cost. Adding $h$ per abstention to each
-recorded tariff gives a difference of $3.157-(8/64)h$ for first-affordable
-minus adaptive on these fine tasks. The sample preference switches at
-$h\approx25.26$. This descriptive threshold prices unresolved work
-without treating an abstention as a zero-cost success. It estimates no
-deployment-specific loss.
+\paragraph{A decision for an operator.}
+A trusted-only quote provides a useful reference before the first
+audit. For a fixed population the relevant question is whether learning
+enough about a source can reduce the subsequent bill by more than the
+price of the investigation. The first affordable plan is a reasonable
+choice when speed matters or the model may change during acquisition.
+Where additional labels are inexpensive relative to production,
+calibration may be worth continuing. The confidence sets, cost test and
+audit ranking play different roles. The ranking chooses a purchase,
+the cost test can stop the search, and only the final bound licenses a
+return. An unsuccessful search leaves open the possibility of another
+affordable plan. Where two policies serve different numbers of requests,
+a decision maker also needs a value for an unresolved request.
 
-\paragraph{What the certificate covers.}
-The exact frontier and the acquisition controller answer related
-questions at different levels of generality. In the finite experiment,
-each separated pair can be tested through a coordinate on which the
-pair differs. A policy that must serve all worlds faces the error of
-the full parity decision. The exact solution of the relaxation
-quantifies the cost of ignoring this distinction. In the learning
-experiment, an operator must supply a channel dictionary that contains
-the truth and a sampling mechanism satisfying the conditional model.
-The controller searches a restricted family of plans. Abstaining on
-one search path leaves open the existence of another affordable path.
-Retention is justified only while the labels, representation, ontology
-and client weights defining the moment stay fixed.
+\paragraph{Statistical scope.}
+A return event and an error event can be strongly dependent. A bound
+on their intersection alone cannot justify a claim that a given
+fraction of the returned estimates is correct. With the tighter
+incident radius, for example, the five-look procedure issued just
+two returns across 20,736 numerical estimates. Zero erroneous returns
+in that row gives little information about reliability among the
+selected estimates. Likewise, zero misses in 64 independent draws have
+a two-sided exact 95\% upper confidence limit of 5.60\% for the
+draw-specific miss probability, even with a fixed population and a
+common draw law. These experiments do not validate a 2\% error rate
+empirically. Where applicable the guarantee comes from the proof.
 
-\paragraph{How the target changes the comparison.}
-A point estimator of one coordinate can spend the entire budget on it.
-The projection experiment charges the controller for all 128 entries
-and gives it the extra structure of the channel dictionary. Both facts
-matter. At the larger cap the simultaneous intervals include zero for
-three of the four primary scalar contrasts. Using only the needed proxy
-in the pilot also makes active testing competitive on that coordinate.
-A comparison of point errors alone cannot price the additional assurance
-provided by the matrix certificate.
-
-On OpenRCA2, a case near the decision boundary can be a useful purchase
-for correcting a prediction. A random case has a different value when
-the goal is to estimate the mistake rate. Moreover, raising the initial
-spending cap from 40\% to 60\% left less room for an independent check
-and lowered the number of returns for every estimator in
-Fig.~\ref{fig:cmp-curve}. This provides a practical reason to reserve
-part of the budget for verification.
-
-\paragraph{Scope of the empirical evidence.}
-The new synthetic draws test the stopping rules under one generator
-and price schedule. The archived incident audit tests alternatives
-on previously examined cases. Variation across acquisition orders
-quantifies uncertainty about the procedures on that pool. Reusing
-views and training seeds cannot provide independent evidence about
-new systems. The archived proxies also share training information, so
-agreement can reflect common errors. A prospective study would freeze
-the methods and prices before a new incident period, measure the actual
-cost of resolving cases and test the dictionary against independently
-audited channels.
+\paragraph{Limits of the comparisons.}
+We use assigned prices. A deployment would need its own charges for
+historical labels, failures, delays and source refreshes. The fixed
+audit counts were chosen under an earlier bound. The external audit
+criterion is one alternative within the same planning architecture.
+The incident methods adapt published components to recorded scores,
+small samples and a fixed pilot. Their differences cannot rank the
+original systems on their own benchmarks. Their statistical intervals
+capture purchase variation on one reused corpus. The held-out images
+supply a disjoint evaluation split for the controller, with artificial
+clients and a working dictionary for the learned sources. A different
+writer population, a new operational incident pool or a different
+price schedule could change the ordering. In particular, when reports
+share unmodeled disturbances the proof no longer applies. A source
+model supported only by average pilot accuracy leaves that risk open.

@@ -1,0 +1,79 @@
+{
+  "draws": 64,
+  "first": 881220001,
+  "input": "bf1a821e8599addb8fd6c99493474852031646343eb95e450f4a64656954a364",
+  "methods": [
+    "label_uniform",
+    "uncertainty_verify",
+    "calm_ts",
+    "salient",
+    "chase",
+    "local_margin",
+    "fusion",
+    "public",
+    "proxy"
+  ],
+  "recorded": {
+    "analysis": "Primary MAE in percentage points for population error estimation. Primary fraction of all decisions still wrong after verification for labeling. Report actual spend, failures, and selective gate coverage and error separately. Paired bootstrap over randomized draw indices, conditional on this fixed corpus of 146 previously evaluated incidents. No cross-dataset inference.",
+    "archived_seeds": [
+      20261801,
+      20261802,
+      20261803
+    ],
+    "costs": [
+      40.0,
+      1.0,
+      2.0,
+      4.0
+    ],
+    "design": "Shared uniform pilot ids, no cost-free labels. Reuse same pilot and RNG seed within a paired draw across all archived panels and caps. No method can observe another method\u2019s ledger.",
+    "draws": 16,
+    "first_draw": 27122000,
+    "fractions": [
+      0.25,
+      0.4,
+      0.6
+    ],
+    "historical_cost": "All arms condition on previously trained and frozen predictors from one common bank of 115 labels (4600 units per seed). Charge additional audits and optional proxy accesses. Prices are scenarios, not measured bills.",
+    "label": [
+      "label_uniform",
+      "uncertainty_verify",
+      "calm_ts",
+      "salient"
+    ],
+    "mean": [
+      "uniform",
+      "calibrated",
+      "multippi",
+      "amppi",
+      "ppat"
+    ],
+    "packages": {
+      "numpy": "2.3.5",
+      "scikit-learn": "1.8.0",
+      "scipy": "1.17.0",
+      "threadpoolctl": "3.6.0"
+    },
+    "pilot": 15,
+    "python": "3.12.16",
+    "sources": {
+      "estimation/methods.py": "791ae1c502732b96149676ce42f1630fb69396792f18b47cf02293afcd541292",
+      "labeling/methods.py": "fb0ffcfcc2d1e9818a4593fe8e1cd7b66cd5e20b5de1bf58009c85d5a11cb751",
+      "recorded/pools.py": "2730eafd865f845d816e9a87c7623bbf8a827549c66e3371162b9e6cd6190ec0",
+      "recorded/study.py": "a596af2f421c5d9adef9fd7cb334bfbba1e654b2424cc30089dc99066eda480e"
+    },
+    "tasks": [
+      "coarse",
+      "fine"
+    ],
+    "views": [
+      "broad32",
+      "service32"
+    ]
+  },
+  "source": {
+    "extension/incidents/label/run.py": "aef85c28e9d372c38d9cb4f2f7476cce6cfd5fd67cd4c7272b0f98c99ff8dc62",
+    "venues/tkdd/run.py": "4b905c705a9a24e3b78183784a1bda47943824630edc251f59d31c95152a323a",
+    "venues/tkde/run.py": "c2f76028f6192605aedefacc338aadfdcea0fa373f954ae757d1c9299b61fe94"
+  }
+}

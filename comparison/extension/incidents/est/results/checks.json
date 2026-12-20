@@ -1,0 +1,23 @@
+{
+  "checks": 124416,
+  "cross_folds_per_version": {
+    "constant_response": 1,
+    "converged": 11420,
+    "separated_converged": 13,
+    "stationary": 86
+  },
+  "dual_changed": 44,
+  "dual_max_gap": 9.628539854311668e-08,
+  "dual_statuses": {
+    "0": 2304
+  },
+  "dual_valid": 2304,
+  "max_tariff": 4380,
+  "paired_seeds": 64,
+  "requests": 20736,
+  "statuses": {
+    "0": 2299,
+    "8": 1,
+    "9": 4
+  }
+}

@@ -1,0 +1,108 @@
+\subsection{Auditing a source versus committing to production}
+On the 64 comparison worlds the first-epoch study crosses two
+resolutions, three radii and two caps with five rules. The
+3,840 requests start from empty banks. Rule A ranks affordable
+audits by information about the task-relevant channel class per
+unit price. E uses the EffECXtive posterior criterion of Golovin
+et al.~\cite{fcqGolovin2010}. Given class probabilities $q$ and
+updated probabilities $q_o$ after report $o$, E maximizes
+$\sum_o \Pr(o)\|q_o-q\|^2/c$ for price $c$ and a given trusted label. For a new anchor each score
+is averaged over the same smoothed paid-label frequencies. Both rules compare
+buying an anchor with refreshing one. We retain A's stopping
+test for E, isolating audit selection. This adaptation makes no
+claim to the approximation guarantee of exact edge cutting.
+
+The selected fixed rule F uses A's ranking with a development limit
+of 48 audits per client at radius 0.05 and 64 otherwise. The
+first-affordable rule S accepts the first qualifying plan on its
+audit path. G takes the trusted-only plan at the start.
+All five use the same moment risk 0.02, dictionary access, tariff
+and production bound. Calibrated methods additionally reserve 0.01
+across two epochs for channel coverage. F's limit was selected
+under the earlier certificate and carried over without tuning.
+We report paired whole-world comparisons with approximate simultaneous
+95\% bootstrap intervals across tasks, radii, caps and comparators
+within each endpoint family (20,000 resamples). Supplementary
+Section~\ref{S-sec:direct-comparison} gives the full design.
+
+\paragraph{How much of the earlier result was the certificate?}
+Under the original second-moment bound at radius 0.10 and the
+25\% cap, A served every request. It spent 9.45\% and 12.28\%
+of census on the coarse and fine tasks. It saved 0.97\% and
+1.53\% relative to F and 58.59\% and 45.65\% relative to S.
+A stronger trusted-only rule, with the same 0.02 production
+allowance, spent just 8.77\% and 9.29\%. Its mean errors
+were larger, 0.0258 and 0.0289 versus 0.0126 and 0.0131.
+The trusted alternative was also cheaper on average in three
+of four corresponding cells from the earlier panels
+(Table~\ref{S-tab:strong-history}). The original finding about
+when to stop therefore gives little guidance on whether one
+should use weak evidence at all.
+
+\begin{table}[tbp]
+\centering\small\setlength{\tabcolsep}{4pt}
+\caption{Centered production at radius 0.10. All five rules returned
+in every world at both caps. Costs are percentages of the price
+of verifying all labels. Error is the mean Frobenius error at
+the 25\% cap. The first affordable plan is the initial trusted
+sample in every one of these requests.}
+\label{tab:matrix-primary}
+\begin{tabular}{@{}lrrr rrr@{}}
+\toprule
+&\multicolumn{3}{c}{Coarse}&\multicolumn{3}{c}{Fine}\\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Policy & Cost 10 & Cost 25 & Error & Cost 10 & Cost 25 & Error\\
+\midrule
+Adaptive & 0.989 & 0.989 & .0287 & 3.788 & 3.755 & .0291\\
+EffECXtive & 0.989 & 0.989 & .0287 & 3.792 & 3.769 & .0293\\
+Fixed count & 1.081 & 1.081 & .0287 & 3.978 & 3.946 & .0291\\
+First affordable & 8.739 & 8.739 & .0263 & 9.266 & 9.266 & .0283\\
+Trusted only & 8.739 & 8.739 & .0263 & 9.266 & 9.266 & .0283\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{What accounts for the saving?}
+At radius 0.10 the centered controller A spent less than F
+on every paired world (Table~\ref{tab:matrix-primary}).
+At the 25\% cap both chose production with identical mean cost.
+The audit bills account for the differences of 0.093
+$[0.089,0.096]$ and 0.191 $[0.173,0.209]$ percentage points
+for coarse and fine tasks. These are relative reductions of
+8.58\% and 4.84\%. Much of the change in relative savings from
+the earlier analysis is arithmetic. F's production cost fell
+substantially while the absolute difference in audit costs
+remained small.
+
+Compared with G, A reduced tariff by 88.69\% and 59.48\%.
+The same numbers apply to S because G was affordable immediately.
+These are two ways of selecting the same plan in this setting.
+Gold had slightly lower observed error. The error differences
+G minus A were $-0.0024$ $[-0.0056,0.0008]$ and $-0.0008$
+$[-0.0037,0.0021]$. Sharpening the certificate allows A to spend
+less and tolerate a larger realized error than in the earlier study.
+
+\paragraph{Does the choice of information score matter?}
+Every jointly served coarse request had the same bill under A and E.
+At the primary radius and 25\% cap, A cost less on 50 fine worlds
+and more on 14. E minus A averaged 0.0146 percentage points
+$[-0.0707,0.0999]$. At the 10\% cap the corresponding difference
+was 0.0034 $[-0.0882,0.0950]$. Thus the average cost evidence
+supports a benefit over the fixed stopping limit but does not
+resolve which of the two adaptive rankings to prefer.
+
+\paragraph{A stricter request reverses the service comparison.}
+At radius 0.05 and a 10\% cap, A and E served 34 coarse requests,
+F served 27, S served 33 and G served none. On fine tasks S served
+16, E served 12, F served seven, A served six and G served none.
+S served all six that A did and ten more, an increase of 15.63
+percentage points $[3.13,28.13]$. E was cheaper on all five fine
+requests it served jointly with A. At the 25\% cap all four
+calibrated rules served every task at this radius. A then averaged
+11.72\% on fine requests versus 12.06\% for E, 13.78\% for F
+and 23.62\% for S. G still served none. Across the full grid,
+3,241 requests returned. One return exceeded its bound. E excluded
+a true channel on a fine request at radius 0.05 and a 25\% cap,
+incurring error 0.07382 against a bound of 0.04998. The repeated
+requests on each world preclude treating this aggregate as an
+independent binomial sample.

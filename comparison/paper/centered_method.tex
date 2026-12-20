@@ -1,0 +1,61 @@
+\subsection{A common concentration bound for trusted and corrected samples}
+\label{sec:sharp-main}
+For a $k$-class task let $u=\mathbf 1_k/k$. The contribution
+$u x^\top$ is known before a label is purchased. Subtracting it
+from each observation allows sampling to concentrate on the remaining
+component. Write $M_i=|U_i|$, $\omega_i=p_i M_i/N_i$ and let $d_{io}$
+denote the selected decoder column minus $u$. In particular a trusted
+response has $d_{iy}=C_{\cdot y}-u$. The estimator adds the verified
+subtotal at its original weight, the known term over $U_i$ and
+the average of $d_{iO}x^\top$ over a new uniform sample of $n_i$
+distinct cases from $U_i$, scaled by $\omega_i$. A weak sample needs
+fresh independent reports conditional on the labels and channel.
+The estimate retains the original task even when calibration selects
+unrepresentative cases.
+
+Let $L_i$ bound feature norm. Over surviving channels and fine labels,
+let $a_i$ bound the squared norm of the conditional decoder mean,
+$q_i$ its conditional mean squared fluctuation, and $e_i$ the norm
+of its defect relative to the centered task column. Let $D_i$ bound
+the diameter of possible centered contributions and $H_i$ the diameter
+under changes of response to one fixed case. Put
+\[
+ f_i=\frac{M_i-n_i}{n_i(M_i-1)},\qquad
+ s_i=\sum_{j=1}^{n_i}\left(\frac{M_i-n_i}{n_i(M_i-j)}\right)^2 .
+\]
+Both are zero for a census. Empty remainders contribute zero throughout.
+With probability at least $1-\delta_M$ conditional on a commitment
+history retaining the true channels, the Frobenius error is bounded by
+\begin{align}
+ r_c&=\sum_i\omega_iL_i e_i+\sqrt{\sum_i V_i}+\sqrt{\sum_i T_i},\nonumber\\
+ V_i&=\omega_i^2 L_i^2(a_i f_i+q_i/n_i),\nonumber\\
+ T_i&=\tfrac12\log(1/\delta_M)\omega_i^2(D_i^2 s_i+H_i^2/M_i).
+ \label{eq:common-bound}
+\end{align}
+To see the sampling correction, couple two possible next indices by
+swapping them in the remaining order. The samples agree as sets when
+the alternative index subsequently enters the sample. At position
+$j$ the probability that it stays out is $(M_i-n_i)/(M_i-j)$.
+For weak reports the proof first exposes independent potential
+responses, averaging over the still unobserved sample. The inclusion
+probability cancels the sample size in this part of the bound.
+Supplementary Proposition~\ref{S-prop:centered} derives both range
+terms by conditional bounded differences \cite{McDiarmid1998}.
+
+For trusted labels $a_i=1-1/k$ and $e_i=q_i=H_i=0$.
+Given a lower bound $b_i$ on feature inner products, one may take
+$D_i^2=\max\{2L_i^2,2(1-1/k)(L_i^2-b_i)\}$. Hence a trusted census is
+exact. A noisy census can still have a positive radius.
+
+The centered local planner uses the conservative upper bound
+$\sqrt{\sum_i (V_i/0.30+T_i/0.70)}$ on the two square-root terms.
+It divides the squared allowance equally across clients and recomputes
+the optimistic and eligible costs with this same rule. A competing
+trusted plan orders count increments according to client weight,
+feature scale and price and tests Eq.~\eqref{eq:common-bound} directly.
+The cheapest qualifying plan is chosen before a single production
+block. All calibration charges count against the cap even if the
+trusted plan wins or the request is declined. The probability of an
+erroneous return is bounded by the sum of the channel exclusion and
+production allowances. Conditioning on a return can change that
+probability.

@@ -1,0 +1,182 @@
+\subsection{Acquisition rules under a common centered certificate}
+\label{sec:fullmatrix}
+
+We repeated acquisition on the same 64 synthetic worlds used in the
+first-affordable comparison. This post hoc analysis changes the terminal
+certificate for every method. It supplies paired comparisons on the
+original populations, with no new independent worlds. The estimands
+are all 128 coarse or 384 fine entries of the label--feature moment.
+Each of the 3,840 requests begins with an empty bank. The design crosses
+two tasks, three radii, two caps and five methods within each world.
+We check the 10\% or 25\% cap against the entire cost of a trusted census.
+Each calibrated method may spend at most 20\% of the corresponding
+client share on audits, up to 64 per client. Production can shift cost
+between clients. Abstentions keep all audit charges.
+
+\paragraph{Changing which audit to buy.}
+Methods A and E see the same public features, prices, channel dictionary
+and task classes. Their planning posterior starts uniformly over 12
+channel hypotheses. A coarse class groups the six permutations of one
+noise profile. For a fine task each hypothesis forms its own class.
+A scores an audit by mutual information about the task class per unit
+tariff. E uses the EFFECXTIVE rule in Algorithm~1 of
+Golovin et al.~\cite{fcqGolovin2010}, their posterior approximation
+to equivalence class edge cutting. For a known anchor label, let $q$
+be the current class distribution, $p_o$ the predictive probability
+of report $o$, and $q_o$ the class posterior given $o$. At price $c$
+the score is
+\[
+ \frac{\sum_o p_o\lVert q_o\rVert_2^2-\lVert q\rVert_2^2}{c}
+ =\frac{1}{c}\sum_o p_o\lVert q_o-q\rVert_2^2.
+\]
+The equality follows from $\sum_o p_o q_o=q$. The implementation uses
+the right-hand side to avoid subtracting nearly equal numbers.
+All noisy responses have positive probability under each hypothesis,
+so observing one response cannot eliminate a channel by support alone.
+We adapt the ranking to task classes and use the common stopping rule.
+The approximation guarantee for exact edge cutting does not apply.
+
+Both methods compare refreshing an anchor with buying a new label and
+report. A new anchor is uniform among the remaining cases. Before buying
+it, the planner averages the known-label gains over observed distinct
+anchor counts with one added to each label count. It divides this average
+by the combined gold and report price. A refresh costs only the report.
+Both stop on a client when no affordable action has gain per tariff
+above $10^{-14}$, when the audit limit is reached, or when either
+optimistic test fails. The current local cost must exceed the cost
+under an optimistic singleton support by more than the proposed audit
+price. The optimistic cost and audit must also fit the remaining nominal
+client share. Only paid fresh receipts update the likelihood-ratio sets.
+The optimistic supports and the planning posterior cannot certify a
+production decoder.
+
+\paragraph{Changing when to stop.}
+F uses A's ranking with the earlier development-selected limits of
+48 audits at radius 0.05 and 64 at radii 0.10 and 0.20, with no
+reselection for the new bound. S uses the same ranking and checks
+global affordability before any purchase and after every audit. It
+visits clients in order, moving on once the local plan and local audits
+fit that client's nominal share or no further audit is available.
+At each global check S considers both the combined local plan and the
+global gold allocation. The other calibrated rules compare these two
+options at commitment. G uses the global gold allocation immediately
+without calibration. Section~\ref{sec:centered-proof} specifies the
+allocation, the two radius formulas, and the choice between them.
+Every method, including G, uses production risk $0.02$. Calibrated
+methods retain channel risk $0.01$ across two epochs and eight clients.
+Only epoch zero is executed.
+
+\paragraph{Paired analysis.}
+We resample all 64 worlds together across conditions in 20,000 bootstrap
+draws. We use separate approximate simultaneous 95\% families for costs
+on all requests, costs on joint returns, realized Frobenius errors on
+joint returns, and return rates. A family contains at most 48 contrasts
+against A. We center each bootstrap contrast at the observed estimate,
+divide by its bootstrap standard deviation, and take the 95th percentile
+of the maximum absolute standardized deviation. Multiplying this value
+by the individual standard deviations gives interval half-widths.
+We omit intervals for negligible variation, fewer than two eligible
+pairs, or an empty denominator in any resample. Conditional costs compare
+the worlds reached by both methods. A lower all-request cost can arise
+from more frequent abstention. The archived contrasts also give
+unadjusted two-sided exact tests of paired return discordance.
+
+\begin{table}[tbp]
+\centering\scriptsize\setlength{\tabcolsep}{2.6pt}
+\caption{Full-matrix requests under the centered certificate. A denotes
+adaptive, E EFFECXTIVE, F fixed, S first affordable, and G gold.
+Counts are returns out of 64. Caps and mean costs are percentages of
+census tariff. Costs include all requests, even those ending in abstention.}
+\label{tab:matrix-centered}
+\begin{tabular}{@{}lrrlrrrrr@{}}
+\toprule
+Task & $\epsilon$ & Cap & Returns A/E/F/S/G & A & E & F & S & G \\
+\midrule
+Coarse & 0.05 & 10 & 34/34/27/33/0 & 3.995 & 3.995 & 3.231 & 4.697 & 0.000 \\
+Coarse & 0.05 & 25 & 64/64/64/64/0 & 9.592 & 9.592 & 10.124 & 23.429 & 0.000 \\
+Coarse & 0.10 & 10 & 64/64/64/64/64 & 0.989 & 0.989 & 1.081 & 8.739 & 8.739 \\
+Coarse & 0.10 & 25 & 64/64/64/64/64 & 0.989 & 0.989 & 1.081 & 8.739 & 8.739 \\
+Coarse & 0.20 & 10 & 64/64/64/64/64 & 0.356 & 0.356 & 0.449 & 2.348 & 2.348 \\
+Coarse & 0.20 & 25 & 64/64/64/64/64 & 0.356 & 0.356 & 0.449 & 2.348 & 2.348 \\
+\midrule
+Fine & 0.05 & 10 & 6/12/7/16/0 & 1.211 & 2.021 & 1.470 & 2.688 & 0.000 \\
+Fine & 0.05 & 25 & 64/64/64/64/0 & 11.716 & 12.056 & 13.778 & 23.623 & 0.000 \\
+Fine & 0.10 & 10 & 64/64/64/64/64 & 3.788 & 3.792 & 3.978 & 9.266 & 9.266 \\
+Fine & 0.10 & 25 & 64/64/64/64/64 & 3.755 & 3.769 & 3.946 & 9.266 & 9.266 \\
+Fine & 0.20 & 10 & 64/64/64/64/64 & 1.353 & 1.364 & 1.533 & 2.501 & 2.501 \\
+Fine & 0.20 & 25 & 64/64/64/64/64 & 1.347 & 1.357 & 1.526 & 2.501 & 2.501 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[tbp]
+\centering\scriptsize\setlength{\tabcolsep}{2.5pt}
+\caption{Changing the audit ranking alone. Counts show joint returns and
+how often A was cheaper, tied or costlier than E on joint returns.
+The final column gives the mean paired cost of E minus A in census
+percentage points on those returns, with approximate simultaneous
+95\% intervals where estimable.}
+\label{tab:matrix-ranking}
+\begin{tabular}{@{}lrrrrl@{}}
+\toprule
+Task & $\epsilon$ & Cap (\%) & Joint & Cheaper/tied/costlier & E minus A \\
+\midrule
+Coarse & 0.05 & 10 & 34 & 0/34/0 & $0.0000$ \\
+Coarse & 0.05 & 25 & 64 & 0/64/0 & $0.0000$ \\
+Coarse & 0.10 & 10 & 64 & 0/64/0 & $0.0000$ \\
+Coarse & 0.10 & 25 & 64 & 0/64/0 & $0.0000$ \\
+Coarse & 0.20 & 10 & 64 & 0/64/0 & $0.0000$ \\
+Coarse & 0.20 & 25 & 64 & 0/64/0 & $0.0000$ \\
+\midrule
+Fine & 0.05 & 10 & 5 & 0/0/5 & $-0.6713$ \\
+Fine & 0.05 & 25 & 64 & 49/0/15 & $0.3394\ [-0.1122,0.7910]$ \\
+Fine & 0.10 & 10 & 64 & 50/0/14 & $0.0034\ [-0.0882,0.0950]$ \\
+Fine & 0.10 & 25 & 64 & 50/0/14 & $0.0146\ [-0.0707,0.0999]$ \\
+Fine & 0.20 & 10 & 64 & 49/0/15 & $0.0103\ [-0.0182,0.0388]$ \\
+Fine & 0.20 & 25 & 64 & 49/0/15 & $0.0106\ [-0.0179,0.0391]$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Results.}
+At radius 0.10 all five methods returned in every world under both
+caps (Table~\ref{tab:matrix-centered}). With the 25\% cap, the
+mean savings of A relative to F were 8.58\% coarse and 4.84\% fine.
+The paired differences in census percentage points were
+$0.0928\ [0.0892,0.0963]$ and $0.1908\ [0.1728,0.2088]$.
+At the 10\% cap these differences were $0.0928\ [0.0892,0.0963]$
+and $0.1898\ [0.1714,0.2082]$. At both radii 0.10 and 0.20,
+A and F produced identical matrices in every paired request. Their
+cost differences came from calibration. S accepted G immediately in
+every such request. At radius 0.10 under the 25\% cap, A spent
+88.69\% less than G on coarse tasks and 59.48\% less on fine tasks.
+G had smaller mean Frobenius errors, 0.02633 versus 0.02871 coarse
+and 0.02828 versus 0.02911 fine. The simultaneous intervals for both
+paired error differences included zero.
+
+The two rankings produced identical paid events in all 384 coarse
+pairs. On fine tasks at radius 0.10, A cost less than E in 50 of
+64 worlds under either cap. The differences in the remaining 14
+worlds offset much of that advantage. Every estimable simultaneous
+interval for the mean cost difference between the two rankings on
+joint returns included zero (Table~\ref{tab:matrix-ranking}).
+Thus the evidence for adaptive stopping against the inherited fixed
+limits is stronger than the evidence for choosing the information
+ranking over EFFECXTIVE.
+
+At radius 0.05 with the 10\% cap, S returned in 16 fine-task worlds
+and A in six, all of which S also reached. E returned in 12 and
+cost less than A in all five joint returns. Some resamples had no
+joint returns for this pair. G abstained at radius 0.05 in every
+world under both caps because even its initial plan was unaffordable.
+With the 25\% cap all four calibrated methods reached all 64 worlds
+at this radius on each task.
+
+There was one miss among 3,241 returns. In world 731220035, E on the
+fine task at radius 0.05 and cap 25\% returned a bound of 0.04998
+with error 0.07382. A true channel had left its confidence set.
+This also occurred in the same world for E at the lower cap, where
+it abstained. Seven further exclusions all came from one coarse-task
+world at radius 0.05 and none produced a miss. Repeated worlds,
+nested checks and shared channel draws make the pooled count
+unsuitable for estimating a common independent error rate.

@@ -1,0 +1,25 @@
+\begin{table}[!htbp]
+\centering\footnotesize\setlength{\tabcolsep}{3.5pt}
+\caption{Incident labeling on 64 new acquisition draws. Error is the
+percentage of all 146 decisions still wrong after completion. Each
+return count is out of 768 requests at radius 0.10. The first number
+uses five looks and the second uses one final look.}
+\label{ext:label-table}
+\begin{tabular}{@{}lrrrccc@{}}
+\toprule
+& \multicolumn{3}{c}{Error (\%)} & \multicolumn{3}{c}{Returns (five/one)}\\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Policy & 25\% & 40\% & 60\% & 25\% & 40\% & 60\%\\
+\midrule
+Uniform + logistic & 18.92 & 14.54 & 9.58 & 222/278 & 247/310 & 183/319\\
+Uncertainty & 15.71 & 10.31 & 4.75 & 63/91 & 102/151 & 290/410\\
+CALM-TS & 18.50 & 16.43 & 10.71 & 49/90 & 31/86 & 12/32\\
+SALIENT & 20.71 & 17.78 & 16.51 & 227/272 & 172/228 & 166/219\\
+CHASe & 18.99 & 14.20 & 9.47 & 268/336 & 287/359 & 222/329\\
+Local margin & 17.61 & 11.67 & 6.94 & 284/347 & 313/391 & 314/431\\
+Dual-view fusion & 18.20 & 16.53 & 11.35 & 109/178 & 21/110 & 5/25\\
+Public view & 21.56 & 19.77 & 13.75 & 142/210 & 15/122 & 3/21\\
+Proxy view & 16.96 & 15.57 & 10.97 & 89/137 & 13/77 & 6/22\\
+\bottomrule
+\end{tabular}
+\end{table}
