@@ -1,0 +1,13 @@
+Unit checks using generated fixtures
+fb0ffcfcc2d1e9818a4593fe8e1cd7b66cd5e20b5de1bf58009c85d5a11cb751  comparison/labeling/methods.py
+a88ce4730149bd362df544ce74675628d8b69c001bb0396d265b083cc94ef72f  comparison/labeling/test_methods.py
+Python 3.12.16
+test_budget_and_unobserved_label_invariance (test_methods.TestProtocols.test_budget_and_unobserved_label_invariance) ... ok
+test_gate_quantile_and_low_support (test_methods.TestProtocols.test_gate_quantile_and_low_support) ... ok
+test_smote_interpolation (test_methods.TestProtocols.test_smote_interpolation) ... ok
+test_tiny_and_constant (test_methods.TestProtocols.test_tiny_and_constant) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 4.153s
+
+OK

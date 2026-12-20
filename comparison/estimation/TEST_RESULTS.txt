@@ -1,0 +1,12 @@
+test_ledgers_reproducibility_and_degenerate_inputs (__main__.TestAllocation.test_ledgers_reproducibility_and_degenerate_inputs) ... ok
+test_multiplier_equals_brute_route (__main__.TestAllocation.test_multiplier_equals_brute_route) ... ok
+test_multippi_diagonal_case (__main__.TestAllocation.test_multippi_diagonal_case) ... ok
+test_multippi_gls_matches_independent_block_form (__main__.TestAllocation.test_multippi_gls_matches_independent_block_form) ... ok
+test_ppat_exact_expectation_adaptive_without_replacement (__main__.TestAllocation.test_ppat_exact_expectation_adaptive_without_replacement) ... ok
+test_refuse_infeasible_before_any_purchase (__main__.TestAllocation.test_refuse_infeasible_before_any_purchase) ... ok
+test_systematic_exact_inclusion_marginals (__main__.TestAllocation.test_systematic_exact_inclusion_marginals) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 3.868s
+
+OK
