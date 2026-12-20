@@ -31,10 +31,21 @@ Checked on 20 December 2026 against publisher records, proceedings, author manus
 
 ## Bibliography audit
 
-The new BibTeX database contains 16 entries. Ten cover the five venues above. Four cover active statistical inference, sequential prediction-assisted inference, active testing and cost-sensitive stopping. The MultiPPI, AM-PPI and prediction-powered e-value entries already exist in the original bibliography databases. The related-work source retains all previously cited keys and uses one additional existing key for prediction-powered e-values.
+The new BibTeX database contains 22 entries. Ten cover the five venues above. Four cover active statistical inference, sequential prediction-assisted inference, active testing and cost-sensitive stopping. The MultiPPI, AM-PPI and prediction-powered e-value entries already exist in the original bibliography databases. The related-work source retains all previously cited keys and uses one additional existing key for prediction-powered e-values.
 
 The five-venue study tests one adaptation per venue. The first-affordable policy is an internal control. The additional EffECXtive test uses the full matrix objective. The experiments address different questions. Certification, point estimation, selective label acceptance and prediction each require their own outcomes and assumptions. The literature records alone establish no result about the performance of the implementations in this repository.
 
 ## Additions for the direct comparison
 
 Golovin, Krause and Ray, [Near-Optimal Bayesian Active Learning with Noisy Observations](https://proceedings.neurips.cc/paper/2010/hash/1e6e0a04d20f50967c64dac2d639a577-Abstract.html), supply the EffECXtive test selection score. Its adaptation to a task quotient shares the stopping and production components of the matrix study. The EC² approximation guarantee does not transfer. The original database already contains this entry. The two new entries cover McDiarmid, [Concentration](https://www.math.cmu.edu/~ctsourak/T797003/Readings/concentration/mcdiamird-conc-survey.pdf), 1998, and Alpaydin and Kaynak, [Optical Recognition of Handwritten Digits](https://doi.org/10.24432/C50P49), 1998 (CC BY 4.0). The scikit-learn copy uses the UCI test rows. This study partitions them anew, rescales pixels and constructs proxy measurements.
+
+## Closest methodological precedents
+
+| Reference | Implication for the contribution |
+|---|---|
+| [Zhang and Chaudhuri (2015)](https://proceedings.neurips.cc/paper/2015/hash/eba0dc302bcd9a273f8bbb72be3a687b-Abstract.html) | Choosing between weak and strong supervision is established. Our objective concerns a fixed finite task moment. |
+| [Chen, Hassani and Krause (2017)](https://proceedings.mlr.press/v54/chen17b.html) | ECED treats correlated noisy tests and Bayesian error. Our cost calculation requires an error constraint in each world. ECED is discussed as theory. The implemented alternative score is EffECXtive. |
+| [Jia et al. (2024)](https://www.jmlr.org/papers/v25/23-1484.html) | Approximation guarantees for noisy decision trees address broader instances. The exact price and pair-dependent decision construction rely on the masked model. |
+| [Schneider (2016)](https://proceedings.mlr.press/v51/schneider16.html) | Vector concentration without replacement has established precedents. The centered certificate additionally accounts for decoder bias and report noise after calibration. |
+| [Deville and Särndal (1992)](https://doi.org/10.1080/01621459.1992.10475217) | Calibration to auxiliary totals motivates the same-purchase controls. |
+| [Zhang, Sanguiao-Sande and Lee (2025)](https://doi.org/10.1177/0282423X241277719) | Predicting a remainder after observing a sample has design-based precedents. We test that adjustment empirically without a priority claim. |

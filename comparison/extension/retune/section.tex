@@ -1,0 +1,64 @@
+\subsection{Choosing fixed audit limits under the centered certificate}
+\label{ext:retune}
+
+The earlier fixed limits were chosen under a different certificate.
+To test whether that choice explained the advantage of adaptive
+stopping, we fitted the limits again using the centered planner.
+We designed this sensitivity study after inspecting the earlier
+panels and recorded its design locally before generating the new
+worlds. We held the radius at 0.10 and the cap at 25\% of a trusted
+census. The generator, audit ranking, channel and production allowances,
+and terminal choices were the same as in Section~\ref{sec:fullmatrix}.
+
+For each resolution we evaluated per-client limits
+$0,8,16,24,32,40,48,56,64$ on 16 new development worlds.
+The fixed rule still stopped early if no affordable audit had
+information per tariff above $10^{-14}$. We maximized returns,
+then minimized mean percentage cost over all requests, breaking
+ties in favor of the smaller limit. Every candidate served all
+16 worlds. The lowest mean costs were 1.064\% for coarse tasks
+at 56 audits and 3.857\% for fine tasks at 64. We saved both
+choices before generating 64 separate test worlds.
+
+\begin{table}[tbp]
+\centering\small\setlength{\tabcolsep}{3pt}
+\caption{Costs on the 64 new test worlds. A denotes adaptive stopping.
+The first three columns of numbers give mean percentages of census
+tariff. The final column gives the selected rule's excess cost over A
+in percentage points with approximate simultaneous 95\% intervals.}
+\label{tab:retune}
+\begin{tabular}{@{}lrrrl@{}}
+\toprule
+Task & A & Selected & Limit 64 & Selected minus A \\
+\midrule
+Coarse & 1.022 & 1.141 & 1.114 & $0.1187\ [0.0609,0.1765]$ \\
+Fine   & 3.771 & 3.957 & 3.957 & $0.1859\ [0.1737,0.1981]$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+We paired all three rules within each test world and used 20,000
+whole-world bootstrap draws across both tasks. The six pairwise
+cost contrasts formed one family under the maximum standardized
+deviation procedure in Section~\ref{sec:fullmatrix}. The two fixed
+rules coincide on the fine task, giving one identically zero contrast
+and two identical comparisons with A. The intervals condition on the
+chosen limits and exclude variation from repeating development.
+
+Adaptive stopping was cheaper than either fixed rule in every test
+world. Relative to the selected rule, it saved 10.41\% on coarse
+tasks and 4.70\% on fine tasks (Table~\ref{tab:retune}).
+On coarse tasks the 56-audit limit saved 0.0165 percentage points
+in audit charges relative to 64. In three worlds it required trusted
+production on one additional client. This raised mean production
+cost by 0.0432 points across all 64 worlds. The net difference
+for 64 minus 56 was $-0.0267\ [-0.0851,0.0317]$ points.
+The 64-audit rule exceeded A by $0.0920\ [0.0892,0.0948]$ points
+on coarse tasks. A and the 64-audit rule returned identical matrices
+in every pair at both resolutions.
+
+All 384 test requests returned, and no error exceeded its reported
+radius. In one fine-task world all three runs excluded a true channel
+and returned the same estimate with error 0.03793 and bound 0.09976.
+The comparison concerns this grid of fixed limits at one radius and
+cap. It leaves open the performance of other schedules.

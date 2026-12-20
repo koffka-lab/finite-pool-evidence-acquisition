@@ -7,8 +7,8 @@ not implement a single successful policy. An upper bound on the error
 of an available estimator can also be loose. In that case a policy may
 buy more observations than it needs. In the masked experiment we can
 calculate the first discrepancy exactly. In the matrix experiment we
-can observe the second by changing the certificate while keeping the
-population, prices and target fixed. The matrix experiments measure
+can measure the combined effect of the bound, the estimator and the
+planner while keeping the population, prices and target fixed. The matrix experiments measure
 achievable expenditures within a plan library. They give no estimate
 of the gap to its unrestricted optimum.
 
@@ -31,7 +31,7 @@ A return event and an error event can be strongly dependent. A bound
 on their intersection alone cannot justify a claim that a given
 fraction of the returned estimates is correct. With the tighter
 incident radius, for example, the five-look procedure issued just
-two returns across 20,736 numerical estimates. Zero erroneous returns
+three returns across 25,344 numerical estimates. The absence of errors
 in that row gives little information about reliability among the
 selected estimates. Likewise, zero misses in 64 independent draws have
 a two-sided exact 95\% upper confidence limit of 5.60\% for the
@@ -42,7 +42,8 @@ empirically. Where applicable the guarantee comes from the proof.
 \paragraph{Limits of the comparisons.}
 We use assigned prices. A deployment would need its own charges for
 historical labels, failures, delays and source refreshes. The fixed
-audit counts were chosen under an earlier bound. The external audit
+audit limits in the full grid were chosen under an earlier bound. The
+independent retuning check covers one radius and one cap. The external audit
 criterion is one alternative within the same planning architecture.
 The incident methods adapt published components to recorded scores,
 small samples and a fixed pilot. Their differences cannot rank the

@@ -1,0 +1,8 @@
+{
+  "design_sha256": "e8711005cc1be6b7d77e385cdc9f9fdc9a729bdce68a50842605bebcc1a7687a",
+  "development_sha256": "09bc3a57a7360371677e728343cf1d1de6ac44c0c8073721aac91683d4f4c496",
+  "limits": {
+    "coarse": 56,
+    "fine": 64
+  }
+}

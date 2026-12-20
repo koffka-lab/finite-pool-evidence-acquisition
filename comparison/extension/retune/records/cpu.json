@@ -1,0 +1,26 @@
+{
+  "blas_threads": 1,
+  "design_sha256": "e8711005cc1be6b7d77e385cdc9f9fdc9a729bdce68a50842605bebcc1a7687a",
+  "development": {
+    "csv_sha256": "09bc3a57a7360371677e728343cf1d1de6ac44c0c8073721aac91683d4f4c496",
+    "requests": 288,
+    "sum_worker_cpu_seconds": 69.318822,
+    "wall_seconds": 24.190959
+  },
+  "direct": false,
+  "packages": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "threadpoolctl": "3.6.0"
+  },
+  "processor": "INTEL(R) XEON(R) PLATINUM 8573C",
+  "python": "3.12.16",
+  "test": {
+    "csv_sha256": "f8bc108858041fd41f4007e7d48e735ebaaa3410f2bd46a76ffd8e7d9657df68",
+    "requests": 384,
+    "sum_worker_cpu_seconds": 272.184833,
+    "wall_seconds": 92.658917
+  },
+  "total_wall_seconds": 116.919825,
+  "workers": 3
+}

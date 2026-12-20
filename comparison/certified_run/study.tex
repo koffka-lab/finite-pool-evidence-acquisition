@@ -2,13 +2,16 @@
 \label{cmp:certified}
 Once a controller can afford a certified estimate, does it pay to continue
 calibration? We tested the adaptive rule (A), the previously selected
-fixed budgets (F) and a first-affordable rule (S) on 64 new simulated
-worlds. The three rules share the source dictionary, audit ranking,
+fixed budgets (F) and a first-affordable rule (S) on 64 simulated
+worlds distinct from those in Section~\ref{sec:novelty-calibration-stopping}.
+This study used the original second-moment bound. The centered
+comparison in Section~\ref{sec:fullmatrix} reused these worlds.
+The three rules share the source dictionary, audit ranking,
 decoder library, variance allocation and certificate. Rule S checks the
 complete plan before buying any audit and after each audit. It commits
 as soon as the radius is met and the cost of past audits plus planned
 production fits the global cap. Local affordability determines when to
-advance to another client. The supplement specifies the audit path.
+advance to another client. Section~\ref{cmp:audit-path} specifies the audit path.
 
 Each of the 1,152 requests starts with an empty bank and the original
 first-epoch cap of 25\% of trusted census cost. The fixed rule allows

@@ -98,11 +98,25 @@ def incidents(out, fresh, jobs):
         exact(wd/ledger, out/ledger)
     run(wd, "analyse.py", (out if fresh else wd)/ledger, out/target)
     exact(wd/target, out/target)
+    if which == "est":
+        simple = wd.parent/"simple"
+        run(simple, "-m", "unittest", "-v", "test_simple")
+        run(simple, "compare.py", out/"simple")
+        exact(simple/"results", out/"simple")
     if which == "label" and run(wd, "table.py", out/target, capture=True) != (wd/"table.tex").read_bytes():
         raise ValueError("Incident labeling table mismatch")
 
 
-PANELS = dict(history=history, matrix=matrix, real=real, scalar=scalar, est=incidents, label=incidents)
+def retune(out, fresh, jobs):
+    wd = HERE/"retune"
+    records = wd/"records"
+    if fresh:
+        run(wd, "acquire.py", out, "--workers", jobs)
+        records = out
+    run(wd, "verify.py", "--records", records)
+
+
+PANELS = dict(history=history, matrix=matrix, retune=retune, real=real, scalar=scalar, est=incidents, label=incidents)
 if __name__ == "__main__":
     parser = ArgumentParser(description=__doc__)
     parser.add_argument("output", type=Path)

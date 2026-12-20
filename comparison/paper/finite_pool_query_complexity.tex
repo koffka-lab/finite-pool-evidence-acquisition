@@ -99,7 +99,7 @@ projection estimates with the same purchases and tariff.
 \begin{corollary}[Projection lower bounds for the label moment]
 \label{fcq:matrixprojection}
 Let $M_C(\theta)$ be the fixed-target moment in
-Eq.~\eqref{eq:factorized-gradient}, and let $A$ be a deterministic matrix of
+Eq.~\eqref{eq:label-moment}, and let $A$ be a deterministic matrix of
 the same dimensions with $\|A\|_F\le1$.  Define
 $m_A(\theta)=\langle A,M_C(\theta)\rangle_F$.  Any common policy satisfying
 \[
@@ -206,8 +206,11 @@ Three gold cases, $\epsilon=0.11$ & 17.333333 & 17.333333 & 16.800000\\
 \end{tabular}
 \end{table}
 
-The approximate two-case target retains weights $(0.7,0.3)$; the three-case
-target has weights $(0.5,0.3,0.2)$ and gold queries only.
+The approximate two-case target retains weights $(0.7,0.3)$.
+The three-case target weights independent fair bits $Y_0,Y_1,Y_2$
+by $(0.5,0.3,0.2)$. Only gold queries are available, once per bit
+at price 10, with budget for all three. Supplementary
+Section~\ref{S-fcq:strictgaps} derives both strict gaps analytically.
 Table~\ref{fcq:costs} shows both attained envelope values and strict envelope gaps.
 Together with Table~\ref{S-fcq:supplementarycosts}, all seven predefined
 configurations are reported.  Each was solved with mixed, gold-only and

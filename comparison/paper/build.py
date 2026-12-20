@@ -34,12 +34,17 @@ def build(out):
                 raise ValueError('Check symbolic references in '+name)
         source=out/'KAIS_sources.zip'
         standalone(source, stage)
+        # Provide a one-root paper archive for journal systems that choose a single TeX file.
+        with ZipFile(source) as z, ZipFile(out/'KAIS_manuscript_sources.zip','x') as main:
+            for entry in z.infolist():
+                if entry.filename != 'supplement.tex':
+                    main.writestr(entry, z.read(entry), compresslevel=9)
         stage = stage/'isolated'
         stage.mkdir()
         with ZipFile(source) as z:
             z.extractall(stage)
         for name in names:
-            for iteration in range(3):
+            for iteration in range(4):
                 invoke(['pdflatex','-no-shell-escape','-interaction=nonstopmode','-halt-on-error',name+'.tex'],stage)
                 if iteration==0:invoke(['bibtex',name],stage)
         status={}
@@ -54,6 +59,7 @@ def build(out):
                 sha256=hashlib.sha256(pdf.read_bytes()).hexdigest())
             shutil.copy2(pdf,out/pdf.name)
             shutil.copy2(stage/(name+'.bbl'),out/(name+'.bbl'))
+        shutil.copyfile(out/'supplement.pdf', out/'ESM_1.pdf')
         (out/'build_report.json').write_text(json.dumps(status,indent=2))
         print(json.dumps(status,indent=2))
         if any(v['issues'] for v in status.values()):raise ValueError('See build report')

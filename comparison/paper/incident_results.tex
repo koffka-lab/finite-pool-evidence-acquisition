@@ -11,31 +11,36 @@ over the versions within a seed. The 64 acquisition blocks are
 the resampling units. We keep the earlier 16 orders separate.
 
 \paragraph{Estimating the proportion of errors.}
-We compared nine estimates on 20,736 requests. The cross-fitted
-rule adapted from Wang et al.~\cite{cmpWang2026} uses an average
-prediction for unchecked cases plus a correction from verified cases.
-Call this estimate $T$. If $n$ cases have been checked uniformly,
-with mean $\bar Y_S$, we know their exact contribution. Our
-finite-population variant is
+We compared eleven estimates on 25,344 requests. Let $S$ contain
+$n$ uniformly purchased cases and $\bar Y_S$ their observed error rate.
+The Cross-PPI adaptation of Wang et al.~\cite{cmpWang2026} corrects
+the mean prediction for unchecked cases by the out-of-fold mean
+residual on $S$. Denote this estimate by $T$. Using the exact subtotal
+for verified cases gives $T_{\rm pop}=(n/146)\bar Y_S+(1-n/146)T$.
+The adjustment matters when 87 of 146 cases are already known.
+After inspecting the original nine rules we added two survey estimators
+\cite{cmpDeville1992,cmpZhangDesign2025} at identical purchases.
+For $z_i$ equal to one minus the frozen prediction confidence, use
 \[
- T_{\rm pop}=(n/146)\bar Y_S+(1-n/146)T.
+ D(b)=\bar Y_S+b(\bar z-\bar z_S),
 \]
-At the largest cap, 87 cases have already been purchased. Applying
-the correction only to the remaining 59 changes the resulting error
-substantially. The two versions use identical labels and fits.
-The endpoint is mean absolute error (MAE) in percentage points.
-Supplementary Table~\ref{S-ext:incident-est-mae} gives all nine means
-for each cap. All intervals below are approximate simultaneous 95\%
-intervals within the 108 paired contrasts for this endpoint.
+where $\bar z$ averages all cases. Uniform verification sets $b=0$,
+the difference estimator fixes $b=1$ and regression fits the slope
+of $Y$ on $z$ with an intercept on $S$.
 
-The finite-population version led at 25\%, 40\% and 60\%, with
-MAE of 4.914, 3.259 and 2.122. The original adaptation obtained
-5.130, 3.568 and 3.090. At the smallest cap the difference of
-$-0.217$ points had interval $[-0.451,0.018]$. At the larger caps
-both intervals excluded zero. Against uniform verification the
-advantages were 0.392, 0.495 and 0.290 points, again with a clear
-difference only at the larger caps. At 60\% the difference from
-pilot correction was $-0.095$ points $[-0.272,0.083]$.
+Table~\ref{tab:incident-main} reports mean absolute error (MAE) in
+percentage points. We recomputed approximate simultaneous 95\%
+intervals over all 165 method contrasts across the three caps.
+The difference estimator led numerically at 25\% and 60\%, regression
+at 40\%. All nine intervals comparing these rules and $T_{\rm pop}$
+included zero. Relative to uniform verification, the difference
+estimator reduced MAE by 0.572 $[0.069,1.075]$, 0.481 $[0.158,0.804]$
+and 0.296 $[0.061,0.531]$ points. The reduction from replacing $T$
+by $T_{\rm pop}$ was clear at 40\% and 60\% only. At 60\%, the
+interval for $T_{\rm pop}$ minus uniform widened to $[-0.583,0.002]$
+in the expanded family. These exploratory comparisons condition on
+the same incidents and do not account for the choice of new controls
+after inspection (Supplementary Section~\ref{S-ext:incident-simple}).
 
 An additional check extended just the uniform and pilot methods
 to 4,096 orders. At 40\%, uniform verification had led by 0.173
@@ -48,16 +53,16 @@ After a method fixes its estimate, an independent uniform order
 of the remaining cases permits exact hypergeometric inversion.
 We either spend the 0.05 error allowance at the last affordable
 sample size or divide it across up to five planned looks. Both
-schedules include earlier trusted purchases and use the same
+schedules count all initial purchases, including proxy calls, toward the same
 4,380-unit total cap excluding the historical bank. A failed
 check leaves the estimate unchanged and the bill payable.
-At radius 0.10 on the 20,736 rate estimates the single look returned
-11,222 times with eight erroneous returns. Five looks gave 8,074
-returns with four errors. The single look cost an additional 82.23
+At radius 0.10 on the 25,344 rate estimates the single look returned
+14,169 times with eight erroneous returns. Five looks gave 10,428
+returns with four errors. The single look cost an additional 87.89
 units per request on average. At radius 0.20 the gap in returns
-fell to 275, while the extra cost rose to 909.92 units. Choosing
+fell to 289, while the extra cost rose to 929.89 units. Choosing
 a schedule requires deciding how much an additional return is
-worth before observing the follow-up. Table~\ref{S-ext:incident-audits}
+worth before observing the follow-up. Table~\ref{S-ext:simple-audits}
 reports all radii, including the low return rates at radius 0.05.
 
 \paragraph{Correcting individual decisions.}
@@ -86,7 +91,9 @@ Bold type marks the smallest observed means within each panel.}
 Method & 25\% & 40\% & 60\%\\
 \midrule
 \multicolumn{4}{@{}l}{\emph{Estimating the error rate}}\\
-Finite-population Cross-PPI & \textbf{4.914} & \textbf{3.259} & \textbf{2.122}\\
+Difference & \textbf{4.734} & 3.273 & \textbf{2.116}\\
+Regression & 4.782 & \textbf{3.238} & 2.117\\
+Finite-population Cross-PPI & 4.914 & 3.259 & 2.122\\
 Cross-PPI & 5.130 & 3.568 & 3.090\\
 Uniform verification & 5.306 & 3.754 & 2.412\\
 Pilot correction & 6.308 & 3.805 & 2.216\\

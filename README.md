@@ -4,9 +4,11 @@
 
 ## Current comparison revision · 20 December 2026
 
-[Manuscript](comparison/paper/manuscript.pdf) · [Technical supplement](comparison/paper/supplement.pdf) · [Editable article and supplement](comparison/paper/KAIS_sources.zip) · [Results by baseline](comparison/extension/RESULTS.md) · [Reproduce the CPU studies](comparison/extension/README.md) · [Verification report](publication/COMPARISON_VERIFICATION_20261220.md)
+[Manuscript](comparison/paper/manuscript.pdf) · [Online Resource 1](comparison/paper/ESM_1.pdf) · [Article sources](comparison/paper/KAIS_manuscript_sources.zip) · [Editable article and supplement](comparison/paper/KAIS_sources.zip) · [Results by baseline](comparison/extension/RESULTS.md) · [Reproduce the CPU studies](comparison/extension/README.md) · [Verification report](publication/KAIS_VERIFICATION_20261220.md)
 
-Adaptive stopping reduced the mean cost of full-matrix certification versus fixed counts by 8.58% on coarse and 4.84% on fine tasks at radius 0.10 and a quarter-census cap. The alternative adaptive ranking tied on coarse tasks and the fine mean difference was inconclusive. The dictionary pilot led on single-coordinate accuracy. On the recorded incidents, finite-population Cross-PPI had the lowest mean error for the rate, while uncertainty sampling left the fewest incorrect decisions.
+At radius 0.10 and a quarter-census cap, adaptive stopping cut the average cost of full-matrix certification by **10.41% on coarse tasks and 4.70% on fine tasks** versus fixed limits selected on 16 development worlds and evaluated on 64 fresh worlds. All policies in that comparison served every request. Against inherited limits on the earlier grid, the reductions were 8.58% and 4.84%. The two adaptive rankings tied on coarse cost and their mean fine cost difference was inconclusive. At radius 0.05 and a 10% cap, the first affordable rule served 16 of 64 fine requests versus six for adaptive stopping.
+
+The dictionary pilot led on single-coordinate accuracy. For the incident error rate, difference estimation had the lowest mean absolute error at 25% and 60% and regression at 40%. Paired intervals did not distinguish them from finite-population Cross-PPI. Uncertainty sampling left the fewest incorrect individual decisions at all three caps. The eleven rate estimators and nine decision policies share one pool of 146 incidents.
 
 The [comparison directory](comparison/) contains the current edition. Earlier files below document the original submission and its inputs.
 

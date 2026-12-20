@@ -11,7 +11,15 @@ more requests does not establish a saving at equal service.
 The matrix simulation uses eight equally weighted clients with 1,024
 fixed cases each, 32 features, 12 fine labels, four coarse classes
 and four paid sources. A client's hidden tuple sets a noise profile
-and a within-family permutation. The controller sees features, prices,
+and a within-family permutation. Each client draws uniformly from
+twelve combinations. The first source reports a family. The other three
+use the same one of six permutations of the three labels within each
+family. The four probabilities of replacing a report with a uniform
+draw from its alphabet are either $(0.10,0.10,0.08,0.03)$ or
+$(0.55,0.55,0.20,0.08)$. Replacement can reproduce the original
+report. The sources cost 1, 4, 12 and 24 units and gold costs 40,
+all scaled by one multiplier per client drawn independently from
+$[0.5,2]$ with uniform density. The controller sees features, prices,
 a public menu of possible kernels and its own purchased observations.
 The evaluator alone uses the complete labels to score a return.
 We express tariffs in percent of the price of verifying all 8,192
@@ -25,6 +33,10 @@ separate development data. Another 64 worlds served the original
 first-affordable comparison, which fixed the primary radius at 0.10.
 The centered comparisons revisit these worlds after inspection of
 the earlier results. We therefore treat them as sensitivity studies.
+For the separate comparison with retuned fixed limits we used 16 new
+development worlds and 64 disjoint test worlds at one radius and cap.
+These worlds follow the same generator. They test sensitivity to the
+random draw within that model.
 No outcome was removed for a failure, outlier or channel exclusion.
 The new digit-image split tests a different population. The new
 incident orders test purchase variability on the same archived

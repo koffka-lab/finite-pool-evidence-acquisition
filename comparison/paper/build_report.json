@@ -1,14 +1,14 @@
 {
   "manuscript": {
-    "pages": 36,
-    "references": 41,
+    "pages": 39,
+    "references": 47,
     "issues": [],
-    "sha256": "da359c9154686c4c8349ec4e3f81856d57c5dac478127886e70f47c5c41a08a0"
+    "sha256": "770c084d92768d9f4879666fe18d366bfbc5d434f86a965f349df76ef35e20fb"
   },
   "supplement": {
-    "pages": 115,
-    "references": 25,
+    "pages": 118,
+    "references": 27,
     "issues": [],
-    "sha256": "38212e9b5cf779f7a00a397ada9eae476cae0d68bf28caf946d539abca71ac22"
+    "sha256": "0f2b8fb328683bab95216c5dfc79530436569874b69c63a6ae0d4c4137659def"
   }
 }

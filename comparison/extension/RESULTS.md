@@ -10,16 +10,18 @@ All five rules served all 64 requests per task. Cost is the mean percentage of a
 |---|---|---:|---:|---:|---:|
 | Coarse | Adaptive | 0.989 | 0.02871 | Reference | — |
 | Coarse | EffECXtive | 0.989 | 0.02871 | 0.0000 | 0 / 64 / 0 |
-| Coarse | Fixed count | 1.081 | 0.02871 | 0.0928 [0.0892, 0.0963] | 64 / 0 / 0 |
+| Coarse | Fixed limit | 1.081 | 0.02871 | 0.0928 [0.0892, 0.0963] | 64 / 0 / 0 |
 | Coarse | First affordable | 8.739 | 0.02633 | 7.7506 [7.6084, 7.8928] | 64 / 0 / 0 |
 | Coarse | Gold only | 8.739 | 0.02633 | 7.7506 [7.6084, 7.8928] | 64 / 0 / 0 |
 | Fine | Adaptive | 3.755 | 0.02911 | Reference | — |
 | Fine | EffECXtive | 3.769 | 0.02930 | 0.0146 [-0.0707, 0.0999] | 50 / 0 / 14 |
-| Fine | Fixed count | 3.946 | 0.02911 | 0.1908 [0.1728, 0.2088] | 64 / 0 / 0 |
+| Fine | Fixed limit | 3.946 | 0.02911 | 0.1908 [0.1728, 0.2088] | 64 / 0 / 0 |
 | Fine | First affordable | 9.266 | 0.02828 | 5.5110 [5.2421, 5.7798] | 64 / 0 / 0 |
 | Fine | Gold only | 9.266 | 0.02828 | 5.5110 [5.2421, 5.7798] | 64 / 0 / 0 |
 
-Adaptive stopping beat the fixed count and immediate commitment at this radius. EffECXtive tied on coarse tasks. The two adaptive rankings were unresolved on fine tasks. Immediate commitment and gold-only used identical purchases here. Gold had lower observed errors with intervals that included zero for the differences.
+Adaptive stopping beat the fixed limit and first affordable rule at this radius. EffECXtive tied on coarse tasks. The two adaptive rankings were unresolved on fine tasks. The first affordable rule and gold-only used identical purchases here. Gold had lower observed errors with intervals that included zero for the differences.
+
+On [64 separate test worlds](retune/results/test.csv) after [selecting limits](retune/results/development.csv) on 16 development worlds, adaptive beat the selected fixed rule on all 64 pairs per resolution. It spent 1.022% versus 1.141% for coarse tasks and 3.771% versus 3.957% for fine tasks. Savings were 10.41% and 4.70%. The [simultaneous intervals](retune/results/contrasts.csv) compare each pair of rules conditional on the selection. The inherited 64 limit was also cheaper on average than the selected 56 on coarse tasks, with an inconclusive difference. Both limits were 64 for fine tasks.
 
 At radius 0.05 and a 10% cap, first affordable served 16 fine requests, EffECXtive 12, fixed seven, adaptive six and gold none. At a 25% cap all four calibrated methods served 64. EffECXtive missed once when its confidence set excluded a true channel. [All 60 cells](matrix/results/cells.csv) and [48 paired comparisons](matrix/results/contrasts.csv) include failed bills and jointly served pairs.
 
@@ -47,23 +49,25 @@ On one 1,280-image evaluation split, centered adaptive used 4.24% of census unde
 
 ## OpenRCA2
 
-Each entry is a mean over 64 paired acquisition orders on 12 versions of the same 146 incidents. The last column describes whether the named method had lower or higher error than the numerical leader, or an unclear difference, in increasing budget order. Separate 108-contrast families cover the two targets. The methods are adaptations on these data.
+Each entry is a mean over 64 paired acquisition orders on 12 versions of the same 146 incidents. The last column describes whether the named method had lower or higher error than the reference named in the header, or an unclear difference, in increasing budget order. The rate family has 165 contrasts and the decision family 108. The new difference and regression controls were chosen after inspecting the same incident pool. Difference had the smallest mean rate error at 25% and 60%, regression at 40%. No interval among those two rules and finite-population Cross-PPI excluded zero. Uncertainty sampling beat every decision comparator at all three caps. The methods are adaptations on these data.
 
 ### Error-rate MAE in percentage points
 
 | Method | 25% | 40% | 60% | Error vs Finite-population Cross-PPI |
 |---|---:|---:|---:|---|
+| Difference | 4.734 | 3.273 | 2.116 | unclear / unclear / unclear |
+| Regression | 4.782 | 3.238 | 2.117 | unclear / unclear / unclear |
 | Finite-population Cross-PPI | 4.914 | 3.259 | 2.122 | Reference |
-| Uniform verification | 5.306 | 3.754 | 2.412 | unclear / higher / higher |
+| Uniform verification | 5.306 | 3.754 | 2.412 | unclear / higher / unclear |
 | Cross-PPI | 5.130 | 3.568 | 3.090 | unclear / higher / higher |
 | MultiPPI, dual solver | 6.368 | 3.625 | 2.256 | higher / unclear / unclear |
 | MultiPPI | 6.366 | 3.646 | 2.257 | higher / unclear / unclear |
 | Pilot correction | 6.308 | 3.805 | 2.216 | higher / higher / unclear |
 | PPAT, one proxy | 6.279 | 3.792 | 2.385 | higher / unclear / unclear |
 | AM-PPI | 6.745 | 3.800 | 2.431 | higher / unclear / unclear |
-| PPAT | 6.851 | 3.852 | 2.448 | higher / higher / unclear |
+| PPAT | 6.851 | 3.852 | 2.448 | higher / unclear / unclear |
 
-[All paired comparisons](incidents/est/results/mae_contrasts.csv)
+[All paired comparisons](incidents/simple/results/mae_contrasts.csv)
 
 ### Incorrect completed decisions in percent
 
@@ -89,8 +93,8 @@ Each entry is a mean over 64 paired acquisition orders on 12 versions of the sam
 
 ### Follow-up after locking a prevalence estimate
 
-A final look gives more returns across the numerical locks at radius 0.10 (11,222 versus 8,074 out of 20,736) at higher average cost (4,358.60 versus 4,276.37). The corresponding erroneous returns are eight and four. These are repeated dependent decisions. The guarantee concerns an erroneous return on a given request. It does not bound the fraction wrong among the returns. The labelers' follow-up certifies an aggregate fraction, never the individual predictions.
+A final look gives more returns across the numerical locks at radius 0.10 (14,169 versus 10,428 out of 25,344) at higher average cost (4,358.85 versus 4,270.96). The corresponding erroneous returns are eight and four. These are repeated dependent decisions. The guarantee concerns an erroneous return on a given request. It does not bound the fraction wrong among the returns. The labelers' follow-up certifies an aggregate fraction, never the individual predictions.
 
 For the rates derived from completed decisions, the final look yielded 5,581 returns and 27 misses versus 3,855 and 16 at the same radius.
 
-[Rate-estimate audits](incidents/est/results/schedule.csv) · [Classification audits](incidents/label/analysis/certificates.csv) · [4,096-draw sensitivity](incidents/est/results/stress.csv) · [Reproduction](README.md)
+[Rate-estimate audits](incidents/simple/results/schedule_totals.csv) · [Classification audits](incidents/label/analysis/certificates.csv) · [4,096-draw sensitivity](incidents/est/results/stress.csv) · [Reproduction](README.md)

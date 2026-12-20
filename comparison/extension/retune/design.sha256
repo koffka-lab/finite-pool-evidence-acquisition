@@ -1,0 +1,14 @@
+e8711005cc1be6b7d77e385cdc9f9fdc9a729bdce68a50842605bebcc1a7687a  design.json
+42f551b94323943b4022f9d229d4858254f56c3834930c5af9e17b5cc42f469f  ../../certified_run/protocol.json
+7f40fb6fca19d87016bc74570dea2d9e24c4a15f4bda947cfbdbb34f4dc58535  ../matrix/run.py
+4d9bcdedb6ad7385195af522afa4288d4a755daab9f263c166e038870bb416e6  ../matrix/tight.py
+0329f6fc3a116a4d9cd48fe8f68105c7b8bb95ee9aaaa33218295bb3176bbae0  ../matrix/matrix.py
+9df7fe526bfe866857d75a46ca978ccbf81f071b9d59ade8485236d0d9fa3b13  ../matrix/fast.py
+c05cb479ab476df44fcedac32618c3091dc8c4b6282aaa13a0845a9237b4d966  ../matrix/analyse_matrix.py
+d3caebc0dd09c24f09043ba3e37a13edf60acf9febc04d53264b10d98c18d29d  ../../../certified/certified_core.py
+565f4e2637f6457cca7342df1432fe4b6669fcff6be7db112a21075477719b2e  ../../../certified/vendor/family_unknown_evidence.py
+c4475d5037618c230490cb71c811338e0045c08df12c2f880b46e9fb4afac788  ../../../certified/vendor/incident_world.py
+084558406e9e037b8763377d61da195464eaebe245c2833f43b84baeecaffec4  ../../../certified/vendor/stochastic_calibration.py
+7e341b5d225ca0ebe56ee445ab7b383ef094a600ad2a6e8792b7f65d745276d8  ../../../certified/vendor/stochastic_evidence.py
+ce51c1f21dcdf7f6f4bf56ee1abe5994f91e7619e919bb3e73d15fbedfdae7fb  ../../../certified/vendor/stochastic_moments.py
+a18ac55d80e7dc06045fde8474879aef6f5884b123af18538619e0c4b15784e3  ../../../certified/vendor/taskmoment_query_complexity_prototype_20261208.py

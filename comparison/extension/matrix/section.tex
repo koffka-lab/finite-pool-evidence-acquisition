@@ -53,7 +53,10 @@ production decoder.
 \paragraph{Changing when to stop.}
 F uses A's ranking with the earlier development-selected limits of
 48 audits at radius 0.05 and 64 at radii 0.10 and 0.20, with no
-reselection for the new bound. S uses the same ranking and checks
+reselection in this grid. F can stop earlier if no proposal is feasible
+or no gain per unit cost exceeds $10^{-14}$. At radius 0.10 and the
+25\% cap it used all 512 audits in 8 of 64 coarse worlds and 45 of 64
+fine worlds. Section~\ref{ext:retune} examines reselection. S uses the same ranking and checks
 global affordability before any purchase and after every audit. It
 visits clients in order, moving on once the local plan and local audits
 fit that client's nominal share or no further audit is available.

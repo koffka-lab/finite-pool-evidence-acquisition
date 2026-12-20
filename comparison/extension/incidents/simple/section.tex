@@ -1,0 +1,70 @@
+\subsection{Two simpler corrections on identical purchases}
+\label{ext:incident-simple}
+After inspecting the nine estimates in Section~\ref{ext:incident-est},
+we asked whether the observed gains required cross-fitting.
+We reused the same 64 orders and all 36, 58 or 87 uniformly purchased
+labels, including the pilot. For the public score
+$z_i=1-\max_k p_i(k)$ and its mean $\bar z$ over all 146 cases, use
+\[
+ D(b)=\bar Y_S+b(\bar z-\bar z_S).
+\]
+This is the familiar survey correction using a known auxiliary
+total \cite{cmpDeville1992,cmpZhangDesign2025}. The difference estimator fixes $b=1$. For any fixed $b$, the sample
+means have the corresponding population expectations, so $D(b)$
+is design-unbiased. The regression estimator uses the ordinary
+least-squares slope of $Y$ on $z$ with an intercept on $S$, setting
+the slope to zero for a constant score. We make no exact unbiasedness
+claim for this fitted slope. Both estimators retain out-of-range values.
+For a common fixed predictor $z$, the formula for $T_{\rm pop}$ in
+Section~\ref{ext:incident-est} reduces to $D(1)$ because
+$\bar z-\bar z_S=(1-n/146)(\bar z_{S^c}-\bar z_S)$.
+The cross-fitted rule instead uses different fits for held-out folds.
+
+\paragraph{How the comparison changes.}
+We recomputed simultaneous intervals across all 165 pairs of methods
+and caps using the same seed-block bootstrap. At the three caps in
+ascending order, the difference estimator had mean absolute errors
+of 4.734, 3.273 and 2.116 percentage points. Regression gave 4.782,
+3.238 and 2.117. All nine pairwise intervals among these two rules
+and $T_{\rm pop}$ contained zero. For example, at 25\% the difference
+estimator minus $T_{\rm pop}$ gave $-0.179$ points
+$[-0.462,0.103]$. At 60\% the wider family changed the interval
+for $T_{\rm pop}$ minus uniform verification to $[-0.583,0.002]$.
+These intervals account for the listed comparisons conditional on the
+corpus. They cannot correct for choosing controls after seeing results.
+
+Each panel version has equal weight in the pooled means.
+The difference estimator attained the smallest mean within
+7, 4 and 3 of the 12 versions at successive caps. Regression did so
+in 1, 2 and 2 versions and $T_{\rm pop}$ in 1, 1 and 2.
+At 40\%, both versions in which regression led used the broad view
+of the coarse task. A pooled minimum can hide this variation.
+
+\begin{table}[!htbp]
+\centering\small
+\caption{Follow-up for all eleven rate estimators. Each row covers
+25,344 locks, including the 20,736 from Table~\ref{ext:incident-audits}.
+Misses are erroneous returns. Mean expenditure includes failed requests.}
+\label{ext:simple-audits}
+\begin{tabular}{rrrrr}
+\toprule
+Radius & Looks & Returns & Misses & Mean cost\\
+\midrule
+0.05 & 5 & 3 & 0 & 4,358.85\\
+     & 1 & 327 & 9 & 4,358.85\\
+0.10 & 5 & 10,428 & 4 & 4,270.96\\
+     & 1 & 14,169 & 8 & 4,358.85\\
+0.20 & 5 & 24,487 & 0 & 3,428.96\\
+     & 1 & 24,776 & 0 & 4,358.85\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Follow-up.}
+We repeated both schedules on the additional locks and recomputed
+two 99-cell interval families, one each for returns and spending
+(Table~\ref{ext:simple-audits}). At radius 0.10, 3,859 locks passed
+only with a single look and 118 only with five looks. For the
+difference estimator at 40\%, the single look raised returns from
+432 to 511 of 768, a gain of 10.29 percentage points $[5.71,14.87]$.
+Mean spending rose by 135.42 units $[107.05,163.78]$.

@@ -35,6 +35,57 @@ def resolve(name):
         raise ValueError(path)
     return path
 
+# Earlier article sections now appear in this supplement. Keep the archived
+# inputs untouched and resolve their prose references in the current edition.
+SUPPLEMENT_EDITS = {
+    'tables/novelty_prediction_summary.tex': [
+        (r'Supplement~\ref{S-sec:revision-joint-ppssl}',
+         r'Tables~\ref{tab:revision-joint-ppssl-all} and~\ref{tab:novelty-prediction-components}'),
+    ],
+    'supplement_sections/revision_certified_proof.tex': [
+        ('main-eq:revision-covariance-rectifier', 'eq:revision-covariance-rectifier'),
+    ],
+    'supplement_sections/novelty_calibration_details.tex': [
+        ('described in the main paper', r'described in Section~\ref{sec:novelty-calibration-stopping}'),
+        ('executing only epoch zero', 'executing only the first epoch'),
+    ],
+    'supplement_sections/novelty_revision_prediction_extension.tex': [
+        ('These findings and all original secondary budgets remain in the supplement.\n'
+         'The supplement also reports dictionary misspecification and unsignaled\n'
+         'drift experiments, which characterize sensitivity to departures from the\n'
+         'supplied channel model.',
+         r'Section~\ref{app:recorded-sensitivities} reports the secondary budgets. '
+         r'Sections~\ref{sec:drift-results} and~\ref{sec:stress-results} examine '
+         'reliability changes and departures from the supplied channel model.'),
+    ],
+    'supplement_sections/novelty_revision_recorded_extension.tex': [
+        ('The supplement gives the full proof and the\nresidual-aware numerical bound.',
+         r'Section~\ref{sec:shared-semantic-anchor} gives the proof and the '
+         'numerical bound that accounts for solver residuals.'),
+        ('seed comparisons for the two selectors are retained in the supplement.',
+         'seed comparisons for the two selectors are retained in the research archive.'),
+    ],
+    'supplement_sections/recorded_transfer_methods.tex': [
+        ('The article keeps\nthe unchanged RE1 outcomes and their original multiplicity adjustment.',
+         r'Section~\ref{sec:frozen-native-transfer-results} reports the RE1 outcomes '
+         'with their original multiplicity adjustment.'),
+    ],
+    'supplement_sections/structural_results.tex': [
+        ('The supplementary tables therefore report', 'The archived resource tables report'),
+    ],
+    'supplement_sections/noisy_results.tex': [
+        ('The supplementary resource tables', 'The archived resource tables'),
+        (r'Appendix~\ref{app:certificate-informativeness}', r'Section~\ref{app:certificate-informativeness}'),
+    ],
+    'supplement_sections/tables/noisy_drift_table.tex': [
+        ('Paired uncertainty is reported in the text and supplementary tables.',
+         'The text reports paired uncertainty intervals.'),
+    ],
+    'supplement_sections/recorded_transfer_results_current.tex': [
+        (r'Appendix~\ref{app:recorded-sensitivities}', r'Section~\ref{app:recorded-sensitivities}'),
+    ],
+}
+
 def sources():
     files={}
     def figure(m):
@@ -46,11 +97,10 @@ def sources():
     def expand(name,ancestors=()):
         if name in ancestors: raise ValueError(name)
         src=resolve(name).read_text()
-        # Two targets moved into the same supplement in this edition.
-        if name == "tables/novelty_prediction_summary.tex":
-            src=src.replace("S-sec:revision-joint-ppssl","sec:revision-joint-ppssl")
-        if name == "supplement_sections/revision_certified_proof.tex":
-            src=src.replace("main-eq:revision-covariance-rectifier","eq:revision-covariance-rectifier")
+        for before, after in SUPPLEMENT_EDITS.get(name, ()):
+            if before not in src:
+                raise ValueError(f'Stale supplement edit in {name}: {before}')
+            src=src.replace(before,after)
         def sub(m):
             key=m[1].removesuffix('.tex')+'.tex'
             return expand(key,ancestors+(name,)).rstrip()

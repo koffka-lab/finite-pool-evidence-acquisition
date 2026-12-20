@@ -60,3 +60,7 @@ exact relaxed cost, which is the smaller of total weak tariff and eight.
 
 These checks are numerical consistency tests. The proof establishes the
 result throughout the parameter class.
+
+## Purchase plans and strict gaps
+
+Run `python -B verify_gaps.py` from this directory. The standard-library verifier enumerates the 16 and eight signatures of the two approximate tasks in the [analytic proof](../paper/strict_gaps.tex). Exact rational arithmetic also checks the common purchase construction for all 158 archived parameter rows. Allowing the terminal decision to depend on a specified pair is essential to that construction.

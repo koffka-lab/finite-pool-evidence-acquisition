@@ -14,7 +14,13 @@ under unequal costs and correlated noise \cite{fcqGolovin2010}.
 We implement the posterior score of their EffECXtive approximation
 on the same channel classes as the information rule. This gives a direct
 test of the choice of audit with the terminal certificate held fixed.
-Hyperedge Cutting permits overlapping decision regions
+Jia et al.~\cite{cmpJia2024} study approximation algorithms for noisy
+decision trees and adaptive ranking with persistent test outcomes.
+Our exact result exploits a restricted channel symmetry and asks only
+for a function of the world. For correlated noisy tests, Chen et al.~\cite{cmpECED2017}
+select tests by discounting edges between competing explanations.
+Their Bayesian objective differs from the separate constraint in
+each world here. Hyperedge Cutting permits overlapping decision regions
 \cite{fcqJavdani2014}. Controlled sensing and robust optimization also
 let the decision maker choose what to observe
 \cite{nitinawarat2013controlled,vayanos2026information}.
@@ -40,11 +46,17 @@ perfect fallback, Theorem~\ref{ncp:frontier} minimizes expected tariff under
 a separate error constraint in every world. Corollary~\ref{ncp:fixedgap}
 establishes an unbounded gap for the specified pairwise count relaxation
 at fixed noise and confidence, even with the pairwise posterior floors.
-The optimality statement concerns this structured class. The operational
+The gap persists even if all pairs share a legal acquisition policy
+and only the terminal rule can depend on the pair
+(Corollary~\ref{cmp:pairplan}). The optimality statement concerns
+this structured class. The operational
 controller uses a restricted library of production plans.
 
 \paragraph{Learning from imperfect reports.}
-Dual-view learning from crowds combines predictions from features and from
+Zhang and Chaudhuri~\cite{cmpWeak2015} learn where a weak labeler
+disagrees with a strong one to save strong queries in active learning.
+Here a paired observation can also make an entire source usable for
+a prescribed aggregate. Dual-view learning from crowds combines predictions from features and from
 vectors of noisy worker labels \cite{cmpZhang2025dual}. Partial multi-label
 learning can infer a distribution over candidate labels jointly with a
 predictor, using label correlations to resolve ambiguity
@@ -94,6 +106,16 @@ sample. Active MultiPPI (AM-PPI) \cite{brawand2026ampppi} routes each
 case to a predictor subset and allocates trusted labels according to
 residual uncertainty. Its second preprint version treats independent
 calibration labels as a separate resource outside the deployment budget.
+
+Survey sampling already uses known auxiliary totals to correct a
+sample mean \cite{cmpDeville1992}. Design-based predictive inference
+also separates observed contributions from prediction of the remainder
+\cite{cmpZhangDesign2025}. The incident study therefore compares
+cross-fitting with fixed and fitted linear corrections on exactly the
+same sampled units. For the full matrix, concentration of vector means
+under sampling without replacement has precedents for Hilbert-space
+embeddings \cite{cmpSchneider2016}. Our bound combines the sampling
+term with decoder bias and fresh report noise after paid calibration.
 
 Our comparisons charge the pilot, trusted labels and proxy responses to
 the acquisition policy. The earlier covariance rectifier restricts both

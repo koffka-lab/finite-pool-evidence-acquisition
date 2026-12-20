@@ -1,5 +1,7 @@
 # Error-rate estimation on the recorded OpenRCA2 pool
 
+This page documents the original nine-method panel. The [expanded eleven-method analysis](../simple/README.md) includes two simpler estimators and new simultaneous intervals. See the [updated results](../../RESULTS.md) for all methods.
+
 The extension evaluates nine point estimates on 64 new acquisition seeds (881220001 through 881220064), 12 versions of the same 146 decisions and incremental caps of 1,460, 2,336 and 3,504. The [original protocol](../../../recorded/README.md) gives the data audit, public features, prices and historical charge. The acquisition unit is a seed shared across methods, versions and caps. All results concern this fixed population and the simulated prices. These are exploratory analyses after examination of the original results.
 
 ## Reproduce on CPU

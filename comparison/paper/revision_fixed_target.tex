@@ -12,7 +12,7 @@ The ontology, features, pools and weights are fixed before acquisition. Investig
 
 Let $A_i$ be the purchased trusted-label set, $U_i$ its complement, $M_i=|U_i|$, and $\alpha_i=M_i/N_i$. Purchased labels contribute exactly at their original weights, while the estimator represents the remaining pool through its specified sampling design. The fixed label moment and public-feature term are
 \begin{align}
- M_C&=\sum_i\frac{p_i}{N_i}\sum_j Ce_{y_{ij}}x_{ij}^{\mathsf T},\\
+ \label{eq:label-moment} M_C&=\sum_i\frac{p_i}{N_i}\sum_j Ce_{y_{ij}}x_{ij}^{\mathsf T},\\
  H(W)&=\sum_i\frac{p_i}{N_i}\sum_j p_W(x_{ij})x_{ij}^{\mathsf T},
  \qquad \nabla F_C(W)=H(W)-M_C.
  \label{eq:factorized-gradient}
@@ -84,7 +84,7 @@ We allocate confidence in advance and require a certificate at each commitment.
 Take a full-support planning law on the finite worlds, impose feasibility
 on every reachable branch and include the remaining horizon, allowances
 and planning posterior in the state. A frozen terminal design is
-admissible in this class only if it respects the remaining budget and supplies a valid moment radius at most $\varepsilon$ under its allocated failure allowance. For the original second-moment test the sufficient condition is $b+\sqrt{V/\delta_{M,m}}\le\varepsilon$, with $b,V$ from Eq.~\eqref{eq:moment-variance}. A historical estimate is admissible at zero additional tariff when its recorded radius suffices and the target is unchanged. Let $\tau_C(s)$ be the smallest additional tariff among these designs, or $+\infty$ if none is admissible. In a finite state space with a finite remaining audit horizon, the corresponding recourse equation is
+admissible in this class only if it respects the remaining budget and supplies a valid moment radius at most $\varepsilon$ under its allocated failure allowance. For the original second-moment test the sufficient condition is $b+\sqrt{V/\delta_{M,m}}\le\varepsilon$, with $b,V$ from Eqs.~\eqref{eq:moment-bias} and~\eqref{eq:moment-variance}. A historical estimate is admissible at zero additional tariff when its recorded radius suffices and the target is unchanged. Let $\tau_C(s)$ be the smallest additional tariff among these designs, or $+\infty$ if none is admissible. In a finite state space with a finite remaining audit horizon, the corresponding recourse equation is
 \begin{equation}
  V_C(s)=\min\left\{\tau_C(s),\;
        \min_{a\in\mathcal A(s)}\left[c(a,s)+
@@ -134,7 +134,7 @@ Gold acquired inside this frozen block joins the persistent bank only after the 
 $\mu_{iahk}=Z_{ia}Q^h_{ia}(:,k)$ and
 $s_{iahk}^2=\sum_uQ^h_{ia}(u,k)\|Z_{ia}(:,u)\|^2$. When $M_i=0$ set both feature bounds to zero and omit all remainder terms for client $i$. Let
 \begin{align}
- b&=\sum_i p_i\alpha_iB_i
+ \label{eq:moment-bias} b&=\sum_i p_i\alpha_iB_i
  \max_{h\in\Theta_i,k}\left\|\left(\sum_aZ_{ia}Q^h_{ia}-C\right)e_k\right\|_2,\\
  V&=\sum_{ia}(p_i\alpha_i)^2\overline B_i^2
  \left[\frac{M_i-n_{ia}}{n_{ia}(M_i-1)}\max_{h,k}\|\mu_{iahk}\|^2

@@ -59,9 +59,34 @@ This proves both KL orders for every separated pair, as any remaining
 divergences are nonnegative. The constructed counts attain the lower bound.
 \end{proof}
 
+\begin{corollary}[One purchase plan for all pairwise tests]
+\label{cmp:pairplan}
+Under Proposition~\ref{cmp:relax}, the minimum tariff remains $R$ if
+one requires a single legal acquisition policy and allows a separate
+terminal decision rule for each opposite-target pair, with error at most
+$\delta$ in each of its two worlds.
+\end{corollary}
+
+\begin{proof}
+Applying Proposition~\ref{fcq:censor} to each pair with its own decision
+rule gives the same necessary count constraints, since the purchases
+are common. For attainment use the minimizing $z,n_j$ above. Draw one
+independent $U$ uniformly on $[0,1]$. Buy gold if $U\le z$. Otherwise
+buy all reports $j$ with $U\le z+n_j$ in index order.
+Since $1-z-n_j=2(\delta-n_j\eta_j)\ge0$, these inclusion probabilities
+are exactly $z,n_j$ in every world. For a specified pair, fix a coordinate
+$j$ on which its two transformed vectors differ. Return gold if available.
+Otherwise, if report $j$ was bought, return the target of the world
+whose $Z_j$ matches $W_j$, and guess fairly if it was not bought.
+In either world the error is
+$n_j\eta_j+(1-z-n_j)/2=\delta$. Thus whenever $R<V$, the gap persists
+even with common purchases. It is the requirement of a single terminal
+decision rule across all pairs that raises the optimum.
+\end{proof}
+
 \begin{corollary}[When the gap is strict or unbounded]
 \label{cmp:strict}
-In Proposition~\ref{cmp:relax}, $R=V$ for $m=1$.
+Under Proposition~\ref{cmp:relax}, with $0<\delta<1/2$, $R=V$ for $m=1$.
 For $m\ge2$, one has $R<V$ exactly when $A<G$.
 With $c_j=sa_j$ for fixed $a_j>0$ and all other parameters fixed,
 $V/R\to\infty$ as $s\downarrow0$ exactly when
@@ -81,6 +106,10 @@ Under tariff scaling, the two limiting values are $GL_r$ and $GL$.
 If both vanish, both optima are positive multiples of $s$ for all
 sufficiently small $s$. Thus divergence occurs precisely for $L=0<L_r$.
 \end{proof}
+At the endpoints the continuous extensions agree for every $m$.
+At $\delta=0$ the pair floors force gold in every world, so $R=V=G$.
+At $\delta=1/2$ a fair guess gives $R=V=0$ and the ratio is undefined.
+
 For the two-source example in Fig.~\ref{fig:novelty-exact-frontier},
 $R=\min\{C,8\}$. At $C=0.01$ the exact ratio is $445$.
 

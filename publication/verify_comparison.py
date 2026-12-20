@@ -26,7 +26,7 @@ def one(data, **keys):
 def expected():
     matrix = read("matrix/results/cells.csv")
     for rule, name in [("adaptive","Adaptive"),("effecxtive","EffECXtive"),
-                       ("fixed","Fixed count"),("first","First affordable"),("gold","Trusted only")]:
+                       ("fixed","Fixed limit"),("first","First affordable"),("gold","Trusted only")]:
         row = []
         for task in ("coarse","fine"):
             for cap in ("0.1","0.25"):
@@ -71,7 +71,8 @@ def expected():
             row.extend([f"{float(cost):.2f}", f"{float(error)*1000:.3f}"])
         yield "scalar", name, row
     for subdir, value, rules in [
-        ("est/results","mae",[
+        ("simple/results","mae",[
+            ("difference","Difference"),("regression","Regression"),
             ("finite_crossppi","Finite-population Cross-PPI"),("wang_crossppi","Cross-PPI"),
             ("uniform","Uniform verification"),("calibrated","Pilot correction"),
             ("multippi","MultiPPI"),("multippi_dual","MultiPPI, dual solver"),
@@ -93,6 +94,13 @@ def main():
         if archive.testzip() is not None:
             raise ValueError("Bad archive")
         flat = archive.read("manuscript.tex").decode()
+    with ZipFile(PAPER/"KAIS_manuscript_sources.zip") as main, ZipFile(PAPER/"KAIS_sources.zip") as both:
+        if set(main.namelist()) != set(both.namelist()) - {"supplement.tex"}:
+            raise ValueError("One-root archive inventory")
+        if any(main.read(f) != both.read(f) for f in main.namelist()):
+            raise ValueError("One-root archive differs")
+    if (PAPER/"ESM_1.pdf").read_bytes() != (PAPER/"supplement.pdf").read_bytes():
+        raise ValueError("Online Resource 1 mismatch")
     counts = {}
     for category, name, numbers in expected():
         source = (PAPER/(category+"_results.tex")).read_text()
@@ -102,7 +110,7 @@ def main():
             if plain.splitlines().count(line)!=1:
                 raise ValueError(f"Expected exactly once in {category}: {line}")
         counts[category] = counts.get(category,0)+len(numbers)
-    if counts != dict(matrix=30,holdout=32,scalar=36,incident=54):
+    if counts != dict(matrix=30,holdout=32,scalar=36,incident=60):
         raise ValueError(counts)
     print("Verified", sum(counts.values()), "table entries in both versions", counts)
     builds = json.loads((PAPER/"build_report.json").read_text())

@@ -5,8 +5,9 @@
 \begin{document}
 \title[Technical supplement]{Certified Evidence Acquisition with Cost-Aware Semantic Calibration\\Technical Supplement}
 \author*[1]{\fnm{Koffka} \sur{Khan}}\email{koffka.khan@sta.uwi.edu}
-\affil*[1]{\orgname{The University of the West Indies}, \orgaddress{\city{St. Augustine}, \country{Trinidad and Tobago}}}
+\affil*[1]{\orgdiv{Department of Computing and Information Technology, Faculty of Science and Technology}, \orgname{The University of the West Indies}, \orgaddress{\city{St. Augustine}, \country{Trinidad and Tobago}}}
 \maketitle
+\noindent\textbf{Online Resource 1}\quad\emph{Knowledge and Information Systems}
 \renewcommand{\thesection}{S\arabic{section}}
 \renewcommand{\theequation}{S\arabic{equation}}
 \renewcommand{\thetable}{S\arabic{table}}
@@ -20,8 +21,8 @@
 The accompanying \href{https://raw.githubusercontent.com/koffka-lab/finite-pool-evidence-acquisition/comparison-revision-20261220/comparison/paper/manuscript.pdf}{main article}
 and all research materials are available in the
 \href{https://github.com/koffka-lab/finite-pool-evidence-acquisition/tree/comparison-revision-20261220/comparison}{versioned public repository}
-and its \href{https://github.com/koffka-lab/finite-pool-evidence-acquisition/releases/tag/kais-2026-12-09}{\texttt{kais-2026-12-09} release}.
-Cross-references to the main article link to that version.
+on the comparison branch. The \href{https://github.com/koffka-lab/finite-pool-evidence-acquisition/releases/tag/kais-2026-12-09}{9 December archive} preserves the earlier studies.
+Cross-references to the main article point to the comparison branch.
 
 This supplement supplies supporting proofs, detailed specifications and complete
 secondary outcomes. Earlier studies retain their original protocols, selections
@@ -38,6 +39,7 @@ maintenance records are kept in that package rather than reproduced here.
 \tableofcontents
 \input{supplement_sections/theory_appendix}
 \input{supplement_sections/finite_pool_query_complexity_proofs}
+\input{strict_gaps}
 \input{novelty_constructive_policy_proof}
 \input{original_methods}
 \input{supplement_sections/revision_certified_proof}
@@ -48,6 +50,7 @@ maintenance records are kept in that package rather than reproduced here.
 \label{sec:direct-comparison}
 \input{../comparison/extension/matrix/section}
 \input{history}
+\input{../comparison/extension/retune/section}
 \section{Recorded features and channel stress tests}
 \label{sec:digits}
 \input{../comparison/extension/real/section}
@@ -58,18 +61,18 @@ maintenance records are kept in that package rather than reproduced here.
 \section{Expanded incident experiments}
 \label{sec:expanded}
 \input{../comparison/extension/incidents/est/section}
+\input{../comparison/extension/incidents/simple/section}
 \input{../comparison/extension/incidents/label/section}
 \clearpage
-\clearpage
 \section*{Original acquisition studies}
-The sections that follow preserve earlier protocols and comparisons.
-They use the original bounds and, where indicated, the original
-scalar spending rules. The preceding sections give the matched-cap
-and centered results.
-The following studies retain the original second-moment certificate and
-the corresponding price comparisons. The centered experiments above use
-the same task definitions. We keep the original studies separate because
-the choice of certificate changes the set of affordable plans.
+The original matrix studies used a second-moment bound. They began
+with 32 worlds, followed by 64 independent worlds for the stopping
+comparison in Section~\ref{sec:novelty-calibration-stopping}. The
+first-affordable comparison in Section~\ref{cmp:certified} used a
+further 64 worlds. Section~\ref{sec:fullmatrix} revisits that last
+panel with a centered bound, which changes which plans are affordable.
+Sections~\ref{sec:hard-caps} and~\ref{sec:expanded} give the updated
+scalar and incident experiments.
 \input{revision_certified_results}
 \input{novelty_calibration_stopping}
 \input{supplement_sections/novelty_calibration_details}
@@ -86,7 +89,6 @@ production. The 16-draw incident panels in this section precede the
 \input{../comparison/projection/study}
 \input{recorded_study}
 \input{comparison_appendix}
-\clearpage
 \input{revision_prediction_extension}
 \input{supplement_sections/novelty_revision_prediction_extension}
 \input{supplement_sections/novelty_revision_recorded_extension}

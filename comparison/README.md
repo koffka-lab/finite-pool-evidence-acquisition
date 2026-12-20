@@ -8,9 +8,11 @@ The current article is in this directory. The original [9 December research rele
 
 [All winners and uncertainty intervals](extension/RESULTS.md) · [CPU replay and new acquisition](extension/README.md) · [Editable ZIP](paper/KAIS_sources.zip)
 
-With the centered bound at radius 0.10 and the 25% cap, adaptive stopping used 0.989% and 3.755% of the coarse and fine census bills. Fixed stopping used 1.081% and 3.946%. Both served every request. The external EffECXtive ranking tied on coarse tasks. Its fine-task difference was unresolved. Immediate commitment served more fine requests at the stricter radius 0.05 and 10% cap. On held-out digits, paying for historical labels reversed the cost advantage over trusted verification.
+With the centered bound at radius 0.10 and the 25% cap, adaptive stopping used 0.989% and 3.755% of the coarse and fine census bills. Fixed stopping used 1.081% and 3.946%. Both served every request. The external EffECXtive ranking tied on coarse tasks. Its fine-task difference was unresolved. The first affordable rule served more fine requests at the stricter radius 0.05 and 10% cap. On held-out digits, paying for historical labels reversed the cost advantage over trusted verification.
 
-The new studies enforce both scalar caps, compare the stronger trusted rule across the original panels and use 64 new paired incident orders across all 18 methods. They expose the limits of the earlier results. In particular, the original scalar reference exceeded the 10% allowance in 27 worlds. Use the [hard-cap comparison](extension/scalar/README.md) and [centered contrasts](extension/coordinate.csv) for that question.
+In a [two-stage CPU check](extension/retune/README.md), development selected limits of 56 and 64. Adaptive stopping cost 10.41% and 4.70% less on 64 fresh paired test worlds. In a [post hoc check](extension/incidents/simple/README.md), adding difference and regression estimators changed the numerical minima at all three caps. None of the nine paired intervals among these two and finite-population Cross-PPI excluded zero.
+
+The new studies enforce both scalar caps, compare the stronger trusted rule across the original panels and use 64 new paired incident orders across eleven rate estimators and nine classification policies. They expose the limits of the earlier results. In particular, the original scalar reference exceeded the 10% allowance in 27 worlds. Use the [hard-cap comparison](extension/scalar/README.md) and [centered contrasts](extension/coordinate.csv) for that question.
 
 ## Earlier results with the original production bound
 
@@ -74,7 +76,7 @@ python -B comparison/reproduce.py --fresh ../acquisition-rerun
 python -B comparison/refinement/verify.py --output ../frontier-rerun
 ```
 
-The article sources in [paper](paper/) override files with matching names in [the original manuscript directory](../manuscript/). The build uses a temporary directory and alternates pdfLaTeX passes on both documents with BibTeX after the first pass. Use a complete TeX installation with the dependencies in the supplied preamble and choose a new output directory. It then builds each document independently from the editable ZIP. The [build report](paper/build_report.json) records the published PDF hashes and reference checks.
+The [single-root source ZIP](paper/KAIS_manuscript_sources.zip) builds the article. [Online Resource 1](paper/ESM_1.pdf) is byte-identical to the technical supplement. The article sources in [paper](paper/) override files with matching names in [the original manuscript directory](../manuscript/). The build uses a temporary directory and alternates pdfLaTeX passes on both documents with BibTeX after the first pass. Use a complete TeX installation with the dependencies in the supplied preamble and choose a new output directory. It then builds each document independently from the editable ZIP. The [build report](paper/build_report.json) records the published PDF hashes and reference checks.
 
 ```sh
 python -B comparison/paper/build.py ../article-build

@@ -85,6 +85,7 @@ def hashes():
     check(inputs['checked_metrics']==96 and max(inputs['max_discrepancy'].values())==0,'Metric replay')
     for k,v in read('paper/build_report.json').items():
         check(v['sha256']==digest(BASE/'paper'/(k+'.pdf')) and not v['issues'],k)
+    check(digest(BASE/'paper/ESM_1.pdf') == digest(BASE/'paper/supplement.pdf'), 'Online Resource 1')
     print('Verified',len(entries),'files, study source locks, original incident archive and both PDFs')
 
 def main():
@@ -177,8 +178,9 @@ def main():
     print('Verified additional Cross-PPI, prediction-change and dual-view comparisons')
 if __name__=='__main__':
     main()
+    subprocess.run([sys.executable, '-B', BASE/'refinement/verify_gaps.py'], check=True)
     subprocess.run([sys.executable,'-B',BASE/'extension/verify.py'], check=True)
 
     scorecard = subprocess.check_output([sys.executable, '-B', BASE/'extension/results.py'])
     check(scorecard == (BASE/'extension/RESULTS.md').read_bytes(), 'Extension scorecard')
-    print('Verified the results summary and 54 incident means in the manuscript')
+    print('Verified the results summary and 60 incident means in the manuscript')

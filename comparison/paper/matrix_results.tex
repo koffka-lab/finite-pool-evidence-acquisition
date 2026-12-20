@@ -19,13 +19,15 @@ audit path. G takes the trusted-only plan at the start.
 All five use the same moment risk 0.02, dictionary access, tariff
 and production bound. Calibrated methods additionally reserve 0.01
 across two epochs for channel coverage. F's limit was selected
-under the earlier certificate and carried over without tuning.
+under the earlier certificate. It is an upper limit. Purchases can
+end earlier when no feasible audit has sufficient information gain.
+We separately repeat the comparison after retuning F.
 We report paired whole-world comparisons with approximate simultaneous
 95\% bootstrap intervals across tasks, radii, caps and comparators
 within each endpoint family (20,000 resamples). Supplementary
 Section~\ref{S-sec:direct-comparison} gives the full design.
 
-\paragraph{How much of the earlier result was the certificate?}
+\paragraph{How does the comparison change under centered production?}
 Under the original second-moment bound at radius 0.10 and the
 25\% cap, A served every request. It spent 9.45\% and 12.28\%
 of census on the coarse and fine tasks. It saved 0.97\% and
@@ -37,7 +39,9 @@ The trusted alternative was also cheaper on average in three
 of four corresponding cells from the earlier panels
 (Table~\ref{S-tab:strong-history}). The original finding about
 when to stop therefore gives little guidance on whether one
-should use weak evidence at all.
+should use weak evidence at all. The transition to centered production
+also changes the estimator, the plan search and the allocation of trusted
+labels. This historical comparison measures their combined effect.
 
 \begin{table}[tbp]
 \centering\small\setlength{\tabcolsep}{4pt}
@@ -55,7 +59,7 @@ Policy & Cost 10 & Cost 25 & Error & Cost 10 & Cost 25 & Error\\
 \midrule
 Adaptive & 0.989 & 0.989 & .0287 & 3.788 & 3.755 & .0291\\
 EffECXtive & 0.989 & 0.989 & .0287 & 3.792 & 3.769 & .0293\\
-Fixed count & 1.081 & 1.081 & .0287 & 3.978 & 3.946 & .0291\\
+Fixed limit & 1.081 & 1.081 & .0287 & 3.978 & 3.946 & .0291\\
 First affordable & 8.739 & 8.739 & .0263 & 9.266 & 9.266 & .0283\\
 Trusted only & 8.739 & 8.739 & .0263 & 9.266 & 9.266 & .0283\\
 \bottomrule
@@ -79,8 +83,22 @@ The same numbers apply to S because G was affordable immediately.
 These are two ways of selecting the same plan in this setting.
 Gold had slightly lower observed error. The error differences
 G minus A were $-0.0024$ $[-0.0056,0.0008]$ and $-0.0008$
-$[-0.0037,0.0021]$. Sharpening the certificate allows A to spend
-less and tolerate a larger realized error than in the earlier study.
+$[-0.0037,0.0021]$. With the centered design, A spent less and had larger observed
+errors than with the earlier design.
+
+\paragraph{Does retuning the fixed limit change the result?}
+We repeated the quarter-census comparison at radius 0.10 using
+16 separate development worlds to select a limit from $0,8,\ldots,64$
+per client for each resolution. Maximizing service and then minimizing
+mean expenditure selected 56 for coarse tasks and 64 for fine tasks.
+All requests on 64 fresh test worlds returned within their bounds. A cost less in every
+pair, averaging 1.022\% versus 1.141\% of census on coarse tasks
+and 3.771\% versus 3.957\% on fine tasks. The relative savings were
+10.41\% and 4.70\%. Simultaneous 95\% intervals for the mean savings
+in percentage points were $[0.061,0.177]$ and $[0.174,0.198]$.
+The inherited limit of 64 actually cost less than 56 on the coarse
+test worlds (1.114\%). The selected limit need not minimize future
+cost (Supplementary Section~\ref{S-ext:retune}).
 
 \paragraph{Does the choice of information score matter?}
 Every jointly served coarse request had the same bill under A and E.

@@ -21,8 +21,9 @@ fixed, and count failures as well as purchases.
 \paragraph{What can an optimal policy attain?}
 For a class of masked binary experiments we compute both the optimal
 worldwise-valid policy and a specified pairwise relaxation.
-Every proper subset of noisy reports leaves the target unresolved.
-The complete set reveals it up to the parity of the source errors.
+Under the uniform prior, before a trusted purchase, the Bayes error
+remains one half for every proper subset of reports. The complete set
+reveals the target up to the parity of the source errors.
 Theorem~\ref{ncp:frontier} reduces all adaptive policies to an attained
 frontier with at most three vertices. Proposition~\ref{cmp:relax} solves the
 count relaxation, including its perfect-query terms. Its forced purchase
@@ -30,6 +31,12 @@ probability depends on the largest individual noise rate. The true
 requirement instead depends on the probability of an odd number of
 errors. Corollary~\ref{cmp:strict} gives the exact condition under which
 reducing only the weak tariffs makes the ratio of the two costs diverge.
+Corollary~\ref{cmp:pairplan} shows that the cheaper price buys a single
+legal experiment. What fails in the gap regime is the ability to use
+one terminal decision rule without knowing which pair is at issue.
+For an acquisition controller this is a reason to check that the
+proposed observations support one estimator across all surviving
+source models before committing to production.
 
 \paragraph{What can a controller certify?}
 For a fixed-feature learning task the entire label-dependent gradient

@@ -3,7 +3,7 @@ from pathlib import Path
 import csv
 
 HERE = Path(__file__).resolve().parent
-names = dict(adaptive="Adaptive", effecxtive="EffECXtive", fixed="Fixed count",
+names = dict(difference="Difference", regression="Regression", adaptive="Adaptive", effecxtive="EffECXtive", fixed="Fixed limit",
              first="First affordable", gold="Gold only", capped="Capped projection",
              dictionary="Dictionary pilot", multippi="MultiPPI", gold_srs="Uniform gold",
              validated="MultiPPI, dual solver", multippi_dual="MultiPPI, dual solver",
@@ -53,7 +53,9 @@ All five rules served all 64 requests per task. Cost is the mean percentage of a
             counts = f'{p["cheaper"]} / {p["tied"]} / {p["costlier"]}'
         print(f'| {t.title()} | {names[m]} | {float(r["mean_cost_pct"]):.3f} | {float(r["mean_error"]):.5f} | {diff} | {counts} |')
     print("""
-Adaptive stopping beat the fixed count and immediate commitment at this radius. EffECXtive tied on coarse tasks. The two adaptive rankings were unresolved on fine tasks. Immediate commitment and gold-only used identical purchases here. Gold had lower observed errors with intervals that included zero for the differences.
+Adaptive stopping beat the fixed limit and first affordable rule at this radius. EffECXtive tied on coarse tasks. The two adaptive rankings were unresolved on fine tasks. The first affordable rule and gold-only used identical purchases here. Gold had lower observed errors with intervals that included zero for the differences.
+
+On [64 separate test worlds](retune/results/test.csv) after [selecting limits](retune/results/development.csv) on 16 development worlds, adaptive beat the selected fixed rule on all 64 pairs per resolution. It spent 1.022% versus 1.141% for coarse tasks and 3.771% versus 3.957% for fine tasks. Savings were 10.41% and 4.70%. The [simultaneous intervals](retune/results/contrasts.csv) compare each pair of rules conditional on the selection. The inherited 64 limit was also cheaper on average than the selected 56 on coarse tasks, with an inconclusive difference. Both limits were 64 for fine tasks.
 
 At radius 0.05 and a 10% cap, first affordable served 16 fine requests, EffECXtive 12, fixed seven, adaptive six and gold none. At a 25% cap all four calibrated methods served 64. EffECXtive missed once when its confidence set excluded a true channel. [All 60 cells](matrix/results/cells.csv) and [48 paired comparisons](matrix/results/contrasts.csv) include failed bills and jointly served pairs.
 
@@ -79,25 +81,25 @@ On one 1,280-image evaluation split, centered adaptive used 4.24% of census unde
 
 ## OpenRCA2
 
-Each entry is a mean over 64 paired acquisition orders on 12 versions of the same 146 incidents. The last column describes whether the named method had lower or higher error than the numerical leader, or an unclear difference, in increasing budget order. Separate 108-contrast families cover the two targets. The methods are adaptations on these data.
+Each entry is a mean over 64 paired acquisition orders on 12 versions of the same 146 incidents. The last column describes whether the named method had lower or higher error than the reference named in the header, or an unclear difference, in increasing budget order. The rate family has 165 contrasts and the decision family 108. The new difference and regression controls were chosen after inspecting the same incident pool. Difference had the smallest mean rate error at 25% and 60%, regression at 40%. No interval among those two rules and finite-population Cross-PPI excluded zero. Uncertainty sampling beat every decision comparator at all three caps. The methods are adaptations on these data.
 """)
     for title,folder,anchor,field,contrasts in [
-        ("Error-rate MAE in percentage points","est/results","finite_crossppi","mae","mae_contrasts"),
+        ("Error-rate MAE in percentage points","simple/results","finite_crossppi","mae","mae_contrasts"),
         ("Incorrect completed decisions in percent","label/analysis","uncertainty_verify","error_pct","contrasts")]:
         path = "incidents/"+folder+"/"
         vals = {(r["method"],float(r["cap"])):float(r[field]) for r in rows(path+"summary.csv")}
-        if len(vals) != 27:
+        if len(vals) != (33 if field == "mae" else 27):
             raise ValueError("Incomplete panel in "+path)
         # Check both halves of the main article's incident table.
         manuscript = (HERE.parent/"paper"/"incident_results.tex").read_text()
         for method in set(k for k,c in vals):
             raw = [f"{vals[method,c]:.3f}" for c in (.25,.4,.6)]
-            if method == anchor:
-                raw = [r"\textbf{"+v+"}" for v in raw]
+            raw = [r"\textbf{"+v+"}" if vals[method,c] == min(w for (_,d),w in vals.items() if d==c)
+                   else v for v,c in zip(raw,(.25,.4,.6))]
             row = " & ".join([names[method]]+raw)+r"\\"
             if manuscript.splitlines().count(row) != 1:
                 raise ValueError("Article row mismatch: "+row)
-        if any(vals[anchor,c] > v for (_,c),v in vals.items()):
+        if field != "mae" and any(vals[anchor,c] > v for (_,c),v in vals.items()):
             raise ValueError("Check winner in "+path)
         ci = {}
         for r in rows(path+contrasts+".csv"):
@@ -123,11 +125,11 @@ Each entry is a mean over 64 paired acquisition orders on 12 versions of the sam
 
 ### Follow-up after locking a prevalence estimate
 
-A final look gives more returns across the numerical locks at radius 0.10 (11,222 versus 8,074 out of 20,736) at higher average cost (4,358.60 versus 4,276.37). The corresponding erroneous returns are eight and four. These are repeated dependent decisions. The guarantee concerns an erroneous return on a given request. It does not bound the fraction wrong among the returns. The labelers' follow-up certifies an aggregate fraction, never the individual predictions.
+A final look gives more returns across the numerical locks at radius 0.10 (14,169 versus 10,428 out of 25,344) at higher average cost (4,358.85 versus 4,270.96). The corresponding erroneous returns are eight and four. These are repeated dependent decisions. The guarantee concerns an erroneous return on a given request. It does not bound the fraction wrong among the returns. The labelers' follow-up certifies an aggregate fraction, never the individual predictions.
 
 For the rates derived from completed decisions, the final look yielded 5,581 returns and 27 misses versus 3,855 and 16 at the same radius.
 
-[Rate-estimate audits](incidents/est/results/schedule.csv) · [Classification audits](incidents/label/analysis/certificates.csv) · [4,096-draw sensitivity](incidents/est/results/stress.csv) · [Reproduction](README.md)""")
+[Rate-estimate audits](incidents/simple/results/schedule_totals.csv) · [Classification audits](incidents/label/analysis/certificates.csv) · [4,096-draw sensitivity](incidents/est/results/stress.csv) · [Reproduction](README.md)""")
 
 
 if __name__=="__main__":

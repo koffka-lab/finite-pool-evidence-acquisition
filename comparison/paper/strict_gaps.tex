@@ -1,0 +1,74 @@
+\subsection{Exact costs for the two strict envelope gaps}
+\label{fcq:strictgaps}
+Both examples have a uniform prior and error allowance $\delta=1/10$
+in every world. Write $D$ for the tariff and $I$ for the error indicator.
+For any nonnegative penalty $\lambda$ depending on the world, a lower
+bound $K$ on $\E[D+\lambda I]$ over all policies implies
+$\E[D]\ge K-\delta\E[\lambda]$ for every feasible policy.
+This follows by averaging the separate error constraints.
+
+\paragraph{Two labels and a shared orientation.}
+The target is $0.7Y_0+0.3Y_1$ with tolerance $0.2$. The labels and
+orientation $H$ are independent fair bits. Each report
+$W_j=Y_j\oplus H\oplus E_j$ costs one, with independent noise of
+probability $0.1$. Each gold label costs ten. Each query is available once.
+The three maximal success sets have representatives $0.2,0.5,0.9$,
+covering respectively $\{0,0.3\}$, $\{0.3,0.7\}$ and $\{0.7,1\}$.
+Thus gold $Y_0$ alone suffices.
+
+Before gold, let $p$ be the posterior probability of equal labels.
+The labels are uniform within each parity class by symmetry.
+With zero or one report $p=1/2$. After two reports $p=9/50$ if
+they differ and $p=41/50$ if they agree, since the noise parity
+is odd with probability $9/50$. Hence the best ordinary error is
+$\min\{p,1/2\}$. Every signature satisfies
+$c_s+(400/9)\beta_s\ge10$. The envelope attains $50/9$ by mixing
+both reports with weight $5/9$ and gold $Y_0$ with weight $4/9$.
+This prices both reports as though they always differed.
+
+Set $\lambda=100/3$ for equal labels and $300/41$ otherwise.
+The best conditional penalty on stopping before gold is
+\[
+ \min\left\{\frac{100p}{3},\
+ \frac12\left(\frac{100p}{3}+\frac{300(1-p)}{41}\right)\right\}.
+\]
+At $p=1/2,9/50,41/50$ the values are $1250/123,6,1762/123$,
+respectively. Gold $Y_0$ gives remaining cost ten with zero error.
+After either first report the second agrees with probability $1/2$.
+Backward induction therefore gives a minimum remaining cost plus
+penalty of $1+(6+10)/2=9$ after the first report, and ten at the
+root. Since $\E[\lambda]=2500/123$, the tariff is at least $980/123$.
+
+With probability $250/369$ buy both reports, and otherwise buy $Y_0$.
+If the reports agree buy $Y_0$ as well. Whenever $Y_0$ is known
+return $0.2$ for zero and $0.9$ for one. If the reports differ,
+return $0.2,0.5,0.9$ with probabilities $0.18,0.64,0.18$.
+For equal labels the reports differ with probability $0.18$ and
+the resulting decision fails with probability $0.82$. For unequal
+labels these factors exchange places. The error in every world is
+$(250/369)(0.18)(0.82)=1/10$. The prior-average tariff is
+$10-(250/369)(10-7)=980/123>50/9$.
+
+\paragraph{Three labels with gold only.}
+The target is $0.5Y_0+0.3Y_1+0.2Y_2$ for independent fair bits,
+with tolerance $0.11$ and a price of ten per label. The ordered
+target values are $0,0.2,0.3,0.5,0.5,0.7,0.8,1$. An interval of
+length $0.22$ covers at most three of the eight atoms initially,
+and at most two of four after any one purchase. Both maxima are
+attained. Buying $Y_0,Y_1$ suffices for zero error. Thus
+$c_s+32\beta_s\ge20$, and the envelope mixes no purchase
+with weight $4/25$ and these two labels otherwise, giving $84/5$.
+
+Assign penalty $160/3$ to errors on the four worlds with moments
+$0,0.3,0.7,1$ and zero elsewhere. Their acceptable intervals are
+disjoint. An immediate decision misses at least three of these four
+worlds, giving expected penalty at least $(3/8)(160/3)=20$.
+After any first purchase, either response leaves two such worlds among
+four equally likely possibilities. Stopping then costs at least
+$10+(160/3)/4$ including penalty, while continuing costs at least
+twenty in total. Hence the tariff is at least
+$20-(1/10)(80/3)=52/3$. Buy $Y_0,Y_1$ with probability $13/15$.
+Otherwise guess both independently and fairly. Use those bits in the
+target and replace the last contribution by $0.1$. Knowing the first
+two bits suffices, so the error in each world is at most
+$(2/15)(3/4)=1/10$ and the tariff is $52/3>84/5$.
