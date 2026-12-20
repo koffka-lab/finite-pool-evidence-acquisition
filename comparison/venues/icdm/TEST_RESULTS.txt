@@ -1,0 +1,12 @@
+test_constant_score (__main__.CorpusTests.test_constant_score) ... ok
+test_heldout_response_excluded (__main__.CorpusTests.test_heldout_response_excluded) ... ok
+test_no_unauthorized_labels (__main__.CorpusTests.test_no_unauthorized_labels) ... ok
+test_reconstruct_all (__main__.CorpusTests.test_reconstruct_all) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 11.848s
+
+OK
+Independent Platt score-equation checks 2880
+Maximum absolute standardized likelihood gradient 6.0885830055862156e-09
+Maximum absolute change in rate from alternate solver 7.805526780479966e-10

@@ -1,0 +1,21 @@
+\paragraph{Cross-fitted corpus-rate estimation.}
+We adapted the Cross-PPI branch of Wang et al.\ \cite{cmpWang2026}
+(Algorithm~1, lines 10--18) to the archived OpenRCA2 error indicator.
+The raw score was one minus the frozen reference classifier's highest
+probability. Each of the 576 requests used the same paid rows as uniform
+verification and the pilot-calibrated correction. With five incident folds,
+we added the mean out-of-fold residual on verified cases to the mean
+fold-averaged prediction on the unverified complement, with unit weight.
+Six of 2,880 training folds exhibited separation. A unit ridge penalty on the standardized slope in those folds gave a finite fit. The unpenalized numerical sensitivity gave 4.489 points at the smallest cap and identical results at the others.
+At the 25\%, 40\% and 60\% caps, mean absolute errors were
+4.467, 3.642 and 3.001 percentage points, respectively. Differences
+from the pilot-calibrated correction were $-1.066$ $[-1.813,-0.319]$,
+$0.385$ $[-0.369,1.138]$ and $0.917$ $[0.239,1.596]$.
+The approximate simultaneous 95\% intervals cover a separate family
+of six contrasts against the two references over the three caps,
+resampling 16 complete acquisition draws with the corpus fixed.
+This exploratory comparison uses complementary finite samples.
+The common independent verification procedure returned 96, 103 and
+64 of 192 estimates at radius 0.10, respectively. These checks concern
+the locked estimates and carry no claim about coverage of the original
+corpus-mining intervals.

@@ -1,0 +1,13 @@
+# Source and implementation correspondence
+
+Jing Wang, Jie Shen, Amar Sra, Yiming Luo, Qiaomin Xie and Jeremy C. Weiss. *Prediction-Powered Corpus Mining: Coverage-Valid Statistics from Scarce Labels*. IEEE International Conference on Data Mining, 2026. The [author-accepted paper](https://arxiv.org/abs/2612.27149) and [conference programme, DM1234](https://icdm2026.neu.edu.cn/11676/list.htm) establish the venue. Author order follows the paper. The authors posted their manuscript on 16 December 2026. This comparison supplements the earlier archive.
+
+| [Article PDF](https://arxiv.org/pdf/2612.27149) | Implementation and scope |
+|---|---|
+| Section III, equations 1–2 | Use the 146-case, unweighted reference error rate. The paid sample and its unverified complement partition one finite corpus. Independent draws of labeled and unlabeled data are a source assumption that this replay does not impose. |
+| Section IV-A, equations 7–11 | The source scores every case in its primary analysis. An already scored incident pool removes the need for text retrieval, screening, reranking and LLM generation. The frozen reference probability of error plays the role of the raw positive score. |
+| Section IV-A, equations 12–16 | Clip raw probabilities and fit unpenalized logistic calibration on the log-odds when a finite optimum exists. The adaptation stabilizes separated folds as described in the README. Exclude the entire held-out fold when predicting each verified incident. Average the five fitted predictions for every unverified incident. |
+| Section IV-B, equation 20 and Algorithm 1, lines 10–18 | Use the Cross-PPI point estimate with fixed unit weight. No independent calibration set is available. The first term uses every unverified incident and the second term uses all verified cases, each exactly once. |
+| Section IV-B, equations 21–26 | Save the observed difference between the mean prediction on the unverified pool and the mean out-of-fold prediction, as in equation 26. Use separate finite-population verification for the locked estimate. Neither the source's model-based interval nor the alternative PPI++ weight-selection branch is evaluated here. |
+
+The comparison is an independent implementation from the method specification. It uses the repository's [checked incident pools](../../recorded/pools.py), [pricing and sampling](../../recorded/study.py) and [independent verification](../../recorded/verification.py). The underlying PPI and Cross-PPI papers appear in the main manuscript under Angelopoulos et al. (2023) and Zrnic and Candès (2024). The source method's medical extraction pipeline, clinical data and outcomes are outside this comparison.

@@ -1,0 +1,210 @@
+\section{Additional comparative experiments}
+\label{cmp:appendix}
+\subsection{Matching the information available to each policy}
+A rule estimating one population mean may leave many entries of
+the learning moment unidentified. Conversely, recovering every entry can
+cost more than answering a single query. We test first-affordable
+stopping within the matrix controller, three proxy estimators on
+a scalar functional and selective labeling on recorded incidents.
+
+For first-affordable stopping the controller evaluates all clients'
+current production plans before buying anything and after each audit.
+The plan must satisfy the aggregate cap and requested radius. It advances
+through clients in the same order as the original rule, moving on when a
+local plan fits its share or further audits are unavailable. An unvisited
+client retains its initial plan. Sufficiency is checked globally, including the
+cost of the audits already paid. The first affordable global plan on
+this path need not be the cheapest feasible plan over all paths.
+
+\subsection{Scalar acquisition and estimation}
+Let $P$ be a uniform paid pilot, $U$ the remaining pool, $N$ the
+original size and $M=|U|$. With $Y$ the scalar of interest and
+$\widehat\mu_U$ the estimate for the remaining cases, we use
+\[
+ \widehat\mu=\frac1N\left(\sum_{i\in P}Y_i+M\widehat\mu_U\right).
+\]
+On synthetic data this formula is applied per client and the estimates
+are averaged with the original client weights. On recorded data we use
+one fixed pool with equal incident weights. We retain estimates outside
+the parameter range to preserve the signed error and identify instability.
+
+\paragraph{MultiPPI.}
+For the pilot covariance $S$ of gold and the proxy columns, we use
+$\widetilde S=0.95S+0.05\max\{\operatorname{tr}(S)/k,10^{-10}\}I_k$
+for $k$ available columns. For each nonempty observation pattern $s$, let
+$P_s$ select its columns and write
+$H_s=P_s^\top(P_s\widetilde S P_s^\top)^{-1}P_s$ for the embedded
+precision matrix. The allocation minimizes
+$e_1^\top(\sum_s n_sH_s)^\dagger e_1$ over estimable designs with
+$\sum_s n_s\le M$ and $\sum_s c_s n_s$ within the remaining tariff.
+Gold is column one. We consider every nonempty subset of the menu,
+including overlapping source combinations on disjoint cases.
+This yields 31 patterns in the simulated study and 15 on recorded data.
+After continuous allocation we obtain feasible integer counts and
+recompute the generalized least-squares coefficients. Their sum across
+patterns must recover $e_1$. The extra capacity constraint permits
+drawing the patterns as disjoint segments of one random permutation.
+
+The initial sequential quadratic programming solver sometimes stopped
+without reporting convergence. We retained its results and repeated all
+allocations with an independent dual calculation. With $x_s=n_s/M$,
+remaining budget $B$ and $p_s=c_s M/B$, any $w$ with $w_1=1$ and
+$\alpha,\beta\ge0$ satisfying $w^\top H_sw\le\alpha p_s+\beta$
+bounds the information per case above by $\alpha+\beta$. Indeed the
+precision for the first mean is the minimum of
+$\sum_s x_s w^\top H_s w$ under $w_1=1$. The bound follows by
+summing the inequalities for a feasible allocation. We compare this
+upper bound with the precision attained by the recovered continuous
+design, allowing a relative numerical gap of $10^{-6}$. This validation
+precedes integer rounding and gives no integer optimality guarantee.
+
+\paragraph{AM-PPI.}
+We fit pilot-based proxy combinations and estimate their squared residuals
+by smoothing on the public features. For each nonempty subset the
+expected label demand varies with the square root of the local residual
+second moment. Bisection on the price multiplier selects the routing
+rule. We replace independent deployment label draws by fixed-size
+systematic sampling after a random permutation. Inclusion probabilities
+$\pi_i$ are positive, capped at one and normalized to sum to the affordable
+count. With purchased proxy prediction $f_i$ and selection indicator $D_i$,
+the remaining-pool estimator is
+\[
+ M^{-1}\sum_{i\in U}\{f_i+D_i(Y_i-f_i)/\pi_i\}.
+\]
+Conditional on the pilot, routes and predictions, its expectation is
+the desired mean. The joint selection law differs from independent
+Bernoulli sampling, so our results concern the point estimate.
+
+\paragraph{Prediction-Powered Active Testing.}
+PPAT buys the cheapest proxy $f$ across the remaining pool.
+At draw $m$ it samples a new case with probabilities $q_m$ given by a
+kernel prediction of the root second moment of
+$Y_i-(f_i-\bar f_U)/2$, mixed with five percent uniform exploration.
+With $b$ total draws, the LURE weight is
+\[
+ 1+\frac{M-b}{M-m}
+     \left(\frac{1}{(M-m+1)q_m(i)}-1\right)
+\]
+for $b<M$ and one for a census. We average the weighted, centered
+responses. The common pilot buys all available columns. Since PPAT
+uses just one proxy in production, a separate run buys only that proxy
+and gold in the pilot and makes the savings available for additional
+trusted labels.
+
+\subsection{OpenRCA2 incident-level verification}
+\label{cmp:oracle}
+The evaluation keeps all 45 Hotel Reservation, 11 OpenTelemetry Demo and
+90 TrainTicket incidents. The target is the fraction of cases on which
+the archived reference's highest-probability class differs from the
+benchmark class. This is a new audit of recorded classifier decisions.
+The original weighted client loss and root-cause localization are
+different endpoints. The earlier 115 training labels cost 4,600 units
+per bank and are shared historical inputs, charged once when reporting
+the cost from initial training. The incremental budgets apply only to
+verification of the subsequent 146 decisions.
+
+The compact archive preserves the reference probabilities $p$, alternative
+probabilities $q$, and paired loss difference
+$d_i=\log q_i(y_i)-\log p_i(y_i)$. The evaluator intersects the classes
+consistent with all such equalities to absolute tolerance $10^{-10}$
+across both views, both alternative selectors and three training seeds,
+separately by system and task. Each of 292 incident--resolution pairs
+has exactly one consistent class. The reconstructed labels reproduce
+all 96 archived weighted accuracy and cross-entropy summaries. The
+selector receives no scoring contrast or alternative probability matrix.
+Only purchased cases are disclosed through its acquisition function.
+
+The nine public features are indicators for the system and its client,
+the maximum reference probability, its gap to the next probability,
+and entropy normalized by the logarithm of the class count. The three
+charged reports each return one minus the probability assigned to the
+reference decision. In price order, they come from the opposite-view
+reference, the same-view guarded model and the opposite-view guarded
+model. Shared training makes these reports dependent. Some are equal.
+We price access to a model's response, which can turn out to be redundant.
+The rates $1,2,4$ per optional call and $40$ per newly verified incident
+are scenarios. No new human annotation or online service call is used.
+
+The shared pilot consists of 15 randomly chosen indices. Each method
+pays for the gold and proxy entries it requests. The scalar reference
+method uses $z_i=1-\max_k p_i(k)$ and estimates a slope on paid pilot
+cases by centered ridge regression with penalty $0.25$, restricted to
+$[0,1]$. If the pilot variance does not decrease the slope is zero.
+Given slope $b$, use $b\bar z_U$ plus a simple random sample mean of
+$Y-bz$ in the remaining pool. This estimator is conditionally unbiased.
+The uniform reference uses gold alone. Neither procedure assumes that
+the original supplied dictionary is correct for real incidents.
+
+\paragraph{CALM-TS and SALIENT.}
+The CALM-TS adaptation uses precomputed classifier views in place of
+language-model probes. It buys as many full views as possible while
+reserving a verification slot. It extends calibration with half the
+remaining label capacity, uses five-fold fitted correctness scores on
+disagreement features and sets the gate at the 95th percentile among
+incorrect votes. Following the reference implementation the gate closes
+with fewer than ten calibration errors. It verifies low-scoring rejections
+as far as the budget permits. For the separate complete-pool outcome,
+unresolved cases use the mean view probability with threshold $0.5$.
+Those cases remain abstentions for selective reporting.
+
+SALIENT uses an autoencoder, a centroid transformation, a frozen
+three-model ensemble trained on purchased pilot labels, a residual
+adapter, centroid-nearest bootstrap queries and iterative class-balanced
+active selection. The compact neural architecture, histogram gradient
+boosting implementation and batch sizes are adapted to these 146 cases.
+Both models must fund every additional trusted label. The comparison
+includes a logistic classifier fitted to a uniform gold sample and
+an uncertainty rule. The latter shifts the public score by the pilot
+sum of residuals divided by the pilot count plus five, clips to
+$[0,1]$ and verifies cases nearest $0.5$. Purchased cases are counted
+as corrected in the complete-pool error. We also report error among
+the cases each method left unverified. These subsets can differ in
+difficulty.
+
+\subsection{A common finite-population check after acquisition}
+\label{cmp:hg}
+Each policy locks its predicted error fraction $a$ before additional
+verification. For a labeling policy we take the fraction of completed
+predictions indicating a mistake. Conditional on the entire acquisition
+history, let $K_0$ be the known count of mistakes and $K$ the unknown
+count among the $M$ unverified incidents. A fresh uniform random ordering
+of these incidents is independent of the first-stage acquisitions.
+With an overall cap of 4,380 units, write $b$ for the number of additional
+labels that fit, limited to $M$. Inspect prefixes
+$n_j=\lceil jb/5\rceil$ for $j=1,\ldots,5$, omitting duplicates.
+At each look retain every integer $k$ for which, under
+$H\sim\operatorname{Hypergeom}(M,k,n_j)$ and observed count $x$,
+\[
+ \Pr_k(H\le x)>0.005,\qquad \Pr_k(H\ge x)>0.005.
+\]
+Map the smallest and largest retained $k$ to $(K_0+k)/146$.
+Before any additional payment use the deterministic range $0\le k\le M$.
+Stop once the interval lies inside $[a-\varepsilon,a+\varepsilon]$.
+Otherwise retain the full cost and abstain at the last look.
+
+Each exact tail can exclude the fixed true count with probability at most
+$0.005$ per look. The union bound over both tails and five looks gives
+an erroneous-return probability at most $0.05$ conditional on the
+initial acquisition. The same intervals serve all three radii on this
+path. This guarantee is specific to one locked estimate and its audit.
+It supplies neither per-incident risk control nor a simultaneous
+guarantee over the full set of competing methods. The implemented
+inversion compares integer binomial-coefficient sums with their common
+denominator. This supplementary analysis was specified while the main
+recorded experiment was in progress.
+
+\input{audit_tables}
+
+
+\subsection{Additional acquisition and estimation rules}
+\label{cmp:extra}
+We added these exploratory comparisons after examining the primary
+incident results. All use the same public features, set of incidents,
+price schedule, bank seeds, pilot indices and budget fractions as
+the primary experiment. Each contrast family is adjusted separately.
+The reused evaluation pool limits inference to variation in the
+acquisition order. None of the three procedures uses the channel
+dictionary from the synthetic experiment.
+\input{../comparison/venues/icdm/study}
+\input{../comparison/venues/tkde/study}
+\input{../comparison/venues/tkdd/study}

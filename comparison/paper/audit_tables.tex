@@ -1,0 +1,58 @@
+\subsection{Disaggregated comparisons and uncertainty}
+We kept all twelve combinations of original bank, resolution and view
+together within each of 16 independently randomized acquisition orders.
+The paired bootstrap resamples these 16 blocks 20,000 times. For each
+block we average over the twelve panel settings before taking policy
+differences. We use the 95th percentile of the maximum absolute centered
+and standard-error-scaled difference within each of two families across
+all three budgets. The first family includes the two numerical sensitivity
+runs. The second contains the labeling comparisons. These are approximate
+Monte Carlo uncertainty intervals conditional on this corpus, with limited
+resolution from 16 blocks. Neither the 192 observations in a cell nor
+the 146 cases represent independent replications of the acquisition study.
+The supplemental files retain all panel values and paired contrasts.
+\begin{table}[tbp]\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\caption{Incremental acquisition tariffs and paired differences in loss at the 40\% budget. The last column gives approximate simultaneous 95\% limits. Negative values favor the listed policy over the reference in its block. Adding 4,600 units to each tariff includes the historical training labels.}\label{tab:cmp-pay}
+\begin{tabular}{@{}lrrrr@{}}\toprule
+Method & 25\% & 40\% & 60\% & Difference at 40\%\\\midrule
+Uniform gold & 1440.0 & 2320.0 & 3480.0 & $-0.17\ [-0.64,0.29]$\\
+Calibrated score & 1440.0 & 2320.0 & 3480.0 & Reference\\
+MultiPPI & 1451.2 & 2318.6 & 3477.7 & $0.28\ [-0.42,0.99]$\\
+MultiPPI, dual check & 1451.0 & 2318.9 & 3477.8 & $0.25\ [-0.43,0.94]$\\
+AM-PPI & 1439.8 & 2316.7 & 3481.4 & $0.79\ [-0.14,1.71]$\\
+PPAT & 1436.0 & 2316.0 & 3476.0 & $0.78\ [-0.23,1.79]$\\
+PPAT, one-proxy pilot & 1426.0 & 2306.0 & 3466.0 & $0.66\ [-0.31,1.63]$\\
+\midrule
+Uniform + logistic & 1440.0 & 2320.0 & 3480.0 & $4.62\ [3.92,5.32]$\\
+Uncertainty sampling & 1440.0 & 2320.0 & 3480.0 & Reference\\
+CALM-TS & 1438.0 & 2302.0 & 3502.0 & $6.10\ [5.61,6.60]$\\
+SALIENT & 1315.2 & 1874.8 & 2250.6 & $6.17\ [4.80,7.54]$\\
+\bottomrule\end{tabular}\end{table}
+\begin{table}[tbp]\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\caption{Selective decisions across 192 runs per budget. Counts aggregate repeated decisions on the same incidents. Errors among automatic decisions exclude purchases and abstentions. The last column reports the mean error percentage among all cases left unverified after completing abstentions.}\label{tab:cmp-gate}
+\begin{tabular}{@{}lrrrrrr@{}}\toprule
+Method & Cap & Gold & Auto. & Wrong & Unresolved & Error (\%)\\\midrule
+CALM-TS & 25\% & 4800 & 69 & 8 & 23163 & 22.67\\
+CALM-TS & 40\% & 6144 & 252 & 65 & 21636 & 21.11\\
+CALM-TS & 60\% & 11904 & 730 & 92 & 15398 & 18.88\\
+SALIENT & 25\% & 6313 & 3450 & 1090 & 18269 & 25.99\\
+SALIENT & 40\% & 8999 & 7525 & 2417 & 11508 & 24.14\\
+SALIENT & 60\% & 10803 & 10571 & 3356 & 6658 & 25.27\\
+\bottomrule\end{tabular}\end{table}
+\begin{table}[tbp]\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\caption{Certificates for locked error-rate estimates. Each cell reports returns out of 192 under a total cap of 75\% of a trusted census. Columns in each block are ordered by first-stage cap. An entry of zero retains the incurred audit costs.}\label{tab:cmp-hg}
+\begin{tabular}{@{}lrrrrrrrrr@{}}\toprule
+&\multicolumn{3}{c}{$\varepsilon=0.05$}&\multicolumn{3}{c}{$\varepsilon=0.10$}&\multicolumn{3}{c}{$\varepsilon=0.20$}\\Method & 25 & 40 & 60 & 25 & 40 & 60 & 25 & 40 & 60\\\midrule
+Uniform gold & 0 & 0 & 0 & 104 & 115 & 74 & 187 & 190 & 192\\
+Calibrated score & 1 & 1 & 0 & 82 & 115 & 81 & 183 & 191 & 191\\
+MultiPPI & 0 & 0 & 0 & 57 & 90 & 48 & 174 & 191 & 192\\
+MultiPPI, dual check & 0 & 0 & 0 & 56 & 91 & 47 & 175 & 191 & 192\\
+AM-PPI & 0 & 0 & 0 & 45 & 65 & 35 & 164 & 183 & 189\\
+PPAT & 0 & 0 & 0 & 60 & 79 & 53 & 160 & 189 & 187\\
+PPAT, one-proxy pilot & 0 & 0 & 0 & 61 & 84 & 59 & 170 & 191 & 190\\
+\midrule
+Uniform + logistic & 0 & 0 & 1 & 60 & 64 & 36 & 163 & 177 & 173\\
+Uncertainty sampling & 0 & 0 & 0 & 14 & 24 & 65 & 106 & 158 & 176\\
+CALM-TS & 0 & 0 & 0 & 16 & 10 & 2 & 126 & 103 & 103\\
+SALIENT & 0 & 1 & 1 & 65 & 55 & 49 & 165 & 148 & 135\\
+\bottomrule\end{tabular}\end{table}

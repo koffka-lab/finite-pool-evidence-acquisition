@@ -1,0 +1,136 @@
+\subsection{Which recorded decisions should be verified?}
+\label{cmp:recorded}
+An operator has a frozen classifier and a set of decisions. Two questions
+arise. How often was the classifier wrong? Which individual decisions
+should be corrected? A good sampling design for the first question can
+spend labels on easy cases that would be a low priority for the second.
+
+We re-opened the 146 previously evaluated OpenRCA2 incidents as a
+finite audit pool. We kept each archived classifier fixed and concealed
+its top-class correctness behind a paid verification interface.
+Methods choose their own purchases. All see the reference confidence
+summaries and system and client indicators. A trusted response costs
+40 units and each optional model response costs 1, 2 or 4 units.
+The three incremental caps of 1,460, 2,336 and 3,504 units correspond
+to 25\%, 40\% and 60\% of a complete trusted audit. The fixed original
+training bank cost 4,600 additional units. We report incremental
+costs so that an operator with a fitted model can price the audit.
+
+Two task resolutions, two feature views and three archived training
+seeds give twelve versions of the same corpus. We applied sixteen
+paired random acquisition orders to each version at each cap. The
+nine primary methods generated 5,184 runs. Two sensitivity analyses
+added 1,152. Supplement~\ref{S-cmp:oracle} gives the exact evaluation
+label checks, the information restriction and the adaptations to
+archived multi-view scores. This experiment measures the value of
+verification on previously observed incidents. It cannot measure
+generalization to a new deployment.
+
+\input{recorded_table}
+
+\paragraph{Aggregate accuracy.}
+In Table~\ref{tab:cmp-rca}, uniform gold sampling gives the lowest
+observed mean absolute error at 25\% and 40\%. At 60\% a simple
+correction using the public score reaches 2.08 percentage points,
+compared with 2.10 for MultiPPI and 2.21 for uniform sampling.
+The simultaneous interval for the difference between MultiPPI and
+the calibrated score at this cap includes zero. The three proxy methods
+pay for calibration and fewer trusted responses fit at a fixed cap.
+For example, at 25\% AM-PPI purchases 28.8 trusted responses on
+average, compared with 36 for uniform sampling.
+
+Three of 576 original MultiPPI solves reported a line-search or iteration
+warning. A second calculation checked continuous allocations against a
+dual bound on every run. The largest relative gap was below
+$6.6\times10^{-8}$ before rounding. Fifteen estimates changed by more
+than $10^{-10}$. We report both versions. The difference between them
+at 40\% was 0.03 percentage points of mean absolute error.
+
+\paragraph{Correcting individual decisions.}
+A simple rule that estimates a calibration shift on the pilot and
+verifies cases nearest the resulting decision boundary leaves the lowest
+fraction of mistakes at each cap. At 40\% the rule leaves 10.38\%
+wrong, compared with 16.48\% for CALM-TS and 16.55\% for SALIENT.
+The methods use the budget differently. SALIENT spends 1,875 of the
+available 2,336 units on average. CALM-TS spends 2,302 units but
+buys only 32 trusted labels after paying for the model responses.
+Its safeguard for fewer than ten calibration mistakes closes the
+automatic gate in 167 of 192 runs at this budget. We count unresolved
+decisions separately from the complete-pool scores. The automatic
+acceptances have no guaranteed error rate under this adaptation.
+
+\begin{figure}[tb]
+\centering
+\includegraphics[width=\linewidth]{../comparison/paper/audit_curve.pdf}
+\caption{Buying a more accurate initial estimate can leave fewer labels
+for verification. Panel (a) shows the mean absolute error in percentage
+points on OpenRCA2. Panel (b) counts estimates certified at radius 0.10
+under a common total cap of 75\%. Each marker summarizes the same 192
+paired evaluations. The two leading curves coincide at 115 returns
+for the 40\% budget.}
+\label{fig:cmp-curve}
+\end{figure}
+
+\paragraph{Cost of independently checking a locked estimate.}
+We additionally tested how much verification is needed after each
+method has committed to its estimated error fraction. We purchased
+uniform samples of the unverified incidents without replacement, up to
+a total cap of 75\% of census tariff, including all initial purchases.
+At five scheduled looks, exact hypergeometric bounds check whether
+the error fraction lies within the requested radius of the locked value.
+The confidence construction in Supplement~\ref{S-cmp:hg} covers the
+sequence of checks for each estimate at 95\%.
+
+Figure~\ref{fig:cmp-curve} shows why verification should be budgeted
+jointly with estimation. For each of the five plotted estimators the
+mean point error falls at the highest initial budget, yet fewer estimates
+can be verified with the remaining funds.
+With a 40\% initial cap and radius 0.10, both uniform sampling and
+the calibrated score return 115 of 192 certificates. The independently
+checked MultiPPI allocation returns 91, AM-PPI 65 and the one-proxy
+PPAT pilot 84. Uncertainty sampling returns only 24 despite correcting
+the most individual decisions. A policy can efficiently find mistakes
+while leaving a biased estimate of their prevalence. Across all 19,008
+requests at the three radii, 7,571 certificates were returned and 13
+returns exceeded the requested error. These are dependent checks on
+a fixed corpus. The error guarantee follows from the sampling design.
+
+\paragraph{Do the findings depend on the comparison methods?}
+We conducted three further exploratory comparisons after observing the
+primary results (Supplement~\ref{S-cmp:extra}). Each added procedure
+used the same 576 combinations of panel, cap and acquisition draw.
+To separate the estimator from the purchases, we used the same verified
+labels as uniform sampling for the cross-fitted correction of
+Wang et al.~\cite{cmpWang2026}. At the 25\% cap it reduced mean
+absolute error by 1.07 percentage points relative to our pilot-calibrated
+score. Its difference from uniform sampling was 0.12 points with a
+simultaneous 95\% interval of $[-0.87,1.10]$. At the 60\% cap it had
+higher error than both references.
+
+For individual decisions, we compared the prediction-change ranking of
+CHASe~\cite{cmpZhang2025chase} with final local margins under the same
+federated learner. The margin rule left fewer mistakes at every cap.
+We also held the purchased responses fixed and compared dual-view
+probability fusion~\cite{cmpZhang2025dual} with either view alone.
+Averaging helped the public-feature model and hurt the proxy-only
+model. Table~\ref{tab:cmp-extra} reports these results. The comparisons
+test the adapted mechanisms on our incident task. They cannot establish
+how the original systems perform on their native datasets.
+
+\begin{table}[tbp]\centering\small\setlength{\tabcolsep}{4pt}
+\caption{Additional OpenRCA2 comparisons. Each cell averages 192
+evaluations. Cross-PPI estimates the error rate, reported as mean
+absolute error in percentage points. The other rows report the
+percentage of incorrect binary audit decisions after completion.
+Table~\ref{tab:cmp-rca} gives the common references.}
+\label{tab:cmp-extra}
+\begin{tabular}{@{}llrrr@{}}\toprule
+Procedure & Component tested & 25\% & 40\% & 60\%\\\midrule
+Cross-PPI & Five-fold correction & 4.47 & 3.64 & 3.00\\\midrule
+CHASe & Prediction changes & 18.76 & 14.20 & 9.82\\
+Local margin & Matched learner & 17.38 & 11.64 & 6.87\\
+Dual view & Probability fusion & 18.05 & 16.39 & 11.89\\
+Public view & Same labels & 21.31 & 19.50 & 14.34\\
+Proxy view & Same labels & 16.91 & 15.46 & 11.40\\
+\bottomrule\end{tabular}
+\end{table}
