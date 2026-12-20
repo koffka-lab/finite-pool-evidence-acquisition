@@ -1,6 +1,6 @@
 # A common scalar target on the 64 synthetic worlds
 
-**Reproduction.** The [comparison guide](../README.md#reproduction) describes the public per-request results and how to regenerate full event ledgers. Commands below that read all paid observations assume complete ledgers. See [the inventory](../LEDGERS.csv) for the archived subset.
+All saved observations are included. The [ledger inventory](../LEDGERS.csv) lists their SHA-256 checksums. See the [comparison guide](../README.md#reproduction) for verification and replay commands.
 
 This evaluation compares the first coordinate of the certified estimate against methods that directly estimate a scalar from paid evidence. It shares the populations, channel draws, ontology and price schedules of the [first-affordable comparison](../certified_run/). Each world has eight equally weighted clients with 1,024 cases each. The target is
 

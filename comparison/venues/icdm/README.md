@@ -1,6 +1,6 @@
 # Paid cross-fitted corpus-rate estimation on OpenRCA2
 
-**Reproduction.** The [comparison guide](../../README.md#reproduction) describes the public per-request results and how to regenerate full event ledgers. Commands below that read all paid observations assume complete ledgers. See [the inventory](../../LEDGERS.csv) for the archived subset.
+All saved observations are included. The [ledger inventory](../../LEDGERS.csv) lists their SHA-256 checksums. See the [comparison guide](../../README.md#reproduction) for verification and replay commands.
 
 This exploratory comparison adapts Wang et al. (ICDM 2026) to the fixed error rate of 146 archived incident decisions. [Source mapping](SOURCES.md) identifies the exact formulas and changes. The design reuses previously analyzed cases and acquisition seeds. It adds a secondary analysis without changing the recorded study or its original inference families.
 
@@ -38,4 +38,4 @@ diff -r results reproduced
 diff -r unpenalized sensitivity
 ```
 
-The [tests](TEST_RESULTS.txt) check withheld-label invariance, held-out calibration, constant scores, ledger replay, hashes and independent solution of the calibration equations. The regenerated receipts store paid rows, fold memberships, coefficients, diagnostics, and verification paths. [Per-request outcomes](results/requests.csv), [panel summaries](results/panels.csv) and [follow-up outcomes](results/verification.csv) retain every request.
+The [tests](TEST_RESULTS.txt) check withheld-label invariance, held-out calibration, constant scores, ledger replay, hashes and independent solution of the calibration equations. The [receipts](results/receipts.jsonl.gz) and [sensitivity receipts](unpenalized/receipts.jsonl.gz) store paid rows, fold memberships, coefficients, diagnostics, and verification paths. [Per-request outcomes](results/requests.csv), [panel summaries](results/panels.csv) and [follow-up outcomes](results/verification.csv) retain every request.

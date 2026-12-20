@@ -2,7 +2,7 @@
 from pathlib import Path
 from statistics import mean
 from collections import defaultdict
-import json, csv, hashlib, math
+import json, csv, hashlib, math, gzip, lzma
 
 BASE = Path(__file__).resolve().parent
 ROOT = BASE.parent
@@ -30,6 +30,23 @@ def groups(rs,*fields):
         by[tuple(r[k] for k in fields)].append(r)
     return by
 
+def ledgers(entries):
+    expected = {name for name in entries if name.endswith(('.jsonl.gz', '.jsonl.xz'))}
+    seen = set()
+    for row in rows('LEDGERS.csv'):
+        name = row['original_path']
+        check(name in expected and name not in seen, 'Unexpected or duplicate ledger: '+name)
+        check(row['in_checkout'] == '1' and row['original_sha256'] == entries[name],
+              'Ledger inventory mismatch: '+name)
+        unpack = gzip.open if name.endswith('.gz') else lzma.open
+        with unpack(BASE/name, 'rb') as stream:
+            check(bool(stream.read(1)), 'Empty ledger: '+name)
+            while stream.read(1024*1024):
+                pass  # Reading to EOF verifies the compressed stream and its checksum.
+        seen.add(name)
+    check(seen == expected and len(seen) == 110, 'Incomplete ledger inventory')
+    print('Verified 110 original event files and compressed streams')
+
 def hashes():
     manifest=BASE/'MANIFEST.sha256'
     entries={}
@@ -38,6 +55,7 @@ def hashes():
         check(name not in entries and (BASE/name).resolve().is_relative_to(BASE),'Invalid manifest entry')
         entries[name]=h
         check(digest(BASE/name)==h,'File changed: '+name)
+    ledgers(entries)
     for prefix,key,loc in [('projection','source_hashes',ROOT),('certified_run','source_sha256',ROOT),('recorded','sources',BASE)]:
         lock=read(prefix+'/protocol.json')
         for path,h in lock[key].items():

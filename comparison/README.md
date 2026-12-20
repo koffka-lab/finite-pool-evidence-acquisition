@@ -45,19 +45,23 @@ The last three comparisons were exploratory additions after inspection of the pr
 
 ## Reproduction
 
-Use a full checkout of this branch with original line endings. Run from the repository root. The first command requires only Python. The second also uses the numerical packages and verifies the rendered table sources. Neither command needs case-level ledgers or a GPU.
+Use a complete checkout of this branch with original line endings. Run these commands from the repository root on a CPU. The first uses only the Python standard library. It verifies the [file manifest](MANIFEST.sha256), checks all 110 compressed event files against their original [SHA-256 digests](LEDGERS.csv), reads every compressed stream to completion and reconstructs the reported totals. The manifest covers every file under this directory except itself.
 
 ```sh
 python -B comparison/check.py
-python -B comparison/reproduce.py
 ```
 
-The [file manifest](MANIFEST.sha256) covers this revision except itself. The [test record](TEST_RESULTS.txt) contains 39 tests run in the execution workspace. The published checkout includes all comparison code, protocols, aggregate outcomes for each request and statistical summaries. It contains a subset of the original compressed event logs. [Ledger inventory](LEDGERS.csv) identifies each file and whether it is included. Local study checks that require every paid observation should be run on a regenerated copy.
-
-For full acquisition replay use CPython 3.12.16 with the [pinned packages](requirements.txt). The following command writes to a new directory on a CPU host and checks the scientific results against the published tables. It rebuilds the logs with fresh clocks. Durations and checksums containing clocks will vary. To run only one part, append `--only incidents` or `--only matrix`.
+For numerical replay use CPython 3.12.16 and the [pinned packages](requirements.txt). The default command also regenerates the table sources. Use `--replay-ledgers` to recompute the matrix, scalar and incident analyses from saved observations, audit the paid responses, rerun 33 selected incident acquisitions, check the supplementary outcomes and run the [39 tests](TEST_RESULTS.txt). This writes intermediate results to a temporary directory and compares them with the archived outputs.
 
 ```sh
 python -m pip install -r comparison/requirements.txt
+python -B comparison/reproduce.py
+python -B comparison/reproduce.py --replay-ledgers
+```
+
+For full acquisition replay use the command below. It writes to a new directory on a CPU host and checks the scientific results against the published tables. It rebuilds the logs with fresh clocks. Durations and checksums containing clocks will vary. To run only one part, append `--only incidents` or `--only matrix`.
+
+```sh
 python -B comparison/reproduce.py --fresh ../acquisition-rerun
 python -B comparison/refinement/verify.py --output ../frontier-rerun
 ```

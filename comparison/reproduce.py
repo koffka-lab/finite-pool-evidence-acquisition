@@ -29,6 +29,50 @@ def tables(root):
                 raise ValueError(folder)
     print('Reconstructed article and supplement tables match the TeX sources.')
 
+def exact(original, replayed):
+    if original.is_dir():
+        files = {p.relative_to(original) for p in original.rglob('*') if p.is_file()}
+        generated = {p.relative_to(replayed) for p in replayed.rglob('*') if p.is_file()}
+        if not files or files != generated:
+            raise ValueError(f'{original.name} file list differs: {files ^ generated}')
+        for name in sorted(files):
+            exact(original/name, replayed/name)
+    elif original.read_bytes() != replayed.read_bytes():
+        raise ValueError(f'Replay differs from {original.relative_to(HERE)}')
+
+def replay_ledgers():
+    # These operations have separate outputs. Limit parallel work on small CPU hosts.
+    from concurrent.futures import ThreadPoolExecutor
+    jobs = [
+        ('certified_run', 'analyse.py', 'records', 'results'),
+        ('certified_run', 'verify.py', 'records', 'verification.json'),
+        ('projection', 'audit.py', '--output', 'response_audit.json'),
+        ('projection', 'analyze.py', '--output', 'analysis'),
+        ('projection', 'sensitivity.py', '--output', 'sensitivity'),
+        ('projection', 'solver_check.py', '--output', 'solver_analysis'),
+        ('recorded', 'analyse.py', '--output', 'results'),
+        ('venues', 'export_metrics.py', None, 'outcomes.csv'),
+    ]
+    with tempfile.TemporaryDirectory() as name:
+        def replay(job):
+            folder, script, option, result = job
+            src = HERE/folder
+            dst = Path(name)/folder/result
+            dst.parent.mkdir(exist_ok=True, parents=True)
+            run(src, script, *([option] if option else []), dst)
+            exact(src/result, dst)
+            print('Matched', folder, result, flush=True)
+        with ThreadPoolExecutor(max_workers=min(3, os.cpu_count() or 1)) as pool:
+            list(pool.map(replay, jobs))
+        run(HERE/'recorded', 'replay.py')
+        out = Path(name)/'refinement'
+        run(HERE/'refinement', 'verify.py', '--output', out)
+        exact(HERE/'refinement/results/checks.csv', out/'checks.csv')
+    for folder in ('estimation', 'labeling', 'recorded', 'certified_run',
+                   'projection', 'venues/tkde', 'venues/tkdd', 'venues/icdm'):
+        run(HERE/folder, '-m', 'unittest', 'discover', '-v')
+    print('Saved-event replay and all study tests passed.')
+
 def setup(out):
     out.mkdir(parents=True,exist_ok=False)
     # Stage only the code, design locks and public inputs needed for computation.
@@ -99,11 +143,17 @@ def incidents():
 
 if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__)
-    p.add_argument('--fresh',type=Path,help='New output directory for a full CPU run')
+    modes=p.add_mutually_exclusive_group()
+    modes.add_argument('--replay-ledgers', action='store_true', help='Reconstruct saved analyses, audit events and run study tests')
+    modes.add_argument('--fresh',type=Path,help='New output directory for a full CPU run')
     p.add_argument('--only',choices=['matrix','incidents','all'],default='all')
     args=p.parse_args()
+    if not args.fresh and args.only != 'all':
+        p.error('--only requires --fresh')
     run(HERE,'check.py')
     tables(ROOT)
+    if args.replay_ledgers:
+        replay_ledgers()
     if args.fresh:
         target=args.fresh.resolve()
         setup(target)

@@ -1,6 +1,6 @@
 # A first-affordable certificate as a stopping control
 
-**Reproduction.** The [comparison guide](../README.md#reproduction) describes the public per-request results and how to regenerate full event ledgers. Commands below that read all paid observations assume complete ledgers. See [the inventory](../LEDGERS.csv) for the archived subset.
+All saved observations are included. The [ledger inventory](../LEDGERS.csv) lists their SHA-256 checksums. See the [comparison guide](../README.md#reproduction) for verification and replay commands.
 
 This experiment isolates stopping in the original calibrated controller. It uses 64 fresh synthetic incident worlds and the same two task resolutions, three radii and price schedule as the prior matched study. Three rules applied separately to each request give 1,152 executions. The estimand is the norm error of a fixed population label-feature moment. OpenRCA2 and prediction experiments have different data and estimands.
 

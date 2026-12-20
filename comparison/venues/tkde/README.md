@@ -1,6 +1,6 @@
 # CHASe and uncertainty sampling on recorded incidents
 
-**Reproduction.** The [comparison guide](../../README.md#reproduction) describes the public per-request results and how to regenerate full event ledgers. Commands below that read all paid observations assume complete ledgers. See [the inventory](../../LEDGERS.csv) for the archived subset.
+All saved observations are included. The [ledger inventory](../../LEDGERS.csv) lists their SHA-256 checksums. See the [comparison guide](../../README.md#reproduction) for verification and replay commands.
 
 This supplementary experiment adapts [Zhang et al., IEEE TKDE 37 (2025), 3088–3102](https://doi.org/10.1109/TKDE.2025.3547423).
 The implementation follows [sections III-A to III-C of the author manuscript](https://arxiv.org/html/2504.17448v1).
